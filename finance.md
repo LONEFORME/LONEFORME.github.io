@@ -437,13 +437,37 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">15 条精选资讯</span>
+      <span class="news-category-count">8 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.ithome.com/1/033/931.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 11 月 28 日消息，据界面新闻报道，在 2026 广州车展上，岚图汽车 CEO 蒋焘表示，今年国内车市下滑明显，业界对明年全年的预期相对保守。受补贴退坡影响，明年一季度或有部分需求提前释放；海外出口方面，受关税及法规趋严影响，增量空间亦将受限。总体而言，今明两年汽车行业面临的形势依然严峻，类似变化在手机、家电、光伏产业均有先例。在战略调整方面，蒋焘表示，岚图将从此前“以量为主”转向“量与利润双平衡”。未来将通过保持充足现金流、聚焦盈利车型，让企业健康可持续发展。据IT之家此前报道，岚图汽车 2026 年 10 月交付新车 13030 辆；1-10 月累计交付 128,511 辆，同比增长 13%。工信部本月公布《道路机动车辆生产企业及产品》（第 412 批）目录，岚图被列入该批" data-title="岚图汽车 CEO 蒋焘：明年车市依然严峻，战略从“以量为主”转向“量利双衡”" data-date="11-28 17:18" data-source="IT之家">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/11-28/10739465.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="当地时间28日，英国海上贸易行动办公室称，登上也门近海一艘货船的武装人员已离开该船。货船正驶往下一个停靠港，船员安全。" data-title="英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船" data-date="11-28 23:58" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">11-28 23:58</span>
+          <span class="news-item-title">英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/034/025.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 11 月 28 日消息，据博主 @汽车志 今日分享消息，BMW ALPINA 官方中文名为宝马阿尔宾纳，未来将由宝马集团工厂直接生产。据其透露，宝马阿尔宾纳 2027 年起将能够体验到首款车型，具体上市时间及产品规划近期公布。品牌定位方面，该系列区别于 BMW M 追求赛道极限与操控，ALPINA 更注重高速巡航、长途舒适性与豪华体验。此外，宝马 ALPINA 标志性车身配色、20 辐轮毂、椭圆形双出排气、经典车身装饰线条都将得到传承。IT之家注意到，宝马中国于今年 1 月宣布，BMW ALPINA 将作为宝马集团旗下专属独立品牌全新登场。宝马中国 5 月正式发布 Vision BMW ALPINA（宝马阿尔宾纳设计概念车）外观图，这也是该车的全球首秀。在此之前，宝马于 2022" data-title="消息称宝马 ALPINA 中文名为“阿尔宾纳”，首款车型 2027 年可体验" data-date="11-28 23:17" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">11-28 17:18</span>
-          <span class="news-item-title">岚图汽车 CEO 蒋焘：明年车市依然严峻，战略从“以量为主”转向“量利双衡”</span>
+          <span class="news-item-date">11-28 23:17</span>
+          <span class="news-item-title">消息称宝马 ALPINA 中文名为“阿尔宾纳”，首款车型 2027 年可体验</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/11-28/10739435.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网齐齐哈尔11月28日电 (记者 田德雨)11月27日，由黑龙江省委宣传部、省数据局组织的“给力！新引擎”数字经济篇主题采访活动走进齐齐哈尔市。作为老工业基地和绿色食品基地，齐齐哈尔锚定“数字鹤城”建设，坚持场景牵引、应用优先，统筹数字产业化、产业数字化，以数字经济激活振兴新引擎。" data-title="黑龙江齐齐哈尔：老工业基地转型  “数字鹤城”启新程" data-date="11-28 21:25" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">11-28 21:25</span>
+          <span class="news-item-title">黑龙江齐齐哈尔：老工业基地转型  “数字鹤城”启新程</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/11-28/10739433.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网天津11月28日电 第三届新时代海洋文化建设论坛日前在天津举行。论坛以“赋能海洋强国 传承蓝色文明”为主题，聚焦海洋强国建设中的文化命题，围绕海洋文化的传承创新、价值挖掘与传播推广开展研讨交流。" data-title="助力海洋文化产业培育 第三届新时代海洋文化建设论坛举行" data-date="11-28 21:20" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">11-28 21:20</span>
+          <span class="news-item-title">助力海洋文化产业培育 第三届新时代海洋文化建设论坛举行</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/11-28/10739412.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社长沙11月28日电 题：湖南千年宁乡栀子“链”出富民产业" data-title="（走进中国乡村）湖南千年宁乡栀子“链”出富民产业" data-date="11-28 21:01" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">11-28 21:01</span>
+          <span class="news-item-title">（走进中国乡村）湖南千年宁乡栀子“链”出富民产业</span>
         </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/11-28/10739234.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网曼谷11月28日电(梁峻祥 王茜 李映民)第四届中泰治国理政经验互学互鉴高端对话会27日在曼谷举行。中国外文局副局长于运全，泰国交通部副部长桑佩·汶亚玛尼，泰国国会下议院法院事务、独立机构、检察机关、国有企业、公共机构及基金委员会委员兼顾问阿卡拉德·翁皮塔洛，中国驻泰国大使馆参赞侯佩，亚太智库主任威伦·披差翁帕迪等嘉宾出席并致辞。来自中泰各界代表及青年代表100余人参加活动。" data-title="第四届中泰治国理政经验互学互鉴高端对话会在曼谷举行" data-date="11-28 17:12" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -451,83 +475,17 @@ title: 股票财经
           <span class="news-item-date">11-28 17:12</span>
           <span class="news-item-title">第四届中泰治国理政经验互学互鉴高端对话会在曼谷举行</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/033/929.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 11 月 28 日消息，博主 @未来的学习笔记 今日发文透露，尊界 SUV 将归“X”序列。目前鸿蒙智行在轿车 S 系列和 MPV V 系列是有跨界的产品，但是在 SUV 上，就是专属的系列了。尚界 H 和 Z 系列，享界 G 系列、智界 R 系列、尊界应该就是 X 系列了。这样以后也更容易做好产品矩阵的区分。据IT之家此前报道，博主 @电车总裁 在 11 月 23 日发文透露，鸿蒙智行尊界 SUV 将亮相广州车展，不过该车预计是在“小黑屋”展示，仅部分受邀人士可提前参观。今年 9 月，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东现身合肥鸿蒙智行门店。在接受门店工作人员提问时，余承东表示，这台新车“快了”，明年年初可能就要陆续上市，大概在 2、3 月份。他透露，尊" data-title="消息称鸿蒙智行尊界 SUV 将归“X”序列，更易做好产品矩阵区分" data-date="11-28 17:10" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">11-28 17:10</span>
-          <span class="news-item-title">消息称鸿蒙智行尊界 SUV 将归“X”序列，更易做好产品矩阵区分</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/11-28/10739306.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="石榴云/新疆日报记者 曹华" data-title="“绿围脖”更厚 沙产业生金——环塔克拉玛干沙漠绿色阻沙防护带锁边合龙两周年观察" data-date="11-28 17:06" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-28 17:06</span>
-          <span class="news-item-title">“绿围脖”更厚 沙产业生金——环塔克拉玛干沙漠绿色阻沙防护带锁边合龙两周年观察</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/11-28/10739285.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网南昌11月28日电 (记者 李韵涵)28日，江西省第二届高层次人才创新创业大赛颁奖仪式在南昌举行，本次大赛共评选出一等奖18名、二等奖36名、三等奖90名。" data-title="与产业深度融合 江西省第二届高层次人才创新创业大赛举行" data-date="11-28 16:57" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-28 16:57</span>
-          <span class="news-item-title">与产业深度融合 江西省第二届高层次人才创新创业大赛举行</span>
-        </a>
         <a class="news-item" href="https://www.bbc.com/zhongwen/articles/ck0jxz70e4z5o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="台湾“九合一”选举与核能政策公投投票结束，全台1.8万余处投票所随即即场点票。BBC中文紧贴开票进展。" data-title="台湾“九合一”选举与核电公投：开票结果实时更新" data-date="11-28 16:31" data-source="BBC">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
           <span class="news-item-date">11-28 16:31</span>
           <span class="news-item-title">台湾“九合一”选举与核电公投：开票结果实时更新</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/11-28/10739226.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网兰州11月28日电 (记者 丁思)“甘肃酒泉市的‘九音桥’、白银市的‘板凳会议’、静宁县的产业型代表家站、古浪县古浪镇的‘红色引领、履职为民’特色代表工作室等等，这些接地气、聚人气的平台载体为代表履职提供了广阔的舞台，有效激发了代表履职的活力。”甘肃省人大常委会党组书记、副主任胡焯指出，甘肃各级人大把搭平台建载体作为践行全过程人民民主、密切代表与人民群众联系的重要抓手和基础工程，在服务中心大局中展现了人大担当作为，充分彰显了全过程人民民主的生命力、感召力和创造力。" data-title="甘肃人大推进全过程人民民主实践 代表履职接地气惠民生" data-date="11-28 15:38" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-28 15:38</span>
-          <span class="news-item-title">甘肃人大推进全过程人民民主实践 代表履职接地气惠民生</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/live/c60evlqlpx32t/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="台湾1965万选民将票选县市长、地方议员、乡镇村里长等将近1.11万名公职人员，同时公投决定日后能源政策。" data-title="台湾“九合一”选举：投票结束 全台各地投票所随即开票" data-date="11-28 08:00" data-source="BBC">
+        <a class="news-item" href="https://www.bbc.com/zhongwen/live/c60evlqlpx32t/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="台湾1965万选民将票选县市长、地方议员、乡镇村里长等将近1.11万名公职人员，同时公投决定日后能源政策。" data-title="台湾九合一选举：沈伯洋承认败选 蒋万安连任台北市长" data-date="11-28 08:00" data-source="BBC">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
           <span class="news-item-date">11-28 08:00</span>
-          <span class="news-item-title">台湾“九合一”选举：投票结束 全台各地投票所随即开票</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/11/27/us/politics/trump-congressional-investigations-contractors.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="即将上任的民主党多数派已开始在其计划的调查中将矛头指向企业和其他外部人士，但总统已威胁称，如果他们未经其许可就配合调查，他将解雇他们。" data-title="In Democrats vs. Trump, the Loser May Be Federal Contractors" data-date="11-27 23:47" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">11-27 23:47</span>
-          <span class="news-item-title">In Democrats vs. Trump, the Loser May Be Federal Contractors</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/033/770.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 11 月 27 日消息，据央视财经报道，11 月 27 日，中国工程院彭先觉院士团队在成都介绍我国原创“Z 箍缩聚变裂变混合堆”供热示范堆工程初步规划。据介绍，Z 箍缩聚变裂变混合堆是我国科学家自主提出的一种将核聚变与核裂变相结合的技术方案。根据规划，工程拟分两个阶段实施，先开展聚变点火和核心工艺验证，再建设面向城市供热、工农业用热等需求的示范堆。IT之家获悉，按照初步规划，2026 年至 2030 年为核心技术攻关验证阶段，相关验证工作将依托由中国工程物理研究院流体物理所承建的“50MA 电磁驱动聚变大科学装置”开展。该装置已获国家发展改革委批复，计划于 2030 年在成都天府新区建成。第二阶段的供热示范堆拟于 2031 年至 2035 年建设，设计聚变功率为 200 兆瓦、热功" data-title="我国自主聚变能源解决方案发布工程初步规划，拟分两个阶段实施" data-date="11-27 22:58" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">11-27 22:58</span>
-          <span class="news-item-title">我国自主聚变能源解决方案发布工程初步规划，拟分两个阶段实施</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/033/768.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 11 月 27 日消息，广汽集团旗下广汽能源在今日举行的 2026 广州车展上介绍了补能体系建设进展。广汽能源表示，截至 2026 年 11 月，在补能网络建设上，广汽自营充电网络已覆盖 31 个省级行政区、240 个城市，自营充电站达 2563 座、自营充电桩突破 3.3 万根。广汽能源同时透露，公司目标到 2027 年底补能网络覆盖 300 个城市、2030 年构建十万充电终端的生态网。加速在县域、高速沿线及北方高寒地区布局，并推进兆瓦级 10C 超充桩升级。" data-title="广汽能源：目前自营充电站达 2563 座，目标明年底旗下补能网络覆盖 300 个城市" data-date="11-27 22:40" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">11-27 22:40</span>
-          <span class="news-item-title">广汽能源：目前自营充电站达 2563 座，目标明年底旗下补能网络覆盖 300 个城市</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/033/767.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 11 月 27 日消息，恒大汽车今日在港交所发布公告称，公司于 2026 年 11 月 27 日接获联交所函件，联交所上市委员会已决定根据上市规则第 6.01A (1) 条取消公司上市地位，原因是公司未能于 2026 年 9 月 30 日的复牌截止时间达成所有复牌指引。根据上市规则第 2B 章，恒大汽车有权在除牌决定发出日期起计七个营业日内，将决定提交上市复核委员会复核。若公司决定不申请复核，股份的最后上市日期为 2026 年 12 月 11 日，上市地位将自 2026 年 12 月 14 日上午 9 时起取消。公告称，董事会正征询顾问意见，并考虑是否提出请求，将除牌决定提交上市复核委员会作进一步复核。董事会同时提醒股东及潜在投资者，复核结果并不确定，公司将在适当时候另行公告。恒大" data-title="恒大汽车：香港联交所上市委员会决定取消公司的上市地位，最快 12 月 14 日摘牌" data-date="11-27 22:38" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">11-27 22:38</span>
-          <span class="news-item-title">恒大汽车：香港联交所上市委员会决定取消公司的上市地位，最快 12 月 14 日摘牌</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/033/765.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 11 月 27 日消息，蔚来创始人、董事长、CEO 李斌在 2026 广州车展上接受每日经济新闻采访时透露，吉利汽车已经在规划和开发相关换电车型。今年是我们运营换电站的第 8 年，基本做好了对外开放的准备。面对换电业务开放合作话题，李斌直言，蔚来现在的换电业务是有限“开放”。“对蔚来来说，建设换电网络并不是加入的企业越多越好，因为我们还是要为用户提供相比其他换电网络更好的体验。”李斌解释称。吉利控股集团董事长李书福曾表示，吉利完全认同换电模式，新能源车电池是会衰减损坏的，但一台车的使用周期不止七八九年，这个矛盾必须找到解决方案，“直接换一块全新电池包，太贵；拆解翻新修复电池，成本同样很高。所以换电，就是解决这个问题。”据IT之家此前报道，9 月 28 日，蔚来与吉利控股集团达成充换" data-title="蔚来李斌：吉利汽车已经在规划和开发相关换电车型" data-date="11-27 22:32" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">11-27 22:32</span>
-          <span class="news-item-title">蔚来李斌：吉利汽车已经在规划和开发相关换电车型</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/033/764.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 11 月 27 日消息，据新浪科技报道，在 2026 年第三季度业绩会上，美团 CEO 王兴表示，外卖行业在第三季度走到了拐点，主要有三个信号：客单价同比明显回升；低价订单占比环比持续收缩；行业补贴趋于理性，夏季促销季之后这一趋势尤为明显。这些变化都有利于真正具备经营实力的平台。王兴称，我们第三季度的业绩印证了这一点，依托全方位服务与运营能力，我们拿下了夏季旺季需求；用户结构与订单结构进一步改善，用户消费场景更加多元。行业领导地位继续巩固，单位经济模型优势进一步增强，背后是营销效率与运营效率的双重提升。IT之家注意到，美团今日发布 2026 年第三季度业绩报告。三季度，美团实现收入 1156 亿元，同比增长 21.6%；净利润同比由负转正，经调整净利润为 18.5 亿元，去年同期经" data-title="美团 CEO 王兴谈外卖行业拐点：客单价同比明显回升，行业补贴趋于理性" data-date="11-27 22:24" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">11-27 22:24</span>
-          <span class="news-item-title">美团 CEO 王兴谈外卖行业拐点：客单价同比明显回升，行业补贴趋于理性</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/11-27/10739076.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社北京11月27日电 (刘梦青)中国人民大学经济学院教授王孝松27日在北京表示，深圳APEC会议的举行对推动亚太共同体建设产生深远影响。" data-title="专家：深圳APEC会议对亚太共同体建设影响深远" data-date="11-27 21:54" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-27 21:54</span>
-          <span class="news-item-title">专家：深圳APEC会议对亚太共同体建设影响深远</span>
+          <span class="news-item-title">台湾九合一选举：沈伯洋承认败选 蒋万安连任台北市长</span>
         </a>
   </div>
 </div>
@@ -542,4 +500,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-11-28 17:32（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-11-29 00:18（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
