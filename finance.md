@@ -437,8 +437,14 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">2 条精选资讯</span>
+      <span class="news-category-count">3 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener" data-cat="caijing" data-summary="Rocket 表示，在投资者取消计划中的融资轮次后，公司仅剩几个月的运营资金。该公司得到了 Accel 和 Salesforce Ventures 的支持。" data-title="Rocket, an Indian rival to Lovable and Replit, is shutting down" data-date="11-29 23:36" data-source="TechCrunch">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">11-29 23:36</span>
+          <span class="news-item-title">Rocket, an Indian rival to Lovable and Replit, is shutting down</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/11-29/10739687.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网11月29日电 据日本《周刊文春》杂志28日报道，日本首相高市早苗担任代表的自民党支部曾接受同一集团旗下4家公司总额达3000万日元(约合125万元人民币)的政治献金，被指涉嫌以接受分散捐款的方式规避日本《政治资金规正法》有关政治献金的规定。此前，高市早苗已多次因政治资金问题受到质疑。" data-title="再陷丑闻 日媒曝高市早苗涉嫌违规收受政治献金" data-date="11-29 18:20" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -464,4 +470,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-11-30 00:26（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-11-30 04:44（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>

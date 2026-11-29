@@ -11,7 +11,7 @@ title: 热点新闻
     </div>
     <div class="news-date-tag">
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-      <span>2026-11-30 00:26 抓取更新</span>
+      <span>2026-11-30 04:44 抓取更新</span>
     </div>
   </div>
   <div class="news-search-bar">
@@ -54,45 +54,45 @@ title: 热点新闻
 </div>
 <div class="news-overview-bar">
   <div class="ov-item"><span class="ov-num">60</span><span class="ov-label">今日动态</span></div>
-  <div class="ov-item"><span class="ov-num">9</span><span class="ov-label">独立信源</span></div>
+  <div class="ov-item"><span class="ov-num">8</span><span class="ov-label">独立信源</span></div>
   <div class="ov-item"><span class="ov-num">4</span><span class="ov-label">覆盖频道</span></div>
-  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×13 · BBC×10</span><span class="ov-label">TOP 信源</span></div>
+  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×12 · 天空体育×12</span><span class="ov-label">TOP 信源</span></div>
   <div class="ov-note">按来源聚合 · 最近 24 小时精选</div>
 </div>
 <div class="news-hero">
   <div class="news-hero-badge">🔥 今日头条焦点</div>
-  <a class="hero-featured-card" href="https://www.chinanews.com.cn/gn/2026/11-29/10739782.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网北京11月29日电 (记者 马帅莎)据中国载人航天工程办公室消息，北京时间11月29日23时42分，神舟二十三号载人飞船与空间站组合体成功分离。" data-title="神舟二十三号载人飞船顺利撤离空间站组合体" data-date="11-29 23:52" data-source="中国新闻网">
+  <a class="hero-featured-card" href="https://www.chinanews.com.cn/gn/2026/11-30/10739786.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="新华社快讯：神舟二十三号载人飞船轨道舱与返回舱分离。" data-title="神舟二十三号载人飞船轨道舱与返回舱分离" data-date="11-30 04:33" data-source="中国新闻网">
     <div class="hero-featured-body">
       <div class="hero-featured-meta">
         <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
         <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-        <span class="hero-featured-date">🕒 11-29 23:52</span>
+        <span class="hero-featured-date">🕒 11-30 04:33</span>
       </div>
-      <h2 class="hero-featured-title">神舟二十三号载人飞船顺利撤离空间站组合体</h2>
+      <h2 class="hero-featured-title">神舟二十三号载人飞船轨道舱与返回舱分离</h2>
     </div>
     <span class="hero-featured-arrow">→</span>
   </a>
   <div class="hero-sub-grid">
-    <a class="hero-sub-card" href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener" data-cat="keji" data-summary="Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round." data-title="Rocket, an Indian rival to Lovable and Replit, is shutting down" data-date="11-29 23:36" data-source="TechCrunch">
+    <a class="hero-sub-card" href="https://www.tomshardware.com/pc-components/cpus/intels-flagship-core-i9-14900k-drops-to-all-time-low-price-of-usd359-99-deal-on-raptor-lake-refresh-cpu-beats-previous-best-by-usd40" target="_blank" rel="noopener" data-cat="keji" data-summary="英特尔酷睿i9-14900K在网络星期一降至历史最低价359.99美元，比此前的历史最低价低了约40美元。" data-title="Intel&#39;s flagship Core i9-14900K drops to all-time low price of $359.99" data-date="11-30 03:00" data-source="Tom's Hardware">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-        <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+        <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
       </div>
-      <p class="hero-sub-title">Rocket, an Indian rival to Lovable and Replit, is shutting down</p>
+      <p class="hero-sub-title">英特尔旗舰级酷睿 i9-14900K 降至历史最低价 359.99 美元</p>
     </a>
-    <a class="hero-sub-card" href="https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/report/559563" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="James Maddison&#39;s double, including a goal directly from a corner, gave Tottenham a 2-0 win at 10-man Sunderland to leave the Black Cats in the relegation zone." data-title="Maddison scores direct from a corner as Spurs win at 10" data-date="11-30 00:00" data-source="天空体育">
+    <a class="hero-sub-card" href="https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="曼城将就输给阿森纳的比赛中多项关键判罚提出正式申诉。他们这样做对吗？" data-title="Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw" data-date="11-30 04:44" data-source="BBC">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-        <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+        <span class="source-badge source-bbc">🇬🇧 BBC</span>
       </div>
-      <p class="hero-sub-title">Maddison scores direct from a corner as Spurs win at 10</p>
+      <p class="hero-sub-title">明显的 рукой играл？犯规？扯头发？- 曼城在与阿森纳的平局中怒不可遏</p>
     </a>
-    <a class="hero-sub-card" href="https://www.theverge.com/science/1045688/iran-starlink-war" target="_blank" rel="noopener" data-cat="zonghe" data-summary="According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly &quot;enraged&quot; CEO Elon Musk, and SpaceX imposed strict identity-verification requirements to try to rein in abuse of the Starlink system. Those […]" data-title="Iran reportedly used Starlink in war with US" data-date="11-30 00:07" data-source="The Verge">
+    <a class="hero-sub-card" href="https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday" target="_blank" rel="noopener" data-cat="zonghe" data-summary="那是黑色星期五的下午4点。我刚为我和丈夫布莱恩准备了两大盘感恩节剩菜，正准备坐到沙发上看佛罗里达大学和佛罗里达州立大学在大学橄榄球德比开场时的对决。" data-title="My Frame TV died on Black Friday, so I bought a Hisense instead" data-date="11-30 04:30" data-source="The Verge">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
         <span class="source-badge source-theverge">🌐 The Verge</span>
       </div>
-      <p class="hero-sub-title">Iran reportedly used Starlink in war with US</p>
+      <p class="hero-sub-title">我的The Frame电视在黑色星期五那天坏了，所以我买了一台海信电视。</p>
     </a>
   </div>
 </div>
@@ -103,6 +103,42 @@ title: 热点新闻
       <span class="news-category-title">时政要闻 & 国际动态</span>
       <span class="news-category-count">15 条</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/11-30/10739786.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="新华社快讯：神舟二十三号载人飞船轨道舱与返回舱分离。" data-title="神舟二十三号载人飞船轨道舱与返回舱分离" data-date="11-30 04:33" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">11-30 04:33</span>
+          <span class="news-item-title">神舟二十三号载人飞船轨道舱与返回舱分离</span>
+          <span class="news-value-point">💡 新华社快讯：神舟二十三号载人飞船轨道舱与返回舱分离</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/11-30/10739784.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="直播海报：神舟二十三号载人飞船返回东风着陆场" data-title="直播海报：神舟二十三号载人飞船返回东风着陆场" data-date="11-30 04:01" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">11-30 04:01</span>
+          <span class="news-item-title">直播海报：神舟二十三号载人飞船返回东风着陆场</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/11-30/10739783.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="神舟二十三号飞船返回在即，航天员乘组朱杨柱、张志远、黎家盈，自今年5月25日进驻中国空间站以来，在轨驻留已有6个月，6个月来，乘组圆满完成出舱活动，多项空间科学实验、试验有序推进。一起回顾神舟二十三号乘组这半年的“太空出差”成绩单。" data-title="神舟二十三号飞船返回在即 一起回顾“太空出差”成绩单" data-date="11-30 02:57" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">11-30 02:57</span>
+          <span class="news-item-title">神舟二十三号飞船返回在即 一起回顾“太空出差”成绩单</span>
+          <span class="news-value-point">💡 神舟二十三号飞船返回在即，航天员乘组朱杨柱、张志远、黎家盈，自今年5月25日进驻中国空间站以来，在轨驻留已有6个月，6个月来，乘组圆满完成出舱活…</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="本雅明·内塔尼亚胡总理曾表示，他愿意与主要竞争对手加迪·艾森科特分享权力。但尚未宣布他们之间将进行进一步的会谈。" data-title="No Sign of Unity Deal in Israel as Netanyahu" data-date="11-30 02:03" data-source="纽约时报">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">11-30 02:03</span>
+          <span class="news-item-title">以色列没有达成联合政府协议的迹象，内塔尼亚胡</span>
+          <span class="news-item-title-en">No Sign of Unity Deal in Israel as Netanyahu</span>
+          <span class="news-value-point">💡 本雅明·内塔尼亚胡总理曾表示，他愿意与主要竞争对手加迪·艾森科特分享权力</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="围绕特朗普总统发起的政治运动的方向，一场争斗正在升级。" data-title="Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout" data-date="11-30 01:09" data-source="纽约时报">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">11-30 01:09</span>
+          <span class="news-item-title">共和党在中期选举惨败后在特朗普的MAGA运动上出现分歧</span>
+          <span class="news-item-title-en">Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout</span>
+          <span class="news-value-point">💡 围绕特朗普总统发起的政治运动的方向，一场争斗正在升级</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/11-29/10739782.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网北京11月29日电 (记者 马帅莎)据中国载人航天工程办公室消息，北京时间11月29日23时42分，神舟二十三号载人飞船与空间站组合体成功分离。" data-title="神舟二十三号载人飞船顺利撤离空间站组合体" data-date="11-29 23:52" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -174,41 +210,6 @@ title: 热点新闻
           <span class="news-item-title">聚焦文明互鉴，中外学者共探平等对话与共同发展之道</span>
           <span class="news-value-point">💡 中新网北京11月29日电 (记者 曾玥)北京师范大学中国文化国际传播研究院第17届年会暨“文明的多元共生与互鉴发展”学术论坛近日在北京开幕</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/11-29/10739703.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社广东揭阳11月29日电 (记者 陈建新)11月23日至29日，以全国人大常委会委员、全国台联会长郑建闽为调研组组长的台湾省第十四届全国人大代表团，深入广州、东莞、汕头、潮州、揭阳等地，围绕推进粤台融合发展、台胞台青共享粤港澳大湾区发展机遇及促进两岸文化交流等展开调研。" data-title="台湾省全国人大代表赴广东调研：以湾区机遇促两岸融合发展" data-date="11-29 19:55" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-29 19:55</span>
-          <span class="news-item-title">台湾省全国人大代表赴广东调研：以湾区机遇促两岸融合发展</span>
-          <span class="news-value-point">💡 中新社广东揭阳11月29日电 (记者 陈建新)11月23日至29日，以全国人大常委会委员、全国台联会长郑建闽为调研组组长的台湾省第十四届全国人大…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/11-29/10739710.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网11月29日电 综合《基辅独立报》《乌克兰真理报》等乌媒29日报道，乌克兰总统泽连斯基当天在接受采访时表示，乌方愿意沿军事接触线停火，并转向与俄罗斯进行外交谈判。他表示，这是一种非常重大的妥协，但乌克兰已准备好。" data-title="泽连斯基：乌方愿沿当前战线停火并与俄方谈判" data-date="11-29 19:10" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-29 19:10</span>
-          <span class="news-item-title">泽连斯基：乌方愿沿当前战线停火并与俄方谈判</span>
-          <span class="news-value-point">💡 中新网11月29日电 综合《基辅独立报》《乌克兰真理报》等乌媒29日报道，乌克兰总统泽连斯基当天在接受采访时表示，乌方愿意沿军事接触线停火，并转…</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cmwy4lkq7jq7o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="shizheng" data-summary="台湾开票夜反复唱出十六字全名。“王妃天崩开局穿越整顿霸凌者佀广洋”在桃园一选区何以拿下最高票。寻找她及其他素人参政的小商人又是谁？为何二战二胜？" data-title="台湾地方选举：16字全名“王妃”如何高票当选桃园市议员？" data-date="11-29 18:46" data-source="BBC">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">11-29 18:46</span>
-          <span class="news-item-title">台湾地方选举：16字全名“王妃”如何高票当选桃园市议员？</span>
-          <span class="news-value-point">💡 台湾开票夜反复唱出十六字全名</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cqr7g0k8ek4no/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="shizheng" data-summary="最受瞩目的台北市长选战中，争取连任的国民党候选人蒋万安胜出。但民进党候选人沈伯洋创下民进党近两届在台北最佳成绩。他在选战中掀起的“洋流”效应，有助扩大民进党支持基础，带动其他县市选情。" data-title="台湾“九合一”选举结果分析：蒋万安连任、绿营翻转六县市、各党备战2028" data-date="11-29 18:39" data-source="BBC">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">11-29 18:39</span>
-          <span class="news-item-title">台湾“九合一”选举结果分析：蒋万安连任、绿营翻转六县市、各党备战2028</span>
-          <span class="news-value-point">💡 最受瞩目的台北市长选战中，争取连任的国民党候选人蒋万安胜出</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/11-29/10739689.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网11月29日电 据巴基斯坦媒体报道，巴基斯坦三军新闻局当地时间29日发表声明称，巴基斯坦陆军28日为即将前往沙特阿拉伯的部队举行欢送仪式。巴基斯坦国防部长阿西夫、沙特阿拉伯驻巴基斯坦大使等出席仪式。" data-title="巴基斯坦宣布：向沙特阿拉伯派遣部队" data-date="11-29 18:25" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-29 18:25</span>
-          <span class="news-item-title">巴基斯坦宣布：向沙特阿拉伯派遣部队</span>
-          <span class="news-value-point">💡 中新网11月29日电 据巴基斯坦媒体报道，巴基斯坦三军新闻局当地时间29日发表声明称，巴基斯坦陆军28日为即将前往沙特阿拉伯的部队举行欢送仪式</span>
-        </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
@@ -216,12 +217,29 @@ title: 热点新闻
       <span class="news-category-title">前沿 AI 模型 & 半导体芯片算力 (模型革新 · 芯片巨头动态)</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener" data-cat="keji" data-summary="Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round." data-title="Rocket, an Indian rival to Lovable and Replit, is shutting down" data-date="11-29 23:36" data-source="TechCrunch">
+        <a class="news-item" href="https://www.tomshardware.com/pc-components/cpus/intels-flagship-core-i9-14900k-drops-to-all-time-low-price-of-usd359-99-deal-on-raptor-lake-refresh-cpu-beats-previous-best-by-usd40" target="_blank" rel="noopener" data-cat="keji" data-summary="英特尔酷睿i9-14900K在网络星期一降至历史最低价359.99美元，比此前的历史最低价低了约40美元。" data-title="Intel&#39;s flagship Core i9-14900K drops to all-time low price of $359.99" data-date="11-30 03:00" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">11-29 23:36</span>
-          <span class="news-item-title">Rocket, an Indian rival to Lovable and Replit, is shutting down</span>
-          <span class="news-value-point">💡 Backed by Accel and Salesforce Ventures, Rocket says it was left with ju…</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">11-30 03:00</span>
+          <span class="news-item-title">英特尔旗舰级酷睿 i9-14900K 降至历史最低价 359.99 美元</span>
+          <span class="news-item-title-en">Intel's flagship Core i9-14900K drops to all-time low price of $359.99</span>
+          <span class="news-value-point">💡 英特尔酷睿i9-14900K在网络星期一降至历史最低价359.99美元，比此前的历史最低价低了约40美元</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer" target="_blank" rel="noopener" data-cat="keji" data-summary="现在购买新款游戏笔记本电脑很棘手。自2025年以来，英伟达就没有推出过新的GPU，因此2026年的机型几乎都是CPU芯片升级版，但由于“内存大灾难”，价格更高。雪上加霜的是，我们甚至不知道还要等多久。" data-title="These early Cyber Monday gaming laptop deals offer the most GPU for the least money" data-date="11-30 02:33" data-source="The Verge">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">11-30 02:33</span>
+          <span class="news-item-title">这些网络星期一早鸟游戏笔记本电脑优惠，以最少的钱提供最强的显卡</span>
+          <span class="news-item-title-en">These early Cyber Monday gaming laptop deals offer the most GPU for the least money</span>
+          <span class="news-value-point">💡 现在购买新款游戏笔记本电脑很棘手</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences" target="_blank" rel="noopener" data-cat="keji" data-summary="这个隐士王国称之为“我们风格的生成式人工智能模型的发展”。" data-title="North Korea shows off &#39;Fountain of Wisdom&#39; AI chatbot" data-date="11-30 00:22" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">11-30 00:22</span>
+          <span class="news-item-title">朝鲜展示“智慧之泉”人工智能聊天机器人</span>
+          <span class="news-item-title-en">North Korea shows off 'Fountain of Wisdom' AI chatbot</span>
+          <span class="news-value-point">💡 这个隐士王国称之为“我们风格的生成式人工智能模型的发展”</span>
         </a>
         <a class="news-item" href="https://www.ithome.com/1/034/243.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 11 月 29 日消息，据科技媒体 Tom&#39;s Hardware 昨天报道，玩家 CKx 最近在 itch.io 平台上架了《RAM Altman》游戏。你将在游戏中扮演 OpenAI CEO 萨姆 · 奥尔特曼的恶搞形象，挨家挨户偷走内存，目标是提高 RAM Altman 每个季度的业绩。据介绍，这款游戏采用等距视角和像素美术风格，如果玩家被汽车撞到，就会掉落一部分内存，这些内存可能会被加入工会的地精偷走。这款游戏还藏着许多小彩蛋和恶搞内容。例如玩家可以打开一台笔记本电脑、阅读服务条款并诱导用户同意捐出自己的内存，或者关掉智能冰箱上的广告、将所有受害者的照片上传到云端。IT之家从原报道获悉，这款游戏的作者 CKx 承认自己在创作中使用了生成式 AI，甚至连游戏说明也采用了诙谐的写" data-title="OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存" data-date="11-29 23:03" data-source="IT之家">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
@@ -257,33 +275,37 @@ title: 热点新闻
           <span class="news-item-date">11-29 22:27</span>
           <span class="news-item-title">无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力</span>
         </a>
-        <a class="news-item" href="https://www.tomshardware.com/pc-components/gpus/melting-rtx-5090-cable-sets-off-users-air-quality-monitor-alarm-due-to-hazardous-airborne-particles-alarm-came-too-late-to-save-the-gpu-but-potentially-prevented-a-house-fire" target="_blank" rel="noopener" data-cat="keji" data-summary="A PC DIYer&#39;s indoor air quality monitor alarm alerted them of their melting GPU power cables." data-title="Melting RTX 5090 cable sets off user’s air quality monitor alarm due to ‘hazardous airborne particles’" data-date="11-29 22:18" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">11-29 22:18</span>
-          <span class="news-item-title">Melting RTX 5090 cable sets off user’s air quality monitor alarm due to ‘hazardous airborne particles’</span>
-          <span class="news-value-point">💡 A PC DIYer's indoor air quality monitor alarm alerted them of their melt…</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/gift-guides-seasonal-sales/the-cheapest-cyber-monday-deals-on-ram-ssds-cpus-and-gpus-the-lowest-price-on-chips-storage-and-ddr4-and-ddr5-memory-weve-found" target="_blank" rel="noopener" data-cat="keji" data-summary="If you&#39;re trying to buy PC parts on Cyber Monday, these are all the cheapest deals that we&#39;ve found on SSDs, RAM, GPUs, and CPUs." data-title="The cheapest Cyber Monday deals on RAM, SSDs, CPUs, and GPUs" data-date="11-29 21:33" data-source="Tom's Hardware">
+        <a class="news-item" href="https://www.tomshardware.com/gift-guides-seasonal-sales/the-cheapest-cyber-monday-deals-on-ram-ssds-cpus-and-gpus-the-lowest-price-on-chips-storage-and-ddr4-and-ddr5-memory-weve-found" target="_blank" rel="noopener" data-cat="keji" data-summary="如果您想在“网络星期一”购买电脑配件，以下是我们找到的固态硬盘、内存、显卡和中央处理器最便宜的优惠。" data-title="The cheapest Cyber Monday deals on RAM, SSDs, CPUs, and GPUs" data-date="11-29 21:33" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
           <span class="news-item-date">11-29 21:33</span>
-          <span class="news-item-title">The cheapest Cyber Monday deals on RAM, SSDs, CPUs, and GPUs</span>
-          <span class="news-value-point">💡 If you're trying to buy PC parts on Cyber Monday, these are all the chea…</span>
+          <span class="news-item-title">内存、固态硬盘、CPU 和 GPU 的最优惠网络星期一特惠</span>
+          <span class="news-item-title-en">The cheapest Cyber Monday deals on RAM, SSDs, CPUs, and GPUs</span>
+          <span class="news-value-point">💡 如果您想在“网络星期一”购买电脑配件，以下是我们找到的固态硬盘、内存、显卡和中央处理器最便宜的优惠</span>
         </a>
-        <a class="news-item" href="https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team" target="_blank" rel="noopener" data-cat="keji" data-summary="An Nvidia Game Ready Driver Update caused the GCC app to introduce stutters to the rhythm of its RGB display." data-title="Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops" data-date="11-29 21:00" data-source="Tom's Hardware">
+        <a class="news-item" href="https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team" target="_blank" rel="noopener" data-cat="keji" data-summary="Nvidia Game Ready 驱动程序更新导致 GCC 应用在其 RGB 显示的节奏中出现卡顿。" data-title="Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops" data-date="11-29 21:00" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
           <span class="news-item-date">11-29 21:00</span>
-          <span class="news-item-title">Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops</span>
-          <span class="news-value-point">💡 An Nvidia Game Ready Driver Update caused the GCC app to introduce stutt…</span>
+          <span class="news-item-title">Bilibili创作者证实技嘉显卡的RGB灯效会导致游戏性能下降</span>
+          <span class="news-item-title-en">Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops</span>
+          <span class="news-value-point">💡 Nvidia Game Ready 驱动程序更新导致 GCC 应用在其 RGB 显示的节奏中出现卡顿</span>
         </a>
-        <a class="news-item" href="https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain" target="_blank" rel="noopener" data-cat="keji" data-summary="Putting data centers in skyscrapers looks like a good idea, but they come with more challenges and constraints compared to what sprawling sites face." data-title="AI data centers are moving into downtown skyscrapers" data-date="11-29 20:50" data-source="Tom's Hardware">
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain" target="_blank" rel="noopener" data-cat="keji" data-summary="将数据中心建在高楼大厦中似乎是个好主意，但与占地广阔的场地相比，它们面临着更多的挑战和限制。" data-title="AI data centers are moving into downtown skyscrapers" data-date="11-29 20:50" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
           <span class="news-item-date">11-29 20:50</span>
-          <span class="news-item-title">AI data centers are moving into downtown skyscrapers</span>
-          <span class="news-value-point">💡 Putting data centers in skyscrapers looks like a good idea, but they com…</span>
+          <span class="news-item-title">人工智能数据中心正在迁入市中心的摩天大楼</span>
+          <span class="news-item-title-en">AI data centers are moving into downtown skyscrapers</span>
+          <span class="news-value-point">💡 将数据中心建在高楼大厦中似乎是个好主意，但与占地广阔的场地相比，它们面临着更多的挑战和限制</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html" target="_blank" rel="noopener" data-cat="keji" data-summary="劳动力市场竞争激烈。招聘人员几乎从不回复电子邮件。人工智能虚拟形象正在进行面试。线下求职的回归。" data-title="Apply for Jobs in Person? Young New Yorkers Can’t Wait to Line Up." data-date="11-29 16:00" data-source="纽约时报">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">11-29 16:00</span>
+          <span class="news-item-title">亲自申请工作？纽约的年轻人迫不及待地想要排队。</span>
+          <span class="news-item-title-en">Apply for Jobs in Person? Young New Yorkers Can’t Wait to Line Up.</span>
+          <span class="news-value-point">💡 劳动力市场竞争激烈</span>
         </a>
         <a class="news-item" href="https://www.qbitai.com/2026/11/513721.html" target="_blank" rel="noopener" data-cat="keji" data-summary="腾讯AI赛马：WorkBuddy已立" data-title="腾讯AI赛马：WorkBuddy已立" data-date="11-29 14:48" data-source="量子位">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
@@ -303,20 +325,6 @@ title: 热点新闻
           <span class="news-item-date">11-29 12:53</span>
           <span class="news-item-title">机器人也有“三折叠”了！明年量产进家庭</span>
         </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/11/513627.html" target="_blank" rel="noopener" data-cat="keji" data-summary="怕是要被Claude给搅黄了" data-title="审稿人匿名的时代结束了！Claude一句话就能找出谁是谁" data-date="11-29 12:20" data-source="量子位">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">11-29 12:20</span>
-          <span class="news-item-title">审稿人匿名的时代结束了！Claude一句话就能找出谁是谁</span>
-          <span class="news-value-point">💡 怕是要被Claude给搅黄了</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/11/513611.html" target="_blank" rel="noopener" data-cat="keji" data-summary="马斯克：亟需反内鬼机制" data-title="刚刚，A社否认“投毒AI研究”：恩…Claude有时会犯错" data-date="11-29 11:30" data-source="量子位">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">11-29 11:30</span>
-          <span class="news-item-title">刚刚，A社否认“投毒AI研究”：恩…Claude有时会犯错</span>
-          <span class="news-value-point">💡 马斯克：亟需反内鬼机制</span>
-        </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
@@ -324,112 +332,120 @@ title: 热点新闻
       <span class="news-category-title">英超与足球风云 (赛况战术 · 转会焦点)</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/report/559563" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="James Maddison&#39;s double, including a goal directly from a corner, gave Tottenham a 2-0 win at 10-man Sunderland to leave the Black Cats in the relegation zone." data-title="Maddison scores direct from a corner as Spurs win at 10" data-date="11-30 00:00" data-source="天空体育">
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="曼城将就输给阿森纳的比赛中多项关键判罚提出正式申诉。他们这样做对吗？" data-title="Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw" data-date="11-30 04:44" data-source="BBC">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">11-30 04:44</span>
+          <span class="news-item-title">明显的 рукой играл？犯规？扯头发？- 曼城在与阿森纳的平局中怒不可遏</span>
+          <span class="news-item-title-en">Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw</span>
+          <span class="news-value-point">💡 曼城将就输给阿森纳的比赛中多项关键判罚提出正式申诉</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Man Utd latest: Keane questions if players are &#39;up for the fight&#39;" data-title="Man Utd latest: Keane questions if players are &#39;up for the fight&#39;" data-date="11-30 04:05" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">11-30 00:00</span>
-          <span class="news-item-title">Maddison scores direct from a corner as Spurs win at 10</span>
-          <span class="news-value-point">💡 James Maddison's double, including a goal directly from a corner, gave T…</span>
+          <span class="news-item-date">11-30 04:05</span>
+          <span class="news-item-title">曼联最新消息：基恩质疑球员是否“有斗志”</span>
+          <span class="news-item-title-en">Man Utd latest: Keane questions if players are 'up for the fight'</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/football/fulham-vs-bournemouth/report/559558" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Bournemouth&#39;s incredible winning run extended to 11 games in all competitions as Marco Rose&#39;s inspired substitutions led them to a 2-1 win over Fulham." data-title="Ruthless Bournemouth make it 11 in a row with Fulham victory" data-date="11-30 00:00" data-source="天空体育">
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="在多项关键判罚涉及VAR的比赛中，尤里恩·廷伯在比赛尾声为阿森纳扳平比分，阿森纳与曼城平分秋色。" data-title="Arsenal and Man City play out controversy" data-date="11-30 04:00" data-source="BBC">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">11-30 04:00</span>
+          <span class="news-item-title">阿森纳与曼城上演争议之战</span>
+          <span class="news-item-title-en">Arsenal and Man City play out controversy</span>
+          <span class="news-value-point">💡 在多项关键判罚涉及VAR的比赛中，尤里恩·廷伯在比赛尾声为阿森纳扳平比分，阿森纳与曼城平分秋色</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="托特纳姆热刺队以 2-1 击败了状态低迷的桑德兰队，詹姆斯·麦迪逊梅开二度，其中一球直接来自角球。在托马斯·默尼耶被直接红牌罚下后，桑德兰队在比赛的大部分时间里以 10 人应战。" data-title="Maddison stars in Spurs victory over 10" data-date="11-30 04:00" data-source="BBC">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">11-30 04:00</span>
+          <span class="news-item-title">麦迪逊在热刺 10 球大胜中大放异彩</span>
+          <span class="news-item-title-en">Maddison stars in Spurs victory over 10</span>
+          <span class="news-value-point">💡 托特纳姆热刺队以 2-1 击败了状态低迷的桑德兰队，詹姆斯·麦迪逊梅开二度，其中一球直接来自角球</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/12040/13618137/martin-oneill-fuming-by-penalty-decision-in-celtics-3-1-loss-vs-hearts-but-neil-lennon-insists-hoops-not-good-enough" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="“最关键的是，他们不够好。”" data-title="Celtic &#39;not good enough&#39; as O&#39;Neill left fuming by penalty call in Hearts defeat" data-date="11-30 03:45" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">11-30 00:00</span>
-          <span class="news-item-title">Ruthless Bournemouth make it 11 in a row with Fulham victory</span>
-          <span class="news-value-point">💡 Bournemouth's incredible winning run extended to 11 games in all competi…</span>
+          <span class="news-item-date">11-30 03:45</span>
+          <span class="news-item-title">凯尔特人队“表现不够好”，奥尼尔因对阵哈茨队失利时的点球判罚而勃然大怒</span>
+          <span class="news-item-title-en">Celtic 'not good enough' as O'Neill left fuming by penalty call in Hearts defeat</span>
+          <span class="news-value-point">💡 “最关键的是，他们不够好</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/football/brighton-and-hove-albion-vs-newcastle-united/report/559555" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="High-flying Brighton suffered a second successive Premier League defeat as Harvey Barnes’ early penalty earned Newcastle a 1-0 success at the Amex Stadium." data-title="Brighton beaten again as Newcastle secure big win for Jaissle" data-date="11-30 00:00" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/football/live-blog/11661/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Arsenal latest: The ball hit my hip - Timber on his equaliser" data-title="Arsenal latest: The ball hit my hip - Timber on his equaliser" data-date="11-30 03:15" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">11-30 00:00</span>
-          <span class="news-item-title">Brighton beaten again as Newcastle secure big win for Jaissle</span>
-          <span class="news-value-point">💡 High-flying Brighton suffered a second successive Premier League defeat …</span>
+          <span class="news-item-date">11-30 03:15</span>
+          <span class="news-item-title">阿森纳最新消息：球打到了我的臀部——廷伯谈他的扳平进球</span>
+          <span class="news-item-title-en">Arsenal latest: The ball hit my hip - Timber on his equaliser</span>
         </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/cmvg2r22dpg1o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Kiernan Dewsbury-Hall was Everton&#39;s shining light again but will make an appearance for England?" data-title="Dewsbury-Hall is Everton&#39;s jewel - but will he ever play for England?" data-date="11-29 23:43" data-source="BBC">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">11-29 23:43</span>
-          <span class="news-item-title">Dewsbury-Hall is Everton's jewel - but will he ever play for England?</span>
-          <span class="news-value-point">💡 Kiernan Dewsbury-Hall was Everton's shining light again but will make an…</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/arsenal-vs-manchester-city/live/559554" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Raya starts but Rice out for Arsenal against Man City LIVE!" data-title="Raya starts but Rice out for Arsenal against Man City LIVE!" data-date="11-29 22:40" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/football/live-blog/11661/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Man City latest: Club to demand &#39;full explanation&#39; over refereeing calls against Arsenal" data-title="Man City latest: Club to demand &#39;full explanation&#39; over refereeing calls against Arsenal" data-date="11-30 03:15" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">11-29 22:40</span>
-          <span class="news-item-title">Raya starts but Rice out for Arsenal against Man City LIVE!</span>
+          <span class="news-item-date">11-30 03:15</span>
+          <span class="news-item-title">曼城最新消息：俱乐部将就对阵阿森纳的判罚要求“全面解释”</span>
+          <span class="news-item-title-en">Man City latest: Club to demand 'full explanation' over refereeing calls against Arsenal</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/football/everton-vs-liverpool/report/559557" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Liverpool had their recent winning momentum halted by rivals Everton in a lively 1-1 draw at the Hill Dickinson Stadium." data-title="Liverpool held by Everton in lively derby as Szoboszlai scores stunner" data-date="11-29 22:15" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/football/news/12040/13618057/liverpool-remain-in-transition-as-magic-james-maddison-keeps-spurs-moving-upwards-premier-league-hits-and-misses" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Liverpool remain in transition as Maddison&#39;s magic helping Spurs revival" data-title="Liverpool remain in transition as Maddison&#39;s magic helping Spurs revival" data-date="11-30 03:00" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">11-29 22:15</span>
-          <span class="news-item-title">Liverpool held by Everton in lively derby as Szoboszlai scores stunner</span>
-          <span class="news-value-point">💡 Liverpool had their recent winning momentum halted by rivals Everton in …</span>
+          <span class="news-item-date">11-30 03:00</span>
+          <span class="news-item-title">利物浦仍处于过渡期，而麦迪逊的魔法则助力热刺复兴</span>
+          <span class="news-item-title-en">Liverpool remain in transition as Maddison's magic helping Spurs revival</span>
         </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/cv62pzkpdklgo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="How Everton and Liverpool&#39;s players rated in their Premier League match" data-title="Who had a game to forget? - player ratings for Everton v Liverpool" data-date="11-29 21:53" data-source="BBC">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">11-29 21:53</span>
-          <span class="news-item-title">Who had a game to forget? - player ratings for Everton v Liverpool</span>
-          <span class="news-value-point">💡 How Everton and Liverpool's players rated in their Premier League match</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/crystal-palace-vs-hull-city/live/559556" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Palace stay bottom despite late fight back in defeat vs Hull LIVE!" data-title="Palace stay bottom despite late fight back in defeat vs Hull LIVE!" data-date="11-29 20:30" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/football/news/11661/13618057/liverpool-remain-in-transition-as-magic-james-maddison-keeps-spurs-moving-upwards-premier-league-hits-and-misses" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Liverpool remain in transition as Maddison&#39;s magic helping Spurs revival" data-title="Liverpool remain in transition as Maddison&#39;s magic helping Spurs revival" data-date="11-30 03:00" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">11-29 20:30</span>
-          <span class="news-item-title">Palace stay bottom despite late fight back in defeat vs Hull LIVE!</span>
+          <span class="news-item-date">11-30 03:00</span>
+          <span class="news-item-title">利物浦仍处于过渡期，而麦迪逊的魔法则助力热刺复兴</span>
+          <span class="news-item-title-en">Liverpool remain in transition as Maddison's magic helping Spurs revival</span>
         </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="阿森纳和曼城将在争冠大战中狭路相逢，但这场比赛最终可能毫无意义。" data-title="Arsenal v Man City: The title showdown that probably doesn&#39;t matter" data-date="11-29 14:25" data-source="BBC">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">11-29 14:25</span>
-          <span class="news-item-title">阿森纳对曼城：可能无关紧要的冠军争夺战</span>
-          <span class="news-item-title-en">Arsenal v Man City: The title showdown that probably doesn't matter</span>
-          <span class="news-value-point">💡 阿森纳和曼城将在争冠大战中狭路相逢，但这场比赛最终可能毫无意义</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="随着进攻终于火力全开，利物浦的后防也显得更加稳固，安多尼·伊拉奥拉让球迷们重拾信心。正好赶上德比日。" data-title="Derby day arrives as Liverpool find belief again with Iraola" data-date="11-29 14:08" data-source="BBC">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">11-29 14:08</span>
-          <span class="news-item-title">德比日即将到来，利物浦在伊拉奥拉的带领下重拾信心</span>
-          <span class="news-item-title-en">Derby day arrives as Liverpool find belief again with Iraola</span>
-          <span class="news-value-point">💡 随着进攻终于火力全开，利物浦的后防也显得更加稳固，安多尼·伊拉奥拉让球迷们重拾信心</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/news/11661/13617797/manchester-united-get-worse-by-the-week-is-this-rock-bottom-or-can-new-levels-of-low-be-found-in-the-perils-of-the-premier-league-relegation-scrap" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="毛里西奥·波切蒂诺对这一切还很陌生。这不是他的错。但有人可能会说，从5月初到上周六，约书亚·齐尔克泽一直没有在英超联赛中首发，是有原因的。他不太行。" data-title="How much worse can it possibly get for Man Utd?" data-date="11-29 06:30" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/watch/video/13618123/pen-appeal-j-gvardiol-arsenal-2-2-manchester-city" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="曼城被判无效点球，因为视频助理裁判认为，在若斯科·格瓦迪奥尔的补时射门被阿森纳前锋挡出后，维克托·吉奥克雷斯的双臂处于自然位置。" data-title="Should Man City have been awarded a penalty?" data-date="11-30 02:35" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">11-29 06:30</span>
-          <span class="news-item-title">曼联的情况还能糟糕到什么地步？</span>
-          <span class="news-item-title-en">How much worse can it possibly get for Man Utd?</span>
-          <span class="news-value-point">💡 毛里西奥·波切蒂诺对这一切还很陌生</span>
+          <span class="news-item-date">11-30 02:35</span>
+          <span class="news-item-title">曼城是否应该被判罚点球？</span>
+          <span class="news-item-title-en">Should Man City have been awarded a penalty?</span>
+          <span class="news-value-point">💡 曼城被判无效点球，因为视频助理裁判认为，在若斯科·格瓦迪奥尔的补时射门被阿森纳前锋挡出后，维克托·吉奥克雷斯的双臂处于自然位置</span>
         </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino&#39;s first Premier League game in charge at Old Trafford." data-title="Pochettino&#39;s Man Utd in crisis after Brentford battering" data-date="11-29 04:00" data-source="BBC">
+        <a class="news-item" href="https://www.skysports.com/football/news/12040/13618120/man-city-denied-by-shocking-var-decision-over-handball-in-thrilling-draw-at-arsenal" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="在与阿森纳的2-2平局中，曼城因补时阶段VAR对一次手球的“令人震惊”的判罚而饮恨。" data-title="&#39;Shocker&#39;, &#39;Disgrace&#39;, &#39;Unbelievable&#39; - Pundits analyse VAR penalty controversy" data-date="11-30 02:29" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">11-30 02:29</span>
+          <span class="news-item-title">“令人震惊”、“耻辱”、“难以置信”——专家分析VAR点球争议</span>
+          <span class="news-item-title-en">'Shocker', 'Disgrace', 'Unbelievable' - Pundits analyse VAR penalty controversy</span>
+          <span class="news-value-point">💡 在与阿森纳的2-2平局中，曼城因补时阶段VAR对一次手球的“令人震惊”的判罚而饮恨</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/11661/13618120/man-city-denied-by-shocking-var-decision-over-handball-in-thrilling-draw-at-arsenal" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="在与阿森纳的2-2平局中，曼城因补时阶段VAR对一次手球的“令人震惊”的判罚而饮恨。" data-title="&#39;Shocker&#39;, &#39;Disgrace&#39;, &#39;Unbelievable&#39; - Pundits analyse VAR penalty controversy" data-date="11-30 02:29" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">11-30 02:29</span>
+          <span class="news-item-title">“令人震惊”、“耻辱”、“难以置信”——专家分析VAR点球争议</span>
+          <span class="news-item-title-en">'Shocker', 'Disgrace', 'Unbelievable' - Pundits analyse VAR penalty controversy</span>
+          <span class="news-value-point">💡 在与阿森纳的2-2平局中，曼城因补时阶段VAR对一次手球的“令人震惊”的判罚而饮恨</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="在酋长球场与英超领头羊阿森纳的比赛中，曼城在补时阶段被有争议地判罚点球，最终以 2-2 战平。" data-title="Man City denied late penalty by VAR in stormy draw with Arsenal" data-date="11-30 02:15" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">11-30 02:15</span>
+          <span class="news-item-title">在与阿森纳的暴雨平局中，曼城被VAR拒绝了补时阶段的点球</span>
+          <span class="news-item-title-en">Man City denied late penalty by VAR in stormy draw with Arsenal</span>
+          <span class="news-value-point">💡 在酋长球场与英超领头羊阿森纳的比赛中，曼城在补时阶段被有争议地判罚点球，最终以 2-2 战平</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/cqgm3x7yv937o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="据进球者约根·斯特兰德·拉森（Jorgen Strand Larsen）称，水晶宫在“必须取胜”的比赛中主场以 3-2 输给赫尔城是“令人尴尬的”，但他仍然认为“老鹰队”有摆脱困境的办法。" data-title="Palace &#39;embarrassing&#39; in defeat but can they turn it around?" data-date="11-30 02:08" data-source="BBC">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">11-29 04:00</span>
-          <span class="news-item-title">Pochettino's Man Utd in crisis after Brentford battering</span>
-          <span class="news-value-point">💡 Manchester United lose back-to-back league games by four goals after bei…</span>
+          <span class="news-item-date">11-30 02:08</span>
+          <span class="news-item-title">水晶宫输球“很尴尬”，但他们能扭转局面吗？</span>
+          <span class="news-item-title-en">Palace 'embarrassing' in defeat but can they turn it around?</span>
+          <span class="news-value-point">💡 据进球者约根·斯特兰德·拉森（Jorgen Strand Larsen）称，水晶宫在“必须取胜”的比赛中主场以 3-2 输给赫尔城是“令人尴尬的…</span>
         </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Sean Longstaff scores two goals and sets up another as Leeds United cruises past Coventry City to boost their hopes of playing European football next season." data-title="Longstaff scores twice as Leeds stay in hunt for Europe" data-date="11-29 04:00" data-source="BBC">
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="对于桑德兰来说，祸不单行——这不仅仅是对英格兰东北部冬季的评论。" data-title="Wasteful, ill-disciplined Sunderland are own worst enemies" data-date="11-30 01:33" data-source="BBC">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">11-29 04:00</span>
-          <span class="news-item-title">Longstaff scores twice as Leeds stay in hunt for Europe</span>
-          <span class="news-value-point">💡 Sean Longstaff scores two goals and sets up another as Leeds United crui…</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Ipswich hold Aston Villa to a draw in their Premier League clash, leaving the Tractor Boys six games without a win while Villa have yet to take victory in seven." data-title="Ipswich and Villa extend winless runs with draw" data-date="11-29 04:00" data-source="BBC">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">11-29 04:00</span>
-          <span class="news-item-title">Ipswich and Villa extend winless runs with draw</span>
-          <span class="news-value-point">💡 Ipswich hold Aston Villa to a draw in their Premier League clash, leavin…</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="毛里西奥·波切蒂诺在担任曼联主教练后遭遇了噩梦般的开局，三场比赛失球 10 个。俱乐部有办法摆脱这种困境吗？" data-title="A defence fit for relegation - no Man Utd honeymoon for Pochettino" data-date="11-29 03:36" data-source="BBC">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">11-29 03:36</span>
-          <span class="news-item-title">防守水平堪称降级球队——波切蒂诺在曼联没有蜜月期</span>
-          <span class="news-item-title-en">A defence fit for relegation - no Man Utd honeymoon for Pochettino</span>
-          <span class="news-value-point">💡 毛里西奥·波切蒂诺在担任曼联主教练后遭遇了噩梦般的开局，三场比赛失球 10 个</span>
+          <span class="news-item-date">11-30 01:33</span>
+          <span class="news-item-title">浪费机会、纪律涣散的桑德兰是自己最大的敌人</span>
+          <span class="news-item-title-en">Wasteful, ill-disciplined Sunderland are own worst enemies</span>
+          <span class="news-value-point">💡 对于桑德兰来说，祸不单行——这不仅仅是对英格兰东北部冬季的评论</span>
         </a>
   </div>
   <div class="news-category">
@@ -438,115 +454,129 @@ title: 热点新闻
       <span class="news-category-title">综合要闻 & 社会动态 (文化社会 · 环保教育 · 历史人文)</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.theverge.com/science/1045688/iran-starlink-war" target="_blank" rel="noopener" data-cat="zonghe" data-summary="According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly &quot;enraged&quot; CEO Elon Musk, and SpaceX imposed strict identity-verification requirements to try to rein in abuse of the Starlink system. Those […]" data-title="Iran reportedly used Starlink in war with US" data-date="11-30 00:07" data-source="The Verge">
+        <a class="news-item" href="https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday" target="_blank" rel="noopener" data-cat="zonghe" data-summary="那是黑色星期五的下午4点。我刚为我和丈夫布莱恩准备了两大盘感恩节剩菜，正准备坐到沙发上看佛罗里达大学和佛罗里达州立大学在大学橄榄球德比开场时的对决。" data-title="My Frame TV died on Black Friday, so I bought a Hisense instead" data-date="11-30 04:30" data-source="The Verge">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">11-30 00:07</span>
-          <span class="news-item-title">Iran reportedly used Starlink in war with US</span>
-          <span class="news-value-point">💡 According to The Washington Post, Iran used Starlink satellites to aid i…</span>
+          <span class="news-item-date">11-30 04:30</span>
+          <span class="news-item-title">我的The Frame电视在黑色星期五那天坏了，所以我买了一台海信电视。</span>
+          <span class="news-item-title-en">My Frame TV died on Black Friday, so I bought a Hisense instead</span>
+          <span class="news-value-point">💡 那是黑色星期五的下午4点</span>
         </a>
-        <a class="news-item" href="https://www.tomshardware.com/monitors/gaming-monitors/best-gaming-monitor-deals-oled-discount" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Save big with one of these great Cyber Monday monitor deals. We’re hard at work updating this list with the best deals across all your favorite big tech retailers." data-title="Best Cyber Monday gaming monitor deals 2026" data-date="11-30 00:04" data-source="Tom's Hardware">
+        <a class="news-item" href="https://www.tomshardware.com/laptops/deep-sale-on-dells-xps-13-drops-the-price-even-lower-to-just-usd499-99-save-usd50-and-get-twice-as-much-storage-at-best-buy" target="_blank" rel="noopener" data-cat="zonghe" data-summary="戴尔XPS 13的价格已降至仅499.99美元，现在存储空间增加了一倍，达到512GB。" data-title="Deep sale on Dell’s XPS 13 drops the price even lower to just $499.99" data-date="11-30 04:03" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">11-30 00:04</span>
-          <span class="news-item-title">Best Cyber Monday gaming monitor deals 2026</span>
-          <span class="news-value-point">💡 Save big with one of these great Cyber Monday monitor deals. We’re hard …</span>
+          <span class="news-item-date">11-30 04:03</span>
+          <span class="news-item-title">戴尔XPS 13大促，价格降至仅499.99美元</span>
+          <span class="news-item-title-en">Deep sale on Dell’s XPS 13 drops the price even lower to just $499.99</span>
+          <span class="news-value-point">💡 戴尔XPS 13的价格已降至仅499.99美元，现在存储空间增加了一倍，达到512GB</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="他是乐队紧密和声的重要组成部分，为经典歌曲撰写了歌词，但因多次起诉乐队成员而招致粉丝的愤怒。" data-title="Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85" data-date="11-30 00:03" data-source="纽约时报">
+        <a class="news-item" href="https://www.theverge.com/tech/1045947/runescape-breach" target="_blank" rel="noopener" data-cat="zonghe" data-summary="在开发商Jagex发现其系统遭到未经授权的访问后，《RuneScape》和《Old School RuneScape》于周六下线。该公司后来确认发生了一起数据泄露事件，数百万玩家的电子邮件地址以及可能经过哈希处理的密码和身份验证器信息被泄露。" data-title="RuneScape breached, dev says change your password ASAP" data-date="11-30 04:02" data-source="The Verge">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">11-30 04:02</span>
+          <span class="news-item-title">《RuneScape》遭黑客入侵，开发商建议玩家尽快更改密码</span>
+          <span class="news-item-title-en">RuneScape breached, dev says change your password ASAP</span>
+          <span class="news-value-point">💡 在开发商Jagex发现其系统遭到未经授权的访问后，《RuneScape》和《Old School RuneScape》于周六下线</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale" target="_blank" rel="noopener" data-cat="zonghe" data-summary="每次做音频评测时，我都会用Qobuz流媒体播放音乐。在网络星期一，流媒体礼品卡可享高达20%的优惠，精选专辑下载可享高达60%的优惠。一如既往，您还可以免费试用流媒体服务30天。" data-title="Qobuz is my streaming service of choice and it’s on sale during Cyber Monday" data-date="11-30 04:00" data-source="The Verge">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">11-30 04:00</span>
+          <span class="news-item-title">Qobuz是我首选的流媒体服务，它在网络星期一期间有优惠</span>
+          <span class="news-item-title-en">Qobuz is my streaming service of choice and it’s on sale during Cyber Monday</span>
+          <span class="news-value-point">💡 每次做音频评测时，我都会用Qobuz流媒体播放音乐</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026" target="_blank" rel="noopener" data-cat="zonghe" data-summary="在这一年中的这个时候，由于假期旅行、礼物以及几乎所有东西的价格上涨，开支会迅速增加。幸运的是，您不必动用太多积蓄，就能享受一些超值的“网络星期一”优惠。" data-title="These are some of our favorite Cyber Monday deals under $100" data-date="11-30 03:48" data-source="The Verge">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">11-30 03:48</span>
+          <span class="news-item-title">以下是我们最喜爱的几款100美元以下的“网络星期一”特惠商品</span>
+          <span class="news-item-title-en">These are some of our favorite Cyber Monday deals under $100</span>
+          <span class="news-value-point">💡 在这一年中的这个时候，由于假期旅行、礼物以及几乎所有东西的价格上涨，开支会迅速增加</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="他是乐队紧密和声的重要组成部分，为经典歌曲撰写了歌词，但因多次起诉乐队成员而招致粉丝的愤怒。" data-title="Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85" data-date="11-30 03:44" data-source="纽约时报">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">11-30 00:03</span>
+          <span class="news-item-date">11-30 03:44</span>
           <span class="news-item-title">备受争议且官司缠身的“海滩男孩”乐队歌手迈克·洛夫去世，享年85岁</span>
           <span class="news-item-title-en">Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85</span>
           <span class="news-value-point">💡 他是乐队紧密和声的重要组成部分，为经典歌曲撰写了歌词，但因多次起诉乐队成员而招致粉丝的愤怒</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/034/245.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 11 月 30 日消息，据中国载人航天工程办公室消息，北京时间 2026 年 11 月 29 日 23 时 42 分，神舟二十三号载人飞船与空间站组合体成功分离。分离前，航天员在地面人员的配合下，完成了空间站组合体状态设置、实验数据整理下传、留轨物资清理转运等撤离前各项工作，并进行了工作交接和在轨工作经验交流。后续，神舟二十三号载人飞船返回舱将在地面指令控制下择机再入返回，航天员张志远、黎家盈、穆罕默德 · 齐尚 · 阿里即将返回地球家园。综合IT之家此前报道，11 月 28 日，神舟二十三号和神舟二十四号航天员进行交接仪式，移交了中国空间站的钥匙。根据任务计划安排，首名外籍航天员穆罕默德 · 齐尚 · 阿里将乘坐神舟二十三号飞船返回，航天员朱杨柱将留轨完成一年期在轨驻留试验，与指" data-title="神舟二十三号载人飞船顺利撤离空间站组合体" data-date="11-30 00:02" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">11-30 00:02</span>
-          <span class="news-item-title">神舟二十三号载人飞船顺利撤离空间站组合体</span>
-          <span class="news-value-point">💡 IT之家 11 月 30 日消息，据中国载人航天工程办公室消息，北京时间 2026 年 11 月 29 日 23 时 42 分，神舟二十三号载人…</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/tech-industry/led-embedded-credit-cards-light-up-when-you-tap-an-nfc-reader-samples-of-these-led-infused-bank-cards-will-be-shown-at-trustech-in-paris-this-week" target="_blank" rel="noopener" data-cat="zonghe" data-summary="AUSTRIACARD is making payment cards with LEDs powered by NFC terminals using Infineon&#39;s SECORA Pay solutions." data-title="LED-embedded credit cards light up when you tap an NFC reader" data-date="11-29 23:35" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">11-29 23:35</span>
-          <span class="news-item-title">LED-embedded credit cards light up when you tap an NFC reader</span>
-          <span class="news-value-point">💡 AUSTRIACARD is making payment cards with LEDs powered by NFC terminals u…</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/034/244.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 11 月 29 日消息，据游戏媒体 GamesRadar 今天报道，《上古卷轴 6：哨兵》游戏已在 B 社内部开发很长一段时间。如今该工作室总监陶德 · 霍华德表示，他们对这款游戏的开发进展感到满意。IT之家从原报道获悉，陶德表示：“我们每天都在开发这款游戏。这是目前工作的重心。工作室的大多数成员都在参与其中。…… 我们正在以非常好的速度完成大量开发工作，每天都会实际游玩它。”本月早些时候，B 社终于公布了《上古卷轴 6》的副标题“哨兵”，并暗示游戏以落锤省为背景。陶德补充道：“我们很早以前就已经确定，游戏的背景设定在落锤省，也确定了游戏的整体方向、主题和故事。我们始终从世界观入手：玩家将探索怎样的世界？游戏整体会呈现怎样的基调？我们目前的进度符合原定计划，对游戏目前呈现出来的样子" data-title="B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实" data-date="11-29 23:16" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">11-29 23:16</span>
-          <span class="news-item-title">B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实</span>
-          <span class="news-value-point">💡 IT之家 11 月 29 日消息，据游戏媒体 GamesRadar 今天报道，《上古卷轴 6：哨兵》游戏已在 B 社内部开发很长一段时间</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are […]" data-title="The best Cyber Monday deals you can already shop" data-date="11-29 23:14" data-source="The Verge">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">11-29 23:14</span>
-          <span class="news-item-title">The best Cyber Monday deals you can already shop</span>
-          <span class="news-value-point">💡 Cyber Monday is just around the corner, giving you one last chance to sa…</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="In the band’s real and mythologized history, Love was antagonist to Brian Wilson’s damaged hero. He was also an essential ingredient in the Beach Boys’ success." data-title="Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’" data-date="11-29 23:10" data-source="纽约时报">
+        <a class="news-item" href="https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="在乐队的真实历史和神话历史中，拉夫是布莱恩·威尔逊这位受创英雄的对手。他也曾是海滩男孩乐队成功的关键因素。" data-title="Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’" data-date="11-30 03:30" data-source="纽约时报">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">11-29 23:10</span>
-          <span class="news-item-title">Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’</span>
-          <span class="news-value-point">💡 In the band’s real and mythologized history, Love was antagonist to Bria…</span>
+          <span class="news-item-date">11-30 03:30</span>
+          <span class="news-item-title">迈克·洛夫既讨厌又喜欢当海滩男孩乐队的“坏蛋”</span>
+          <span class="news-item-title-en">Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’</span>
+          <span class="news-value-point">💡 在乐队的真实历史和神话历史中，拉夫是布莱恩·威尔逊这位受创英雄的对手</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/11-29/10739781.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="为了躲避监管，骗子不再只诱导线上转账，而是哄骗受害人购买黄金，并把黄金藏在奶粉罐里寄出。近日，湖北武汉一名女子就遭遇了这样的骗局。" data-title="奶粉罐里藏了120克黄金寄出去？警惕诈骗新套路！" data-date="11-29 23:02" data-source="中国新闻网">
+        <a class="news-item" href="https://www.nytimes.com/2026/11/29/arts/music/mike-love-beach-boys-songs.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Love喜欢杜-沃普风格的演唱，也喜欢他浪漫而欢快的歌词。" data-title="Mike Love’s 6 Essential Beach Boys Songs" data-date="11-30 03:27" data-source="纽约时报">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-29 23:02</span>
-          <span class="news-item-title">奶粉罐里藏了120克黄金寄出去？警惕诈骗新套路！</span>
-          <span class="news-value-point">💡 为了躲避监管，骗子不再只诱导线上转账，而是哄骗受害人购买黄金，并把黄金藏在奶粉罐里寄出</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">11-30 03:27</span>
+          <span class="news-item-title">迈克·洛夫的6首必听海滩男孩乐队歌曲</span>
+          <span class="news-item-title-en">Mike Love’s 6 Essential Beach Boys Songs</span>
+          <span class="news-value-point">💡 Love喜欢杜-沃普风格的演唱，也喜欢他浪漫而欢快的歌词</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/cricket/news/12040/13617965/england-captain-harry-brook-leaves-australia-with-different-feelings-to-ashes-in-january-as-side-seal-t20-series-win" target="_blank" rel="noopener" data-cat="zonghe" data-summary="The last time Harry Brook left Sydney, he did so in scandal." data-title="&#39;Mature&#39; Brook goes from scandal to smiles in Sydney" data-date="11-29 23:00" data-source="天空体育">
+        <a class="news-item" href="https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="为了满足对这种贵金属空前高涨的需求，非法采矿活动蓬勃发展。矿场已成为世界上一些最致命疾病的滋生场所。" data-title="Record Gold Prices Are Fueling Deadly Disease Outbreaks" data-date="11-30 03:23" data-source="纽约时报">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">11-30 03:23</span>
+          <span class="news-item-title">创纪录的金价正在助长致命疾病的爆发</span>
+          <span class="news-item-title-en">Record Gold Prices Are Fueling Deadly Disease Outbreaks</span>
+          <span class="news-value-point">💡 为了满足对这种贵金属空前高涨的需求，非法采矿活动蓬勃发展</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/desktops/gaming-pcs/hp-omen-35l-gaming-desktop-with-rtx-5080-and-64gb-of-ram-is-usd3-000-off-deep-46-percent-discount-makes-this-285k-based-system-one-of-the-best-5080-prebuilt-deals-at-usd3-499-99" target="_blank" rel="noopener" data-cat="zonghe" data-summary="在黑色星期五/网络星期一以 3,000 美元的价格入手惠普 Omen 35L 游戏台式机，现在仅需 3,499 美元。您将获得酷睿Ultra i9-285K处理器、64GB DDR5内存、RTX 5080 16GB显卡和2TB存储空间。对于一款性能强大的游戏主机来说，这个价格非常划算。" data-title="HP Omen 35L gaming desktop with RTX 5080 and 64GB of RAM is $3,000 off" data-date="11-30 03:17" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">11-30 03:17</span>
+          <span class="news-item-title">配备 RTX 5080 和 64GB 内存的惠普 Omen 35L 游戏台式机现优惠 3000 美元</span>
+          <span class="news-item-title-en">HP Omen 35L gaming desktop with RTX 5080 and 64GB of RAM is $3,000 off</span>
+          <span class="news-value-point">💡 在黑色星期五/网络星期一以 3,000 美元的价格入手惠普 Omen 35L 游戏台式机，现在仅需 3,499 美元</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/rugby-union/france-vs-south-africa/report/111705" target="_blank" rel="noopener" data-cat="zonghe" data-summary="在一场史诗般的比赛的最后一回合中，Theo Attissogbe 达阵得分，法国队以 40-34 击败南非队，在特威克纳姆的安联体育场夺得首届国家锦标赛冠军。" data-title="France beat Springboks in epic Nations Championship final" data-date="11-30 03:00" data-source="天空体育">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">11-29 23:00</span>
-          <span class="news-item-title">'Mature' Brook goes from scandal to smiles in Sydney</span>
-          <span class="news-value-point">💡 The last time Harry Brook left Sydney, he did so in scandal.</span>
+          <span class="news-item-date">11-30 03:00</span>
+          <span class="news-item-title">法国队在史诗般的国家锦标赛决赛中击败南非春boks队</span>
+          <span class="news-item-title-en">France beat Springboks in epic Nations Championship final</span>
+          <span class="news-value-point">💡 在一场史诗般的比赛的最后一回合中，Theo Attissogbe 达阵得分，法国队以 40-34 击败南非队，在特威克纳姆的安联体育场夺得首届国…</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/rugby-union/scotland-vs-argentina/report/111704" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Scotland ended their Nations Championship campaign in disappointing fashion, as they were outplayed and outscored 34-26 by Argentina at Allianz Stadium Twickenham on Sunday." data-title="Poor Scotland beaten by Argentina in Nations Championship at Twickenham" data-date="11-29 23:00" data-source="天空体育">
+        <a class="news-item" href="https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026" target="_blank" rel="noopener" data-cat="zonghe" data-summary="由于内存大涨价，笔记本电脑价格问题全年都是一个热门话题。我们看到现有型号的价格越来越高，新型号的价格也比上一代高，有时配置还更低。总体而言，2026 年不是一个好时机。" data-title="These Cyber Monday deals help take some of the sting out of buying a laptop" data-date="11-30 01:53" data-source="The Verge">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">11-30 01:53</span>
+          <span class="news-item-title">这些“网络星期一”优惠让购买笔记本电脑不再那么心疼</span>
+          <span class="news-item-title-en">These Cyber Monday deals help take some of the sting out of buying a laptop</span>
+          <span class="news-value-point">💡 由于内存大涨价，笔记本电脑价格问题全年都是一个热门话题</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026" target="_blank" rel="noopener" data-cat="zonghe" data-summary="我们大多数人都会花很多时间在电视上，无论是看电影、看电视剧、看新闻，还是玩游戏。这是身为科技爱好者的一部分。虽然它们是大宗消费品，但可以使用很多年。但最终，我们还是需要" data-title="Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday" data-date="11-30 01:46" data-source="The Verge">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">11-30 01:46</span>
+          <span class="news-item-title">我们最喜爱的索尼、LG和TCL电视在网络星期一有超过五折的优惠。</span>
+          <span class="news-item-title-en">Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday</span>
+          <span class="news-value-point">💡 我们大多数人都会花很多时间在电视上，无论是看电影、看电视剧、看新闻，还是玩游戏</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/f1/news/12040/13617913/qatar-gp-kimi-antonelli-wins-after-george-russell-slowed-by-debris-and-damage-on-mercedes-car-in-lusail-race" target="_blank" rel="noopener" data-cat="zonghe" data-summary="在卡塔尔大奖赛上，世界冠军基米·安东内利（Kimi Antonelli）凭借运气战胜了乔治·拉塞尔（George Russell），因为碎片造成的损坏减慢了他的梅赛德斯队友的赛车速度。" data-title="Antonelli wins Qatar GP after damage scuppers Russell" data-date="11-30 01:40" data-source="天空体育">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">11-29 23:00</span>
-          <span class="news-item-title">Poor Scotland beaten by Argentina in Nations Championship at Twickenham</span>
-          <span class="news-value-point">💡 Scotland ended their Nations Championship campaign in disappointing fash…</span>
+          <span class="news-item-date">11-30 01:40</span>
+          <span class="news-item-title">安东内利在拉塞尔受损后赢得卡塔尔大奖赛</span>
+          <span class="news-item-title-en">Antonelli wins Qatar GP after damage scuppers Russell</span>
+          <span class="news-value-point">💡 在卡塔尔大奖赛上，世界冠军基米·安东内利（Kimi Antonelli）凭借运气战胜了乔治·拉塞尔（George Russell），因为碎片造成…</span>
         </a>
-        <a class="news-item" href="https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday" target="_blank" rel="noopener" data-cat="zonghe" data-summary="If you were in too much of a post-turkey haze to snap up some of the best smart home deals this weekend, I have good news: most of them are still going through Cyber Monday. Smart home is one of the best categories to shop around Black Friday/Cyber Monday, as this is traditionally when robot […]" data-title="The best Cyber Monday deals on our favorite smart home gear" data-date="11-29 22:50" data-source="The Verge">
+        <a class="news-item" href="https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history" target="_blank" rel="noopener" data-cat="zonghe" data-summary="GoPro的早期历程是硅谷故事的典型范例。一个人——尼克·伍德曼——迷恋上了一种新技术，凭借巧妙的构思和坚定的意志，打造了一家具有划时代意义的公司。GoPro的出现正值" data-title="How GoPro built a better action camera at the exact right time" data-date="11-30 01:14" data-source="The Verge">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">11-29 22:50</span>
-          <span class="news-item-title">The best Cyber Monday deals on our favorite smart home gear</span>
-          <span class="news-value-point">💡 If you were in too much of a post-turkey haze to snap up some of the bes…</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/034/241.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 11 月 29 日消息，阿里 Qoder 今日宣布，Qoder IDE V1.42 更新后，Qoder 移动端现在也可以远程遥控 IDE 里的任务了。离开电脑后，手机上随时能看进度、点确认、追加指令，也可以新建或停掉任务。IT之家注：Qoder IDE 是阿里巴巴推出的 AI 编程 IDE，为 Qoder 产品矩阵的组成部分。据介绍，之前 Qoder IDE 的移动端远程控制只做在 Quest 视窗里。Quest 视窗下线后，这项功能也就跟着下线了。这次 V1.42 把移动端远程控制重新加回 Qoder IDE。把 Qoder IDE 升级到 V1.42、Qoder Mobile 升级到 1.48.0 及以上（目前仅支持 iOS），在 IDE“设置 &gt; 移动端”里打开远程控制和保持" data-title="阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS" data-date="11-29 22:48" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">11-29 22:48</span>
-          <span class="news-item-title">阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS</span>
-          <span class="news-value-point">💡 IT之家 11 月 29 日消息，阿里 Qoder 今日宣布，Qoder IDE V1.42 更新后，Qoder 移动端现在也可以远程遥控 ID…</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/034/239.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 11 月 29 日消息，中国计算机学会（CCF）宣布，CCF 计算机博物馆（CCM）今日在浙江东阳横店正式开馆。博物馆占地约 120 亩，建筑面积约 6 万平方米，是目前全球规模最大的计算机专题博物馆。IT之家获悉，计算机博物馆首创性提出了历史馆（相当于美国计算机历史博物馆 CHM）、科普馆（相当于计算机科学中心）、未来馆（相当于计算机主题乐园）三馆合一的思路。历史馆位于博物馆最下层，展陈面积约 6000 平方米，以人类计算科学技术史上的伟大发现和发明为主线，按时间线分为元计算时代、主机计算时代、网络计算机时代、移动计算与万物互联时代、计算 + 与计算未来五大展区，突出展示世界计算机发展史特别是中国计算机发展史的成就。科普馆以生活化场景和互动展项普及计算机知识，未来馆以沉浸式体验为" data-title="全球规模最大：CCF 计算机博物馆在横店正式开馆，建筑面积约 6 万平方米" data-date="11-29 22:23" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">11-29 22:23</span>
-          <span class="news-item-title">全球规模最大：CCF 计算机博物馆在横店正式开馆，建筑面积约 6 万平方米</span>
-          <span class="news-value-point">💡 IT之家 11 月 29 日消息，中国计算机学会（CCF）宣布，CCF 计算机博物馆（CCM）今日在浙江东阳横店正式开馆</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026" target="_blank" rel="noopener" data-cat="zonghe" data-summary="After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shipping a whole espresso machine to my hotel in Vegas for CES until I came to my senses and found something more practical: travel espresso gear. At the heart of […]" data-title="The tech blogger’s portable espresso grinder of choice is on sale" data-date="11-29 22:15" data-source="The Verge">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">11-29 22:15</span>
-          <span class="news-item-title">The tech blogger’s portable espresso grinder of choice is on sale</span>
-          <span class="news-value-point">💡 After more than a decade of covering tech events fueled by crappy hotel …</span>
+          <span class="news-item-date">11-30 01:14</span>
+          <span class="news-item-title">GoPro如何恰到好处地打造出更出色的运动相机</span>
+          <span class="news-item-title-en">How GoPro built a better action camera at the exact right time</span>
+          <span class="news-value-point">💡 GoPro的早期历程是硅谷故事的典型范例</span>
         </a>
   </div>
 </div>
 <script defer src="{{ "/assets/js/news-feed.js" | relative_url }}"></script>
 
 
-<p class="news-updated">🕐 抓取更新于 2026-11-30 00:26（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
+<p class="news-updated">🕐 抓取更新于 2026-11-30 04:44（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
