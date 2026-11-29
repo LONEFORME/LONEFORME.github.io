@@ -437,79 +437,19 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">12 条精选资讯</span>
+      <span class="news-category-count">2 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.ithome.com/1/034/171.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 11 月 29 日消息，据星期日泰晤士报爆料，英国文化大臣丽莎 · 南迪（Lisa Nandy）预计将在圣诞节前宣布对该国家广播公司资助模式的重大改革。若改革通过，Netflix、亚马逊 Prime Video、Disney+ 等流媒体平台的用户除订阅费外，还需缴纳 BBC 牌照费，最早 2028 年生效。报道指出，即使这些用户不观看 BBC 的节目，也可能被要求缴纳目前标准为每年 180 英镑（IT之家注：现汇率约合 1,573 元人民币）的牌照费（按家庭 / 住户为单位征收，每年 4 月还会随消费价格指数进行通胀调整）。YouTube 等视频平台以及 Instagram 和 TikTok 等社交媒体网站预计不会受到该费用的影响。一位英国政府消息人士向该媒体表示：“BBC 是至关" data-title="英国被曝拟向流媒体用户征收 BBC 牌照费：每年 180 英镑，最早 2028 年生效" data-date="11-29 17:22" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">11-29 17:22</span>
-          <span class="news-item-title">英国被曝拟向流媒体用户征收 BBC 牌照费：每年 180 英镑，最早 2028 年生效</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/034/161.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 11 月 29 日消息，据中央广播电视总台中国之声，我国核电领域首个自主可控的三维工厂设计软件 ——“核枢龙宸”今天（29 日）正式发布。一座百万千瓦级核电机组背后，是上千人的研发设计团队，数据的一致性容不得半点差错。而有了这套软件，标志着我国拥有了核电站设计的“源头工具”，更在底层图形技术、专业设计效率、数据资产继承等多个维度实现关键突破。据介绍，这次发布的三维工厂设计软件打通了九大专业（IT之家注：工艺管道、设备、建筑、结构、暖通、电气、仪控、通信、水工）的全流程，过去靠图纸和人工反复核对，现在在电脑上就可以预先排查、把全流程先走一遍；软件生成的三维模型和设计数据，贯穿采购、建造、安装、运维，直到退役。针对核电设计的高频痛点，研发团队为九大专业量身打造了数十项技术创新。基于拥有" data-title="核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布" data-date="11-29 16:58" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">11-29 16:58</span>
-          <span class="news-item-title">核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/11-29/10739602.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网成都11月29日电 (刘忠俊 王志奇 何谋函)11月29日，川渝1000千伏特高压交流工程芙蓉站1号主变压器送电成功，芙蓉站年度检修顺利收官。至此，川渝特高压交流工程四川段投运以来的首次年度检修全部完成，为今冬明春川西清洁能源外送和川渝电网安全稳定运行打下了基础。" data-title="川渝特高压交流工程四川段完成首次“体检”" data-date="11-29 16:56" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/11-29/10739687.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网11月29日电 据日本《周刊文春》杂志28日报道，日本首相高市早苗担任代表的自民党支部曾接受同一集团旗下4家公司总额达3000万日元(约合125万元人民币)的政治献金，被指涉嫌以接受分散捐款的方式规避日本《政治资金规正法》有关政治献金的规定。此前，高市早苗已多次因政治资金问题受到质疑。" data-title="再陷丑闻 日媒曝高市早苗涉嫌违规收受政治献金" data-date="11-29 18:20" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-29 16:56</span>
-          <span class="news-item-title">川渝特高压交流工程四川段完成首次“体检”</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/034/159.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 11 月 29 日消息，据中央广播电视总台中国之声 11 月 29 日报道，有消费者通过水滴筹捐款后被开通多份保险并遭扣费。据报道，吉林省吉林市的宋女士今年 9 月通过水滴筹为患病儿童捐款，捐款后页面频繁弹出窗口，其中出现“0 元投保”类提示。她误点后收到微信企业号发来的资料完善提醒，次日水滴保从其银行卡扣走 195.7 元。宋女士查询后得知，名下共有 4 份保险，包括两份免费保单、一份一元保单，以及一份每期扣费 195.7 元的百万医疗险。客服为她办理了百万医疗险退保，其余三份需她自行联系三家保险公司，最终四份保险全部退掉。她表示，自己未签署任何保险合同，也未授权开通免密支付。另一位山东日照的张女士今年 10 月通过水滴筹捐出 10 元，捐款后页面弹出“一元投保”提示，她随手点击" data-title="水滴筹捐个款却被买 4 份保险，多位消费者遭遇诱导投保、不知情扣费" data-date="11-29 16:53" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">11-29 16:53</span>
-          <span class="news-item-title">水滴筹捐个款却被买 4 份保险，多位消费者遭遇诱导投保、不知情扣费</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/11-29/10739626.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="全球媒体聚焦 | 外媒关注中国经济持续向好多个积极信号" data-title="外媒关注中国经济持续向好多个积极信号" data-date="11-29 15:55" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-29 15:55</span>
-          <span class="news-item-title">外媒关注中国经济持续向好多个积极信号</span>
+          <span class="news-item-date">11-29 18:20</span>
+          <span class="news-item-title">再陷丑闻 日媒曝高市早苗涉嫌违规收受政治献金</span>
         </a>
         <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c933grlrzr26o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="由英国和以色列公司组成的合资企业即将开始勘探石油和天然气，但阿根廷以维护其主权为由试图阻止该项目。" data-title="英阿福克兰群岛争议再起 阿根廷叫停石油钻探遭驳回" data-date="11-29 12:35" data-source="BBC">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
           <span class="news-item-date">11-29 12:35</span>
           <span class="news-item-title">英阿福克兰群岛争议再起 阿根廷叫停石油钻探遭驳回</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="今年销售额增长了5.8%，线上和线下销售均有增长。万事达卡首席经济学家表示：“消费者确实在购物。”" data-title="Black Friday Shoppers Spend Big on Tech Despite Tight Budgets" data-date="11-29 06:43" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">11-29 06:43</span>
-          <span class="news-item-title">Black Friday Shoppers Spend Big on Tech Despite Tight Budgets</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/11-28/10739465.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="当地时间28日，英国海上贸易行动办公室称，登上也门近海一艘货船的武装人员已离开该船。货船正驶往下一个停靠港，船员安全。" data-title="英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船" data-date="11-28 23:58" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-28 23:58</span>
-          <span class="news-item-title">英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/034/025.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 11 月 28 日消息，据博主 @汽车志 今日分享消息，BMW ALPINA 官方中文名为宝马阿尔宾纳，未来将由宝马集团工厂直接生产。据其透露，宝马阿尔宾纳 2027 年起将能够体验到首款车型，具体上市时间及产品规划近期公布。品牌定位方面，该系列区别于 BMW M 追求赛道极限与操控，ALPINA 更注重高速巡航、长途舒适性与豪华体验。此外，宝马 ALPINA 标志性车身配色、20 辐轮毂、椭圆形双出排气、经典车身装饰线条都将得到传承。IT之家注意到，宝马中国于今年 1 月宣布，BMW ALPINA 将作为宝马集团旗下专属独立品牌全新登场。宝马中国 5 月正式发布 Vision BMW ALPINA（宝马阿尔宾纳设计概念车）外观图，这也是该车的全球首秀。在此之前，宝马于 2022" data-title="消息称宝马 ALPINA 中文名为“阿尔宾纳”，首款车型 2027 年可体验" data-date="11-28 23:17" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">11-28 23:17</span>
-          <span class="news-item-title">消息称宝马 ALPINA 中文名为“阿尔宾纳”，首款车型 2027 年可体验</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/11-28/10739435.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网齐齐哈尔11月28日电 (记者 田德雨)11月27日，由黑龙江省委宣传部、省数据局组织的“给力！新引擎”数字经济篇主题采访活动走进齐齐哈尔市。作为老工业基地和绿色食品基地，齐齐哈尔锚定“数字鹤城”建设，坚持场景牵引、应用优先，统筹数字产业化、产业数字化，以数字经济激活振兴新引擎。" data-title="黑龙江齐齐哈尔：老工业基地转型  “数字鹤城”启新程" data-date="11-28 21:25" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-28 21:25</span>
-          <span class="news-item-title">黑龙江齐齐哈尔：老工业基地转型  “数字鹤城”启新程</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/11-28/10739433.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网天津11月28日电 第三届新时代海洋文化建设论坛日前在天津举行。论坛以“赋能海洋强国 传承蓝色文明”为主题，聚焦海洋强国建设中的文化命题，围绕海洋文化的传承创新、价值挖掘与传播推广开展研讨交流。" data-title="助力海洋文化产业培育 第三届新时代海洋文化建设论坛举行" data-date="11-28 21:20" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-28 21:20</span>
-          <span class="news-item-title">助力海洋文化产业培育 第三届新时代海洋文化建设论坛举行</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/11-28/10739412.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社长沙11月28日电 题：湖南千年宁乡栀子“链”出富民产业" data-title="（走进中国乡村）湖南千年宁乡栀子“链”出富民产业" data-date="11-28 21:01" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-28 21:01</span>
-          <span class="news-item-title">（走进中国乡村）湖南千年宁乡栀子“链”出富民产业</span>
         </a>
   </div>
 </div>
@@ -524,4 +464,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-11-29 17:33（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-11-30 00:26（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
