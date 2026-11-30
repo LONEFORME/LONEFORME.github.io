@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">26,726.39</span>
-      <span class="ticker-change up">▲ +2.61%</span>
+      <span class="ticker-price ticker-up">27,066.22</span>
+      <span class="ticker-change up">▲ +1.27%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-11-28 09:19:59（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-01 04:29:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">6.6542</span>
+      <span class="ticker-price ticker-down">6.6515</span>
       <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 18:44:53（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 04:28:57（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,657.79 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +3.64 (+0.10%)</span>
+      <span class="ticker-price ticker-down">$3,628.20 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -25.95 (-0.71%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 18:44:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 04:28:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">¥784.65 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change up">▲ +1.30 (+0.17%)</span>
+      <span class="ticker-price ticker-down">¥779.40 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -5.00 (-0.64%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 15:29:59（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:28:45（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$91.42 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +0.58 (+0.64%)</span>
+      <span class="ticker-price ticker-down">$90.75 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -0.09 (-0.10%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 18:45:01（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 04:29:00（非实时）</div>
   </div>
 </div>
 
@@ -437,49 +437,25 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">7 条精选资讯</span>
+      <span class="news-category-count">3 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.ithome.com/1/034/653.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 11 月 30 日消息，据界面新闻报道，网红财商导师“梭哈哥”周文强已被刑拘。广东增城警方已成立专案小组侦办此事。报道提到，2026 年 8 月以来，其多个相关账号均停更，当事人也未公开回应此事。9 月初，其所在公司客服曾向媒体表示，周文强被抓一事不属实。其公司前员工唐翠华向界面新闻透露，周文强涉嫌“利用迷信破坏法律实施”。她表示，9 月 9 日，自己曾去广东增城永新派出所提交证据材料及进行嫌疑人辨认。在指认现场，唐翠华共辨认出五人，除周文强及其妻子杨韵冉外，还有其当时所在小组的一个组长，及周文强助理等人。11 月 30 日下午，界面新闻就此事致电永新派出所。该所工作人员确认周文强目前被拘留，因该案件“处于侦办阶段”，不便透露更多信息。对方还提到，若有人在周文强处存在经济损失，可将" data-title="网红“梭哈哥”被刑拘：曾售 68 万元课程，警方称正在侦办" data-date="11-30 18:25" data-source="IT之家">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/11-30/10740336.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网厦门11月30日电 (吴冠标 吴家馨 肖威)11月30日，由华侨大学主办的“深化闽台金融合作学术研讨会”在该校厦门校区举行。" data-title="“深化闽台金融合作学术研讨会”在厦门举行" data-date="11-30 22:48" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">11-30 18:25</span>
-          <span class="news-item-title">网红“梭哈哥”被刑拘：曾售 68 万元课程，警方称正在侦办</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">11-30 22:48</span>
+          <span class="news-item-title">“深化闽台金融合作学术研讨会”在厦门举行</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/034/621.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 11 月 30 日消息，Counterpoint Research 今日报告称，欧洲智能手机市场在 2026 年第 3 季度呈现“两头承压”的态势：入门（＜200 美元）、预算（200~399 美元）和超高端（＞1000 美元）出货同比衰退显著，其中预算机型出货量大减 41%。与此同时，中端（400~599 美元）、高端（600~999 美元）则录得增长：中端产品出货量同比大增 40%、高端则因为高基数一跃成为唯一最大细分市场。▲ 图源：Counterpoint Research机构分析认为，出现这一情况的原因包括原本定价较低的机型由于成本上升而涨价、部分消费者为降低支出从超高端降级至高端。预计这种“两头承压”的趋势将持续到 2027 年底，届时内存价格和宏观经济有望趋于稳定。参考" data-title="Counterpoint：欧洲智能手机市场 2026Q3 两头承压，600~999 美元高端机型占据最大份额" data-date="11-30 17:48" data-source="IT之家">
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c69vw1degvg1o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="有学者向BBC中文表示，这次在地方选举很少讨论核电议题下，公投同意票仍创下历次“核电公投”新高，反映民众对重启核能有高度共识，当中包括部分民进党支持者。" data-title="台湾“返核”浪潮：核电公投高票通过 ，如何影响2028总统大选？" data-date="11-30 17:48" data-source="BBC">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
           <span class="news-item-date">11-30 17:48</span>
-          <span class="news-item-title">Counterpoint：欧洲智能手机市场 2026Q3 两头承压，600~999 美元高端机型占据最大份额</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/11-30/10740165.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="央视新闻客户端消息(新闻联播)：今年以来，随着我国首批投运的风电、光伏、动力电池陆续进入服役末期，我国不断加快完善规范回收与资源化循环利用体系，曾经的退役处置难题正在转化为绿色发展的新机遇。" data-title="我国新能源装备循环利用体系加快成型" data-date="11-30 17:07" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-30 17:07</span>
-          <span class="news-item-title">我国新能源装备循环利用体系加快成型</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/11-30/10740122.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网长春11月30日电 题：绿电赋能县域转型 东北产粮大县“换道超车”" data-title="（经济观察）绿电赋能县域转型 东北产粮大县“换道超车”" data-date="11-30 16:13" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-30 16:13</span>
-          <span class="news-item-title">（经济观察）绿电赋能县域转型 东北产粮大县“换道超车”</span>
+          <span class="news-item-title">台湾“返核”浪潮：核电公投高票通过 ，如何影响2028总统大选？</span>
         </a>
         <a class="news-item" href="https://www.qbitai.com/2026/11/513878.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。" data-title="从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径" data-date="11-30 15:57" data-source="量子位">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-techcrunch">🧠 量子位</span>
           <span class="news-item-date">11-30 15:57</span>
           <span class="news-item-title">从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/11-30/10740106.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网11月30日电 综合外媒报道，美国企业家马斯克当地时间11月28日至29日再次将矛头指向美国国际开发署(USAID)，连续在社交媒体X上转发、评论十余条涉及该机构的帖文。" data-title="24小时发90条动态，马斯克集中发文批美国国际开发署：“洗钱”、搞政权更迭" data-date="11-30 15:30" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-30 15:30</span>
-          <span class="news-item-title">24小时发90条动态，马斯克集中发文批美国国际开发署：“洗钱”、搞政权更迭</span>
-        </a>
-        <a class="news-item" href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener" data-cat="caijing" data-summary="Rocket 表示，在投资者取消计划中的融资轮次后，公司仅剩几个月的运营资金。该公司得到了 Accel 和 Salesforce Ventures 的支持。" data-title="Rocket, an Indian rival to Lovable and Replit, is shutting down" data-date="11-29 23:36" data-source="TechCrunch">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">11-29 23:36</span>
-          <span class="news-item-title">Rocket, an Indian rival to Lovable and Replit, is shutting down</span>
         </a>
   </div>
 </div>
@@ -494,4 +470,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-11-30 18:43（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-01 04:26（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
