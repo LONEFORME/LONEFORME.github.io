@@ -11,7 +11,7 @@ title: 热点新闻
     </div>
     <div class="news-date-tag">
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-      <span>2026-12-01 04:26 抓取更新</span>
+      <span>2026-12-01 10:46 抓取更新</span>
     </div>
   </div>
   <div class="news-search-bar">
@@ -54,31 +54,31 @@ title: 热点新闻
 </div>
 <div class="news-overview-bar">
   <div class="ov-item"><span class="ov-num">60</span><span class="ov-label">今日动态</span></div>
-  <div class="ov-item"><span class="ov-num">8</span><span class="ov-label">独立信源</span></div>
+  <div class="ov-item"><span class="ov-num">9</span><span class="ov-label">独立信源</span></div>
   <div class="ov-item"><span class="ov-num">4</span><span class="ov-label">覆盖频道</span></div>
-  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×14 · 天空体育×12</span><span class="ov-label">TOP 信源</span></div>
+  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×22 · 天空体育×11</span><span class="ov-label">TOP 信源</span></div>
   <div class="ov-note">按来源聚合 · 最近 24 小时精选</div>
 </div>
 <div class="news-hero">
   <div class="news-hero-badge">🔥 今日头条焦点</div>
-  <a class="hero-featured-card" href="https://www.chinanews.com.cn/gj/2026/11-30/10740350.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社马尼拉11月30日电 菲律宾前总统杜特尔特11月30日在荷兰海牙国际刑事法院出庭，对检方提出的3项所谓“反人类罪”指控表示“不认罪”。这标志着杜特尔特案正式进入审判阶段。审判预计将持续数月，可能延续至2027年。" data-title="杜特尔特在国际刑事法院出庭 对全部指控表示不认罪" data-date="11-30 23:21" data-source="中国新闻网">
+  <a class="hero-featured-card" href="https://www.chinanews.com.cn/gj/2026/12-01/10740424.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网巴黎12月1日电 巴黎大区公共交通管理部门当地时间11月30日表示，巴黎公交和地铁票价2027年将上调，此次票价上调将覆盖单次公交票和地铁票、地铁月票和年票等。" data-title="巴黎公交和地铁票价2027年将上调" data-date="12-01 10:18" data-source="中国新闻网">
     <div class="hero-featured-body">
       <div class="hero-featured-meta">
         <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
         <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-        <span class="hero-featured-date">🕒 11-30 23:21</span>
+        <span class="hero-featured-date">🕒 12-01 10:18</span>
       </div>
-      <h2 class="hero-featured-title">杜特尔特在国际刑事法院出庭 对全部指控表示不认罪</h2>
+      <h2 class="hero-featured-title">巴黎公交和地铁票价2027年将上调</h2>
     </div>
     <span class="hero-featured-arrow">→</span>
   </a>
   <div class="hero-sub-grid">
-    <a class="hero-sub-card" href="https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/" target="_blank" rel="noopener" data-cat="keji" data-summary="OpenAI的最新模型找到了1808年一本匿名素描本背后鲜为人知的法国贵族。" data-title="OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future." data-date="12-01 04:09" data-source="TechCrunch">
+    <a class="hero-sub-card" href="https://www.ithome.com/1/034/829.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 1 日消息，科技媒体 Windows Latest 昨日（11 月 30 日）发布博文，报道称在官方支持文档中，再次发现了 Windows 11 27H2 系列踪迹，微软官方确认将于 2027 年秋季（预估为明年 10 月）发布。在题为《Windows 设备上 UEFI 安全启动的 PQC 要求》的官方支持文档中，微软首次明确提及 Windows 11 27H2，让新 PC 具备可升级、可启用“支持后量子密码学的安全启动”（PQC Secure Boot）的能力。IT之家注：PQC 全称为 Post-Quantum Cryptography，直译为后量子密码学，是为了在量子计算机未来可能破解 RSA、ECDSA 等传统公钥算法时，仍能保护数字签名和密钥交换的密码技术。根据" data-title="微软重塑 PC 底层安全，Win11 27H2 首次引入后量子安全启动支持" data-date="12-01 10:28" data-source="IT之家">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-        <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+        <span class="source-badge source-cn">🇨🇳 IT之家</span>
       </div>
-      <p class="hero-sub-title">OpenAI的最新模型破解了一个历史谜团。这对未来来说是一个警示。</p>
+      <p class="hero-sub-title">微软重塑 PC 底层安全，Win11 27H2 首次引入后量子安全启动支持</p>
     </a>
     <a class="hero-sub-card" href="https://www.skysports.com/football/news/12040/13618539/man-city-complain-to-pro-ref-about-five-separate-incidents-in-controversial-arsenal-draw" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="据天空体育新闻获悉，曼城在周一写给Pro Ref的一封正式信函中，就他们在与阿森纳2-2战平的比赛中发生的五起独立事件提出了投诉。" data-title="Man City complain about five incidents in draw at Arsenal" data-date="12-01 02:51" data-source="天空体育">
       <div class="hero-sub-meta">
@@ -87,12 +87,12 @@ title: 热点新闻
       </div>
       <p class="hero-sub-title">曼城对与阿森纳战平时的五起事件提出申诉</p>
     </a>
-    <a class="hero-sub-card" href="https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="气象预报员已针对周二发布了最严峻的降雨预警之一。" data-title="Southern California Storm Threatens Flooding, Prompting L.A. Evacuation Warnings" data-date="12-01 04:04" data-source="纽约时报">
+    <a class="hero-sub-card" href="https://www.ithome.com/1/034/833.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 1 日消息，据央视新闻报道，今天（12 月 1 日）起，铁路部门优化客运电子发票服务，新增购票人为乘车人线上开具电子发票等多项功能。购票人通过铁路 12306 为乘车人办理购票、退票、改签业务后，在行程结束或退票、改签业务办理之日起的 180 日内，可在铁路 12306“电子发票”服务专区，为乘车人线上开具电子发票。IT之家获悉，此次新增白底样式电子发票，解决蓝底样式电子发票在打印报销时辨识度不够问题，同时保留提供蓝底样式电子发票的服务。至于老年人、脱网人士等如何获取电子发票，铁路部门继续保留线下申请渠道，旅客凭购票时使用的乘车人有效身份证件，在车站售票窗口、自动售票机可申请开具电子发票并获取“扫码开票单”后，使用 12306App 扫描“扫码开票单”上的二维码，根据需求" data-title="今天起，购票人可为乘车人开具火车票电子发票" data-date="12-01 10:36" data-source="IT之家">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-        <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+        <span class="source-badge source-cn">🇨🇳 IT之家</span>
       </div>
-      <p class="hero-sub-title">南加州风暴引发洪灾威胁，洛杉矶发布疏散警告</p>
+      <p class="hero-sub-title">今天起，购票人可为乘车人开具火车票电子发票</p>
     </a>
   </div>
 </div>
@@ -103,6 +103,98 @@ title: 热点新闻
       <span class="news-category-title">时政要闻 & 国际动态</span>
       <span class="news-category-count">15 条</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-01/10740424.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网巴黎12月1日电 巴黎大区公共交通管理部门当地时间11月30日表示，巴黎公交和地铁票价2027年将上调，此次票价上调将覆盖单次公交票和地铁票、地铁月票和年票等。" data-title="巴黎公交和地铁票价2027年将上调" data-date="12-01 10:18" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 10:18</span>
+          <span class="news-item-title">巴黎公交和地铁票价2027年将上调</span>
+          <span class="news-value-point">💡 中新网巴黎12月1日电 巴黎大区公共交通管理部门当地时间11月30日表示，巴黎公交和地铁票价2027年将上调，此次票价上调将覆盖单次公交票和地铁…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-01/10740423.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网加德满都12月1日电 (记者 崔楠)“弱光之美”摄影艺术巡回展11月30日在尼泊尔首都加德满都举行。" data-title="“弱光之美”摄影艺术巡回展在加德满都举行" data-date="12-01 10:17" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 10:17</span>
+          <span class="news-item-title">“弱光之美”摄影艺术巡回展在加德满都举行</span>
+          <span class="news-value-point">💡 中新网加德满都12月1日电 (记者 崔楠)“弱光之美”摄影艺术巡回展11月30日在尼泊尔首都加德满都举行</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-01/10740367.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社圣保罗11月30日电 (记者 林春茵)“在当前地缘冲突频发、保护主义不断抬头的国际形势下，巴西和中国应进一步深化合作，推动互利共赢。”巴西副总统阿尔克明11月30日在圣保罗发表视频讲话时如是说。" data-title="巴西副总统阿尔克明：巴中应深化合作互利共赢" data-date="12-01 10:16" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 10:16</span>
+          <span class="news-item-title">巴西副总统阿尔克明：巴中应深化合作互利共赢</span>
+          <span class="news-value-point">💡 中新社圣保罗11月30日电 (记者 林春茵)“在当前地缘冲突频发、保护主义不断抬头的国际形势下，巴西和中国应进一步深化合作，推动互利共赢</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-01/10740441.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网北京12月1日电 (马帅莎 李宸)北京时间12月1日9时49分，我国太原卫星发射中心在广东阳江附近海域使用力箭一号遥十七运载火箭，成功将天罡系统01组卫星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。" data-title="我国成功发射天罡系统01组卫星" data-date="12-01 10:15" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 10:15</span>
+          <span class="news-item-title">我国成功发射天罡系统01组卫星</span>
+          <span class="news-value-point">💡 中新网北京12月1日电 (马帅莎 李宸)北京时间12月1日9时49分，我国太原卫星发射中心在广东阳江附近海域使用力箭一号遥十七运载火箭，成功将天…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-01/10740385.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="编者按" data-title="学习贯彻五中全会精神·板报微课堂⑪：幸福感藏在暖心小事里" data-date="12-01 10:14" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 10:14</span>
+          <span class="news-item-title">学习贯彻五中全会精神·板报微课堂⑪：幸福感藏在暖心小事里</span>
+          <span class="news-value-point">💡 编者按</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-01/10740439.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月1日电 据“中国铁路”微信公众号消息，12月1日起，铁路部门优化客运电子发票服务，在已有功能和服务基础上，铁路12306(网站和手机客户端，下同)新增购票人为乘车人线上开具电子发票功能，新增白底电子发票样式，进一步明确开具、交付主体，电子发票获取更加方便快捷，旅客购票出行体验进一步提升。" data-title="铁路部门今起优化客运电子发票服务" data-date="12-01 10:10" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 10:10</span>
+          <span class="news-item-title">铁路部门今起优化客运电子发票服务</span>
+          <span class="news-value-point">💡 中新网12月1日电 据“中国铁路”微信公众号消息，12月1日起，铁路部门优化客运电子发票服务，在已有功能和服务基础上，铁路12306(网站和手机…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-01/10740438.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="为进一步推动弘扬敬老爱老助老社会风尚，持续增强老年人的获得感、幸福感、安全感，充分发挥典型案例的示范引领作用，以实际行动践行“着力推进实施积极应对人口老龄化国家战略”，在宪法宣传周到来之际，最高人民法院发布第六批老年人权益保护典型案例。本次发布的案例具有以下特点：" data-title="最高法发布老年人权益保护典型案例" data-date="12-01 10:09" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 10:09</span>
+          <span class="news-item-title">最高法发布老年人权益保护典型案例</span>
+          <span class="news-value-point">💡 为进一步推动弘扬敬老爱老助老社会风尚，持续增强老年人的获得感、幸福感、安全感，充分发挥典型案例的示范引领作用，以实际行动践行“着力推进实施积极应…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-01/10740366.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社巴黎11月30日电 (记者 李洋)巴黎上诉法院当地时间11月30日宣布维持法国前总统萨科齐在涉嫌接受利比亚前领导人卡扎菲提供的竞选资金案中的有罪判决。根据该判决，萨科齐被判处5年监禁。" data-title="巴黎上诉法院维持萨科齐在卡扎菲献金案中的有罪判决" data-date="12-01 10:09" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 10:09</span>
+          <span class="news-item-title">巴黎上诉法院维持萨科齐在卡扎菲献金案中的有罪判决</span>
+          <span class="news-value-point">💡 中新社巴黎11月30日电 (记者 李洋)巴黎上诉法院当地时间11月30日宣布维持法国前总统萨科齐在涉嫌接受利比亚前领导人卡扎菲提供的竞选资金案中…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-01/10740387.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="原标题：爱沙尼亚关闭对俄罗斯陆路口岸，大批民众赶在最后时刻跨境探亲，莫斯科发出更严厉的警告 | 国际早察" data-title="爱沙尼亚关闭对俄罗斯陆路口岸，大批民众赶在最后时刻跨境探亲" data-date="12-01 09:03" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 09:03</span>
+          <span class="news-item-title">爱沙尼亚关闭对俄罗斯陆路口岸，大批民众赶在最后时刻跨境探亲</span>
+          <span class="news-value-point">💡 原标题：爱沙尼亚关闭对俄罗斯陆路口岸，大批民众赶在最后时刻跨境探亲，莫斯科发出更严厉的警告 | 国际早察</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-01/10740378.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="北京、上海、广东等8省市开展6G创新发展部省协同试点工作——" data-title="6G试点，试什么？" data-date="12-01 08:25" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 08:25</span>
+          <span class="news-item-title">6G试点，试什么？</span>
+          <span class="news-value-point">💡 北京、上海、广东等8省市开展6G创新发展部省协同试点工作——</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-01/10740377.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="牵头29项基础共性国际标准，统筹推动49项行业应用国际标准研制——" data-title="中国牵头的AI标准，海外用起来了吗？" data-date="12-01 08:21" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 08:21</span>
+          <span class="news-item-title">中国牵头的AI标准，海外用起来了吗？</span>
+          <span class="news-value-point">💡 牵头29项基础共性国际标准，统筹推动49项行业应用国际标准研制——</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c8vg24d63zw4o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="shizheng" data-summary="朝鲜（北韩）新开了许多高档烤肉餐厅，显示中产阶级崛起与经济改善。但资金主要来自支援俄乌战争及网络犯罪所得，但全国仍有逾四成人口营养不良。" data-title="朝鲜烤肉店热潮：战争与网络犯罪带来大量资金推波助澜" data-date="12-01 08:07" data-source="BBC">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-01 08:07</span>
+          <span class="news-item-title">朝鲜烤肉店热潮：战争与网络犯罪带来大量资金推波助澜</span>
+          <span class="news-value-point">💡 朝鲜（北韩）新开了许多高档烤肉餐厅，显示中产阶级崛起与经济改善</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="如果获得确认，埃里克·尤兰德将任职15年，领导一个监督机构，该机构最近揭露了白宫的一系列违规行为。" data-title="A White House Ally Could Soon Assume Watchdog Role" data-date="12-01 07:25" data-source="纽约时报">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-01 07:25</span>
+          <span class="news-item-title">白宫盟友或将很快担起监管职责</span>
+          <span class="news-item-title-en">A White House Ally Could Soon Assume Watchdog Role</span>
+          <span class="news-value-point">💡 如果获得确认，埃里克·尤兰德将任职15年，领导一个监督机构，该机构最近揭露了白宫的一系列违规行为</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/11-30/10740350.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社马尼拉11月30日电 菲律宾前总统杜特尔特11月30日在荷兰海牙国际刑事法院出庭，对检方提出的3项所谓“反人类罪”指控表示“不认罪”。这标志着杜特尔特案正式进入审判阶段。审判预计将持续数月，可能延续至2027年。" data-title="杜特尔特在国际刑事法院出庭 对全部指控表示不认罪" data-date="11-30 23:21" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -117,97 +209,6 @@ title: 热点新闻
           <span class="news-item-title">《江西法治发展报告（2026）》发布 展示全面依法治省成就</span>
           <span class="news-value-point">💡 中新网南昌11月30日电 (记者 吴鹏泉)《江西法治发展报告(2026)》发布会30日在南昌举行</span>
         </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c6074md4x093o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="shizheng" data-summary="尽管中方及香港官员强调，即将通过的银色通缉令能有效针对网络诈骗等跨国犯罪，但该机制仍引来被滥用的风险和担忧。" data-title="国际刑警组织“银色通缉令”：新机制会否被中国、俄罗斯滥用？" data-date="11-30 22:55" data-source="BBC">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">11-30 22:55</span>
-          <span class="news-item-title">国际刑警组织“银色通缉令”：新机制会否被中国、俄罗斯滥用？</span>
-          <span class="news-value-point">💡 尽管中方及香港官员强调，即将通过的银色通缉令能有效针对网络诈骗等跨国犯罪，但该机制仍引来被滥用的风险和担忧</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/11-30/10740337.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网成都11月30日电 (单鹏)四川省人大常委会30日在成都举行新闻发布会，发布新制定的《四川省蜀道保护条例》。这是四川首次以省级地方性法规形式对蜀道进行系统性保护，形成线性文化遗产法治保护新范式。该条例将于2027年3月1日起施行。" data-title="四川首部蜀道保护省级法规出台 开创线性文化遗产法治保护新范式" data-date="11-30 22:49" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-30 22:49</span>
-          <span class="news-item-title">四川首部蜀道保护省级法规出台 开创线性文化遗产法治保护新范式</span>
-          <span class="news-value-point">💡 中新网成都11月30日电 (单鹏)四川省人大常委会30日在成都举行新闻发布会，发布新制定的《四川省蜀道保护条例》</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/11-30/10740333.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网成都11月30日电(单鹏)四川省人大常委会30日在成都举行新闻发布会，发布新制定的《四川省三星堆—金沙遗址保护条例》。此前，该条例于四川省第十四届人大常委会第三十次会议审议通过，并将于12月1日起施行。" data-title="四川立法保护三星堆" data-date="11-30 22:41" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-30 22:41</span>
-          <span class="news-item-title">四川立法保护三星堆</span>
-          <span class="news-value-point">💡 中新网成都11月30日电(单鹏)四川省人大常委会30日在成都举行新闻发布会，发布新制定的《四川省三星堆—金沙遗址保护条例》</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/11-30/10740329.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网马尼拉11月30日电 第60届菲律宾国际义卖会29日在马尼拉大都会塔吉格市举行，来自42个国家和地区的驻菲使节参加活动。菲律宾外长、国际义卖基金会(IBF)主席拉扎罗等出席。中国驻菲律宾大使井泉及夫人、使馆女外交官代表参加活动。" data-title="第60届菲律宾国际义卖会在马尼拉举行" data-date="11-30 22:32" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-30 22:32</span>
-          <span class="news-item-title">第60届菲律宾国际义卖会在马尼拉举行</span>
-          <span class="news-value-point">💡 中新网马尼拉11月30日电 第60届菲律宾国际义卖会29日在马尼拉大都会塔吉格市举行，来自42个国家和地区的驻菲使节参加活动</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/11-30/10740319.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社北京11月30日电 (记者 孙自法)记者11月30日从中国科学院高能物理研究所(高能所)获悉，欧洲核子研究中心(CERN)代表团一行近日到访中国科学院高能所，并在该所举行CERN和中国与CERN合作机构联盟(CCICC)合作备忘录续签仪式暨CERN—CCICC学术交流会。" data-title="欧洲核子研究中心与中国合作机构签约 双方机制性对话重启" data-date="11-30 22:22" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-30 22:22</span>
-          <span class="news-item-title">欧洲核子研究中心与中国合作机构签约 双方机制性对话重启</span>
-          <span class="news-value-point">💡 中新社北京11月30日电 (记者 孙自法)记者11月30日从中国科学院高能物理研究所(高能所)获悉，欧洲核子研究中心(CERN)代表团一行近日到…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/11-30/10740313.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社北京11月30日电 中共中央台办、国务院台办主任宋涛11月30日在北京会见来访的中国国民党副主席张荣恭一行。" data-title="宋涛会见中国国民党副主席张荣恭一行" data-date="11-30 22:07" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-30 22:07</span>
-          <span class="news-item-title">宋涛会见中国国民党副主席张荣恭一行</span>
-          <span class="news-value-point">💡 中新社北京11月30日电 中共中央台办、国务院台办主任宋涛11月30日在北京会见来访的中国国民党副主席张荣恭一行</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/11-30/10740305.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网11月30日电 据韩联社报道，当地时间30日，韩国科学技术信息通信部邮政事业本部表示，邮局网站遭受黑客攻击，导致73万余名用户的个人信息被泄露。" data-title="韩媒：韩国邮局网站遭黑客攻击 超73万用户信息被泄露" data-date="11-30 21:37" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-30 21:37</span>
-          <span class="news-item-title">韩媒：韩国邮局网站遭黑客攻击 超73万用户信息被泄露</span>
-          <span class="news-value-point">💡 中新网11月30日电 据韩联社报道，当地时间30日，韩国科学技术信息通信部邮政事业本部表示，邮局网站遭受黑客攻击，导致73万余名用户的个人信息被…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/11-30/10740285.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网重庆11月30日电 (记者 钟旖)30日，中国—匈牙利食品科学“一带一路”联合实验室(筹)第一届学术委员会第二次会议暨标志性成果发布会在重庆举行。" data-title="中匈联合开展食品科学研究 三项成果在渝发布" data-date="11-30 21:18" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-30 21:18</span>
-          <span class="news-item-title">中匈联合开展食品科学研究 三项成果在渝发布</span>
-          <span class="news-value-point">💡 中新网重庆11月30日电 (记者 钟旖)30日，中国—匈牙利食品科学“一带一路”联合实验室(筹)第一届学术委员会第二次会议暨标志性成果发布会在重…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/11-30/10740275.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网北京11月30日电 (记者 孙自法)记者11月30日从中国科学院高能物理研究所(高能所)获悉，欧洲核子研究中心(CERN)代表团一行近日到访中国科学院高能所，并在该所举行CERN和中国与CERN合作机构联盟(CCICC)合作备忘录续签仪式暨CERN—CCICC学术交流会。" data-title="欧洲核子研究中心与中国合作机构签约 双方机制性对话重新启动" data-date="11-30 21:12" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-30 21:12</span>
-          <span class="news-item-title">欧洲核子研究中心与中国合作机构签约 双方机制性对话重新启动</span>
-          <span class="news-value-point">💡 中新网北京11月30日电 (记者 孙自法)记者11月30日从中国科学院高能物理研究所(高能所)获悉，欧洲核子研究中心(CERN)代表团一行近日到…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/11-30/10740274.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社东京11月30日电 (记者 朱晨曦)日本帝国数据库公司11月30日发布的最新调查结果显示，日本2026年涨价的食品超2万种，涨价食品数量连续两年超过2万种。" data-title="调查显示日本2026年超2万种食品涨价" data-date="11-30 21:06" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-30 21:06</span>
-          <span class="news-item-title">调查显示日本2026年超2万种食品涨价</span>
-          <span class="news-value-point">💡 中新社东京11月30日电 (记者 朱晨曦)日本帝国数据库公司11月30日发布的最新调查结果显示，日本2026年涨价的食品超2万种，涨价食品数量连…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/11-30/10740207.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网11月30日电 据法新社最新报道，西班牙首相桑切斯在大选失利后辞去工人社会党总书记职务。" data-title="外媒：西班牙首相桑切斯辞去工人社会党总书记职务" data-date="11-30 18:56" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-30 18:56</span>
-          <span class="news-item-title">外媒：西班牙首相桑切斯辞去工人社会党总书记职务</span>
-          <span class="news-value-point">💡 中新网11月30日电 据法新社最新报道，西班牙首相桑切斯在大选失利后辞去工人社会党总书记职务</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/11-30/10740192.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网柏林11月30日电 柏林中国文化中心2026年结业典礼当地时间29日举行。中心教师、学员及家属欢聚一堂，通过文艺汇报演出、交流分享和互动活动，展示年度教学成果，共叙师生情谊。" data-title="柏林中国文化中心举办2026年结业典礼" data-date="11-30 18:41" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-30 18:41</span>
-          <span class="news-item-title">柏林中国文化中心举办2026年结业典礼</span>
-          <span class="news-value-point">💡 中新网柏林11月30日电 柏林中国文化中心2026年结业典礼当地时间29日举行</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/11-30/10740182.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网11月30日电 据韩联社报道，当地时间11月30日，韩国前国务总理韩德洙涉嫌渎职案一审宣判，韩德洙被判有期徒刑3年。" data-title="韩媒：韩国前总理韩德洙因渎职罪一审被判3年" data-date="11-30 18:15" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-30 18:15</span>
-          <span class="news-item-title">韩媒：韩国前总理韩德洙因渎职罪一审被判3年</span>
-          <span class="news-value-point">💡 中新网11月30日电 据韩联社报道，当地时间11月30日，韩国前国务总理韩德洙涉嫌渎职案一审宣判，韩德洙被判有期徒刑3年</span>
-        </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
@@ -215,6 +216,73 @@ title: 热点新闻
       <span class="news-category-title">前沿 AI 模型 & 半导体芯片算力 (模型革新 · 芯片巨头动态)</span>
       <span class="news-category-count">15 条</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/034/829.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 1 日消息，科技媒体 Windows Latest 昨日（11 月 30 日）发布博文，报道称在官方支持文档中，再次发现了 Windows 11 27H2 系列踪迹，微软官方确认将于 2027 年秋季（预估为明年 10 月）发布。在题为《Windows 设备上 UEFI 安全启动的 PQC 要求》的官方支持文档中，微软首次明确提及 Windows 11 27H2，让新 PC 具备可升级、可启用“支持后量子密码学的安全启动”（PQC Secure Boot）的能力。IT之家注：PQC 全称为 Post-Quantum Cryptography，直译为后量子密码学，是为了在量子计算机未来可能破解 RSA、ECDSA 等传统公钥算法时，仍能保护数字签名和密钥交换的密码技术。根据" data-title="微软重塑 PC 底层安全，Win11 27H2 首次引入后量子安全启动支持" data-date="12-01 10:28" data-source="IT之家">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-01 10:28</span>
+          <span class="news-item-title">微软重塑 PC 底层安全，Win11 27H2 首次引入后量子安全启动支持</span>
+          <span class="news-value-point">💡 IT之家 12 月 1 日消息，科技媒体 Windows Latest 昨日（11 月 30 日）发布博文，报道称在官方支持文档中，再次发现了 …</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-01/10740446.shtml" target="_blank" rel="noopener" data-cat="keji" data-summary="当人们用日文在国际主流大模型中查询二战史实，得到的答案可能已遭到人为篡改。七七事变被称作“日中军事冲突”，南京大屠杀被淡化为“南京陷落”，日本侵略东南亚被美化为“对南方资源的关心”……这类错误表述的背后，是日本右翼势力持续向大模型投喂经过歪曲的历史语料。搞数据投毒，是日本历史修正主义出现的新伎俩，其隐蔽性与传播力远超教科书删减、政客妄言等传统手段，必须引起国际社会高度警惕。" data-title="警惕日本数智化“洗白”新套路" data-date="12-01 10:20" data-source="中国新闻网">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 10:20</span>
+          <span class="news-item-title">警惕日本数智化“洗白”新套路</span>
+          <span class="news-value-point">💡 当人们用日文在国际主流大模型中查询二战史实，得到的答案可能已遭到人为篡改</span>
+        </a>
+        <a class="news-item" href="https://www.qbitai.com/2026/12/514038.html" target="_blank" rel="noopener" data-cat="keji" data-summary="不必从头训模型" data-title="赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…" data-date="12-01 08:40" data-source="量子位">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-techcrunch">🧠 量子位</span>
+          <span class="news-item-date">12-01 08:40</span>
+          <span class="news-item-title">赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…</span>
+          <span class="news-value-point">💡 不必从头训模型</span>
+        </a>
+        <a class="news-item" href="https://www.qbitai.com/2026/12/514008.html" target="_blank" rel="noopener" data-cat="keji" data-summary="全球AI前沿研究，又盯上了游戏" data-title="AI游戏狂飙后，我在武汉看到了游戏工业新的方向" data-date="12-01 08:33" data-source="量子位">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-techcrunch">🧠 量子位</span>
+          <span class="news-item-date">12-01 08:33</span>
+          <span class="news-item-title">AI游戏狂飙后，我在武汉看到了游戏工业新的方向</span>
+          <span class="news-value-point">💡 全球AI前沿研究，又盯上了游戏</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/pc-components/nab-an-acer-predator-orion-gaming-pc-loaded-with-an-rtx-5070-ti-an-intel-core-ultra-7-and-32-gb-of-ram-at-an-all-time-low-price-with-usd460-off-save-big-on-a-machine-capable-of-4k-ray-traced-graphics" target="_blank" rel="noopener" data-cat="keji" data-summary="入手一台搭载 RTX 5070 Ti、英特尔酷睿 Ultra 7 和 32 GB 内存的宏碁掠夺者 Orion 游戏电脑，仅需 2439.99 美元——这款电脑支持 4K 光线追踪图形，可节省 460 美元。" data-title="Nab an Acer Predator Orion gaming PC loaded with an RTX 5070 Ti, an Intel Core Ultra 7, and 32 GB of RAM for $460 off" data-date="12-01 07:50" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-01 07:50</span>
+          <span class="news-item-title">以立减460美元的价格入手一台搭载RTX 5070 Ti、英特尔酷睿Ultra 7和32 GB内存的宏碁掠夺者Orion游戏电脑</span>
+          <span class="news-item-title-en">Nab an Acer Predator Orion gaming PC loaded with an RTX 5070 Ti, an Intel Core Ultra 7, and 32 GB of RAM for $460 off</span>
+          <span class="news-value-point">💡 入手一台搭载 RTX 5070 Ti、英特尔酷睿 Ultra 7 和 32 GB 内存的宏碁掠夺者 Orion 游戏电脑，仅需 2439.99 …</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world" target="_blank" rel="noopener" data-cat="keji" data-summary="周日清晨（或周六深夜），Anthropic软件工程师Steve Weis在X上发布了一条神秘的帖子：“密码学事件审查小组”，后面附上了一个简陋网站的链接。该网站列出了来自……的“一群密码学家”" data-title="Anthropic says its AI hasn’t broken current encryption standards" data-date="12-01 07:06" data-source="The Verge">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-01 07:06</span>
+          <span class="news-item-title">Anthropic表示，其人工智能尚未突破当前的加密标准</span>
+          <span class="news-item-title-en">Anthropic says its AI hasn’t broken current encryption standards</span>
+          <span class="news-value-point">💡 周日清晨（或周六深夜），Anthropic软件工程师Steve Weis在X上发布了一条神秘的帖子：“密码学事件审查小组”，后面附上了一个简陋网…</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/desktops/gaming-pcs/grab-an-all-amd-rx-9070-xt-gaming-pc-for-usd600-off-packs-a-ryzen-7-7800x3d-and-32-gb-of-ddr5-ram" target="_blank" rel="noopener" data-cat="keji" data-summary="iBuypower RDY Element 9 Pro R08V2 是一款全 AMD 配置的主机，搭载 Ryzen 7 7800X3D 处理器、RX 9070 XT 显卡和 32 GB 内存，目前使用优惠码 CYBERWEEK 仅需 2349 美元。" data-title="Grab an all-AMD RX 9070 XT gaming PC for $600 off" data-date="12-01 06:26" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-01 06:26</span>
+          <span class="news-item-title">购买全AMD RX 9070 XT游戏电脑，立减600美元</span>
+          <span class="news-item-title-en">Grab an all-AMD RX 9070 XT gaming PC for $600 off</span>
+          <span class="news-value-point">💡 iBuypower RDY Element 9 Pro R08V2 是一款全 AMD 配置的主机，搭载 Ryzen 7 7800X3D 处理器、…</span>
+        </a>
+        <a class="news-item" href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/" target="_blank" rel="noopener" data-cat="keji" data-summary="在Anthropic的Dario Amodei提出规范人工智能发展的法律建议几小时后，OpenAI的Sam Altman和Greg Brockman呼吁对超级智能施加限制，但未提及政府的作用或执法。" data-title="OpenAI echoes Anthropic’s call to pace AI, minus the details" data-date="12-01 05:17" data-source="TechCrunch">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-01 05:17</span>
+          <span class="news-item-title">OpenAI响应了Anthropic关于放缓人工智能发展的呼吁，但未提及具体细节</span>
+          <span class="news-item-title-en">OpenAI echoes Anthropic’s call to pace AI, minus the details</span>
+          <span class="news-value-point">💡 在Anthropic的Dario Amodei提出规范人工智能发展的法律建议几小时后，OpenAI的Sam Altman和Greg Brockm…</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/034/757.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 1 日消息，Intel（英特尔）当地时间 11 月 30 日宣布，将在明年 1 月上旬的 CES 2027 消费电子展上举行主题演讲、技术展示、专题会议，探索从硅芯片到系统的创新如何释放从数字体验到物理世界的各种形式智能。英特尔 CES 2027 主题演讲定档当地时间 1 月 5 日 15:00；而 6~7 日的技术展示会则将展出英特尔为智能体 AI 世代准备的数据中心、边缘计算、个人电脑计算基础；另有 1 月 5~7 日的媒体休息室专题采访活动。英特尔还将在 CES 2027 上围绕智能体 AI 经济学发表 3 篇演讲，时间为 1 月 7 日 13:00~15:40。" data-title="英特尔官宣 CES 2027 主题演讲定档当地时间 1 月 5 日 15:00" data-date="12-01 04:12" data-source="IT之家">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-01 04:12</span>
+          <span class="news-item-title">英特尔官宣 CES 2027 主题演讲定档当地时间 1 月 5 日 15:00</span>
+          <span class="news-value-point">💡 IT之家 12 月 1 日消息，Intel（英特尔）当地时间 11 月 30 日宣布，将在明年 1 月上旬的 CES 2027 消费电子展上举行…</span>
+        </a>
         <a class="news-item" href="https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/" target="_blank" rel="noopener" data-cat="keji" data-summary="OpenAI的最新模型找到了1808年一本匿名素描本背后鲜为人知的法国贵族。" data-title="OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future." data-date="12-01 04:09" data-source="TechCrunch">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
@@ -263,74 +331,6 @@ title: 热点新闻
           <span class="news-item-title-en">Google backtracks on controversial AI training policy</span>
           <span class="news-value-point">💡 这一政策的撤销是在消费者权益倡导者提出批评以及一家律师事务所对谷歌人工智能训练做法进行调查之后作出的</span>
         </a>
-        <a class="news-item" href="https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/" target="_blank" rel="noopener" data-cat="keji" data-summary="该公司表示：“我们期待与国会和政府合作，打击走私和转用行为。”" data-title="Nvidia tightens chip controls with new hires and tracking requirements" data-date="12-01 00:15" data-source="TechCrunch">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">12-01 00:15</span>
-          <span class="news-item-title">英伟达通过新招聘和跟踪要求加强芯片管控</span>
-          <span class="news-item-title-en">Nvidia tightens chip controls with new hires and tracking requirements</span>
-          <span class="news-value-point">💡 该公司表示：“我们期待与国会和政府合作，打击走私和转用行为</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html" target="_blank" rel="noopener" data-cat="keji" data-summary="特朗普家族投资了与英伟达有合作关系的数据中心和人工智能公司，引发了人们对利益冲突的新担忧。" data-title="Trump Family’s Ties to Nvidia Draw Questions and Criticism" data-date="12-01 00:00" data-source="纽约时报">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-01 00:00</span>
-          <span class="news-item-title">特朗普家族与英伟达的关联引发质疑和批评</span>
-          <span class="news-item-title-en">Trump Family’s Ties to Nvidia Draw Questions and Criticism</span>
-          <span class="news-value-point">💡 特朗普家族投资了与英伟达有合作关系的数据中心和人工智能公司，引发了人们对利益冲突的新担忧</span>
-        </a>
-        <a class="news-item" href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/" target="_blank" rel="noopener" data-cat="keji" data-summary="Anthropic将下一代模型的预训练推迟了六周，但批评人士表示，该公司的游说活动和泄露的法案草案却讲述了另一个故事。" data-title="Anthropic delays its next AI model as Amodei calls for laws to slow the frontier" data-date="11-30 23:59" data-source="TechCrunch">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">11-30 23:59</span>
-          <span class="news-item-title">Anthropic推迟推出下一代人工智能模型，Amodei呼吁立法放缓前沿技术发展</span>
-          <span class="news-item-title-en">Anthropic delays its next AI model as Amodei calls for laws to slow the frontier</span>
-          <span class="news-value-point">💡 Anthropic将下一代模型的预训练推迟了六周，但批评人士表示，该公司的游说活动和泄露的法案草案却讲述了另一个故事</span>
-        </a>
-        <a class="news-item" href="https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/" target="_blank" rel="noopener" data-cat="keji" data-summary="技嘉表示，据报道在中国发现的Nvidia AI服务器最初是运往马来西亚的一家客户的。" data-title="Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia" data-date="11-30 23:45" data-source="TechCrunch">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">11-30 23:45</span>
-          <span class="news-item-title">台湾技嘉表示，据报道在中国境内的Nvidia服务器已运往马来西亚</span>
-          <span class="news-item-title-en">Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia</span>
-          <span class="news-value-point">💡 技嘉表示，据报道在中国发现的Nvidia AI服务器最初是运往马来西亚的一家客户的</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/034/733.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 11 月 30 日消息，新一代 CPU 初创公司 Nuvacore 近日在新一轮融资中筹集超 2 亿美元（IT之家注：现汇率约合 13.33 亿元人民币）资金，估值来到 22 亿美元（现汇率约合 146.61 亿元人民币）。Nuvacore 表示，此次融资得到的资金将用于招聘员工、组建团队，负责芯片知识产权和设计工作，未来将开发面向 AI 数据中心的新型 CPU。该公司首席执行官 Gerard Williams 在接受路透社采访时表示，他们将在两年内完成芯片设计并实现制造。Nuvacore 计划首先开发一款基于 Arm 架构的芯片，采用最先进的半导体制造工艺，目前考虑的代工厂包括英特尔、三星和台积电。延伸阅读Nuvacore 首席执行官 Gerard Williams 是芯片设计领" data-title="新一代 CPU 初创公司 Nuvacore 完成超 2 亿美元融资，估值达 22 亿美元" data-date="11-30 23:20" data-source="IT之家">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">11-30 23:20</span>
-          <span class="news-item-title">新一代 CPU 初创公司 Nuvacore 完成超 2 亿美元融资，估值达 22 亿美元</span>
-          <span class="news-value-point">💡 IT之家 11 月 30 日消息，新一代 CPU 初创公司 Nuvacore 近日在新一轮融资中筹集超 2 亿美元（IT之家注：现汇率约合 13…</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/034/731.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 11 月 30 日消息，爆料人士@94G8LA 今日在 X 平台发文，曝光一款尚未公布的联想拯救者游戏台式机，其主板上标有“IZ990AL”字样，支持 Nova Lake 处理器。这可能预示着联想已经准备好推出 Nova Lake 平台的台式整机。IT之家注意到，这款台式整机搭载 ATX 主板，CPU 插槽为 LGA1954，可兼容为 LGA1851 和 LGA1700 设计的散热器。内存插槽上安装着一条 DDR5 内存，以及一张联想定制的 NVIDIA GeForce RTX 5070 Ti 显卡。结合科技媒体 TechPower Up 报道，英特尔和 AMD 预计将在新一期 CES 展示下一代桌面处理器。英特尔预计将发布 Core Ultra Series 4“Nova Lak" data-title="联想拯救者游戏台式机现身，搭载 Z990“Nova Lake”主板" data-date="11-30 23:13" data-source="IT之家">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">11-30 23:13</span>
-          <span class="news-item-title">联想拯救者游戏台式机现身，搭载 Z990“Nova Lake”主板</span>
-          <span class="news-value-point">💡 IT之家 11 月 30 日消息，爆料人士@94G8LA 今日在 X 平台发文，曝光一款尚未公布的联想拯救者游戏台式机，其主板上标有“IZ990…</span>
-        </a>
-        <a class="news-item" href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/" target="_blank" rel="noopener" data-cat="keji" data-summary="随着其他人工智能公司因使用新闻内容而面临诉讼，苹果正与主要媒体品牌和地方媒体建立合作伙伴关系。" data-title="Apple strikes deals with news publishers to make Siri AI more useful" data-date="11-30 23:05" data-source="TechCrunch">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">11-30 23:05</span>
-          <span class="news-item-title">苹果与新闻出版商达成协议，以使Siri人工智能更加实用</span>
-          <span class="news-item-title-en">Apple strikes deals with news publishers to make Siri AI more useful</span>
-          <span class="news-value-point">💡 随着其他人工智能公司因使用新闻内容而面临诉讼，苹果正与主要媒体品牌和地方媒体建立合作伙伴关系</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/034/730.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 11 月 30 日消息，据腾讯科技报道，逐际动力今日在深圳举办 LIMX DAY 2026 发布会，逐际动力创始人张巍发表主题演讲。张巍认为，机器人不能简单类比为智能汽车。机器人面对的是更加复杂的物理世界，需要服务千行百业，适应各种不同场景。它天然不可能由一家企业通吃。如果一定要寻找参照，他认为今天的具身智能更像 2000 年前后的互联网产业。当时互联网刚刚进入门户网站时代，行业存在泡沫和过热现象，但也孕育了 BAT 等优秀企业，以及大量不同领域的创新公司。具身智能目前也处于类似阶段。随着技术不断成熟，行业会逐步解决操作泛化问题。当机器人能够在不同场景中稳定完成任务，产业就有机会迎来新的发展阶段。因此张巍认为，今天讨论未来谁能留在具身智能的牌桌上，就像在 2000 年讨论谁能成为互" data-title="逐际动力创始人张巍：具身智能像 2000 年门户网站时代的互联网" data-date="11-30 23:04" data-source="IT之家">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">11-30 23:04</span>
-          <span class="news-item-title">逐际动力创始人张巍：具身智能像 2000 年门户网站时代的互联网</span>
-          <span class="news-value-point">💡 IT之家 11 月 30 日消息，据腾讯科技报道，逐际动力今日在深圳举办 LIMX DAY 2026 发布会，逐际动力创始人张巍发表主题演讲</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/034/729.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 11 月 30 日消息，日前，在 2026 广州车展期间，蔚来创始人、董事长兼 CEO 李斌接受《每日经济新闻》记者采访时表示，智能电动汽车时代出现“反规模效应”，存储芯片要得越多可能越贵，碳酸锂、铜价上涨进一步挤压利润空间。在此背景下，“反内卷”很重要，蔚来将坚持技术创新与经营效率提升，而非简单以价换量。李斌表示，今年 11 月，我国新能源车渗透率将超过 70%，其中 70% 左右是纯电动汽车。这意味着，纯电动汽车在新车销量中的占比已经达到 50%。“预计 12 月的纯电动汽车占比会进一步突破 50%，一旦突破临界点，这个趋势就是不可逆的。”在李斌看来，纯电动汽车占比越来越高的背后推手是“巨大的剪刀差”—— 用户从纯电获得的体验收益越来越大，而充换电网络日益发达令使用代价越来越低" data-title="蔚来李斌：纯电动车渗透率突破临界点后不可逆，预计 12 月进一步突破 50%" data-date="11-30 22:59" data-source="IT之家">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">11-30 22:59</span>
-          <span class="news-item-title">蔚来李斌：纯电动车渗透率突破临界点后不可逆，预计 12 月进一步突破 50%</span>
-          <span class="news-value-point">💡 IT之家 11 月 30 日消息，日前，在 2026 广州车展期间，蔚来创始人、董事长兼 CEO 李斌接受《每日经济新闻》记者采访时表示，智能电…</span>
-        </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
@@ -362,7 +362,7 @@ title: 热点新闻
           <span class="news-item-title-en">Tactics, January spending and financial fears as Man Utd face relegation fight</span>
           <span class="news-value-point">💡 曼联目前排名英超倒数第二，自8月以来未尝胜绩</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/football/news/12040/13618521/man-utd-boss-mauricio-pochettino-wants-to-rid-old-trafford-of-toxic-thinking-and-create-different-reality" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="毛里西奥·波切蒂诺呼吁曼联的每个人“不要再制造负面情绪”。" data-title="Pochettino: We need to stop being toxic at Man Utd" data-date="12-01 02:23" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/football/news/11661/13618521/man-utd-boss-mauricio-pochettino-wants-to-rid-old-trafford-of-toxic-thinking-and-create-different-reality" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="毛里西奥·波切蒂诺呼吁曼联的每个人“不要再制造负面情绪”。" data-title="Pochettino: We need to stop being toxic at Man Utd" data-date="12-01 02:23" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
           <span class="news-item-date">12-01 02:23</span>
@@ -370,7 +370,7 @@ title: 热点新闻
           <span class="news-item-title-en">Pochettino: We need to stop being toxic at Man Utd</span>
           <span class="news-value-point">💡 毛里西奥·波切蒂诺呼吁曼联的每个人“不要再制造负面情绪”</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/football/news/11661/13618521/man-utd-boss-mauricio-pochettino-wants-to-rid-old-trafford-of-toxic-thinking-and-create-different-reality" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="毛里西奥·波切蒂诺呼吁曼联的每个人“不要再制造负面情绪”。" data-title="Pochettino: We need to stop being toxic at Man Utd" data-date="12-01 02:23" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/football/news/12040/13618521/man-utd-boss-mauricio-pochettino-wants-to-rid-old-trafford-of-toxic-thinking-and-create-different-reality" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="毛里西奥·波切蒂诺呼吁曼联的每个人“不要再制造负面情绪”。" data-title="Pochettino: We need to stop being toxic at Man Utd" data-date="12-01 02:23" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
           <span class="news-item-date">12-01 02:23</span>
@@ -440,6 +440,13 @@ title: 热点新闻
           <span class="news-item-title-en">Merson: Alonso is in trouble if Chelsea lose to Palace</span>
           <span class="news-value-point">💡 在最新的《天空体育》专栏中，保罗·默森对切尔西与水晶宫之间的一场“重磅”比赛进行了前瞻，他认为这场比赛可能会对哈维·阿隆索的未来产生重大影响</span>
         </a>
+        <a class="news-item" href="https://www.skysports.com/football/live-blog/12040/13210475/west-ham-latest-news" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="West Ham latest: Bowen injury latest" data-title="West Ham latest: Bowen injury latest" data-date="11-30 18:00" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">11-30 18:00</span>
+          <span class="news-item-title">西汉姆联最新消息：鲍恩伤情最新进展</span>
+          <span class="news-item-title-en">West Ham latest: Bowen injury latest</span>
+        </a>
         <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="BBC体育聚焦奥利·麦克伯尼的强势回归，他在周日再次破门得分，帮助赫尔城继续在英超积分榜上上演惊艳的攀升。" data-title="In-form McBurnie leading &#39;surprise package&#39; Hull&#39;s rise" data-date="11-30 15:37" data-source="BBC">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
@@ -448,14 +455,6 @@ title: 热点新闻
           <span class="news-item-title-en">In-form McBurnie leading 'surprise package' Hull's rise</span>
           <span class="news-value-point">💡 BBC体育聚焦奥利·麦克伯尼的强势回归，他在周日再次破门得分，帮助赫尔城继续在英超积分榜上上演惊艳的攀升</span>
         </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="曼城将就他们在与阿森纳的平局中遭遇的多项关键判罚提出正式申诉。他们是对的吗？" data-title="Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw" data-date="11-30 04:44" data-source="BBC">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">11-30 04:44</span>
-          <span class="news-item-title">明显的 рукой играл？犯规？扯头发？- 曼城在与阿森纳的平局中怒不可遏</span>
-          <span class="news-item-title-en">Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw</span>
-          <span class="news-value-point">💡 曼城将就他们在与阿森纳的平局中遭遇的多项关键判罚提出正式申诉</span>
-        </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
@@ -463,128 +462,115 @@ title: 热点新闻
       <span class="news-category-title">综合要闻 & 社会动态 (文化社会 · 环保教育 · 历史人文)</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="气象预报员已针对周二发布了最严峻的降雨预警之一。" data-title="Southern California Storm Threatens Flooding, Prompting L.A. Evacuation Warnings" data-date="12-01 04:04" data-source="纽约时报">
+        <a class="news-item" href="https://www.ithome.com/1/034/833.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 1 日消息，据央视新闻报道，今天（12 月 1 日）起，铁路部门优化客运电子发票服务，新增购票人为乘车人线上开具电子发票等多项功能。购票人通过铁路 12306 为乘车人办理购票、退票、改签业务后，在行程结束或退票、改签业务办理之日起的 180 日内，可在铁路 12306“电子发票”服务专区，为乘车人线上开具电子发票。IT之家获悉，此次新增白底样式电子发票，解决蓝底样式电子发票在打印报销时辨识度不够问题，同时保留提供蓝底样式电子发票的服务。至于老年人、脱网人士等如何获取电子发票，铁路部门继续保留线下申请渠道，旅客凭购票时使用的乘车人有效身份证件，在车站售票窗口、自动售票机可申请开具电子发票并获取“扫码开票单”后，使用 12306App 扫描“扫码开票单”上的二维码，根据需求" data-title="今天起，购票人可为乘车人开具火车票电子发票" data-date="12-01 10:36" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-01 10:36</span>
+          <span class="news-item-title">今天起，购票人可为乘车人开具火车票电子发票</span>
+          <span class="news-value-point">💡 IT之家 12 月 1 日消息，据央视新闻报道，今天（12 月 1 日）起，铁路部门优化客运电子发票服务，新增购票人为乘车人线上开具电子发票等多…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-01/10740429.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网广州12月1日电(记者 孙秋霞)在广东湛江，校园餐智慧监管平台依托内置的AI预警模型，可自动识别证件过期、库存异常、操作违规等风险，并将预警信息第一时间推送至监管部门核查处置。当AI成为校园食堂守门人，它守住的，恰恰是制度执行中那一点最容易被“人情”消解的刚性。" data-title="广东校园食堂的“AI守门人”：当技术“不讲情面”，守护才最有温度" data-date="12-01 10:34" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 10:34</span>
+          <span class="news-item-title">广东校园食堂的“AI守门人”：当技术“不讲情面”，守护才最有温度</span>
+          <span class="news-value-point">💡 中新网广州12月1日电(记者 孙秋霞)在广东湛江，校园餐智慧监管平台依托内置的AI预警模型，可自动识别证件过期、库存异常、操作违规等风险，并将预…</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/034/832.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 1 日消息，今日小米汽车公布了小米 YU7 车系 12 月购车权益，同时明确高性能车型 YU7 GT 的价格调整时间表。按照官方公告，12 月 1 日 0 点至 12 月 31 日 24 点下定，用户可享三项权益；YU7 GT 则将于 2027 年 1 月 1 日 0 点起把起售价从 38.99 万元上调至 40.99 万元，涨幅 2 万元。IT之家注意到，权益一是 YU7 全新配色“靛石绿”上线。该配色价值 7000 元，12 月下定限时免费，覆盖标准版、长续航版、Pro 版、Max 版以及 YU7 GT。小米汽车 CMF 设计师将这款配色描述为“不追求第一眼的夺目”：灵感取自墨绿色天然矿石，漆面在不同角度下呈深绿与蓝绿渐变。据小米方面介绍，靛石绿原为新一代 SU7 选" data-title="小米 YU7 12 月购车权益公布，YU7 GT 明年起售价上调至 40.99 万元" data-date="12-01 10:33" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-01 10:33</span>
+          <span class="news-item-title">小米 YU7 12 月购车权益公布，YU7 GT 明年起售价上调至 40.99 万元</span>
+          <span class="news-value-point">💡 IT之家 12 月 1 日消息，今日小米汽车公布了小米 YU7 车系 12 月购车权益，同时明确高性能车型 YU7 GT 的价格调整时间表</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/034/830.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 1 日消息，据央视频今年 11 月晒出的视频，影石创新创始人刘靖康在《面对面》节目中表示，影石创新跟大疆的竞争远远还没结束，付出的代价也不小。刘靖康用剪刀差形容了目前局面。“过去公司的毛利率还比较高，因为内存价格还在合理范围内，投完之后还有利润结余，因为内存价格上升，毛利率在下降，刚好是个剪刀差，但今天我们还是基本上 All in 去投，最开始的甜头是来自于差异化，差异化的底层是有别人没有的技术，但这个技术来自于过去的积累，并不是说今天觉得需要个技术，许个愿明天那个技术就好了。”对于创业，刘靖康表示，创业就是三者合一，就是自己喜欢做的事情，能赚大钱的事情，对社会有价值的事情。对于三者的顺序，他坦言，“今天的话可能第二和第三会交换一下”，因为“公司过了生存的阶段”。IT之家" data-title="影石创始人刘靖康：与大疆竞争远远没有结束，付出代价不小，不走内卷路线" data-date="12-01 10:32" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-01 10:32</span>
+          <span class="news-item-title">影石创始人刘靖康：与大疆竞争远远没有结束，付出代价不小，不走内卷路线</span>
+          <span class="news-value-point">💡 IT之家 12 月 1 日消息，据央视频今年 11 月晒出的视频，影石创新创始人刘靖康在《面对面》节目中表示，影石创新跟大疆的竞争远远还没结束，…</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/034/828.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 1 日消息，据央视新闻报道，北京时间 2026 年 12 月 1 日 9 时 49 分，我国太原卫星发射中心在广东阳江附近海域使用力箭一号遥十七运载火箭，成功将天罡系统 01 组卫星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。据IT之家了解，此次任务是力箭一号运载火箭的第 17 次飞行，也是力箭一号完成首次海上发射。力箭一号是中国科学院力学研究所抓总、中科宇航研制的四级固体运载火箭，2022 年 7 月 27 日首飞，为中国现役最大固体运载火箭。火箭全长 30 米、芯级直径 2.65 米、起飞重量 135 吨、起飞推力 200 吨，500 公里太阳同步轨道运载能力 1.5 吨，近地轨道运载能力 2 吨。" data-title="我国成功发射天罡系统 01 组卫星，力箭一号同步完成首次海上发射" data-date="12-01 10:27" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-01 10:27</span>
+          <span class="news-item-title">我国成功发射天罡系统 01 组卫星，力箭一号同步完成首次海上发射</span>
+          <span class="news-value-point">💡 IT之家 12 月 1 日消息，据央视新闻报道，北京时间 2026 年 12 月 1 日 9 时 49 分，我国太原卫星发射中心在广东阳江附近海…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-01/10740448.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="【环球时报驻日本特约记者 初欣 环球时报记者 赵霜】编者的话：中日邦交正常化后，日本主流媒体对华公开攻击一度有所收敛。但随着国际地缘政治格局演变、日本国内政治右倾化加速，一些日本媒体试图在中日关系上“找事”的鲁莽再度蠢蠢欲动。随着传媒技术的发展，日本的涉华负面宣传形式更趋多样、话题更趋多元，从传统报刊的选择性报道，逐步演变为电视综艺的刻意剪辑，乃至互联网众包平台与人工智能(AI)技术驱动的“语料库污染”。专家认为，日本右翼推动的一套舆论战略盯上了日本年轻人，试图煽动他们的民族主义情绪，以达成巩固右翼势力长期执政，甚至给军国主义“还魂”的目标。" data-title="从报纸、电视到AI“投毒”，日媒对华抹黑套路更隐蔽、更危险" data-date="12-01 10:22" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 10:22</span>
+          <span class="news-item-title">从报纸、电视到AI“投毒”，日媒对华抹黑套路更隐蔽、更危险</span>
+          <span class="news-value-point">💡 【环球时报驻日本特约记者 初欣 环球时报记者 赵霜】编者的话：中日邦交正常化后，日本主流媒体对华公开攻击一度有所收敛</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/034/827.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 1 日消息，据外媒 The Verge 报道，美国库克县巡回法院书记官办公室的案件管理系统遭遇网络安全事件后陷入瘫痪，办公室暂时全面改用纸质流程处理业务。法院发布的通知显示，从当地时间 11 月 30 日起，所有类型的案件都将由人工处理，直至数据库问题得到解决。此次系统故障源于感恩节当天发生的一起针对法院在线门户的网络安全事件。书记官办公室确认，用户个人信息没有遭到泄露，目前事件仍在调查。系统何时恢复尚未公布，部分业务预计会出现处理延误，但所有法庭听证仍将照常举行。书记官玛丽亚娜 ·T· 斯皮罗普洛斯说：“我们理解这次系统中断可能给公众带来不便。我们的团队正在努力恢复系统的全部功能，在此期间，我们会尽力保障必要的公共服务。感谢各位法院服务使用者的耐心与配合。”这起事件再次" data-title="网络安全事件致案件管理系统瘫痪，美国库克县巡回法院暂时全面改用纸质办公" data-date="12-01 10:15" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-01 10:15</span>
+          <span class="news-item-title">网络安全事件致案件管理系统瘫痪，美国库克县巡回法院暂时全面改用纸质办公</span>
+          <span class="news-value-point">💡 IT之家 12 月 1 日消息，据外媒 The Verge 报道，美国库克县巡回法院书记官办公室的案件管理系统遭遇网络安全事件后陷入瘫痪，办公室…</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/034/826.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 1 日消息，Rockstar Games 表示，在设计《GTA 6》时就已经考虑到游戏的长期生命周期。IT之家注意到，Rockstar 设计副总裁斯蒂芬 · 唐金（Stephen Donkin）在接受 Kotaku 采访时透露，开发团队制作《GTA 6》地图时采用了可拓展的架构，后续如果有需要，就能对地图进行扩容。不过他也提到，这套设计并不是围绕一套非常明确的长期规划打造的，更多是为后续更新留出选择空间。“这张地图是按照长期使用来打造的，设计时考量了诸多因素，”唐金说，“地图里预留了一些区域，未来如果有玩法或者剧情上的需求，我们就可以利用这些地方。”而《GTA 5》的地图最初并没有按照这种可拓展思路开发，不过 Rockstar 后来还是想出办法对其进行了扩充。赌场就是最典" data-title="R 星确认《GTA 6》地图面向长期更新设计，预留扩展空间" data-date="12-01 10:09" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-01 10:09</span>
+          <span class="news-item-title">R 星确认《GTA 6》地图面向长期更新设计，预留扩展空间</span>
+          <span class="news-value-point">💡 IT之家 12 月 1 日消息，Rockstar Games 表示，在设计《GTA 6》时就已经考虑到游戏的长期生命周期</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-01/10740416.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网杭州12月1日电(张煜欢)30日，高水平推进杭州卫生健康公共服务新闻发布会在杭州举行。会上透露，当地以守护“一老一小”为核心抓手，夯实基层医疗底座，叠加数智与中医药服务优势，同时出台新版普惠托育管理办法，推动优质健康资源下沉基层，让健康杭州建设成果更加公平可及。" data-title="浙江杭州：守护“一老一小”，让健康公共服务“更有感”" data-date="12-01 10:04" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 10:04</span>
+          <span class="news-item-title">浙江杭州：守护“一老一小”，让健康公共服务“更有感”</span>
+          <span class="news-value-point">💡 中新网杭州12月1日电(张煜欢)30日，高水平推进杭州卫生健康公共服务新闻发布会在杭州举行</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="前少校尼达尔·马利克·哈桑原定于周四被枪决，罪名是2009年在胡德堡枪杀13人。法官给他到6月1日的宽限期，让他提出全面抗辩。" data-title="Judge Delays Execution of Fort Hood Shooter" data-date="12-01 09:41" data-source="纽约时报">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-01 04:04</span>
-          <span class="news-item-title">南加州风暴引发洪灾威胁，洛杉矶发布疏散警告</span>
-          <span class="news-item-title-en">Southern California Storm Threatens Flooding, Prompting L.A. Evacuation Warnings</span>
-          <span class="news-value-point">💡 气象预报员已针对周二发布了最严峻的降雨预警之一</span>
+          <span class="news-item-date">12-01 09:41</span>
+          <span class="news-item-title">法官推迟对胡德堡枪手的处决</span>
+          <span class="news-item-title-en">Judge Delays Execution of Fort Hood Shooter</span>
+          <span class="news-value-point">💡 前少校尼达尔·马利克·哈桑原定于周四被枪决，罪名是2009年在胡德堡枪杀13人</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/nfl/live-blog/12040/13572639/nfl-news-trades-injuries-and-rumours-latest-updates-and-highlights-from-2026-pre-season-regular-season-playoffs-and-super-bowl" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Browns quarterback Watson to undergo season" data-title="Browns quarterback Watson to undergo season" data-date="12-01 03:45" data-source="天空体育">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-01/10740394.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网12月1日电 据恩施市市场监督管理局微信公众号消息，湖北省恩施市市场监督管理局11月30日晚间发布通报称，近日，恩施市市场监督管理局联合公安机关查处辖区内好囍庆老火锅(松树坪店)、张囍妹市井火锅两家火锅店使用回收油问题。" data-title="湖北恩施通报“两家火锅店共建窝点涉嫌加工回收油”：3人被刑事拘留" data-date="12-01 09:31" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-01 03:45</span>
-          <span class="news-item-title">布朗队四分卫沃森将缺席本赛季</span>
-          <span class="news-item-title-en">Browns quarterback Watson to undergo season</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 09:31</span>
+          <span class="news-item-title">湖北恩施通报“两家火锅店共建窝点涉嫌加工回收油”：3人被刑事拘留</span>
+          <span class="news-value-point">💡 中新网12月1日电 据恩施市市场监督管理局微信公众号消息，湖北省恩施市市场监督管理局11月30日晚间发布通报称，近日，恩施市市场监督管理局联合公…</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="法图·特拉奥雷被突然驱逐至她从未去过的塞拉利昂，这不仅使一个爱荷华州家庭支离破碎，也让这位19岁美国公民的大学梦想搁置。" data-title="Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind" data-date="12-01 03:39" data-source="纽约时报">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-01/10740399.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="11月30日，联合国教科文组织第21届非遗大会在福建厦门开幕，这是非遗大会首次在中国召开。习近平主席专门发来贺信。" data-title="第一观察｜习近平主席贺信传递非遗保护传承利用的中国智慧" data-date="12-01 09:25" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-01 03:39</span>
-          <span class="news-item-title">被驱逐到一个陌生的国家，一位母亲留下了4个美国孩子</span>
-          <span class="news-item-title-en">Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind</span>
-          <span class="news-value-point">💡 法图·特拉奥雷被突然驱逐至她从未去过的塞拉利昂，这不仅使一个爱荷华州家庭支离破碎，也让这位19岁美国公民的大学梦想搁置</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 09:25</span>
+          <span class="news-item-title">第一观察｜习近平主席贺信传递非遗保护传承利用的中国智慧</span>
+          <span class="news-value-point">💡 11月30日，联合国教科文组织第21届非遗大会在福建厦门开幕，这是非遗大会首次在中国召开</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/darts/news/12040/13618528/luke-littler-wanted-someone-different-after-being-drawn-against-christian-kist-at-world-darts-championship" target="_blank" rel="noopener" data-cat="zonghe" data-summary="在世界飞镖锦标赛上被抽中与 2012 年 BDO 世界冠军克里斯蒂安·基斯特（Christian Kist）对阵后，卢克·利特勒（Luke Littler）承认他“希望抽到别的对手”。" data-title="Littler wanted different draw for World Darts Championship" data-date="12-01 03:35" data-source="天空体育">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-01/10740395.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="进入12月，按理说天气应该越来越冷，不过这两天，全国不少地区迎来气温大回暖。比如石家庄，11月30日15时，当地最高气温超过24℃，打破了当地11月下旬历史最高气温纪录。预计未来一周，我国大江南北的气温普遍处于较常年同期偏高的状态，而南方多地也将挑战12月最暖纪录。" data-title="全国多地气温超25℃，为什么大家叫它“坏回暖”？" data-date="12-01 09:19" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-01 03:35</span>
-          <span class="news-item-title">利特勒希望在世界飞镖锦标赛中获得不同的抽签结果</span>
-          <span class="news-item-title-en">Littler wanted different draw for World Darts Championship</span>
-          <span class="news-value-point">💡 在世界飞镖锦标赛上被抽中与 2012 年 BDO 世界冠军克里斯蒂安·基斯特（Christian Kist）对阵后，卢克·利特勒（Luke Li…</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 09:19</span>
+          <span class="news-item-title">全国多地气温超25℃，为什么大家叫它“坏回暖”？</span>
+          <span class="news-value-point">💡 进入12月，按理说天气应该越来越冷，不过这两天，全国不少地区迎来气温大回暖</span>
         </a>
-        <a class="news-item" href="https://www.tomshardware.com/laptops/save-usd400-on-apple-macbook-air-13-with-m5-chip-high-end-config-offers-24-gb-of-unified-memory-and-1-tb-of-storage-for-usd1-399-99" target="_blank" rel="noopener" data-cat="zonghe" data-summary="以立减400美元的价格入手搭载M5芯片、24GB统一内存和1TB存储的高端配置MacBook Air 13。" data-title="Save $400 on Apple Macbook Air 13 with M5 chip and 1TB of storage" data-date="12-01 03:25" data-source="Tom's Hardware">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-01/10740386.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网12月1日电 用人单位没有存放档案资质，员工的档案哪里存放？人社部今日通过官方微信公众号作出解答。" data-title="用人单位没有存放档案资质，员工的档案哪里存放？人社部解答" data-date="12-01 09:18" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-01 03:25</span>
-          <span class="news-item-title">购买搭载M5芯片和1TB存储空间的Apple Macbook Air 13，立省$400</span>
-          <span class="news-item-title-en">Save $400 on Apple Macbook Air 13 with M5 chip and 1TB of storage</span>
-          <span class="news-value-point">💡 以立减400美元的价格入手搭载M5芯片、24GB统一内存和1TB存储的高端配置MacBook Air 13</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 09:18</span>
+          <span class="news-item-title">用人单位没有存放档案资质，员工的档案哪里存放？人社部解答</span>
+          <span class="news-value-point">💡 中新网12月1日电 用人单位没有存放档案资质，员工的档案哪里存放</span>
         </a>
-        <a class="news-item" href="https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale" target="_blank" rel="noopener" data-cat="zonghe" data-summary="如果您正在寻找节日礼物或打折的智能照明产品，Govee 的 Table Lamp 2 是我最喜爱的选择之一，我自己也曾收到过这款产品作为礼物。目前，亚马逊、Target 和 Govee 都在以 $53.99（立减 $26）的价格出售这款产品，以迎接网络星期一。" data-title="My favorite Govee lamps are more than 30 percent off today" data-date="12-01 03:15" data-source="The Verge">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-01/10740382.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网12月1日电 据中央气象台网站消息，进入2026年的最后一个月，中央气象台预计，12月上旬，冷空气势弱，我国大部地区气温较常年同期异常偏高，部分地区的气温将接近或突破历史同期极大值。未来三天，雨雪主要集中在新疆北疆和东北地区，4日开始，大范围雨雪将在中东部地区上线。" data-title="中央气象台：12月上旬我国大部地区气温较常年同期偏高" data-date="12-01 09:13" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-01 03:15</span>
-          <span class="news-item-title">我最喜欢的Govee灯具今天有超过30%的折扣</span>
-          <span class="news-item-title-en">My favorite Govee lamps are more than 30 percent off today</span>
-          <span class="news-value-point">💡 如果您正在寻找节日礼物或打折的智能照明产品，Govee 的 Table Lamp 2 是我最喜爱的选择之一，我自己也曾收到过这款产品作为礼物</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="由于近两年无法联系到82岁的兰道夫·费恩斯（Ranulph Fiennes），他的一些老朋友决定发声。" data-title="The Strange Story of How Britain’s Greatest Living Explorer Disappeared" data-date="12-01 03:11" data-source="纽约时报">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-01 03:11</span>
-          <span class="news-item-title">英国在世最伟大探险家失踪的离奇故事</span>
-          <span class="news-item-title-en">The Strange Story of How Britain’s Greatest Living Explorer Disappeared</span>
-          <span class="news-value-point">💡 由于近两年无法联系到82岁的兰道夫·费恩斯（Ranulph Fiennes），他的一些老朋友决定发声</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale" target="_blank" rel="noopener" data-cat="zonghe" data-summary="如果您希望在购买Nintendo Switch 2时节省一些费用，您仍可在12月5日（星期六）之前享受优惠，这意味着您还有几天时间可以利用这次超值的节日促销活动。在限时优惠期间，任天堂对其两款产品之一降价50美元。" data-title="Nintendo’s Switch 2 console is $50 off for Cyber Monday" data-date="12-01 03:00" data-source="The Verge">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-01 03:00</span>
-          <span class="news-item-title">任天堂Switch 2游戏机在“网络星期一”优惠50美元</span>
-          <span class="news-item-title-en">Nintendo’s Switch 2 console is $50 off for Cyber Monday</span>
-          <span class="news-value-point">💡 如果您希望在购买Nintendo Switch 2时节省一些费用，您仍可在12月5日（星期六）之前享受优惠，这意味着您还有几天时间可以利用这次超…</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026" target="_blank" rel="noopener" data-cat="zonghe" data-summary="我们大多数人都会花很多时间在电视上，无论是看电影、看电视剧、看新闻，还是玩游戏。这是身为科技爱好者的一部分。虽然它们是大宗消费品，但可以使用很多年。但最终，我们还是需要" data-title="Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday" data-date="12-01 02:50" data-source="The Verge">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-01 02:50</span>
-          <span class="news-item-title">我们最喜爱的索尼、LG和TCL电视在网络星期一有超过五折的优惠。</span>
-          <span class="news-item-title-en">Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday</span>
-          <span class="news-value-point">💡 我们大多数人都会花很多时间在电视上，无论是看电影、看电视剧、看新闻，还是玩游戏</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas" target="_blank" rel="noopener" data-cat="zonghe" data-summary="网络星期一到了，最后一轮优惠为这个充满节日特惠和折扣的周末画上圆满句号。在过去几天里，只有少数超值优惠已过期，但在大多数情况下，这只是某家零售商不再提供优惠而已。" data-title="The best Cyber Monday deals we’ve found so far" data-date="12-01 02:32" data-source="The Verge">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-01 02:32</span>
-          <span class="news-item-title">迄今为止我们发现的最佳网络星期一优惠</span>
-          <span class="news-item-title-en">The best Cyber Monday deals we’ve found so far</span>
-          <span class="news-value-point">💡 网络星期一到了，最后一轮优惠为这个充满节日特惠和折扣的周末画上圆满句号</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026" target="_blank" rel="noopener" data-cat="zonghe" data-summary="如果您错过了黑色星期五期间的一大波苹果优惠，那么网络星期一又为您提供了一次以优惠价格购买最新款AirPods Max或升级Apple Watch的机会。许多优惠可以帮助抵消一些令人遗憾的价格。" data-title="The best Cyber Monday Apple deals on watches, iPads, and other gear" data-date="12-01 01:21" data-source="The Verge">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-01 01:21</span>
-          <span class="news-item-title">网络星期一Apple手表、iPad和其他设备的超值优惠</span>
-          <span class="news-item-title-en">The best Cyber Monday Apple deals on watches, iPads, and other gear</span>
-          <span class="news-value-point">💡 如果您错过了黑色星期五期间的一大波苹果优惠，那么网络星期一又为您提供了一次以优惠价格购买最新款AirPods Max或升级Apple Watch…</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling" target="_blank" rel="noopener" data-cat="zonghe" data-summary="下一个重磅《星球大战》项目刚刚发布了首支预告片，看起来它将在遥远的银河系中开启一条新的时间线。卢卡斯影业发布了由瑞恩·高斯林执导的剧情片《星际战士》的首支预告片，其中充满了……" data-title="Star Wars: Starfighter’s first trailer kicks off ‘an entirely new era’" data-date="12-01 01:19" data-source="The Verge">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-01 01:19</span>
-          <span class="news-item-title">《星球大战：星际战斗机》首支预告片拉开“全新时代”的帷幕</span>
-          <span class="news-item-title-en">Star Wars: Starfighter’s first trailer kicks off ‘an entirely new era’</span>
-          <span class="news-value-point">💡 下一个重磅《星球大战》项目刚刚发布了首支预告片，看起来它将在遥远的银河系中开启一条新的时间线</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/pc-components/nab-a-fast-roomy-crucial-p510-pcie-5-0-with-2-tb-of-storage-for-usd45-off-just-what-you-need-for-a-collection-of-ever-larger-games" target="_blank" rel="noopener" data-cat="zonghe" data-summary="以 294.99 美元（立减 45 美元）的价格入手一款快速、大容量的 Crucial P510 PCIe 5.0 固态硬盘，配备 2TB 存储空间——正是您存储日益庞大的游戏库所需。" data-title="Nab a fast, roomy Crucial P510 PCIe 5.0 with 2 TB of storage for $45 off" data-date="12-01 01:06" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-01 01:06</span>
-          <span class="news-item-title">以立减45美元的价格入手一款快速、大容量的Crucial P510 PCIe 5.0，配备2TB存储空间</span>
-          <span class="news-item-title-en">Nab a fast, roomy Crucial P510 PCIe 5.0 with 2 TB of storage for $45 off</span>
-          <span class="news-value-point">💡 以 294.99 美元（立减 45 美元）的价格入手一款快速、大容量的 Crucial P510 PCIe 5.0 固态硬盘，配备 2TB 存储…</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026" target="_blank" rel="noopener" data-cat="zonghe" data-summary="如今，30美元能买到什么？说到科技产品，您可能会感到惊讶。即使小家电的价格越来越高，30美元仍然可以买到很多东西，尤其是在“网络星期一”。例如，只需 8 美元，TP-Link 的 Tapo 智能插座就能让您掌控一切。" data-title="We found 50-ish Cyber Monday deals you can snag for $30 or less" data-date="12-01 01:01" data-source="The Verge">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-01 01:01</span>
-          <span class="news-item-title">我们找到了大约50个30美元或以下的网络星期一优惠</span>
-          <span class="news-item-title-en">We found 50-ish Cyber Monday deals you can snag for $30 or less</span>
-          <span class="news-value-point">💡 如今，30美元能买到什么</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/laptops/gaming-laptops/msi-crosshair-a16-hx-gaming-laptop-with-an-rtx-5070-gpu-and-a-ryzen-9-cpu-gets-usd400-off-at-amazon-comes-with-a-free-game" target="_blank" rel="noopener" data-cat="zonghe" data-summary="在MSI的黑色星期五提前优惠活动中，购买这款搭载AMD Ryzen 9的电竞笔记本电脑可节省400多美元，还附赠《鬼武者：剑之道》的免费游戏。" data-title="MSI Crosshair A16 HX gaming laptop with an RTX 5070 GPU and a Ryzen 9 CPU is $400 off" data-date="12-01 00:45" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-01 00:45</span>
-          <span class="news-item-title">搭载RTX 5070显卡和Ryzen 9处理器的微星Crosshair A16 HX游戏笔记本电脑现优惠400美元</span>
-          <span class="news-item-title-en">MSI Crosshair A16 HX gaming laptop with an RTX 5070 GPU and a Ryzen 9 CPU is $400 off</span>
-          <span class="news-value-point">💡 在MSI的黑色星期五提前优惠活动中，购买这款搭载AMD Ryzen 9的电竞笔记本电脑可节省400多美元，还附赠《鬼武者：剑之道》的免费游戏</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 09:13</span>
+          <span class="news-item-title">中央气象台：12月上旬我国大部地区气温较常年同期偏高</span>
+          <span class="news-value-point">💡 中新网12月1日电 据中央气象台网站消息，进入2026年的最后一个月，中央气象台预计，12月上旬，冷空气势弱，我国大部地区气温较常年同期异常偏高…</span>
         </a>
   </div>
 </div>
 <script defer src="{{ "/assets/js/news-feed.js" | relative_url }}"></script>
 
 
-<p class="news-updated">🕐 抓取更新于 2026-12-01 04:26（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
+<p class="news-updated">🕐 抓取更新于 2026-12-01 10:46（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
