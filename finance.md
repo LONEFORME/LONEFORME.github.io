@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">27,328.82</span>
-      <span class="ticker-change up">▲ +0.97%</span>
+      <span class="ticker-price ticker-up">27,432.74</span>
+      <span class="ticker-change up">▲ +1.36%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-01 23:51:34（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-02 02:14:46（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6650</span>
+      <span class="ticker-price ticker-up">6.6647</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 23:51:29（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:14:44（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,607.65 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -18.94 (-0.52%)</span>
+      <span class="ticker-price ticker-down">$3,597.86 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -28.73 (-0.79%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 23:51:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:14:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥774.32 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -4.84 (-0.62%)</span>
+      <span class="ticker-price ticker-down">¥771.96 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -7.20 (-0.92%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 23:51:09（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:14:17（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$94.66 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +4.22 (+4.67%)</span>
+      <span class="ticker-price ticker-up">$94.53 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +4.09 (+4.52%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 23:51:42（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:14:55（非实时）</div>
   </div>
 </div>
 
@@ -437,43 +437,55 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">6 条精选资讯</span>
+      <span class="news-category-count">8 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-01/10740365.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社柏林11月30日电 (记者 马秀秀)德国联邦统计局11月30日公布的初步数据显示，德国11月通胀率降至2.6%，相较10月的2.8%和9月的3.3%，通胀压力进一步缓解。" data-title="德国11月通胀率降至2.6%" data-date="12-01 10:04" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-02/10741047.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="近年来，随着提振消费、扩大内需等各项政策落地，餐饮、茶饮、住宿等终端消费行业持续回暖。与此同时，税务部门对终端消费领域的税收监管力度也在持续加大，多地接连曝光隐匿营业收入、虚列成本费用的典型涉税违法案件。" data-title="“不开票不用报税”“白条能抵成本”？别让这些“习惯性操作”变成偷税！" data-date="12-02 01:18" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-01 10:04</span>
-          <span class="news-item-title">德国11月通胀率降至2.6%</span>
+          <span class="news-item-date">12-02 01:18</span>
+          <span class="news-item-title">“不开票不用报税”“白条能抵成本”？别让这些“习惯性操作”变成偷税！</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-01/10740402.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月1日电 据国家铁路局网站消息，为贯彻落实党的二十大和二十届历次全会精神，促进铁路标准化工作全面发展，根据《中华人民共和国国民经济和社会发展第十五个五年规划纲要》《国家标准化发展纲要》《交通强国建设纲要》的要求，结合铁路改革发展实际需要，国家铁路局会同市场监管总局联合印发《铁路标准化发展“十五五”规划》(以下简称《规划》)。现将情况说明如下：" data-title="两部门印发《铁路标准化发展“十五五”规划》" data-date="12-01 09:38" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-01/10741033.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社莫斯科12月1日电 (记者 田冰)俄罗斯总统普京12月1日在出席“俄罗斯在召唤”年度国际投资论坛时表示，俄罗斯将继续确保宏观经济稳定，实现经济可持续增长。俄罗斯近期的首要任务是利用本国金融部门潜力，启动新一轮投资周期。" data-title="普京：俄近期首要任务是启动新一轮投资周期" data-date="12-01 23:46" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-01 09:38</span>
-          <span class="news-item-title">两部门印发《铁路标准化发展“十五五”规划》</span>
+          <span class="news-item-date">12-01 23:46</span>
+          <span class="news-item-title">普京：俄近期首要任务是启动新一轮投资周期</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="尽管标普500指数在上周有所反弹，但其月度表现仍创下3月以来的最差纪录。" data-title="Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels" data-date="12-01 05:05" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-01 05:05</span>
-          <span class="news-item-title">Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/11-30/10740336.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网厦门11月30日电 (吴冠标 吴家馨 肖威)11月30日，由华侨大学主办的“深化闽台金融合作学术研讨会”在该校厦门校区举行。" data-title="“深化闽台金融合作学术研讨会”在厦门举行" data-date="11-30 22:48" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-01/10741026.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网杭州12月1日电(林波)当下，以网络文学、网络影视剧、网络游戏为代表的文化“新三样”正从规模扩张转入质量深耕。12月1日，在杭州启动的2026白马湖游戏科技创新大会暨游戏科创大赛上，《游戏科技创新发展报告(白马湖报告)》《游戏科技创新IP报告》同步发布。" data-title="当文化“新三样”驶入深水区 游戏出海的下半场拼什么？" data-date="12-01 23:29" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">11-30 22:48</span>
-          <span class="news-item-title">“深化闽台金融合作学术研讨会”在厦门举行</span>
+          <span class="news-item-date">12-01 23:29</span>
+          <span class="news-item-title">当文化“新三样”驶入深水区 游戏出海的下半场拼什么？</span>
         </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c69vw1degvg1o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="有学者向BBC中文表示，这次在地方选举很少讨论核电议题下，公投同意票仍创下历次“核电公投”新高，反映民众对重启核能有高度共识，当中包括部分民进党支持者。" data-title="台湾“返核”浪潮：核电公投高票通过 ，如何影响2028总统大选？" data-date="11-30 17:48" data-source="BBC">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-01/10740949.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社北京12月1日电 (记者 刘大炜)全国台湾同胞投资企业联谊会(简称“台企联”)12月1日在北京召开第七届会员代表大会，选举产生新一届理监事会，韩萤焕当选会长，王尚卿当选监事长。" data-title="全国台企联换届 宋涛冀新一届理监事会继往开来、再接再厉" data-date="12-01 23:14" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">11-30 17:48</span>
-          <span class="news-item-title">台湾“返核”浪潮：核电公投高票通过 ，如何影响2028总统大选？</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 23:14</span>
+          <span class="news-item-title">全国台企联换届 宋涛冀新一届理监事会继往开来、再接再厉</span>
         </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/11/513878.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。" data-title="从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径" data-date="11-30 15:57" data-source="量子位">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-01/10741013.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社曼谷12月1日电 (王茜 李映民)泰国政府12月1日批准将面向最不发达国家的免进口关税、免配额(DFQF)计划延长6年，实施期限为2027年1月1日至2032年12月31日。" data-title="泰国内阁批准延长对最不发达国家免税待遇6年" data-date="12-01 23:13" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">11-30 15:57</span>
-          <span class="news-item-title">从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 23:13</span>
+          <span class="news-item-title">泰国内阁批准延长对最不发达国家免税待遇6年</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/035/372.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 1 日消息，日本最大电力生产企业 JERA 上周末发布声明，称公司遭遇数据泄露，黑客成功入侵其内部系统并窃取数据。JERA 表示，黑客在此次攻击中窃取了 400 多项数据，被盗数据包括商业合作伙伴信息以及部分尚未具体披露的电子邮箱地址，不涉及财务信息。JERA 强调，此次事故并没有影响其发电设施及电力供应业务。IT之家注：JERA 成立于 2015 年 4 月，是中部电力和东京电力共同设立的合资企业，由两家公司全资持有。该公司装机发电容量约为 67GW，发电量约占日本全国电力供应总量的三分之一。今年以来，日本多家知名企业接连遭受网络攻击。受影响的企业包括日本麦当劳、日本经济新闻、日本航空（JAL）、KDDI、第一兴商、IDC Frontier、Sakura Interne" data-title="日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取" data-date="12-01 22:56" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-01 22:56</span>
+          <span class="news-item-title">日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/035/365.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 1 日消息，任天堂今日宣布，《星之卡比：跃然世界》游戏将于 2027 年 3 月 4 日正式发售，登陆 Switch 2 平台，数字版售价 69.99 美元（IT之家注：现汇率约合 466.7 元人民币）/8,980 日元（现汇率约合 374.8 元人民币）。IT之家了解到，《星之卡比：跃然世界》是《星之卡比》系列最新作，也是一款全新 3D 动作游戏。玩家可以在游戏内自由探索，利用卡比的复制能力和各种动作展开冒险。游戏中，卡比与一名神秘少女“塞蕾西亚”相遇，得知自己一直生活的、原以和平安宁的“噗噗噗之国”，实际上被一道巨大的墙壁包围。墙壁之外是一片荒废的世界，一股势力正觊觎“波普之星”的星之力量，将这个世界变成了如今的模样。本作进一步强化了复制能力，赋予卡比移动、跳跃和滑" data-title="任天堂 Switch 2 新作《星之卡比：跃然世界》定档，2027 年 3 月 4 日发售" data-date="12-01 22:38" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-01 22:38</span>
+          <span class="news-item-title">任天堂 Switch 2 新作《星之卡比：跃然世界》定档，2027 年 3 月 4 日发售</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-01/10740942.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社香港12月1日电 国际刑警组织调查支援执行总监史蒂文·弗莱(Stephen Fry)12月1日在香港对媒体介绍，正在香港举行的国际刑警组织第94届全体大会于11月30日首日会议上，一致投票通过将“银色通报”设为常设警务预警机制，帮助成员在全球范围内追踪和识别犯罪资产。" data-title="国际刑警组织全体大会一致通过设“银色通报”　助全球追踪犯罪资产" data-date="12-01 21:57" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-01 21:57</span>
+          <span class="news-item-title">国际刑警组织全体大会一致通过设“银色通报”　助全球追踪犯罪资产</span>
         </a>
   </div>
 </div>
@@ -488,4 +500,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-01 10:46（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-02 02:13（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
