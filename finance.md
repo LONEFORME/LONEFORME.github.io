@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">27,377.92</span>
-      <span class="ticker-change down">▼ -0.53%</span>
+      <span class="ticker-price ticker-down">27,367.56</span>
+      <span class="ticker-change down">▼ -0.57%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-02 23:02:18（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-03 06:28:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -119,7 +119,7 @@ title: 股票财经
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 23:02:15（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 07:30:32（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,649.90 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +43.49 (+1.21%)</span>
+      <span class="ticker-price ticker-down">$3,653.91 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -6.67 (-0.18%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 23:02:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 07:30:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">¥781.50 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change up">▲ +8.21 (+1.06%)</span>
+      <span class="ticker-price ticker-up">¥782.50 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change up">▲ +9.21 (+1.19%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 23:02:13（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:03:01（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$96.15 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +1.36 (+1.44%)</span>
+      <span class="ticker-price ticker-up">$95.88 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +1.09 (+1.15%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 23:02:24（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 06:59:55（非实时）</div>
   </div>
 </div>
 
@@ -437,79 +437,31 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">15 条精选资讯</span>
+      <span class="news-category-count">6 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-02/10741538.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="新华社厦门12月2日电(记者伍岳、邰晓安)12月2日，国务院总理李强在厦门分别会见来华出席“1+10”对话会的世界银行行长彭安杰、国际货币基金组织总裁格奥尔基耶娃和世界贸易组织总干事伊维拉。" data-title="李强分别会见世界银行、国际货币基金组织、世界贸易组织负责人" data-date="12-02 18:45" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-02 18:45</span>
-          <span class="news-item-title">李强分别会见世界银行、国际货币基金组织、世界贸易组织负责人</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-02/10741530.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月2日电 据在线杂志《Tablet》12月1日报道，美国企业家、太空探索技术公司首席执行官埃隆·马斯克在接受采访时谈到了外星人是否存在的问题。" data-title="马斯克回应外星人是否存在" data-date="12-02 18:25" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-02 18:25</span>
-          <span class="news-item-title">马斯克回应外星人是否存在</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/035/845.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 2 日消息，据新浪财经报道，携程 CEO 孙洁今日在公司财报业绩会上透露，携程来自 AI 相关渠道的流量和预订量正在快速增长。孙洁表示：“尽管目前它们的整体贡献占比仍然较小。随着这些渠道的发展，我们将重点关注它们带来的增量需求、预订转化率以及获客经济效益。”据IT之家此前报道，携程集团近日公布 2026 财年（2026 年 1 月～2026 年 12 月）第三财季（2026 年 7 月～2026 年 9 月）报告，营业总收入 192.53 亿元，同比增长 5%，环比增长 23%；毛利率 81.06%，同比下降 0.62 个百分点，环比增长 1.24 个百分点。" data-title="携程 CEO 孙洁：来自 AI 相关渠道的流量和预订量正快速增长" data-date="12-02 18:14" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/036/056.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 3 日消息，Perplexity 公司在当地时间周三发布一份详尽的事件复盘报告称，11 月第一周，该公司抵御了一场持续不断、由 AI 加持的网络攻击。大致来看，这是一个并不陌生的攻击套路：攻击者花费数日时间悄悄收集账号凭证，之后向 Perplexity 的服务器大量发送权限提升尝试请求，意图获取足够权限，接管这家企业的亚马逊 Bedrock 账号。这件事特别的地方在于，Perplexity 找到了一台指挥本次攻击的控制服务器，这台服务器被直接暴露在公网当中，也因此让该公司得以十分完整地看清这次攻击行动的全貌。攻击者使用一款名为 Cairn 的开源攻击框架实施进攻，这款框架和近几周引发大量安全事故的 Artex 框架性质相近。IT之家注意到，至少还有另外两家企业遭到了同类攻" data-title="Perplexity 成功抵御 AI 驱动的网络攻击，还摸清了攻击者全套运作细节" data-date="12-03 06:44" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-02 18:14</span>
-          <span class="news-item-title">携程 CEO 孙洁：来自 AI 相关渠道的流量和预订量正快速增长</span>
+          <span class="news-item-date">12-03 06:44</span>
+          <span class="news-item-title">Perplexity 成功抵御 AI 驱动的网络攻击，还摸清了攻击者全套运作细节</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/02/business/warren-buffett-diet-mcdonalds-coca-cola.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="这位亿万富翁投资者于周二去世，享年96岁。他喜欢像他自己一样长期持有拥有忠实客户的强势品牌。" data-title="Warren Buffett Had a Taste for Junk Food. So Did His Portfolio." data-date="12-02 17:11" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-02 17:11</span>
-          <span class="news-item-title">Warren Buffett Had a Taste for Junk Food. So Did His Portfolio.</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-02/10741406.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="年终岁末，多家外资金融机构与研究机构密集发布最新展望报告，聚焦2027年中国经济走向。尽管外部环境仍存变数，但多家机构普遍认为，中国在制造业竞争力、高科技产业布局、服务消费空间以及人民币汇率支撑等方面依然具备坚实底气。中国经济正以自己的节奏稳步前行。" data-title="全球媒体聚焦 | 多家外资机构看好2027年中国经济前景" data-date="12-02 16:04" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-02/10741735.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社圣保罗12月2日电 巴西地理统计局2日公布的数据显示，今年第三季度，巴西国内生产总值(GDP)环比下降0.4%，为2021年第二季度以来首次出现季度萎缩，结束连续20个季度增长态势。" data-title="巴西第三季度经济环比下降0.4%" data-date="12-02 23:45" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-02 16:04</span>
-          <span class="news-item-title">全球媒体聚焦 | 多家外资机构看好2027年中国经济前景</span>
+          <span class="news-item-date">12-02 23:45</span>
+          <span class="news-item-title">巴西第三季度经济环比下降0.4%</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="巴菲特先生是世界上最富有的人之一，他以敏锐的财务眼光和务实的投资理念而备受普通民众和华尔街的钦佩。" data-title="Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96" data-date="12-02 13:13" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-02 13:13</span>
-          <span class="news-item-title">Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/035/626.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 2 日消息，今天（2 日）午间，蔚来宣布，12 月 1 日，蔚来能源与浙江交通集团下属浙江高速能源发展有限公司在杭州签署产业合作框架协议，并交付首座高速公路枢纽产业合作换电站。IT之家从新闻稿获悉，根据合作框架协议，双方将在浙江省范围内，围绕充换电场站、电力资源、虚拟电厂及品牌合作等多方面进行深化合作，并逐步扩大辐射整个华东地区，助力提升区域新能源车辆补能服务能力，助力绿色出行和低碳城市建设。据悉，蔚来能源与浙江交通集团合作，截至目前在浙江省高速服务区累计建成换电站 114 座，平均每 100 公里高速公路就有一座，实现了浙江全省高速公路换电网络全覆盖。本次产业合作换电站位于国家 G25 长深高速与杭州市绕城高速枢纽，是杭州北向进出城和跨省交通的核心转换节点，覆盖巨大的车" data-title="蔚来能源与浙江高速签署产业合作框架协议，首座高速枢纽换电站完成交付" data-date="12-02 12:26" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-02 12:26</span>
-          <span class="news-item-title">蔚来能源与浙江高速签署产业合作框架协议，首座高速枢纽换电站完成交付</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-02/10741251.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月2日电 美国伯克希尔-哈撒韦公司12月1日发布公告，宣布其荣誉主席、美国知名投资人沃伦·巴菲特当日逝世，享年96岁。" data-title="5美元到万亿商业帝国：“股神”的传奇一生" data-date="12-02 12:10" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-02/10741731.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="国家气候中心最新监测显示，当前赤道中东太平洋海温仍在高位波动，厄尔尼诺事件处于峰值期。10月，尼诺3.4区海温距平指数为3.34℃，8月至10月海温距平滑动平均值2.96℃。11月，厄尔尼诺海温指数约为3.3℃，预计12月将持续处于峰值状态。此次厄尔尼诺事件强度已超过2014年至2016年的厄尔尼诺事件，为1950年有监测记录以来最强。" data-title="超强厄尔尼诺峰值状态持续！今冬至明夏极端天气风险上升" data-date="12-02 23:19" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-02 12:10</span>
-          <span class="news-item-title">5美元到万亿商业帝国：“股神”的传奇一生</span>
+          <span class="news-item-date">12-02 23:19</span>
+          <span class="news-item-title">超强厄尔尼诺峰值状态持续！今冬至明夏极端天气风险上升</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/035/621.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 2 日消息，比亚迪股份有限公司今日发文，悼念美国伯克希尔 · 哈撒韦公司名誉董事长沃伦 · 巴菲特。沃伦 · 巴菲特先生逝世，我们深表哀悼。巴菲特先生是享誉全球的传奇投资家，也是价值投资理念的重要代表人物。他以卓越的投资智慧、长远的战略眼光和坚定的长期主义精神，深刻影响了全球资本市场与一代代企业经营者，其思想与智慧也将持续启迪后来者。2008 年，在查理 · 芒格先生的推荐下，巴菲特先生领导的伯克希尔 · 哈撒韦公司选择投资比亚迪。在新能源汽车产业尚处于发展早期的阶段，这份来自国际顶级投资者的信任，成为比亚迪发展历程中值得铭记的重要时刻，也给予了我们坚守技术创新、深耕产业发展的信心与动力。长久以来，这份信任与同行，我们始终珍视。巴菲特先生的投资智慧、远见卓识与长期主义精神" data-title="比亚迪发文悼念巴菲特：2008 年选择投资比亚迪，给予了坚守技术创新、深耕产业发展的信心与动力" data-date="12-02 12:05" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-02 12:05</span>
-          <span class="news-item-title">比亚迪发文悼念巴菲特：2008 年选择投资比亚迪，给予了坚守技术创新、深耕产业发展的信心与动力</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-02/10741248.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月2日电 美国知名投资人沃伦·巴菲特逝世后，《华尔街日报》报道了巴菲特当地时间 2025年11月10日发布的感恩节致股东信，这是他作为伯克希尔-哈撒韦公司首席执行官的最后一封致股东信。" data-title="巴菲特最后一封致股东信：活出配得上讣告的人生" data-date="12-02 12:03" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-02/10741699.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="央广网南宁12月1日消息(记者滕艳娇)平陆运河通航两个多月，江海联运衔接顺畅、航运活力持续释放。截至11月29日，运河通航货运量达327万吨，船舶过闸1461艘次。一条北起南宁横州、向南直通北部湾的水运大动脉，正源源不断把广西得天独厚的水运通道优势，转化为高质量发展的强劲胜势。" data-title="广西高水平打造平陆运河经济带" data-date="12-02 22:02" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-02 12:03</span>
-          <span class="news-item-title">巴菲特最后一封致股东信：活出配得上讣告的人生</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/035/584.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 2 日消息，当地时间 1 日，据美国 CNBC 报道，微软 11 月发生的一次持续近一天的 Outlook 服务中断，可能造成近 5 亿美元（IT之家注：现汇率约合 33.39 亿元人民币）的营收损失。当天的瑞银全球科技大会上，微软商业业务 CEO 贾德森 · 阿尔托夫向瑞银分析师卡尔 · 基尔斯特德透露，此次故障预计会拖累 Microsoft 365 商业云业务的营收同比增速 1 至 2 个百分点。即便按照这一范围的最低值计算，营收影响也超过 2 亿美元（现汇率约合 13.35 亿元人民币），尚未计入汇率因素。微软股价当天下跌 2%，在道琼斯工业平均指数成分股中表现最差。今年 10 月，微软曾预计，Microsoft 365 商业云业务当季营收按固定汇率计算将增长 19" data-title="微软上月 Outlook 服务持续中断近一天，或造成近 5 亿美元营收损失" data-date="12-02 11:53" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-02 11:53</span>
-          <span class="news-item-title">微软上月 Outlook 服务持续中断近一天，或造成近 5 亿美元营收损失</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/035/559.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 2 日消息，张雪机车创始人张雪上周末在社交媒体官宣，位于重庆两江新区的新工厂将于 12 月 5 日正式开工。该项目占地 186 亩，总投资 9 亿元，规划年产能 50 万台，预计 2028 年初建成投产。有网友留言：“张总，我可以来扫地吗？扫得贼干净啦！只要 2800 一月就行。”面对网友的求职调侃，张雪亲自下场回复：“保洁应该也有 4-5 千吧。”据重庆市发展改革委今年 10 月披露消息，重庆张雪机车年产 50 万辆摩托车建设项目已取得建设用地规划许可，前期工作加快推进，预计年内开工。该生产项目总用地 186.5 亩，规划建设涵盖整车制造及自研发动机在内的摩托车全链条生产体系，实现从核心零部件自主研发生产到整车总装测试的全流程覆盖。项目全面投产后，有望实现百亿级年产值，" data-title="张雪机车投资 9 亿元新工厂将开工：网友评论想去做保洁，张雪回应月薪应该有四五千" data-date="12-02 11:48" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-02 11:48</span>
-          <span class="news-item-title">张雪机车投资 9 亿元新工厂将开工：网友评论想去做保洁，张雪回应月薪应该有四五千</span>
+          <span class="news-item-date">12-02 22:02</span>
+          <span class="news-item-title">广西高水平打造平陆运河经济带</span>
         </a>
         <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="这位被誉为“奥马哈圣贤”的美国慈善家敦促其他亿万富翁捐出他们的大部分财富。" data-title="股神巴菲特逝世：“世界上最伟大的投资者”承诺捐出自己的财富" data-date="12-02 11:34" data-source="BBC">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -517,17 +469,11 @@ title: 股票财经
           <span class="news-item-date">12-02 11:34</span>
           <span class="news-item-title">股神巴菲特逝世：“世界上最伟大的投资者”承诺捐出自己的财富</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-02/10741203.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网吉林12月2日电 题：山乡仰星河：吉林乡村做热“星空经济”" data-title="（乡村行·看振兴）山乡仰星河：吉林乡村做热“星空经济”" data-date="12-02 11:21" data-source="中国新闻网">
+        <a class="news-item" href="https://www.qbitai.com/2026/12/514369.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="李斌：蔚来在国内还有翻倍空间" data-title="蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿" data-date="12-02 10:10" data-source="量子位">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-02 11:21</span>
-          <span class="news-item-title">（乡村行·看振兴）山乡仰星河：吉林乡村做热“星空经济”</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-02/10741174.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月2日电 综合报道，美国知名投资人沃伦·巴菲特于当地时间12月1日去世，美国前总统比尔·克林顿和其妻子、前国务卿希拉里·克林顿发表声明表示悼念。" data-title="克林顿夫妇发文悼念巴菲特：会怀念他的智慧和幽默" data-date="12-02 10:59" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-02 10:59</span>
-          <span class="news-item-title">克林顿夫妇发文悼念巴菲特：会怀念他的智慧和幽默</span>
+          <span class="source-badge source-techcrunch">🧠 量子位</span>
+          <span class="news-item-date">12-02 10:10</span>
+          <span class="news-item-title">蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿</span>
         </a>
   </div>
 </div>
@@ -542,4 +488,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-02 19:01（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-03 07:28（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
