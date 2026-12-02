@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">3,662.45</span>
-      <span class="ticker-change up">▲ +0.25%</span>
+      <span class="ticker-price ticker-up">3,667.76</span>
+      <span class="ticker-change up">▲ +0.40%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-02 11:35:57（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-02 15:35:57（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">11,046.94</span>
-      <span class="ticker-change up">▲ +0.41%</span>
+      <span class="ticker-price ticker-up">11,062.43</span>
+      <span class="ticker-change up">▲ +0.55%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-02 11:35:33（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-02 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">2,483.49</span>
-      <span class="ticker-change up">▲ +0.58%</span>
+      <span class="ticker-price ticker-up">2,484.30</span>
+      <span class="ticker-change up">▲ +0.62%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-02 11:35:48（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-02 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">1,389.50</span>
-      <span class="ticker-change up">▲ +1.30%</span>
+      <span class="ticker-price ticker-up">1,397.74</span>
+      <span class="ticker-change up">▲ +1.90%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-02 11:36:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-02 15:35:39（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,518.06</span>
-      <span class="ticker-change down">▼ -1.92%</span>
+      <span class="ticker-price ticker-down">3,540.35</span>
+      <span class="ticker-change down">▼ -1.30%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -105,7 +105,7 @@ title: 股票财经
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-02 06:27:30（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-02 09:16:51（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">6.6642</span>
+      <span class="ticker-price ticker-down">6.6633</span>
       <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 12:54:04（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 19:03:26（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,604.08 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -2.33 (-0.06%)</span>
+      <span class="ticker-price ticker-up">$3,628.51 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change up">▲ +22.10 (+0.61%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 12:53:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 19:03:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥773.12 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -6.04 (-0.78%)</span>
+      <span class="ticker-price ticker-down">¥773.49 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -5.67 (-0.73%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 12:54:12（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 15:30:02（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">22,550.64</span>
-      <span class="ticker-change down">▼ -1.10%</span>
+      <span class="ticker-price ticker-down">22,663.35</span>
+      <span class="ticker-change down">▼ -0.60%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$95.03 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +0.24 (+0.25%)</span>
+      <span class="ticker-price ticker-up">$96.27 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +1.48 (+1.56%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 12:54:01（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 19:03:38（非实时）</div>
   </div>
 </div>
 
@@ -439,6 +439,42 @@ title: 股票财经
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
       <span class="news-category-count">15 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-02/10741538.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="新华社厦门12月2日电(记者伍岳、邰晓安)12月2日，国务院总理李强在厦门分别会见来华出席“1+10”对话会的世界银行行长彭安杰、国际货币基金组织总裁格奥尔基耶娃和世界贸易组织总干事伊维拉。" data-title="李强分别会见世界银行、国际货币基金组织、世界贸易组织负责人" data-date="12-02 18:45" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-02 18:45</span>
+          <span class="news-item-title">李强分别会见世界银行、国际货币基金组织、世界贸易组织负责人</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-02/10741530.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月2日电 据在线杂志《Tablet》12月1日报道，美国企业家、太空探索技术公司首席执行官埃隆·马斯克在接受采访时谈到了外星人是否存在的问题。" data-title="马斯克回应外星人是否存在" data-date="12-02 18:25" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-02 18:25</span>
+          <span class="news-item-title">马斯克回应外星人是否存在</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/035/845.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 2 日消息，据新浪财经报道，携程 CEO 孙洁今日在公司财报业绩会上透露，携程来自 AI 相关渠道的流量和预订量正在快速增长。孙洁表示：“尽管目前它们的整体贡献占比仍然较小。随着这些渠道的发展，我们将重点关注它们带来的增量需求、预订转化率以及获客经济效益。”据IT之家此前报道，携程集团近日公布 2026 财年（2026 年 1 月～2026 年 12 月）第三财季（2026 年 7 月～2026 年 9 月）报告，营业总收入 192.53 亿元，同比增长 5%，环比增长 23%；毛利率 81.06%，同比下降 0.62 个百分点，环比增长 1.24 个百分点。" data-title="携程 CEO 孙洁：来自 AI 相关渠道的流量和预订量正快速增长" data-date="12-02 18:14" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-02 18:14</span>
+          <span class="news-item-title">携程 CEO 孙洁：来自 AI 相关渠道的流量和预订量正快速增长</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/02/business/warren-buffett-diet-mcdonalds-coca-cola.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="这位亿万富翁投资者于周二去世，享年96岁。他喜欢像他自己一样长期持有拥有忠实客户的强势品牌。" data-title="Warren Buffett Had a Taste for Junk Food. So Did His Portfolio." data-date="12-02 17:11" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-02 17:11</span>
+          <span class="news-item-title">Warren Buffett Had a Taste for Junk Food. So Did His Portfolio.</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-02/10741406.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="年终岁末，多家外资金融机构与研究机构密集发布最新展望报告，聚焦2027年中国经济走向。尽管外部环境仍存变数，但多家机构普遍认为，中国在制造业竞争力、高科技产业布局、服务消费空间以及人民币汇率支撑等方面依然具备坚实底气。中国经济正以自己的节奏稳步前行。" data-title="全球媒体聚焦 | 多家外资机构看好2027年中国经济前景" data-date="12-02 16:04" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-02 16:04</span>
+          <span class="news-item-title">全球媒体聚焦 | 多家外资机构看好2027年中国经济前景</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="巴菲特先生是世界上最富有的人之一，他以敏锐的财务眼光和务实的投资理念而备受普通民众和华尔街的钦佩。" data-title="Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96" data-date="12-02 13:13" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-02 13:13</span>
+          <span class="news-item-title">Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/035/626.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 2 日消息，今天（2 日）午间，蔚来宣布，12 月 1 日，蔚来能源与浙江交通集团下属浙江高速能源发展有限公司在杭州签署产业合作框架协议，并交付首座高速公路枢纽产业合作换电站。IT之家从新闻稿获悉，根据合作框架协议，双方将在浙江省范围内，围绕充换电场站、电力资源、虚拟电厂及品牌合作等多方面进行深化合作，并逐步扩大辐射整个华东地区，助力提升区域新能源车辆补能服务能力，助力绿色出行和低碳城市建设。据悉，蔚来能源与浙江交通集团合作，截至目前在浙江省高速服务区累计建成换电站 114 座，平均每 100 公里高速公路就有一座，实现了浙江全省高速公路换电网络全覆盖。本次产业合作换电站位于国家 G25 长深高速与杭州市绕城高速枢纽，是杭州北向进出城和跨省交通的核心转换节点，覆盖巨大的车" data-title="蔚来能源与浙江高速签署产业合作框架协议，首座高速枢纽换电站完成交付" data-date="12-02 12:26" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -493,42 +529,6 @@ title: 股票财经
           <span class="news-item-date">12-02 10:59</span>
           <span class="news-item-title">克林顿夫妇发文悼念巴菲特：会怀念他的智慧和幽默</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-02/10741141.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月2日电 综合报道，美国知名投资人沃伦·巴菲特当地时间12月1日去世，美国微软公司创始人比尔·盖茨、美国苹果公司执行董事长蒂姆·库克和微软首席执行官萨蒂亚·纳德拉等商界领袖纷纷发文悼念。" data-title="比尔·盖茨、库克、纳德拉、所罗门等商界领袖悼念巴菲特" data-date="12-02 10:26" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-02 10:26</span>
-          <span class="news-item-title">比尔·盖茨、库克、纳德拉、所罗门等商界领袖悼念巴菲特</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/514369.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="李斌：蔚来在国内还有翻倍空间" data-title="蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿" data-date="12-02 10:10" data-source="量子位">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-02 10:10</span>
-          <span class="news-item-title">蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies." data-title="Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96" data-date="12-02 09:04" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-02 09:04</span>
-          <span class="news-item-title">Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="Warren Buffett had a knack for buying stocks that outperformed market indexes. That doesn’t mean he wanted you to try to do the same thing." data-title="Warren Buffett Wanted Most People Investing in Index Funds" data-date="12-02 08:31" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-02 08:31</span>
-          <span class="news-item-title">Warren Buffett Wanted Most People Investing in Index Funds</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers" target="_blank" rel="noopener" data-cat="caijing" data-summary="一项全面改革美国能源基础设施建设方式的法案刚刚获得众议院通过，预计唐纳德·特朗普总统将签署该法案，使其成为法律。《两党美国可负担性和就业法案》（BAAJA）旨在加快电力项目的推进。" data-title="Congress passed a giant infrastructure bill" data-date="12-02 06:59" data-source="The Verge">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-02 06:59</span>
-          <span class="news-item-title">Congress passed a giant infrastructure bill</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-02/10741047.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="近年来，随着提振消费、扩大内需等各项政策落地，餐饮、茶饮、住宿等终端消费行业持续回暖。与此同时，税务部门对终端消费领域的税收监管力度也在持续加大，多地接连曝光隐匿营业收入、虚列成本费用的典型涉税违法案件。" data-title="“不开票不用报税”“白条能抵成本”？别让这些“习惯性操作”变成偷税！" data-date="12-02 01:18" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-02 01:18</span>
-          <span class="news-item-title">“不开票不用报税”“白条能抵成本”？别让这些“习惯性操作”变成偷税！</span>
-        </a>
   </div>
 </div>
 
@@ -542,4 +542,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-02 12:50（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-02 19:01（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
