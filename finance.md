@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">27,367.56</span>
-      <span class="ticker-change down">▼ -0.57%</span>
+      <span class="ticker-price ticker-up">27,430.33</span>
+      <span class="ticker-change up">▲ +0.23%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-03 09:17:50（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-03 23:13:14（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">6.6617</span>
+      <span class="ticker-price ticker-down">6.6610</span>
       <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 17:19:02（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:13:12（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,658.87 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -1.71 (-0.05%)</span>
+      <span class="ticker-price ticker-up">$3,767.16 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change up">▲ +106.58 (+2.91%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 17:18:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:13:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">¥785.21 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change up">▲ +11.92 (+1.54%)</span>
+      <span class="ticker-price ticker-up">¥807.01 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change up">▲ +21.81 (+2.78%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 15:30:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:12:53（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$94.75 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -0.58 (-0.61%)</span>
+      <span class="ticker-price ticker-down">$92.88 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -2.45 (-2.57%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 17:19:14（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:13:19（非实时）</div>
   </div>
 </div>
 
@@ -437,8 +437,26 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">7 条精选资讯</span>
+      <span class="news-category-count">8 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/036/630.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 3 日消息，12 月 1 日，阿里巴巴旗下跨境电商平台速卖通（AliExpress）与比亚迪在 2026 年上海法兰克福汽配展期间宣布达成海外市场合作。比亚迪官方旗舰店已在速卖通上线，首批上架两款车型，并加入平台 Brand+ 品牌出海项目，首站选择英国。速卖通表示，未来还将为更多中国新能源汽车品牌提供覆盖海外市场的全链路品牌营销解决方案。在黑五期间，英国速卖通用户可在线购买 Dolphin G DM-i 与 Atto 2 DM-i 两款车型，前 100 名通过 App 预订符合条件的用户，1,000 英镑（现汇率约合 8,682 元人民币）订金可直接抵扣车价；另获 200 英镑（现汇率约合 1,736 元人民币）购物金，以两张 100 英镑（现汇率约合 868.2 元人" data-title="阿里速卖通与比亚迪达成出海合作，首站落地英国并上架两款车型" data-date="12-03 22:21" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-03 22:21</span>
+          <span class="news-item-title">阿里速卖通与比亚迪达成出海合作，首站落地英国并上架两款车型</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-03/10742325.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="语言是时代的传感器。12月1日，《咬文嚼字》编辑部发布“2026年十大流行语”，其中词元、中国购物开箱(China Haul)、一人公司等流行语反映出中国经济发展的新变化、新特点、新动能。" data-title="从“2026年十大流行语”看中国经济新动能" data-date="12-03 21:53" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-03 21:53</span>
+          <span class="news-item-title">从“2026年十大流行语”看中国经济新动能</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-03/10742295.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社曼谷12月3日电(王茜 李映民)泰国国家旅游局3日启动“100泰铢游泰国”促销项目，鼓励民众在工作日出游，带动国内旅游消费。活动联合全国170多家旅游相关企业，涉及酒店、度假村、餐饮、旅游景点及活动、健康与美容服务等领域。" data-title="泰国启动“100泰铢游泰国”项目提振旅游市场" data-date="12-03 21:48" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-03 21:48</span>
+          <span class="news-item-title">泰国启动“100泰铢游泰国”项目提振旅游市场</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/036/431.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 3 日消息，蔚来 12 月 1 日发布 2026 年三季度财报，第三季度总营收 339.6 亿元，同比增长 55.8%；实现经营利润 1.2 亿元，净利润 8.4 亿元，连续四个季度盈利。财报发布后，蔚来举办小范围媒体沟通会，蔚来创始人、董事长、CEO 李斌，蔚来联合创始人、总裁秦力洪与媒体对话。据新浪科技报道，李斌提到，蔚来旗下三个品牌在各自的细分市场坚持高端定位，并取得了份额的持续提升，前三个季度都是同比量价齐升。从蔚来品牌来看，今年 1 到 10 月份，在成交价 35 万以上的乘用车市场，是不分能源形式位列第一。成交价 30 万以上的新能源市场，蔚来品牌销量占比是 17.4% 也是位列第一。纯电市场，成交价 30 万以上的纯电市场，销量占比接近 40%，这个领先优势" data-title="李斌：三季度蔚来品牌中国平均成交价 43.2 万元，在主流高端品牌排名第一" data-date="12-03 17:08" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -450,12 +468,6 @@ title: 股票财经
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
           <span class="news-item-date">12-03 17:02</span>
           <span class="news-item-title">“第三只眼看中国”短视频大赛分享会聚焦跨文化叙事</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction" target="_blank" rel="noopener" data-cat="caijing" data-summary="GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it&#39;s auctioning off the &quot;Game Informer Vault,&quot; a collection that the company says includes &quot;more than 14,000 cataloged items spanning generations of video games and gaming culture.&quot; The price of the auction on eBay, as" data-title="GameStop is auctioning off the ‘Game Informer Vault’" data-date="12-03 07:27" data-source="The Verge">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-03 07:27</span>
-          <span class="news-item-title">GameStop is auctioning off the ‘Game Informer Vault’</span>
         </a>
         <a class="news-item" href="https://www.ithome.com/1/036/056.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 3 日消息，Perplexity 公司在当地时间周三发布一份详尽的事件复盘报告称，11 月第一周，该公司抵御了一场持续不断、由 AI 加持的网络攻击。大致来看，这是一个并不陌生的攻击套路：攻击者花费数日时间悄悄收集账号凭证，之后向 Perplexity 的服务器大量发送权限提升尝试请求，意图获取足够权限，接管这家企业的亚马逊 Bedrock 账号。这件事特别的地方在于，Perplexity 找到了一台指挥本次攻击的控制服务器，这台服务器被直接暴露在公网当中，也因此让该公司得以十分完整地看清这次攻击行动的全貌。攻击者使用一款名为 Cairn 的开源攻击框架实施进攻，这款框架和近几周引发大量安全事故的 Artex 框架性质相近。IT之家注意到，至少还有另外两家企业遭到了同类攻" data-title="Perplexity 成功抵御 AI 驱动的网络攻击，还摸清了攻击者全套运作细节" data-date="12-03 06:44" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -475,12 +487,6 @@ title: 股票财经
           <span class="news-item-date">12-02 23:19</span>
           <span class="news-item-title">超强厄尔尼诺峰值状态持续！今冬至明夏极端天气风险上升</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-02/10741699.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="央广网南宁12月1日消息(记者滕艳娇)平陆运河通航两个多月，江海联运衔接顺畅、航运活力持续释放。截至11月29日，运河通航货运量达327万吨，船舶过闸1461艘次。一条北起南宁横州、向南直通北部湾的水运大动脉，正源源不断把广西得天独厚的水运通道优势，转化为高质量发展的强劲胜势。" data-title="广西高水平打造平陆运河经济带" data-date="12-02 22:02" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-02 22:02</span>
-          <span class="news-item-title">广西高水平打造平陆运河经济带</span>
-        </a>
   </div>
 </div>
 
@@ -494,4 +500,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-03 17:18（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-03 23:10（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
