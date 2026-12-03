@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">3,667.76</span>
-      <span class="ticker-change up">▲ +0.40%</span>
+      <span class="ticker-price ticker-down">3,664.02</span>
+      <span class="ticker-change down">▼ -0.10%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-02 15:35:57（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-03 15:35:57（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">11,062.43</span>
-      <span class="ticker-change up">▲ +0.55%</span>
+      <span class="ticker-price ticker-down">11,035.20</span>
+      <span class="ticker-change down">▼ -0.25%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-02 15:00:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-03 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">2,484.30</span>
-      <span class="ticker-change up">▲ +0.62%</span>
+      <span class="ticker-price ticker-down">2,464.51</span>
+      <span class="ticker-change down">▼ -0.80%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-02 15:00:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-03 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">1,397.74</span>
-      <span class="ticker-change up">▲ +1.90%</span>
+      <span class="ticker-price ticker-down">1,383.20</span>
+      <span class="ticker-change down">▼ -1.04%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-02 15:35:39（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-03 15:35:39（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,540.35</span>
-      <span class="ticker-change down">▼ -1.30%</span>
+      <span class="ticker-price ticker-down">3,517.81</span>
+      <span class="ticker-change down">▼ -0.64%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -105,7 +105,7 @@ title: 股票财经
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-03 06:28:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-03 09:17:50（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">6.6624</span>
+      <span class="ticker-price ticker-down">6.6617</span>
       <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 07:30:32（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 17:19:02（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,653.91 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -6.67 (-0.18%)</span>
+      <span class="ticker-price ticker-down">$3,658.87 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -1.71 (-0.05%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 07:30:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 17:18:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">¥782.50 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change up">▲ +9.21 (+1.19%)</span>
+      <span class="ticker-price ticker-up">¥785.21 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change up">▲ +11.92 (+1.54%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 02:03:01（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 15:30:00（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">22,663.35</span>
-      <span class="ticker-change down">▼ -0.60%</span>
+      <span class="ticker-price ticker-down">22,536.62</span>
+      <span class="ticker-change down">▼ -0.56%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$95.88 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +1.09 (+1.15%)</span>
+      <span class="ticker-price ticker-down">$94.75 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -0.58 (-0.61%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 06:59:55（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 17:19:14（非实时）</div>
   </div>
 </div>
 
@@ -437,8 +437,26 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">6 条精选资讯</span>
+      <span class="news-category-count">7 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/036/431.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 3 日消息，蔚来 12 月 1 日发布 2026 年三季度财报，第三季度总营收 339.6 亿元，同比增长 55.8%；实现经营利润 1.2 亿元，净利润 8.4 亿元，连续四个季度盈利。财报发布后，蔚来举办小范围媒体沟通会，蔚来创始人、董事长、CEO 李斌，蔚来联合创始人、总裁秦力洪与媒体对话。据新浪科技报道，李斌提到，蔚来旗下三个品牌在各自的细分市场坚持高端定位，并取得了份额的持续提升，前三个季度都是同比量价齐升。从蔚来品牌来看，今年 1 到 10 月份，在成交价 35 万以上的乘用车市场，是不分能源形式位列第一。成交价 30 万以上的新能源市场，蔚来品牌销量占比是 17.4% 也是位列第一。纯电市场，成交价 30 万以上的纯电市场，销量占比接近 40%，这个领先优势" data-title="李斌：三季度蔚来品牌中国平均成交价 43.2 万元，在主流高端品牌排名第一" data-date="12-03 17:08" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-03 17:08</span>
+          <span class="news-item-title">李斌：三季度蔚来品牌中国平均成交价 43.2 万元，在主流高端品牌排名第一</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-03/10742109.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网深圳12月3日电 (索有为 胡俊瑶)2026第八届“第三只眼看中国”国际短视频大赛“跨视界叙中国”创作分享会3日在深圳前海5号楼举行。来自媒体、高校、企业等领域的专家学者和一线创作者，围绕城市国际传播、跨文化影像叙事、企业品牌出海展开三场圆桌对话。" data-title="“第三只眼看中国”短视频大赛分享会聚焦跨文化叙事" data-date="12-03 17:02" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-03 17:02</span>
+          <span class="news-item-title">“第三只眼看中国”短视频大赛分享会聚焦跨文化叙事</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction" target="_blank" rel="noopener" data-cat="caijing" data-summary="GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it&#39;s auctioning off the &quot;Game Informer Vault,&quot; a collection that the company says includes &quot;more than 14,000 cataloged items spanning generations of video games and gaming culture.&quot; The price of the auction on eBay, as" data-title="GameStop is auctioning off the ‘Game Informer Vault’" data-date="12-03 07:27" data-source="The Verge">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-03 07:27</span>
+          <span class="news-item-title">GameStop is auctioning off the ‘Game Informer Vault’</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/036/056.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 3 日消息，Perplexity 公司在当地时间周三发布一份详尽的事件复盘报告称，11 月第一周，该公司抵御了一场持续不断、由 AI 加持的网络攻击。大致来看，这是一个并不陌生的攻击套路：攻击者花费数日时间悄悄收集账号凭证，之后向 Perplexity 的服务器大量发送权限提升尝试请求，意图获取足够权限，接管这家企业的亚马逊 Bedrock 账号。这件事特别的地方在于，Perplexity 找到了一台指挥本次攻击的控制服务器，这台服务器被直接暴露在公网当中，也因此让该公司得以十分完整地看清这次攻击行动的全貌。攻击者使用一款名为 Cairn 的开源攻击框架实施进攻，这款框架和近几周引发大量安全事故的 Artex 框架性质相近。IT之家注意到，至少还有另外两家企业遭到了同类攻" data-title="Perplexity 成功抵御 AI 驱动的网络攻击，还摸清了攻击者全套运作细节" data-date="12-03 06:44" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -463,18 +481,6 @@ title: 股票财经
           <span class="news-item-date">12-02 22:02</span>
           <span class="news-item-title">广西高水平打造平陆运河经济带</span>
         </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="这位被誉为“奥马哈圣贤”的美国慈善家敦促其他亿万富翁捐出他们的大部分财富。" data-title="股神巴菲特逝世：“世界上最伟大的投资者”承诺捐出自己的财富" data-date="12-02 11:34" data-source="BBC">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-02 11:34</span>
-          <span class="news-item-title">股神巴菲特逝世：“世界上最伟大的投资者”承诺捐出自己的财富</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/514369.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="李斌：蔚来在国内还有翻倍空间" data-title="蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿" data-date="12-02 10:10" data-source="量子位">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-02 10:10</span>
-          <span class="news-item-title">蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿</span>
-        </a>
   </div>
 </div>
 
@@ -488,4 +494,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-03 07:28（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-03 17:18（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>

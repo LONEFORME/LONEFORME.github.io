@@ -1,5 +1,16 @@
 [
   {
+    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+    "title_zh": "",
+    "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "date": "2026-12-03",
+    "published_time": "10:10",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+    "published_dt_iso": "2026-12-03T10:10:36+08:00"
+  },
+  {
     "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
     "title_zh": "伯尼·桑德斯宣布人工智能为“国家紧急状态”，并呼吁国会“防止人类灾难”",
     "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
@@ -7,7 +18,7 @@
     "published_time": "04:46",
     "source": "TechCrunch",
     "feed_name": "TechCrunch(AI模型)",
-    "summary": "参议员的警告正值人工智能成为国会山关注焦点之际，Nvidia首席执行官黄仁勋正在多位议员面前作证。",
+    "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
     "published_dt_iso": "2026-12-03T04:46:53+08:00"
   },
   {
@@ -18,7 +29,7 @@
     "published_time": "03:29",
     "source": "TechCrunch",
     "feed_name": "TechCrunch(AI模型)",
-    "summary": "针对Perplexity的网络攻击是使用名为Cairn的开源工具进行的，该工具类似于广泛使用的Artex黑客工具。",
+    "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
     "published_dt_iso": "2026-12-03T03:29:16+08:00"
   },
   {
@@ -75,17 +86,6 @@
     "feed_name": "TechCrunch(AI模型)",
     "summary": "通过成为AWS全托管AI工厂基础设施的一个选项，Anthropic首次将Claude引入其客户的数据中心。",
     "published_dt_iso": "2026-12-02T22:00:00+08:00"
-  },
-  {
-    "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-    "title_zh": "安巴尼的Jio与埃森哲合作开展4.8亿美元的风险投资项目，瞄准美国企业人工智能市场",
-    "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-    "date": "2026-12-02",
-    "published_time": "21:01",
-    "source": "TechCrunch",
-    "feed_name": "TechCrunch(AI模型)",
-    "summary": "该合资企业将利用信实集团的业务来开发和测试人工智能产品，并利用埃森哲的全球客户群来销售这些产品。",
-    "published_dt_iso": "2026-12-02T21:01:50+08:00"
   },
   {
     "title": "HighPoint Rocket 7602L Review: Motherboard speed for two Gen5 SSDs, plus bootable RAID",
@@ -176,6 +176,28 @@
     "published_dt_iso": "2026-12-02T19:30:00+08:00"
   },
   {
+    "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+    "title_zh": "",
+    "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+    "date": "2026-12-03",
+    "published_time": "10:27",
+    "source": "The Verge",
+    "feed_name": "The Verge(科技)",
+    "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang's relationship with a customer whose executive was",
+    "published_dt_iso": "2026-12-03T10:27:25+08:00"
+  },
+  {
+    "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+    "title_zh": "",
+    "link": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+    "date": "2026-12-03",
+    "published_time": "07:27",
+    "source": "The Verge",
+    "feed_name": "The Verge(科技)",
+    "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of video games and gaming culture.\" The price of the auction on eBay, as ",
+    "published_dt_iso": "2026-12-03T07:27:44+08:00"
+  },
+  {
     "title": "The iPhone Duo might have more hinge issues",
     "title_zh": "iPhone Duo 可能存在更多铰链问题",
     "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
@@ -240,6 +262,974 @@
     "feed_name": "The Verge(科技)",
     "summary": "令人惊艳的防水Bose SoundLink Max蓝牙音箱正在多家零售商处以279美元的价格促销，包括亚马逊、百思买以及Bose官网。这比399.99美元的零售价便宜了100多美元，与这款音箱的历史最低价持平。",
     "published_dt_iso": "2026-12-03T02:52:33+08:00"
+  },
+  {
+    "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+    "title_zh": "",
+    "link": "https://www.qbitai.com/2026/12/514545.html",
+    "date": "2026-12-03",
+    "published_time": "14:41",
+    "source": "量子位",
+    "feed_name": "量子位(AI前沿)",
+    "summary": "AI数据行业的游戏规则变了",
+    "published_dt_iso": "2026-12-03T14:41:33+08:00"
+  },
+  {
+    "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
+    "title_zh": "",
+    "link": "https://www.qbitai.com/2026/12/514540.html",
+    "date": "2026-12-03",
+    "published_time": "14:05",
+    "source": "量子位",
+    "feed_name": "量子位(AI前沿)",
+    "summary": "魏牌迈向全动力布局",
+    "published_dt_iso": "2026-12-03T14:05:26+08:00"
+  },
+  {
+    "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
+    "title_zh": "",
+    "link": "https://www.qbitai.com/2026/12/514531.html",
+    "date": "2026-12-03",
+    "published_time": "12:59",
+    "source": "量子位",
+    "feed_name": "量子位(AI前沿)",
+    "summary": "跻身300B量级第一梯队",
+    "published_dt_iso": "2026-12-03T12:59:37+08:00"
+  },
+  {
+    "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
+    "title_zh": "",
+    "link": "https://www.qbitai.com/2026/12/514527.html",
+    "date": "2026-12-03",
+    "published_time": "10:25",
+    "source": "量子位",
+    "feed_name": "量子位(AI前沿)",
+    "summary": "异构智能计算联合实验室在浙江杭州正式揭牌",
+    "published_dt_iso": "2026-12-03T10:25:05+08:00"
+  },
+  {
+    "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+    "title_zh": "",
+    "link": "https://www.qbitai.com/2026/12/514522.html",
+    "date": "2026-12-02",
+    "published_time": "21:14",
+    "source": "量子位",
+    "feed_name": "量子位(AI前沿)",
+    "summary": "人类不在，AI先替老马小播（ber）一会儿～",
+    "published_dt_iso": "2026-12-02T21:14:04+08:00"
+  },
+  {
+    "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
+    "title_zh": "",
+    "link": "https://www.qbitai.com/2026/12/514512.html",
+    "date": "2026-12-02",
+    "published_time": "17:03",
+    "source": "量子位",
+    "feed_name": "量子位(AI前沿)",
+    "summary": "一次性看懂中国人工智能的全貌",
+    "published_dt_iso": "2026-12-02T17:03:48+08:00"
+  },
+  {
+    "title": "啥？连影视飓风也开始做benchmark了？",
+    "title_zh": "",
+    "link": "https://www.qbitai.com/2026/12/514496.html",
+    "date": "2026-12-02",
+    "published_time": "14:44",
+    "source": "量子位",
+    "feed_name": "量子位(AI前沿)",
+    "summary": "",
+    "published_dt_iso": "2026-12-02T14:44:06+08:00"
+  },
+  {
+    "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
+    "title_zh": "",
+    "link": "https://www.qbitai.com/2026/12/514476.html",
+    "date": "2026-12-02",
+    "published_time": "14:36",
+    "source": "量子位",
+    "feed_name": "量子位(AI前沿)",
+    "summary": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
+    "published_dt_iso": "2026-12-02T14:36:55+08:00"
+  },
+  {
+    "title": "Instagram 出手整治逼真 AI 内容：未标注将被限流",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/036/439.htm",
+    "date": "2026-12-03",
+    "published_time": "17:12",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "IT之家 12 月 3 日消息，社交媒体 Instagram 近日宣布，未标注的逼真 AI 生成内容将不再获得平台推荐。Instagram 表示，未对 AI 生成内容进行标注的创作者将收到通知，告知其内容的传播范围已受到限制。若想重新获得平台推荐，需要主动声明内容由 AI 生成。如果认为平台判定有误，用户可以申请复审。对于反复发布未标注 AI 内容的创作者，Instagram 还可能取消其个人主页的推荐资格。同时，用户如今在 Instagram 发布帖子或 Reels 短视频之前，系统会检测文件中的 AI 标识信息弹出通知，推荐用户加上 AI 生成标识。IT之家注意到，Instagram 从 2024 年开始引入 AI 生成内容标识。但此前，这套系统主要依赖创作者主动声明，或通过 C2PA ",
+    "published_dt_iso": "2026-12-03T17:12:11+08:00"
+  },
+  {
+    "title": "均胜电子发布新一代工业灵巧手 TeleHand Pro P21：三维力触觉感知，21 自由度",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/036/436.htm",
+    "date": "2026-12-03",
+    "published_time": "17:11",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "IT之家 12 月 3 日消息，均胜电子旗下均胜灵犀 12 月 2 日发布新一代掌内混合驱动工业灵巧手 —— TeleHand Pro P21。新产品在结构、驱动与感知能力上全面升级，带来更紧凑的设计、更轻量化的机身和更灵活的操作能力。TeleHand Pro P21 整手长度缩短 6mm，微型执行器长度缩短 15%。优化结构与内部布局，让整手尺寸更接近人手比例，更好适配工业作业空间与操作需求。整手重量减轻 30g，降至约 590g；进一步降低机械臂末端负载占用，为机器人执行更多作业任务预留空间。TeleHand Pro P21 采用 16 主动 +5 被动自由度配置，新增拇指一个被动自由度，进一步拓展活动范围，改善拇指与其他四指的对指配合，让多指协同更加灵活，适配更多形状与尺寸的工件。不止",
+    "published_dt_iso": "2026-12-03T17:11:32+08:00"
+  },
+  {
+    "title": "李斌：三季度蔚来品牌中国平均成交价 43.2 万元，在主流高端品牌排名第一",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/036/431.htm",
+    "date": "2026-12-03",
+    "published_time": "17:08",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "IT之家 12 月 3 日消息，蔚来 12 月 1 日发布 2026 年三季度财报，第三季度总营收 339.6 亿元，同比增长 55.8%；实现经营利润 1.2 亿元，净利润 8.4 亿元，连续四个季度盈利。财报发布后，蔚来举办小范围媒体沟通会，蔚来创始人、董事长、CEO 李斌，蔚来联合创始人、总裁秦力洪与媒体对话。据新浪科技报道，李斌提到，蔚来旗下三个品牌在各自的细分市场坚持高端定位，并取得了份额的持续提升，前三个季度都是同比量价齐升。从蔚来品牌来看，今年 1 到 10 月份，在成交价 35 万以上的乘用车市场，是不分能源形式位列第一。成交价 30 万以上的新能源市场，蔚来品牌销量占比是 17.4% 也是位列第一。纯电市场，成交价 30 万以上的纯电市场，销量占比接近 40%，这个领先优势",
+    "published_dt_iso": "2026-12-03T17:08:03+08:00"
+  },
+  {
+    "title": "消息称联发科技 - 电装合作舱驾一体车用芯片商业化前途未卜，丰田态度成关键",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/036/430.htm",
+    "date": "2026-12-03",
+    "published_time": "17:06",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "IT之家 12 月 3 日消息，《日经亚洲》今日报道称，联发科技 (MediaTek) 与电装 (DENSO) 共同开发的定制舱驾一体车用 SoC 商业化前途未卜，最大潜在客户丰田的态度是该芯片未来的关键。此合作项目于 2025 年末宣布。消息人士表示，这款台积电 3nm 芯片已经顺利完成研发，没有出现任何工程或性能问题。该芯片支持多传感器融合、车载通信以及 OTA 更新，开发耗资数亿美元。然而，丰田汽车表示可能不会采用这一芯片。知情人士透露，丰田倾向于由两颗芯片分别负责先进辅助驾驶系统与智能座舱系统，这能赋予其更大灵活度；丰田也一直通过与电装的合资企业 MIRISE 开发自己的 ADAS 芯片。参考https://asia.nikkei.com/business/automobiles/m",
+    "published_dt_iso": "2026-12-03T17:06:41+08:00"
+  },
+  {
+    "title": "2199 → 1525 元：华为 Sound X5 智能音箱国补直降，全新悦彰音质 + 鸿蒙 AI 随时响应",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/036/428.htm",
+    "date": "2026-12-03",
+    "published_time": "17:03",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "华为 Sound X 5 今年 5 月上市，定价 2199~2499 元。今日京东国补后低至 1525 元，悦彰震撼听感 + 鸿蒙 AI 随时响应：京东华为 Sound X5 智能音箱玄黑 云白 上市价 2199 元国补后 1525 元领 8.6 折券京东华为 Sound X5 智能音箱 鎏金 上市价 2499 元国补后 1745 元直达链接购买音箱的小伙伴赠华为音乐 3 个月超级音乐 VIP，晒单后加赠 3 个月（共 6 个月，晒单详询客服）。华为 Sound X5 一共有三款配色，包括鎏金、玄黑和云白。这款音箱升级全新悦彰音质，采用八单元三分频设计，支持 36Hz 饱满低音、悦彰音效等。华为 Sound X5 还全新升级 AI 大模型，支持鸿蒙 AI，提供模糊语义理解、拟人连续对话功能。",
+    "published_dt_iso": "2026-12-03T17:03:51+08:00"
+  },
+  {
+    "title": "江西五十铃 M7 皮卡预售：3.0T 柴油 +8AT，13.28 万元起",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/036/417.htm",
+    "date": "2026-12-03",
+    "published_time": "16:59",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "IT之家 12 月 3 日消息，江西五十铃全新皮卡 M7 今日开启预售，3.0T 柴油版本预售价 13.28 万元起。新车定位硬派皮卡，搭载 3.0T 柴油发动机与 8AT 变速箱，并提供差速锁与四驱系统。官方尚未公布最终上市时间，但预售活动将持续至 2026 年 12 月 31 日。这款车搭载 4JJ3 型 3.0T 柴油发动机，最大功率 155kW，峰值扭矩 560N·m，参数与现款 D-MAX 3.0T 保持一致；传动系统匹配 8AT 变速箱，百公里油耗在 8.58 升至 8.91 升之间。其底盘采用非承载式车身，后悬架提供钢板弹簧与螺旋弹簧多连杆两种形式，接近角 28 度，高配车型具备 2950kg 的准拖挂资质。车身尺寸提供标轴与长轴两种选择。标轴版轴距 3125mm、车长 526",
+    "published_dt_iso": "2026-12-03T16:59:18+08:00"
+  },
+  {
+    "title": "库洛首款多人动作游戏《不完全燃烧》首曝 PV 公布，技术性测试招募中",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/036/411.htm",
+    "date": "2026-12-03",
+    "published_time": "16:54",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "IT之家 12 月 3 日消息，库洛游戏今日公布旗下新作《不完全燃烧》的首曝 PV，这是库洛首款多人动作游戏。IT之家注意到，库洛正在进行《不完全燃烧》的技术性测试招募，截止时间为 12 月 20 日。本次测试性质为小规模、不计费、删档保密测试，需填写保密协议，仅支持 Windows 端。同时，本次测试将于 2026 年 12 月 25 日正式开启，获得测试资格的玩家将在 12 月 23 日前收到确认短信 / 邮件。由于游戏仍处于研发打磨阶段，本次“技术性测试”测试所呈现的内容不代表最终游戏品质。参考：《不完全燃烧》技术性测试招募现已正式开启！ - 库街区",
+    "published_dt_iso": "2026-12-03T16:54:53+08:00"
+  },
+  {
+    "title": "买一得二：爱奇艺 x 京东 PLUS 联合会员年卡白金 268 元、黄金 168 元大促",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/036/410.htm",
+    "date": "2026-12-03",
+    "published_time": "16:49",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "18 点开始爱奇艺黄金会员年卡 + 京东 PLUS 年卡日常售价 258 元，12.12 大促价 168 元：京东爱奇艺黄金 VIP 会员年卡 + 京东 PLUS 会员年卡 168 元直达链接如果需要爱奇艺白金卡，京东联合会员到手价为 268 元：京东爱奇艺白金 VIP 会员年卡 + 京东 PLUS 会员年卡 268 元直达链接活动时间：12 月 3 日 16:00~12 月 17 日 23:59。白金年卡会员权益：京东爱奇艺黄金 VIP 会员年卡 + 京东 PLUS 会员年卡 168 元直达链接京东爱奇艺白金 VIP 会员年卡 + 京东 PLUS 会员年卡 268 元直达链接",
+    "published_dt_iso": "2026-12-03T16:49:43+08:00"
+  },
+  {
+    "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+    "title_zh": "",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-03",
+    "published_time": "08:16",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
+    "published_dt_iso": "2026-12-03T08:16:50+08:00"
+  },
+  {
+    "title": "Estevao's escape act drags Chelsea manager Alonso back from crisis point",
+    "title_zh": "埃斯特旺的过人表演让切尔西主帅阿隆索从危机边缘扳回一城",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-03",
+    "published_time": "07:13",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "切尔西主教练哈维·阿隆索凭借在对阵水晶宫的比赛中于临近终场时取得的胜利，从危机边缘得以喘息——但首席足球撰稿人菲尔·麦克纳尔蒂表示，他仍需做出改进。",
+    "published_dt_iso": "2026-12-03T07:13:46+08:00"
+  },
+  {
+    "title": "Fernandez 'sacrifice' unlocks qualities for Maresca & Man City",
+    "title_zh": "费尔南德斯的“牺牲”为马雷斯卡和曼城解锁了品质",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-03",
+    "published_time": "07:05",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "恩佐·马雷斯卡决定将情绪多变的中场球员拉扬·谢尔基排除在周日与卫冕冠军阿森纳的英超联赛平局（这场比赛存在争议）的首发阵容之外，这感觉像是他在曼城执教生涯中的一个重大时刻，因为恩佐·费尔南德斯的",
+    "published_dt_iso": "2026-12-03T07:05:43+08:00"
+  },
+  {
+    "title": "Change of striker but same story as lack of killer instinct hurts Arsenal",
+    "title_zh": "",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-03",
+    "published_time": "08:36",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
+    "published_dt_iso": "2026-12-03T08:36:57+08:00"
+  },
+  {
+    "title": "Barcola finally 'arrives' for Liverpool - but Sunderland fury at opener",
+    "title_zh": "",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm36gzl6g5p1o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-03",
+    "published_time": "07:58",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "Bradley Barcola is Liverpool's hero with last-gasp winner against Sunderland - but are the Black Cats right to be upset with the Reds' opening goal?",
+    "published_dt_iso": "2026-12-03T07:58:36+08:00"
+  },
+  {
+    "title": "Man Utd woes continue with defeat at Newcastle",
+    "title_zh": "曼联在纽卡斯尔失利，颓势仍在延续",
+    "link": "https://www.bbc.co.uk/sport/football/videos/ckn801y02leyo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-03",
+    "published_time": "06:43",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "曼联本赛季的糟糕开局仍在持续，他们在纽卡斯尔失利，导致新帅毛里西奥·波切蒂诺仍未尝胜绩，球队也落后安全区三分。",
+    "published_dt_iso": "2026-12-03T06:43:32+08:00"
+  },
+  {
+    "title": "Heartbreak for Palace as Chelsea end losing streak in dramatic fashion",
+    "title_zh": "切尔西以戏剧性方式终结连败，水晶宫心碎不已",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cr8948xy92y9o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-03",
+    "published_time": "06:31",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "切尔西在补时阶段连入两球，戏剧性地锁定胜局，而水晶宫则在新任主教练托马斯·弗兰克的带领下，眼看就要取得英超首胜。",
+    "published_dt_iso": "2026-12-03T06:31:21+08:00"
+  },
+  {
+    "title": "Arsenal drop points at Brentford after late Ouattara strike",
+    "title_zh": "阿森纳在布伦特福德因瓦塔拉的晚期进球而失分",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cwzd9g4017n7o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-03",
+    "published_time": "06:38",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "阿森纳在英超联赛中连续三场失分，丹戈·瓦塔拉在第 88 分钟扳平比分，为布伦特福德挽回了一分。",
+    "published_dt_iso": "2026-12-03T06:38:37+08:00"
+  },
+  {
+    "title": "Abu Dhabi GP: Aston Martin's Alonso and Stroll to both miss first practice",
+    "title_zh": "",
+    "link": "https://www.skysports.com/f1/live-blog/12040/13619456/f1-abu-dhabi-gp-live-friday-practice-updates-results-stream-highlights-from-final-2026-formula-1-race-weekend-at-yas-marina-circuit",
+    "date": "2026-12-03",
+    "published_time": "16:00",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "",
+    "published_dt_iso": "2026-12-03T16:00:00+08:00"
+  },
+  {
+    "title": "Ref Watch: Send us your questions for Dermot ahead of today's show at 11am on SSN",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/live-blog/12040/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
+    "date": "2026-12-03",
+    "published_time": "15:35",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "",
+    "published_dt_iso": "2026-12-03T15:35:00+08:00"
+  },
+  {
+    "title": "Can your team win the Super Bowl? Breaking down contenders and pretenders",
+    "title_zh": "",
+    "link": "https://www.skysports.com/nfl/news/12040/13619085/nfl-super-bowl-contenders-and-pretenders-breaking-down-which-teams-could-lift-the-lombardi-trophy-in-los-angeles",
+    "date": "2026-12-03",
+    "published_time": "14:00",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "Can your team win the Super Bowl? We explore some of the contenders and pretenders across the NFL on the road to February's season finale at Sofi Stadium in Los Angeles...",
+    "published_dt_iso": "2026-12-03T14:00:00+08:00"
+  },
+  {
+    "title": "Newcastle latest: Jaissle looking forward to 'special' derby day after Man Utd win",
+    "title_zh": "纽卡斯尔最新消息：在战胜曼联后，雅斯勒期待“特别”的德比日",
+    "link": "https://www.skysports.com/football/live-blog/12040/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "date": "2026-12-02",
+    "published_time": "17:00",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "",
+    "published_dt_iso": "2026-12-02T17:00:00+08:00"
+  },
+  {
+    "title": "Martin: I just want to knock Joshua out before I retire",
+    "title_zh": "",
+    "link": "https://www.skysports.com/boxing/news/12040/13619318/charles-martin-i-just-want-to-knock-anthony-joshua-out-before-i-retire-i-want-to-right-that-wrong",
+    "date": "2026-12-03",
+    "published_time": "14:00",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "Charles Martin has been a heavyweight world champion. He lost the IBF title to Anthony Joshua 10 years ago, and he still has a simple wish. He wants revenge before his own career is done.",
+    "published_dt_iso": "2026-12-03T14:00:00+08:00"
+  },
+  {
+    "title": "Forest latest: We need to respect point at Hull, says Glasner",
+    "title_zh": "森林队最新消息：格拉斯纳表示，我们需要尊重与赫尔城的平局",
+    "link": "https://www.skysports.com/football/live-blog/12040/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+    "date": "2026-12-03",
+    "published_time": "07:17",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "",
+    "published_dt_iso": "2026-12-03T07:17:00+08:00"
+  },
+  {
+    "title": "Mandhana looking forward to 'cracking' opener against England in Champions Trophy",
+    "title_zh": "",
+    "link": "https://www.skysports.com/watch/video/13619214/smrit-mandhana-looking-forward-to-cracking-opener-against-england-in-icc-womens-champions-trophy",
+    "date": "2026-12-03",
+    "published_time": "01:24",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "Smrit Mandhana says it will be a 'cracking' opener against England and is also excited about another battle with Australia in the ICC Women's Champions Trophy.",
+    "published_dt_iso": "2026-12-03T01:24:00+08:00"
+  },
+  {
+    "title": "Man Utd's defence fails again as sloppy Arsenal give title rivals hope",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/news/12040/13618982/premier-league-hits-and-misses",
+    "date": "2026-12-02",
+    "published_time": "06:39",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "",
+    "published_dt_iso": "2026-12-02T06:39:00+08:00"
+  },
+  {
+    "title": "Carragher: Poch doesn't know Man Utd squad and it's costing them",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/news/11661/13619386/man-utd-jamie-carragher-says-mauricio-pochettino-doesnt-know-his-squad-as-relegation-fears-grow-following-newcastle-loss",
+    "date": "2026-12-03",
+    "published_time": "06:50",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "Jamie Carragher says Mauricio Pochettino \"doesn't know the squad\" after his team selection came under fire during Manchester United's 2-1 defeat at Newcastle, extending their winless run to 11 games.",
+    "published_dt_iso": "2026-12-03T06:50:00+08:00"
+  },
+  {
+    "title": "'Horror show' defending costs Man Utd at Newcastle",
+    "title_zh": "曼联在纽卡斯尔的比赛中因“糟糕的防守”付出代价",
+    "link": "https://www.skysports.com/football/newcastle-united-vs-manchester-united/report/559572",
+    "date": "2026-12-03",
+    "published_time": "06:22",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "曼联的“噩梦般”防守让他们在纽卡斯尔以 1-2 落败，他们等待英超胜利的漫长煎熬已持续了 11 场比赛。",
+    "published_dt_iso": "2026-12-03T06:22:00+08:00"
+  },
+  {
+    "title": "Man Utd latest: 'Completely unfair' - Poch hits back at new-manager bounce question",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "date": "2026-12-03",
+    "published_time": "03:00",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "",
+    "published_dt_iso": "2026-12-03T03:00:00+08:00"
+  },
+  {
+    "title": "Man Utd's defence fails again as sloppy Arsenal give title rivals hope",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/news/11661/13618982/premier-league-hits-and-misses",
+    "date": "2026-12-02",
+    "published_time": "06:39",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "",
+    "published_dt_iso": "2026-12-02T06:39:00+08:00"
+  },
+  {
+    "title": "Arsenal latest: Arteta 'p***** off' at late Brentford equaliser",
+    "title_zh": "阿森纳最新消息：阿尔特塔对布伦特福德的绝平进球“气疯了”",
+    "link": "https://www.skysports.com/football/live-blog/11661/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "date": "2026-12-03",
+    "published_time": "07:20",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "",
+    "published_dt_iso": "2026-12-03T07:20:00+08:00"
+  },
+  {
+    "title": "Arsenal held to fourth straight draw as Brentford strike late",
+    "title_zh": "阿森纳因布伦特福德的最后绝杀而连续第四场战平",
+    "link": "https://www.skysports.com/football/brentford-vs-arsenal/report/559566",
+    "date": "2026-11-30",
+    "published_time": "19:00",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "阿森纳被逼平，这是他们连续第四场平局。布伦特福德的当戈·瓦塔拉在比赛后期扳平比分，为“蜜蜂军团”保住 1-1 的平局，并将“枪手”在英超积分榜榜首的领先优势缩小到 4 分。",
+    "published_dt_iso": "2026-11-30T19:00:00+08:00"
+  },
+  {
+    "title": "Could late win over Palace be turning point for Chelsea and Alonso?",
+    "title_zh": "对水晶宫的绝杀胜利会成为切尔西和阿隆索的转折点吗？",
+    "link": "https://www.skysports.com/football/news/11661/13619340/chelsea-2-1-crystal-palace-could-dramatic-late-victory-be-turning-point-for-xabi-alonso-at-stamford-bridge",
+    "date": "2026-12-03",
+    "published_time": "07:04",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "通常在场边非常沉着的哈维·阿隆索，在埃斯特瓦奥为切尔西攻入制胜球，在补时阶段上演惊天逆转击败水晶宫时，也无法保持冷静。",
+    "published_dt_iso": "2026-12-03T07:04:00+08:00"
+  },
+  {
+    "title": "一杯咖啡串起桂台两地情",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742096.shtml",
+    "date": "2026-12-03",
+    "published_time": "17:01",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(时政)",
+    "summary": "中新社南宁12月3日电 (记者 蒋雪林)“回顾三年咖啡节与两岸咖啡交流，最大收获不是办了多少场活动，而是透过一杯咖啡创造很多桂台两地原本不曾有过的连结与可能。”在邕(南宁的简称)创业的台青赵培渊说。",
+    "published_dt_iso": "2026-12-03T17:01:44+08:00"
+  },
+  {
+    "title": "中国—中亚合作论坛人工智能论坛在南京举行 多项合作成果发布",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742065.shtml",
+    "date": "2026-12-03",
+    "published_time": "16:41",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(时政)",
+    "summary": "中新网南京12月3日电 (记者 徐珊珊)12月2日，第十三届中国—中亚合作论坛人工智能论坛在南京举行。论坛以“数智赋能 携手合作发展”为主题，中国与中亚国家政府机构、科研院所及企业代表齐聚一堂，围绕人工智能创新发展、产学研协同与产业项目落地开展交流对接。",
+    "published_dt_iso": "2026-12-03T16:41:11+08:00"
+  },
+  {
+    "title": "青海省文化和旅游厅原二级巡视员方明接受审查调查",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742074.shtml",
+    "date": "2026-12-03",
+    "published_time": "16:40",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(时政)",
+    "summary": "中新网12月3日电 据青海省纪委监委消息：青海省文化和旅游厅原二级巡视员方明涉嫌严重违纪违法，目前正接受青海省纪委监委纪律审查和监察调查。",
+    "published_dt_iso": "2026-12-03T16:40:49+08:00"
+  },
+  {
+    "title": "中国团队领衔首次量化全球医学证据不均衡成因",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742057.shtml",
+    "date": "2026-12-03",
+    "published_time": "16:34",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(时政)",
+    "summary": "中新社天津12月3日电 (记者 周亚强)记者3日从南开大学获悉，中国团队领衔的一项研究首次系统量化全球医学证据不均衡成因。研究显示，临床试验资源高度集中于全球北方国家，加剧全球医学知识资源不平等，建议推动全球南方国家广泛参与临床试验。",
+    "published_dt_iso": "2026-12-03T16:34:48+08:00"
+  },
+  {
+    "title": "哈尔滨医科大学原党委书记张斌被“双开”",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742041.shtml",
+    "date": "2026-12-03",
+    "published_time": "16:23",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(时政)",
+    "summary": "中新网12月3日电 据黑龙江省纪委监委消息：日前，经黑龙江省委批准，黑龙江省纪委监委对哈尔滨医科大学原党委书记张斌严重违纪违法问题进行了立案审查调查。",
+    "published_dt_iso": "2026-12-03T16:23:00+08:00"
+  },
+  {
+    "title": "国家税务总局郑州市税务局原督办杨立平接受审查调查",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742039.shtml",
+    "date": "2026-12-03",
+    "published_time": "16:22",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(时政)",
+    "summary": "中新网12月3日电 据中央纪委国家监委驻国家税务总局纪检监察组、河南省纪委监委消息：国家税务总局郑州市税务局原督办杨立平涉嫌严重违纪违法，目前正接受中央纪委国家监委驻国家税务总局纪检监察组纪律审查和河南省商丘市监察委员会监察调查。",
+    "published_dt_iso": "2026-12-03T16:22:14+08:00"
+  },
+  {
+    "title": "跨越科技合作“高墙”：海内外专家共探“修桥”之道",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742037.shtml",
+    "date": "2026-12-03",
+    "published_time": "16:19",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(时政)",
+    "summary": "中新社广州12月3日电 (记者 蔡敏婕)“国际科技创新合作不会呈现理想化的无摩擦全球化。”中国可持续发展研究会理事长李萌3日在广州表示，世界各国有足够的合作空间，在基础科学中共同探索物质世界和生命世界的起源和规律；在民生普惠领域，把更实用的技术留给需要的国家、需要的人群，造福全球。",
+    "published_dt_iso": "2026-12-03T16:19:28+08:00"
+  },
+  {
+    "title": "王毅同卢森堡副首相兼外交大臣贝泰尔会谈",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742033.shtml",
+    "date": "2026-12-03",
+    "published_time": "16:12",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(时政)",
+    "summary": "中新社北京12月3日电 12月3日，中共中央政治局委员、外交部长王毅在北京同卢森堡副首相兼外交大臣贝泰尔会谈。",
+    "published_dt_iso": "2026-12-03T16:12:17+08:00"
+  },
+  {
+    "title": "漫评：“一拖再拖”",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-03/10742105.shtml",
+    "date": "2026-12-03",
+    "published_time": "16:55",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "认知工作室 | 漫评：“一拖再拖”",
+    "published_dt_iso": "2026-12-03T16:55:43+08:00"
+  },
+  {
+    "title": "日本民众集会 反对政府增加防卫费等动向",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-03/10742042.shtml",
+    "date": "2026-12-03",
+    "published_time": "16:18",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "12月2日，部分日本民众在东京有乐町车站前举行集会，反对日本政府推动修改“无核三原则”、持续增加防卫费等动向。集会参加者表示，日本政府忽视国内民生问题，应切实保障民众生活，恪守和平宪法。",
+    "published_dt_iso": "2026-12-03T16:18:13+08:00"
+  },
+  {
+    "title": "“暖”出圈！又一国产“神器”海外爆单",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-03/10742047.shtml",
+    "date": "2026-12-03",
+    "published_time": "16:16",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "随着冬季来临，西班牙部分地区近期出现降温和霜冻天气，马德里周边山区也出现降雪。在刚刚结束的“黑色星期五”促销季，中国制造的保暖和取暖用品受到西班牙消费者的青睐。",
+    "published_dt_iso": "2026-12-03T16:16:55+08:00"
+  },
+  {
+    "title": "海地最大公立医院重新开放 此前两次重启均遭暴力袭击",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-03/10742023.shtml",
+    "date": "2026-12-03",
+    "published_time": "15:51",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "中新网北京12月3日电 综合消息：海地公共卫生和人口部当地时间2日在社交媒体发布公告称，海地国立大学医院启动第一阶段恢复运营。该医院此前因武装团伙袭击关闭近三年。",
+    "published_dt_iso": "2026-12-03T15:51:26+08:00"
+  },
+  {
+    "title": "世界气象组织：有记录以来最强厄尔尼诺预计持续至2027年3月",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-03/10742008.shtml",
+    "date": "2026-12-03",
+    "published_time": "15:37",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "当地时间12月3日，世界气象组织发布最新厄尔尼诺与拉尼娜现象预测报告指出，本轮厄尔尼诺现象是自1950年有现代观测记录以来最强的一次，预计于今年12月至明年1月达到峰值，并将至少持续至2027年3月。即使其强度减弱，对全球气温、降水及海洋生态系统的影响仍将持续较长时间。",
+    "published_dt_iso": "2026-12-03T15:37:13+08:00"
+  },
+  {
+    "title": "亚洲开发银行批准5220万美元贷款支持柬埔寨医疗服务",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-03/10741975.shtml",
+    "date": "2026-12-03",
+    "published_time": "15:01",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "中新网金边12月3日电(张堰林 杨强)亚洲开发银行当地时间2日发布消息称，亚行已批准一笔5220万美元的优惠贷款，资金用于柬埔寨“韧性卫生基础设施项目”，支持该国在六个省份扩大包容、可靠且优质的医院服务。",
+    "published_dt_iso": "2026-12-03T15:01:19+08:00"
+  },
+  {
+    "title": "韩国前第一夫人金建希涉嫌“卖官鬻爵”案被判有期徒刑5年",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-03/10741938.shtml",
+    "date": "2026-12-03",
+    "published_time": "14:59",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "中新社首尔12月3日电(记者 金旭)韩国大法院(最高法院)3日就韩国前总统尹锡悦妻子金建希涉嫌“卖官鬻爵”案作出终审判决，金建希被判处有期徒刑5年。",
+    "published_dt_iso": "2026-12-03T14:59:29+08:00"
+  },
+  {
+    "title": "菲律宾马尼拉唐人街发生火灾 数百户家庭流离失所",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-03/10741933.shtml",
+    "date": "2026-12-03",
+    "published_time": "14:58",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "中新网马尼拉12月3日电 菲律宾首都马尼拉唐人街所在的岷伦洛区3日凌晨发生火灾，数百栋房屋被烧毁，数百户家庭流离失所。",
+    "published_dt_iso": "2026-12-03T14:58:37+08:00"
+  },
+  {
+    "title": "“第三只眼看中国”短视频大赛分享会聚焦跨文化叙事",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/sh/2026/12-03/10742109.shtml",
+    "date": "2026-12-03",
+    "published_time": "17:02",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(社会)",
+    "summary": "中新网深圳12月3日电 (索有为 胡俊瑶)2026第八届“第三只眼看中国”国际短视频大赛“跨视界叙中国”创作分享会3日在深圳前海5号楼举行。来自媒体、高校、企业等领域的专家学者和一线创作者，围绕城市国际传播、跨文化影像叙事、企业品牌出海展开三场圆桌对话。",
+    "published_dt_iso": "2026-12-03T17:02:30+08:00"
+  },
+  {
+    "title": "戏剧跨界“融”果香 助力赣南脐橙出海",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/sh/2026/12-03/10742098.shtml",
+    "date": "2026-12-03",
+    "published_time": "17:01",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(社会)",
+    "summary": "中新社江西会昌12月3日电 (记者 姜涛)拿着戏剧演出票根，不仅能看一场好戏，还能在剧场外免费换取一颗金黄饱满的赣南脐橙。记者3日走进江西会昌戏剧小镇，扑面而来的不仅是浓厚的艺术气息，还有一场热闹的“脐橙季游戏游园会”。",
+    "published_dt_iso": "2026-12-03T17:01:46+08:00"
+  },
+  {
+    "title": "全国891.5万持证残疾人就业 AIGC、短视频拓宽残疾人就业路",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/sh/2026/12-03/10742113.shtml",
+    "date": "2026-12-03",
+    "published_time": "17:00",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(社会)",
+    "summary": "12月3日是第35个国际残疾人日。最新统计数据显示，全国城乡持证残疾人就业达891.5万人，其中灵活就业275.4万人，约占三成。从AIGC内容创作、短视频剪辑，到非遗手作、订单式培训，这些新业态正在为残疾人打开新的就业空间，越来越多的残疾人从“受助者”走上“建设者”的工位。这些新岗位、新路径，能否托起残疾人就业的新希望，把“新空间”变成增收的“新奔头”？",
+    "published_dt_iso": "2026-12-03T17:00:56+08:00"
+  },
+  {
+    "title": "走进特殊教育课堂：浙江，为“星孩”打开大学之门",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/sh/2026/12-03/10742104.shtml",
+    "date": "2026-12-03",
+    "published_time": "16:57",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(社会)",
+    "summary": "中新网杭州12月3日电(张煜欢)在浙江特殊教育职业学院中西面点实训楼里，数台咖啡机并排立着，机身贴着彩色标签，纸杯内壁用马克笔描了一道浅浅的刻度线。中西面点工艺专业教研室负责人罗珍颖轻轻将学生的手按在奶缸上。蒸汽的嘶嘶声对他们来说十分微弱，只能凭掌心的温度和眼前的漩涡，判断奶泡打到了哪一步。",
+    "published_dt_iso": "2026-12-03T16:57:20+08:00"
+  },
+  {
+    "title": "横道河子：百年小镇迎新意 文旅业态焕生机",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/sh/2026/12-03/10742082.shtml",
+    "date": "2026-12-03",
+    "published_time": "16:49",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(社会)",
+    "summary": "中新网牡丹江12月3日电 (查佳欣 庄佳美)冬雪飘落林海，在位于牡丹江市海林市的百年小镇横道河子迎来冰雪旅游旺季。这座因铁路兴起的小镇，依托山林雪景与俄式老建筑资源，持续打磨文旅供给，创意饮品、特色文创、实景旅拍、精品民宿等本土新业态竞相涌现，让这座“火车拉来的小镇”暖意融融、生机盎然。",
+    "published_dt_iso": "2026-12-03T16:49:51+08:00"
+  },
+  {
+    "title": "菲尔兹奖获得者拉福格：数学也可以算是文学",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/sh/2026/12-03/10742080.shtml",
+    "date": "2026-12-03",
+    "published_time": "16:48",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(社会)",
+    "summary": "菲尔兹奖获得者拉福格：",
+    "published_dt_iso": "2026-12-03T16:48:13+08:00"
+  },
+  {
+    "title": "从算力机房到蒙藏学校旧址 内蒙古30名高校师生启程研学",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/sh/2026/12-03/10742069.shtml",
+    "date": "2026-12-03",
+    "published_time": "16:44",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(社会)",
+    "summary": "中新网呼和浩特12月3日电 (记者 刘文华)“铸牢共同体·青春石榴红”青年研学活动3日在呼和浩特启动。内蒙古大学、呼和浩特民族学院等5所高校的30名师生，将与10家中央和自治区媒体的记者一道，在9天内途经乌兰察布、鄂尔多斯前往北京，开展研学活动。",
+    "published_dt_iso": "2026-12-03T16:44:51+08:00"
+  },
+  {
+    "title": "别拿应急车道当捷径！北京整治电动自行车违法上路",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/sh/2026/12-03/10742083.shtml",
+    "date": "2026-12-03",
+    "published_time": "16:44",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(社会)",
+    "summary": "高速公路、城市环路等封闭道路上设置的应急车道，专供应急救援车辆使用，正常情况下严禁驶入。但在早晚高峰时段，一些电动自行车骑车人，却盯上了主路上的应急车道，把它当成躲避拥堵的捷径。北京警方近日对这类违法行为进行整治。",
+    "published_dt_iso": "2026-12-03T16:44:45+08:00"
+  },
+  {
+    "title": "英伟达董事会不考虑恢复黄仁勋的CEO职位",
+    "title_zh": "",
+    "link": "https://www.ftchinese.com/story/001111390",
+    "date": "2026-11-17",
+    "published_time": "00:00",
+    "source": "FT中文网",
+    "feed_name": "FT中文网",
+    "summary": "特朗普表示对黄仁勋复出持开放态度。董事会表示，在遴选新任首席执行官时，将同时考虑内部和外部候选人。",
+    "published_dt_iso": "2026-11-17T00:00:00+08:00"
+  },
+  {
+    "title": "克里姆林宫希望中美俄会晤后发表“联合声明”",
+    "title_zh": "",
+    "link": "https://www.ftchinese.com/story/001111389",
+    "date": "2026-11-17",
+    "published_time": "00:00",
+    "source": "FT中文网",
+    "feed_name": "FT中文网",
+    "summary": "特朗普、习近平和普京将在周四举行史无前例的三方会晤，这已引起国际社会的密切关注。",
+    "published_dt_iso": "2026-11-17T00:00:00+08:00"
+  },
+  {
+    "title": "科技投资者：“成功和名望”损害硅谷企业领导水平",
+    "title_zh": "",
+    "link": "https://www.ftchinese.com/story/001111388",
+    "date": "2026-11-17",
+    "published_time": "00:00",
+    "source": "FT中文网",
+    "feed_name": "FT中文网",
+    "summary": "英国知名基金经理安德森严厉批评硅谷盛行的“强势创始人-领导者”模式。他警告，黄仁勋和马斯克等人的超级明星地位有损企业领导水平。",
+    "published_dt_iso": "2026-11-17T00:00:00+08:00"
+  },
+  {
+    "title": "欧盟再度推动AI治理全球协议",
+    "title_zh": "",
+    "link": "https://www.ftchinese.com/story/001111386",
+    "date": "2026-11-17",
+    "published_time": "00:00",
+    "source": "FT中文网",
+    "feed_name": "FT中文网",
+    "summary": "欧盟迄今未能说服特朗普加入一项关于AI治理的国际协议。然而，特朗普在中期选举中受挫，一定程度上突显了美国选民对AI和数据中心的担忧。",
+    "published_dt_iso": "2026-11-17T00:00:00+08:00"
+  },
+  {
+    "title": "极地涡旋提前崩溃令人担忧寒冬",
+    "title_zh": "",
+    "link": "https://www.ftchinese.com/story/001111375",
+    "date": "2026-11-16",
+    "published_time": "00:00",
+    "source": "FT中文网",
+    "feed_name": "FT中文网",
+    "summary": "通常困住北极冷空气的极地涡旋出现有记录以来最早的冬季崩溃，科学家担心欧洲、北美和北亚出现极度寒冷干燥的天气，但目前影响尚不明确。",
+    "published_dt_iso": "2026-11-16T00:00:00+08:00"
+  },
+  {
+    "title": "纽约社会主义者组织支持奥卡西奥",
+    "title_zh": "",
+    "link": "https://www.ftchinese.com/story/001111373",
+    "date": "2026-11-16",
+    "published_time": "00:00",
+    "source": "科尔特斯竞选总统",
+    "feed_name": "FT中文网",
+    "summary": "37岁的奥卡西奥-科尔特斯是新一代左翼代表人物，得到美国民主社会主义者协会纽约市分会的支持。她本人尚未表态会否竞选总统。",
+    "published_dt_iso": "2026-11-16T00:00:00+08:00"
+  },
+  {
+    "title": "俄罗斯要求欧洲挑选一名代表参与俄乌和谈",
+    "title_zh": "",
+    "link": "https://www.ftchinese.com/story/001111372",
+    "date": "2026-11-16",
+    "published_time": "00:00",
+    "source": "FT中文网",
+    "feed_name": "FT中文网",
+    "summary": "按照俄方设想，这一人选还必须获得普京的认可。此前特朗普女婿库什纳在莫斯科与俄总统会面后称，普京愿“尝试”让欧洲参与谈判。",
+    "published_dt_iso": "2026-11-16T00:00:00+08:00"
+  },
+  {
+    "title": "英伟达风波引发芯片出口限制担忧，中国AI企业股价大跌",
+    "title_zh": "",
+    "link": "https://www.ftchinese.com/story/001111367",
+    "date": "2026-11-13",
+    "published_time": "00:00",
+    "source": "FT中文网",
+    "feed_name": "FT中文网",
+    "summary": "现已辞职的英伟达CEO黄仁勋此前一直支持美国继续对华销售芯片。",
+    "published_dt_iso": "2026-11-13T00:00:00+08:00"
+  },
+  {
+    "title": "黄仁勋将公开作证　美国议员称其证词与英伟达首席律师不一致",
+    "title_zh": "",
+    "link": "https://www.bbc.com/zhongwen/articles/c83vg1v73ergo/trad?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-03",
+    "published_time": "12:13",
+    "source": "BBC",
+    "feed_name": "BBC 中文",
+    "summary": "黄仁勋预计周四再接受美国国会议员质询，而这次将是一场向公众开放并进行网络直播的听证会。",
+    "published_dt_iso": "2026-12-03T12:13:37+08:00"
+  },
+  {
+    "title": "朝鲜官媒：金正恩访问中国天津",
+    "title_zh": "",
+    "link": "https://www.bbc.com/zhongwen/articles/c9ly4dym2p87o/trad?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-03",
+    "published_time": "10:55",
+    "source": "BBC",
+    "feed_name": "BBC 中文",
+    "summary": "据朝中社，金正恩参观了天津城市规划展览馆，听取有关城市布局及长远发展项目的介绍，其后到访天津古文化街。相关照片爆光。",
+    "published_dt_iso": "2026-12-03T10:55:47+08:00"
+  },
+  {
+    "title": "中国男子将一位日本女子推落东京铁轨，将被控谋杀",
+    "title_zh": "",
+    "link": "https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-03",
+    "published_time": "12:41",
+    "source": "BBC",
+    "feed_name": "BBC 中文",
+    "summary": "该男子表示，他锁定这名女子，是为了让自己被判处死刑。",
+    "published_dt_iso": "2026-12-03T12:41:13+08:00"
+  },
+  {
+    "title": "俄罗斯袭乌克兰多处25人死亡，德国驻基辅大使馆受损",
+    "title_zh": "",
+    "link": "https://www.bbc.com/zhongwen/articles/cq8j43l3ge3xo/trad?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-03",
+    "published_time": "12:56",
+    "source": "BBC",
+    "feed_name": "BBC 中文",
+    "summary": "乌克兰总统泽连斯基形容，这次的无人机攻击是“绝对蓄意、肆无忌惮且卑劣的俄罗斯恐怖行径”。",
+    "published_dt_iso": "2026-12-03T12:56:56+08:00"
+  },
+  {
+    "title": "中餐获联合国教科文组织非物质文化遗产地位",
+    "title_zh": "",
+    "link": "https://www.bbc.com/zhongwen/articles/cmjwjyw14vyeo/trad?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-03",
+    "published_time": "12:06",
+    "source": "BBC",
+    "feed_name": "BBC 中文",
+    "summary": "兰州牛肉面、腐乳和馒头的制作技艺均是中国此次申报内容的一部分。",
+    "published_dt_iso": "2026-12-03T12:06:42+08:00"
+  },
+  {
+    "title": "股神巴菲特逝世：“世界上最伟大的投资者”承诺捐出自己的财富",
+    "title_zh": "",
+    "link": "https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/trad?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-02",
+    "published_time": "11:34",
+    "source": "BBC",
+    "feed_name": "BBC 中文",
+    "summary": "这位被誉为“奥马哈圣贤”的美国慈善家敦促其他亿万富翁捐出他们的大部分财富。",
+    "published_dt_iso": "2026-12-02T11:34:06+08:00"
+  },
+  {
+    "title": "台湾九合一选举：国民党丢六县市，郑丽文鞠躬道歉但未提辞职",
+    "title_zh": "",
+    "link": "https://www.bbc.com/zhongwen/articles/cqx2e55k1z8eo/trad?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-02",
+    "published_time": "17:47",
+    "source": "BBC",
+    "feed_name": "BBC 中文",
+    "summary": "面对党内逼退声浪，国民党主席郑丽文首度为地方选举失利致歉，但未提辞职。",
+    "published_dt_iso": "2026-12-02T17:47:00+08:00"
+  },
+  {
+    "title": "金正恩国事访问中国并与习近平会谈 目前我们都知道什么",
+    "title_zh": "",
+    "link": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-02",
+    "published_time": "09:55",
+    "source": "BBC",
+    "feed_name": "BBC 中文",
+    "summary": "据中国央视报道，朝鲜（北韩）领导人金正恩与中国国家主席习近平在北京举行的双边会谈已经结束。对于这次访华，目前我们都知道什么？",
+    "published_dt_iso": "2026-12-02T09:55:12+08:00"
+  },
+  {
+    "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
+    "title_zh": "特朗普权衡下一步行动之际，伊朗在霍尔木兹海峡袭击船只和美国无人机",
+    "link": "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html",
+    "date": "2026-12-03",
+    "published_time": "05:42",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "美国官员将霍尔木兹海峡的局势描述为“已得到控制”，并且很少提及无人机损失的情况。",
+    "published_dt_iso": "2026-12-03T05:42:18+08:00"
+  },
+  {
+    "title": "Democrats Cool to Shutdown Fight Over Defunding the Iran War",
+    "title_zh": "民主党对因削减伊朗战争经费而引发的停摆斗争态度冷淡",
+    "link": "https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html",
+    "date": "2026-12-03",
+    "published_time": "09:20",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "虽然该党在结束冲突的问题上团结一致，但许多民主党参议员似乎不愿意因一项削减战争资金的提案而迫使政府关门。",
+    "published_dt_iso": "2026-12-03T09:20:42+08:00"
+  },
+  {
+    "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+    "date": "2026-12-03",
+    "published_time": "10:36",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "Mr. Huang, the company’s chief executive, and Tim Teter, its general counsel, were grilled by two House committees for hours this week.",
+    "published_dt_iso": "2026-12-03T10:36:17+08:00"
+  },
+  {
+    "title": "Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference",
+    "title_zh": "黄仁勋惊喜亮相英伟达GTC大会，令观众大感意外",
+    "link": "https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html",
+    "date": "2026-12-03",
+    "published_time": "02:55",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "在国会山的一次次会晤和作证之间，黄先生像往常一样谈论着自己公司的产品。",
+    "published_dt_iso": "2026-12-03T02:55:01+08:00"
+  },
+  {
+    "title": "On Trump and Nvidia, Rubio Walks a Delicate Line",
+    "title_zh": "在特朗普和英伟达之间，鲁比奥走钢丝",
+    "link": "https://www.nytimes.com/2026/12/02/us/politics/nvidia-rubio-china.html",
+    "date": "2026-12-03",
+    "published_time": "06:44",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "国务卿马可·卢比奥一直公开批评中国政府。但他大多避而不谈有关这家芯片制造商丑闻的问题。",
+    "published_dt_iso": "2026-12-03T06:44:26+08:00"
+  },
+  {
+    "title": "Supreme Court Seems Skeptical of Bans on AR",
+    "title_zh": "最高法院似乎对增强现实（AR）禁令持怀疑态度",
+    "link": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html",
+    "date": "2026-12-03",
+    "published_time": "13:37",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "两起与第二修正案相关的重大案件正在检验州法律和地方法律的合宪性，其中包括康涅狄格州在桑迪胡克小学大规模枪击事件后通过的一项法律。",
+    "published_dt_iso": "2026-12-03T13:37:47+08:00"
+  },
+  {
+    "title": "7 Takeaways From the Supreme Court Arguments Over AR",
+    "title_zh": "关于增强现实（AR）的最高法院辩论的7大要点",
+    "link": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
+    "date": "2026-12-03",
+    "published_time": "17:00",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "大法官们难以找到合适的法律标准来确定州和地方的武器禁令是否违反第二修正案。",
+    "published_dt_iso": "2026-12-03T17:00:07+08:00"
+  },
+  {
+    "title": "Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html",
+    "date": "2026-12-03",
+    "published_time": "14:11",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "An appeals court overturned a lower court’s ruling to delay the execution of former Maj. Nidal Malik Hasan. His lawyers appealed the latest decision to the Supreme Court.",
+    "published_dt_iso": "2026-12-03T14:11:57+08:00"
+  },
+  {
+    "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+    "title_zh": "安巴尼的Jio与埃森哲合作开展4.8亿美元的风险投资项目，瞄准美国企业人工智能市场",
+    "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "date": "2026-12-02",
+    "published_time": "21:01",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "该合资企业将利用信实集团的业务来开发和测试人工智能产品，并利用埃森哲的全球客户群来销售这些产品。",
+    "published_dt_iso": "2026-12-02T21:01:50+08:00"
   },
   {
     "title": "Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress",
@@ -440,28 +1430,6 @@
     "published_dt_iso": "2026-12-03T06:44:38+08:00"
   },
   {
-    "title": "Estevao's escape act drags Chelsea manager Alonso back from crisis point",
-    "title_zh": "埃斯特旺的过人表演让切尔西主帅阿隆索从危机边缘扳回一城",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-03",
-    "published_time": "07:13",
-    "source": "BBC",
-    "feed_name": "BBC 英超专栏",
-    "summary": "切尔西主教练哈维·阿隆索凭借在对阵水晶宫的比赛中于临近终场时取得的胜利，从危机边缘得以喘息——但首席足球撰稿人菲尔·麦克纳尔蒂表示，他仍需做出改进。",
-    "published_dt_iso": "2026-12-03T07:13:46+08:00"
-  },
-  {
-    "title": "Fernandez 'sacrifice' unlocks qualities for Maresca & Man City",
-    "title_zh": "费尔南德斯的“牺牲”为马雷斯卡和曼城解锁了品质",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-03",
-    "published_time": "07:05",
-    "source": "BBC",
-    "feed_name": "BBC 英超专栏",
-    "summary": "恩佐·马雷斯卡决定将情绪多变的中场球员拉扬·谢尔基排除在周日与卫冕冠军阿森纳的英超联赛平局（这场比赛存在争议）的首发阵容之外，这感觉像是他在曼城执教生涯中的一个重大时刻，因为恩佐·费尔南德斯的",
-    "published_dt_iso": "2026-12-03T07:05:43+08:00"
-  },
-  {
     "title": "Premier League panel backs Yoro red card",
     "title_zh": "英超联赛委员会支持对约罗的红牌判罚",
     "link": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss",
@@ -484,39 +1452,6 @@
     "published_dt_iso": "2026-12-02T03:34:05+08:00"
   },
   {
-    "title": "Man Utd woes continue with defeat at Newcastle",
-    "title_zh": "曼联在纽卡斯尔失利，颓势仍在延续",
-    "link": "https://www.bbc.co.uk/sport/football/videos/ckn801y02leyo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-03",
-    "published_time": "06:43",
-    "source": "BBC",
-    "feed_name": "BBC 英超专栏",
-    "summary": "曼联本赛季的糟糕开局仍在持续，他们在纽卡斯尔失利，导致新帅毛里西奥·波切蒂诺仍未尝胜绩，球队也落后安全区三分。",
-    "published_dt_iso": "2026-12-03T06:43:32+08:00"
-  },
-  {
-    "title": "Heartbreak for Palace as Chelsea end losing streak in dramatic fashion",
-    "title_zh": "切尔西以戏剧性方式终结连败，水晶宫心碎不已",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cr8948xy92y9o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-03",
-    "published_time": "06:31",
-    "source": "BBC",
-    "feed_name": "BBC 英超专栏",
-    "summary": "切尔西在补时阶段连入两球，戏剧性地锁定胜局，而水晶宫则在新任主教练托马斯·弗兰克的带领下，眼看就要取得英超首胜。",
-    "published_dt_iso": "2026-12-03T06:31:21+08:00"
-  },
-  {
-    "title": "Arsenal drop points at Brentford after late Ouattara strike",
-    "title_zh": "阿森纳在布伦特福德因瓦塔拉的晚期进球而失分",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cwzd9g4017n7o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-03",
-    "published_time": "06:38",
-    "source": "BBC",
-    "feed_name": "BBC 英超专栏",
-    "summary": "阿森纳在英超联赛中连续三场失分，丹戈·瓦塔拉在第 88 分钟扳平比分，为布伦特福德挽回了一分。",
-    "published_dt_iso": "2026-12-03T06:38:37+08:00"
-  },
-  {
     "title": "Barcola's stoppage-time winner sinks spirited Sunderland",
     "title_zh": "巴尔科拉在补时阶段的绝杀进球让士气高昂的桑德兰饮恨",
     "link": "https://www.bbc.co.uk/sport/football/videos/c6wy0pdq9y4wo?at_medium=RSS&at_campaign=rss",
@@ -526,28 +1461,6 @@
     "feed_name": "BBC 英超专栏",
     "summary": "布拉德利·巴尔科拉攻入他在英超的首粒进球，为利物浦戏剧性地在补时阶段拿下胜利，让苦苦挣扎的桑德兰雪上加霜。",
     "published_dt_iso": "2026-12-03T06:31:31+08:00"
-  },
-  {
-    "title": "Newcastle latest: Jaissle looking forward to 'special' derby day after Man Utd win",
-    "title_zh": "纽卡斯尔最新消息：在战胜曼联后，雅斯勒期待“特别”的德比日",
-    "link": "https://www.skysports.com/football/live-blog/12040/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-    "date": "2026-12-02",
-    "published_time": "17:00",
-    "source": "天空体育",
-    "feed_name": "天空体育(转会中心)",
-    "summary": "",
-    "published_dt_iso": "2026-12-02T17:00:00+08:00"
-  },
-  {
-    "title": "Forest latest: We need to respect point at Hull, says Glasner",
-    "title_zh": "森林队最新消息：格拉斯纳表示，我们需要尊重与赫尔城的平局",
-    "link": "https://www.skysports.com/football/live-blog/12040/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-    "date": "2026-12-03",
-    "published_time": "07:17",
-    "source": "天空体育",
-    "feed_name": "天空体育(转会中心)",
-    "summary": "",
-    "published_dt_iso": "2026-12-03T07:17:00+08:00"
   },
   {
     "title": "Could late win over Palace be turning point for Chelsea and Alonso?",
@@ -594,28 +1507,6 @@
     "published_dt_iso": "2026-12-03T06:47:00+08:00"
   },
   {
-    "title": "'Horror show' defending costs Man Utd at Newcastle",
-    "title_zh": "曼联在纽卡斯尔的比赛中因“糟糕的防守”付出代价",
-    "link": "https://www.skysports.com/football/newcastle-united-vs-manchester-united/report/559572",
-    "date": "2026-12-03",
-    "published_time": "06:22",
-    "source": "天空体育",
-    "feed_name": "天空体育(转会中心)",
-    "summary": "曼联的“噩梦般”防守让他们在纽卡斯尔以 1-2 落败，他们等待英超胜利的漫长煎熬已持续了 11 场比赛。",
-    "published_dt_iso": "2026-12-03T06:22:00+08:00"
-  },
-  {
-    "title": "Arsenal held to fourth straight draw as Brentford strike late",
-    "title_zh": "阿森纳因布伦特福德的最后绝杀而连续第四场战平",
-    "link": "https://www.skysports.com/football/brentford-vs-arsenal/report/559566",
-    "date": "2026-11-30",
-    "published_time": "19:00",
-    "source": "天空体育",
-    "feed_name": "天空体育(转会中心)",
-    "summary": "阿森纳被逼平，这是他们连续第四场平局。布伦特福德的当戈·瓦塔拉在比赛后期扳平比分，为“蜜蜂军团”保住 1-1 的平局，并将“枪手”在英超积分榜榜首的领先优势缩小到 4 分。",
-    "published_dt_iso": "2026-11-30T19:00:00+08:00"
-  },
-  {
     "title": "The Premier League Big Six is broken – so who belongs in it now?",
     "title_zh": "英超六大豪门已不复存在——那么现在谁是其中的一员呢？",
     "link": "https://www.skysports.com/football/news/11661/13618664/is-the-big-six-era-over-in-the-premier-league-spurs-man-utd-chelsea-at-risk-as-aston-villa-rise-between-the-lines",
@@ -627,17 +1518,6 @@
     "published_dt_iso": "2026-12-01T18:01:00+08:00"
   },
   {
-    "title": "Arsenal latest: Arteta 'p***** off' at late Brentford equaliser",
-    "title_zh": "阿森纳最新消息：阿尔特塔对布伦特福德的绝平进球“气疯了”",
-    "link": "https://www.skysports.com/football/live-blog/11661/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-    "date": "2026-12-03",
-    "published_time": "07:20",
-    "source": "天空体育",
-    "feed_name": "天空体育(英超)",
-    "summary": "",
-    "published_dt_iso": "2026-12-03T07:20:00+08:00"
-  },
-  {
     "title": "Barcola bags 95th-minute winner for Liverpool to sink Sunderland",
     "title_zh": "巴尔科拉在第 95 分钟攻入制胜球，利物浦击败桑德兰",
     "link": "https://www.skysports.com/football/liverpool-vs-sunderland/report/559570",
@@ -647,17 +1527,6 @@
     "feed_name": "天空体育(英超)",
     "summary": "布拉德利·巴尔科拉的英超首粒进球成为利物浦在第 95 分钟的制胜球，使他们在安菲尔德以 2-1 险胜顽强的桑德兰队。",
     "published_dt_iso": "2026-12-03T06:39:00+08:00"
-  },
-  {
-    "title": "Could late win over Palace be turning point for Chelsea and Alonso?",
-    "title_zh": "对水晶宫的绝杀胜利会成为切尔西和阿隆索的转折点吗？",
-    "link": "https://www.skysports.com/football/news/11661/13619340/chelsea-2-1-crystal-palace-could-dramatic-late-victory-be-turning-point-for-xabi-alonso-at-stamford-bridge",
-    "date": "2026-12-03",
-    "published_time": "07:04",
-    "source": "天空体育",
-    "feed_name": "天空体育(英超)",
-    "summary": "通常在场边非常沉着的哈维·阿隆索，在埃斯特瓦奥为切尔西攻入制胜球，在补时阶段上演惊天逆转击败水晶宫时，也无法保持冷静。",
-    "published_dt_iso": "2026-12-03T07:04:00+08:00"
   },
   {
     "title": "Chelsea stage stunning stoppage-time comeback to beat Crystal Palace",
@@ -935,116 +1804,6 @@
     "published_dt_iso": "2026-12-02T22:41:16+08:00"
   },
   {
-    "title": "英伟达董事会不考虑恢复黄仁勋的CEO职位",
-    "title_zh": "",
-    "link": "https://www.ftchinese.com/story/001111390",
-    "date": "2026-11-17",
-    "published_time": "00:00",
-    "source": "FT中文网",
-    "feed_name": "FT中文网",
-    "summary": "特朗普表示对黄仁勋复出持开放态度。董事会表示，在遴选新任首席执行官时，将同时考虑内部和外部候选人。",
-    "published_dt_iso": "2026-11-17T00:00:00+08:00"
-  },
-  {
-    "title": "克里姆林宫希望中美俄会晤后发表“联合声明”",
-    "title_zh": "",
-    "link": "https://www.ftchinese.com/story/001111389",
-    "date": "2026-11-17",
-    "published_time": "00:00",
-    "source": "FT中文网",
-    "feed_name": "FT中文网",
-    "summary": "特朗普、习近平和普京将在周四举行史无前例的三方会晤，这已引起国际社会的密切关注。",
-    "published_dt_iso": "2026-11-17T00:00:00+08:00"
-  },
-  {
-    "title": "科技投资者：“成功和名望”损害硅谷企业领导水平",
-    "title_zh": "",
-    "link": "https://www.ftchinese.com/story/001111388",
-    "date": "2026-11-17",
-    "published_time": "00:00",
-    "source": "FT中文网",
-    "feed_name": "FT中文网",
-    "summary": "英国知名基金经理安德森严厉批评硅谷盛行的“强势创始人-领导者”模式。他警告，黄仁勋和马斯克等人的超级明星地位有损企业领导水平。",
-    "published_dt_iso": "2026-11-17T00:00:00+08:00"
-  },
-  {
-    "title": "欧盟再度推动AI治理全球协议",
-    "title_zh": "",
-    "link": "https://www.ftchinese.com/story/001111386",
-    "date": "2026-11-17",
-    "published_time": "00:00",
-    "source": "FT中文网",
-    "feed_name": "FT中文网",
-    "summary": "欧盟迄今未能说服特朗普加入一项关于AI治理的国际协议。然而，特朗普在中期选举中受挫，一定程度上突显了美国选民对AI和数据中心的担忧。",
-    "published_dt_iso": "2026-11-17T00:00:00+08:00"
-  },
-  {
-    "title": "极地涡旋提前崩溃令人担忧寒冬",
-    "title_zh": "",
-    "link": "https://www.ftchinese.com/story/001111375",
-    "date": "2026-11-16",
-    "published_time": "00:00",
-    "source": "FT中文网",
-    "feed_name": "FT中文网",
-    "summary": "通常困住北极冷空气的极地涡旋出现有记录以来最早的冬季崩溃，科学家担心欧洲、北美和北亚出现极度寒冷干燥的天气，但目前影响尚不明确。",
-    "published_dt_iso": "2026-11-16T00:00:00+08:00"
-  },
-  {
-    "title": "纽约社会主义者组织支持奥卡西奥",
-    "title_zh": "",
-    "link": "https://www.ftchinese.com/story/001111373",
-    "date": "2026-11-16",
-    "published_time": "00:00",
-    "source": "科尔特斯竞选总统",
-    "feed_name": "FT中文网",
-    "summary": "37岁的奥卡西奥-科尔特斯是新一代左翼代表人物，得到美国民主社会主义者协会纽约市分会的支持。她本人尚未表态会否竞选总统。",
-    "published_dt_iso": "2026-11-16T00:00:00+08:00"
-  },
-  {
-    "title": "俄罗斯要求欧洲挑选一名代表参与俄乌和谈",
-    "title_zh": "",
-    "link": "https://www.ftchinese.com/story/001111372",
-    "date": "2026-11-16",
-    "published_time": "00:00",
-    "source": "FT中文网",
-    "feed_name": "FT中文网",
-    "summary": "按照俄方设想，这一人选还必须获得普京的认可。此前特朗普女婿库什纳在莫斯科与俄总统会面后称，普京愿“尝试”让欧洲参与谈判。",
-    "published_dt_iso": "2026-11-16T00:00:00+08:00"
-  },
-  {
-    "title": "英伟达风波引发芯片出口限制担忧，中国AI企业股价大跌",
-    "title_zh": "",
-    "link": "https://www.ftchinese.com/story/001111367",
-    "date": "2026-11-13",
-    "published_time": "00:00",
-    "source": "FT中文网",
-    "feed_name": "FT中文网",
-    "summary": "现已辞职的英伟达CEO黄仁勋此前一直支持美国继续对华销售芯片。",
-    "published_dt_iso": "2026-11-13T00:00:00+08:00"
-  },
-  {
-    "title": "台湾九合一选举：国民党丢六县市，郑丽文鞠躬道歉但未提辞职",
-    "title_zh": "",
-    "link": "https://www.bbc.com/zhongwen/articles/cqx2e55k1z8eo/trad?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-02",
-    "published_time": "17:47",
-    "source": "BBC",
-    "feed_name": "BBC 中文",
-    "summary": "面对党内逼退声浪，国民党主席郑丽文首度为地方选举失利致歉，但未提辞职。",
-    "published_dt_iso": "2026-12-02T17:47:00+08:00"
-  },
-  {
-    "title": "股神巴菲特逝世：“世界上最伟大的投资者”承诺捐出自己的财富",
-    "title_zh": "",
-    "link": "https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/trad?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-02",
-    "published_time": "11:34",
-    "source": "BBC",
-    "feed_name": "BBC 中文",
-    "summary": "这位被誉为“奥马哈圣贤”的美国慈善家敦促其他亿万富翁捐出他们的大部分财富。",
-    "published_dt_iso": "2026-12-02T11:34:06+08:00"
-  },
-  {
     "title": "辉达黄仁勋美国国会作证：不认为曾向黄乐泄漏感资讯",
     "title_zh": "",
     "link": "https://www.bbc.com/zhongwen/articles/cqx2xe7x66n2o/trad?at_medium=RSS&at_campaign=rss",
@@ -1054,17 +1813,6 @@
     "feed_name": "BBC 中文",
     "summary": "Nvidia黄仁勋在国会山庄接受委员质询。他不认为自己向黄乐提供过敏感资讯，并承认在个人生活方面犯下的错误。特朗普（川普）称其声明诚实。",
     "published_dt_iso": "2026-12-02T12:50:00+08:00"
-  },
-  {
-    "title": "金正恩国事访问中国并与习近平会谈 目前我们都知道什么",
-    "title_zh": "",
-    "link": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-02",
-    "published_time": "09:55",
-    "source": "BBC",
-    "feed_name": "BBC 中文",
-    "summary": "据中国央视报道，朝鲜（北韩）领导人金正恩与中国国家主席习近平在北京举行的双边会谈已经结束。对于这次访华，目前我们都知道什么？",
-    "published_dt_iso": "2026-12-02T09:55:12+08:00"
   },
   {
     "title": "“心流”为何是幸福的关键？要如何进入状态？",
@@ -1111,28 +1859,6 @@
     "published_dt_iso": "2026-11-29T18:46:38+08:00"
   },
   {
-    "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
-    "title_zh": "特朗普权衡下一步行动之际，伊朗在霍尔木兹海峡袭击船只和美国无人机",
-    "link": "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html",
-    "date": "2026-12-03",
-    "published_time": "05:42",
-    "source": "纽约时报",
-    "feed_name": "纽约时报",
-    "summary": "美国官员将霍尔木兹海峡的局势描述为“已得到控制”，并且很少提及无人机损失的情况。",
-    "published_dt_iso": "2026-12-03T05:42:18+08:00"
-  },
-  {
-    "title": "Democrats Cool to Shutdown Fight Over Defunding the Iran War",
-    "title_zh": "民主党对因削减伊朗战争经费而引发的停摆斗争态度冷淡",
-    "link": "https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html",
-    "date": "2026-12-03",
-    "published_time": "05:27",
-    "source": "纽约时报",
-    "feed_name": "纽约时报",
-    "summary": "虽然该党在结束冲突的问题上团结一致，但许多民主党参议员似乎不愿意因一项削减战争资金的提案而迫使政府关门。",
-    "published_dt_iso": "2026-12-03T05:27:18+08:00"
-  },
-  {
     "title": "The Most Glaring Contradiction in Jensen Huang’s Interview With Congress",
     "title_zh": "黄仁勋接受国会质询时最明显的矛盾之处",
     "link": "https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html",
@@ -1142,50 +1868,6 @@
     "feed_name": "纽约时报",
     "summary": "周二，立法者分享了英伟达首席执行官采访中的披露内容。最值得注意的是，他声称对被指控走私其芯片的关键客户缺乏了解。",
     "published_dt_iso": "2026-12-03T03:55:39+08:00"
-  },
-  {
-    "title": "Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference",
-    "title_zh": "黄仁勋惊喜亮相英伟达GTC大会，令观众大感意外",
-    "link": "https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html",
-    "date": "2026-12-03",
-    "published_time": "02:55",
-    "source": "纽约时报",
-    "feed_name": "纽约时报",
-    "summary": "在国会山的一次次会晤和作证之间，黄先生像往常一样谈论着自己公司的产品。",
-    "published_dt_iso": "2026-12-03T02:55:01+08:00"
-  },
-  {
-    "title": "On Trump and Nvidia, Rubio Walks a Delicate Line",
-    "title_zh": "在特朗普和英伟达之间，鲁比奥走钢丝",
-    "link": "https://www.nytimes.com/2026/12/02/us/politics/nvidia-rubio-china.html",
-    "date": "2026-12-03",
-    "published_time": "06:44",
-    "source": "纽约时报",
-    "feed_name": "纽约时报",
-    "summary": "国务卿马可·卢比奥一直公开批评中国政府。但他大多避而不谈有关这家芯片制造商丑闻的问题。",
-    "published_dt_iso": "2026-12-03T06:44:26+08:00"
-  },
-  {
-    "title": "Supreme Court Seems Skeptical of Bans on AR",
-    "title_zh": "最高法院似乎对增强现实（AR）禁令持怀疑态度",
-    "link": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html",
-    "date": "2026-12-03",
-    "published_time": "05:26",
-    "source": "纽约时报",
-    "feed_name": "纽约时报",
-    "summary": "两起与第二修正案相关的重大案件正在检验州法律和地方法律的合宪性，其中包括康涅狄格州在桑迪胡克小学大规模枪击事件后通过的一项法律。",
-    "published_dt_iso": "2026-12-03T05:26:28+08:00"
-  },
-  {
-    "title": "7 Takeaways From the Supreme Court Arguments Over AR",
-    "title_zh": "关于增强现实（AR）的最高法院辩论的7大要点",
-    "link": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
-    "date": "2026-12-03",
-    "published_time": "05:52",
-    "source": "纽约时报",
-    "feed_name": "纽约时报",
-    "summary": "大法官们难以找到合适的法律标准来确定州和地方的武器禁令是否违反第二修正案。",
-    "published_dt_iso": "2026-12-03T05:52:33+08:00"
   },
   {
     "title": "How Iceland Raced to Save Sailors From a Disaster in Icy Waters",
