@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">27,610.99</span>
-      <span class="ticker-change up">▲ +0.89%</span>
+      <span class="ticker-price ticker-down">27,023.04</span>
+      <span class="ticker-change down">▼ -2.13%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-04 09:19:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-05 00:18:32（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6724</span>
+      <span class="ticker-price ticker-up">6.6647</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 17:35:53（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 00:18:24（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,639.08 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -94.19 (-2.52%)</span>
+      <span class="ticker-price ticker-up">$3,758.23 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change up">▲ +24.96 (+0.67%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 17:35:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 00:18:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥781.60 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -3.60 (-0.46%)</span>
+      <span class="ticker-price ticker-up">¥805.10 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change up">▲ +23.37 (+2.99%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 15:30:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 00:18:09（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$90.86 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -2.08 (-2.24%)</span>
+      <span class="ticker-price ticker-down">$90.76 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -2.18 (-2.35%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 17:36:01（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 00:18:35（非实时）</div>
   </div>
 </div>
 
@@ -437,25 +437,85 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">3 条精选资讯</span>
+      <span class="news-category-count">13 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-04/10742478.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网伦敦12月4日电 (记者 欧阳开宇)英国前王子安德鲁·蒙巴顿-温莎3日被伦敦金融城法团正式剥夺荣誉市民称号。此前金融城方面曾发函，请他主动交还这一称号，但安德鲁始终没有回应。" data-title="英国前王子安德鲁被剥夺伦敦金融城荣誉市民称号" data-date="12-04 10:31" data-source="中国新闻网">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="特朗普总统的次子加入风险投资行业，与他的哥哥一道，引发了新的利益冲突问题。" data-title="Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals" data-date="12-05 00:04" data-source="纽约时报">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-04 10:31</span>
-          <span class="news-item-title">英国前王子安德鲁被剥夺伦敦金融城荣誉市民称号</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-05 00:04</span>
+          <span class="news-item-title">Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/036/752.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 4 日消息，受《GTA6》销量刺激影响，索尼目前已在美国官网开放翻新款 PlayStation 5 Slim 游戏主机预订，提供数字版和光驱版两种配置，售价分别为 499 美元（IT之家注：现汇率约合 3,330 元人民币）和 549 美元（现汇率约合 3,664 元人民币），相比全新机型均便宜 100 美元（现汇率约合 667.4 元人民币）（。两款主机预计将于 12 月 18 日发货，有望赶在圣诞假期前送达。其中，PS5 Slim 数字版附赠红色 DualSense 无线控制器，光驱版则附赠黑色控制器。两款翻新主机均由索尼官方提供 12 个月保修服务，与全新产品的保修期限相同。索尼表示，这些翻新产品可能存在轻微外观瑕疵，且不包含展示图片中出现的立式支架。对于近期打算购" data-title="索尼开始销售官方翻新款 PS5 Slim 游戏机，比全新机型便宜约 100 美元" data-date="12-04 10:12" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/037/313.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 4 日消息，美股科技股及半导体板块今日遭遇明显抛售。在英伟达因可能推迟提交季度 10-Q 文件的消息承压而开盘下跌 9% 后，AMD、博通、英特尔等芯片股也同步走低，一度跌超 8% 以上，费城半导体指数下跌 7.03%。英伟达股价当日大幅下跌后，博通、AMD、CoreWeave 等 AI 相关企业股价也出现下跌。美联社指出，投资者对人工智能领域巨额投入能否带来足够回报的担忧，进一步影响了相关股票表现。" data-title="美股科技股现抛售潮，英伟达、AMD、博通、英特尔等芯片股集体跌超 8%" data-date="12-04 23:59" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-04 10:12</span>
-          <span class="news-item-title">索尼开始销售官方翻新款 PS5 Slim 游戏机，比全新机型便宜约 100 美元</span>
+          <span class="news-item-date">12-04 23:59</span>
+          <span class="news-item-title">美股科技股现抛售潮，英伟达、AMD、博通、英特尔等芯片股集体跌超 8%</span>
         </a>
-        <a class="news-item" href="https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming" target="_blank" rel="noopener" data-cat="caijing" data-summary="Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch&#39;s current CEO, said he would be stepping down. Gillett, who in 2019 published a blog post titled &quot;How Gaming Prepared Me for the Business […]" data-title="Twitch’s new CEO says gaming prepared him to become an executive" data-date="12-04 05:33" data-source="The Verge">
+        <a class="news-item" href="https://www.ithome.com/1/037/312.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 4 日消息，英伟达美股股价 12 月 4 日大幅下跌，截至IT之家发稿跌幅超过 9%。大部分财经媒体认为，此次市场抛售与英伟达公司可能推迟向美国证券交易委员会（SEC）提交季度财务报告 10-Q 文件的消息有关。Semafor 记者 Rohan Goswami 今日在 X 上发文称，英伟达预计将推迟提交季度 10-Q 文件。路透社称，相关消息传出后，英伟达股价在盘前交易中跌幅超过 6%；公司当时尚未回应路透社的置评请求。英伟达此次需要提交的是截至 10 月 25 日的第三财季 10-Q 报告。公司已于 11 月 17 日公布该季度业绩。按美国证券监管要求，大型加速申报企业通常需要在财季结束后 40 天内提交季度报告，因此 12 月 4 日是此次报告的提交期限。英伟达 CE" data-title="英伟达美股跌超 9%，公司预计将推迟提交季度财务报告 10" data-date="12-04 23:54" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-04 05:33</span>
-          <span class="news-item-title">Twitch’s new CEO says gaming prepared him to become an executive</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-04 23:54</span>
+          <span class="news-item-title">英伟达美股跌超 9%，公司预计将推迟提交季度财务报告 10</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-04/10743122.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社伦敦12月4日电 (记者 欧阳开宇)经济合作与发展组织(OECD)4日发布最新经济展望报告，上调英国未来数年经济增长预期，指出英国经济韧性超预期，今明两年增速均将跑赢欧元区整体水平。" data-title="经合组织上调英国经济增长预期" data-date="12-04 23:49" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-04 23:49</span>
+          <span class="news-item-title">经合组织上调英国经济增长预期</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-04/10743117.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社东京12月4日电 (记者 朱晨曦)日本经济产业大臣赤泽亮正4日表示，由于对外宣传和推广机构“酷日本”亏损严重，日本政府拟提前撤销该机构，时间预计在2028年前后。" data-title="日本外宣机构“酷日本”将被撤销" data-date="12-04 23:46" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-04 23:46</span>
+          <span class="news-item-title">日本外宣机构“酷日本”将被撤销</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market" target="_blank" rel="noopener" data-cat="caijing" data-summary="由于持续的供应链问题，Valve在备货Steam Deck方面举步维艰，而AMD则重新推出了面向经济型笔记本电脑的APU——Ryzen 5 7525U。" data-title="AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops" data-date="12-04 22:45" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-04 22:45</span>
+          <span class="news-item-title">AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-04/10743115.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="当地时间12月4日，联合国粮食及农业组织(粮农组织)发布的数据显示，受食糖和谷物价格回落影响，11月全球食品价格指数平均为132.0点，较10月修订值下降1.3%。这一指数仍比去年同期高5.4%，比2022年3月的历史峰值低17.6%。" data-title="联合国粮农组织：11月全球食品价格指数环比下降1.3%" data-date="12-04 22:43" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-04 22:43</span>
+          <span class="news-item-title">联合国粮农组织：11月全球食品价格指数环比下降1.3%</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/037/291.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 4 日消息，当地时间 12 月 3 日，印度钢铁巨头 JSW 集团旗下 JSW Motors 在孟买发布了其首款自主品牌车型 Combat，并计划在 2027 年销售 10 万辆 Combat。JSW Combat 提供 JX5 和 JX7 两个版本，售价分别为 409.9 万卢比（IT之家注：现汇率约合 29.4 万元人民币）和 429.9 万卢比（现汇率约合 30.8 万元人民币）。据路透社报道，这辆插混 SUV 基于奇瑞捷途 T2 打造，显示出 JSW 在进入汽车市场初期仍高度依赖中国汽车产业链。其动力系统由 1.5T 涡轮增压汽油发动机、两台电动机和 18.4kWh 磷酸铁锂电池组成，综合输出功率约为 355 至 359 马力，综合续航里程超 1100 公里，纯电" data-title="印度钢铁巨头 JSW 下场造车，结果首款车型 Combat 从平台到零件全来自中国" data-date="12-04 22:27" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-04 22:27</span>
+          <span class="news-item-title">印度钢铁巨头 JSW 下场造车，结果首款车型 Combat 从平台到零件全来自中国</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-04/10743105.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网兰州12月4日电 (戴文昌)初冬时节，兰州经开区收费站寒风阵阵，一条崭新高速公路沿黄土塬起伏延展。4日，由中铁城投投资建设的G1816乌玛高速兰州中通道北环路连接线23.4公里路段建成通车仪式举行，项目累计通车里程达到41.7公里，新区南收费站至兰州北环路单程车程缩短约半小时。" data-title="黄土塬上“绣”通途 兰州中通道缘何先行通车" data-date="12-04 22:26" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-04 22:26</span>
+          <span class="news-item-title">黄土塬上“绣”通途 兰州中通道缘何先行通车</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/pc-components/ssds/enterprise-ssd-roadmaps-examined-245tb-drives-shipping-now-512tb-dated-for-2027-and-the-race-to-100-million-iops-rests-on-pcie-7-0" target="_blank" rel="noopener" data-cat="caijing" data-summary="从 NAND 制造商到 DapuStor、群联和 FADU，按日期列出大型企业级 SSD 路线图在容量和速度方面的表现。" data-title="Enterprise SSD roadmaps examined: who has dated 512TB drives and 100 million IOPS" data-date="12-04 21:00" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-04 21:00</span>
+          <span class="news-item-title">Enterprise SSD roadmaps examined: who has dated 512TB drives and 100 million IOPS</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/04/us/ilhan-omar-husband-investigation-cannabis.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="一份传票显示，联邦调查人员正在仔细审查一起涉及明尼苏达州民主党议员丈夫蒂姆·迈内特（Tim Mynett）和一家大麻企业的诉讼。" data-title="Subpoena Suggests Prosecutors Are Investigating Ilhan Omar’s Husband" data-date="12-04 18:02" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-04 18:02</span>
+          <span class="news-item-title">Subpoena Suggests Prosecutors Are Investigating Ilhan Omar’s Husband</span>
+        </a>
+        <a class="news-item" href="https://www.qbitai.com/2026/12/514970.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行" data-title="SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇" data-date="12-04 14:29" data-source="量子位">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-techcrunch">🧠 量子位</span>
+          <span class="news-item-date">12-04 14:29</span>
+          <span class="news-item-title">SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇</span>
+        </a>
+        <a class="news-item" href="https://www.qbitai.com/2026/12/514935.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="2026企业家博鳌论坛系列活动在海南博鳌举行" data-title="面壁智能周树峰：密度定律推动智能从云端走向端侧" data-date="12-04 14:24" data-source="量子位">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-techcrunch">🧠 量子位</span>
+          <span class="news-item-date">12-04 14:24</span>
+          <span class="news-item-title">面壁智能周树峰：密度定律推动智能从云端走向端侧</span>
         </a>
   </div>
 </div>
@@ -470,4 +530,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-04 10:36（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-05 00:16（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
