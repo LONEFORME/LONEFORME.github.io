@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,664.02</span>
-      <span class="ticker-change down">▼ -0.10%</span>
+      <span class="ticker-price ticker-down">3,651.58</span>
+      <span class="ticker-change down">▼ -0.34%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-03 15:35:57（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-04 10:37:57（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">11,035.20</span>
-      <span class="ticker-change down">▼ -0.25%</span>
+      <span class="ticker-price ticker-down">10,991.44</span>
+      <span class="ticker-change down">▼ -0.40%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-03 15:00:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-04 10:37:57（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">2,464.51</span>
-      <span class="ticker-change down">▼ -0.80%</span>
+      <span class="ticker-price ticker-down">2,452.87</span>
+      <span class="ticker-change down">▼ -0.47%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-03 15:00:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-04 10:37:57（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">1,383.20</span>
-      <span class="ticker-change down">▼ -1.04%</span>
+      <span class="ticker-price ticker-up">1,383.61</span>
+      <span class="ticker-change up">▲ +0.03%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-03 15:35:39（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-04 10:38:00（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,517.81</span>
-      <span class="ticker-change down">▼ -0.64%</span>
+      <span class="ticker-price ticker-up">3,548.87</span>
+      <span class="ticker-change up">▲ +0.88%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">27,667.48</span>
-      <span class="ticker-change up">▲ +1.10%</span>
+      <span class="ticker-price ticker-up">27,610.99</span>
+      <span class="ticker-change up">▲ +0.89%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-04 01:10:54（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-04 06:30:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">6.6618</span>
-      <span class="ticker-change down">▼ -0 bp</span>
+      <span class="ticker-price ticker-up">6.6633</span>
+      <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 01:10:48（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 10:37:55（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,743.35 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +82.77 (+2.26%)</span>
+      <span class="ticker-price ticker-down">$3,709.39 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -23.88 (-0.64%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 01:10:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 10:37:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">¥801.12 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change up">▲ +15.92 (+2.03%)</span>
+      <span class="ticker-price ticker-up">¥794.96 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change up">▲ +9.76 (+1.24%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 01:10:36（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 10:37:55（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">22,536.62</span>
-      <span class="ticker-change down">▼ -0.56%</span>
+      <span class="ticker-price ticker-up">22,558.85</span>
+      <span class="ticker-change up">▲ +0.10%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$93.91 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -1.42 (-1.49%)</span>
+      <span class="ticker-price ticker-down">$92.35 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -0.59 (-0.64%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 01:11:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 10:37:59（非实时）</div>
   </div>
 </div>
 
@@ -437,55 +437,25 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">8 条精选资讯</span>
+      <span class="news-category-count">3 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.ithome.com/1/036/630.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 3 日消息，12 月 1 日，阿里巴巴旗下跨境电商平台速卖通（AliExpress）与比亚迪在 2026 年上海法兰克福汽配展期间宣布达成海外市场合作。比亚迪官方旗舰店已在速卖通上线，首批上架两款车型，并加入平台 Brand+ 品牌出海项目，首站选择英国。速卖通表示，未来还将为更多中国新能源汽车品牌提供覆盖海外市场的全链路品牌营销解决方案。在黑五期间，英国速卖通用户可在线购买 Dolphin G DM-i 与 Atto 2 DM-i 两款车型，前 100 名通过 App 预订符合条件的用户，1,000 英镑（现汇率约合 8,682 元人民币）订金可直接抵扣车价；另获 200 英镑（现汇率约合 1,736 元人民币）购物金，以两张 100 英镑（现汇率约合 868.2 元人" data-title="阿里速卖通与比亚迪达成出海合作，首站落地英国并上架两款车型" data-date="12-03 22:21" data-source="IT之家">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-04/10742478.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网伦敦12月4日电 (记者 欧阳开宇)英国前王子安德鲁·蒙巴顿-温莎3日被伦敦金融城法团正式剥夺荣誉市民称号。此前金融城方面曾发函，请他主动交还这一称号，但安德鲁始终没有回应。" data-title="英国前王子安德鲁被剥夺伦敦金融城荣誉市民称号" data-date="12-04 10:31" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-04 10:31</span>
+          <span class="news-item-title">英国前王子安德鲁被剥夺伦敦金融城荣誉市民称号</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/036/752.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 4 日消息，受《GTA6》销量刺激影响，索尼目前已在美国官网开放翻新款 PlayStation 5 Slim 游戏主机预订，提供数字版和光驱版两种配置，售价分别为 499 美元（IT之家注：现汇率约合 3,330 元人民币）和 549 美元（现汇率约合 3,664 元人民币），相比全新机型均便宜 100 美元（现汇率约合 667.4 元人民币）（。两款主机预计将于 12 月 18 日发货，有望赶在圣诞假期前送达。其中，PS5 Slim 数字版附赠红色 DualSense 无线控制器，光驱版则附赠黑色控制器。两款翻新主机均由索尼官方提供 12 个月保修服务，与全新产品的保修期限相同。索尼表示，这些翻新产品可能存在轻微外观瑕疵，且不包含展示图片中出现的立式支架。对于近期打算购" data-title="索尼开始销售官方翻新款 PS5 Slim 游戏机，比全新机型便宜约 100 美元" data-date="12-04 10:12" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-03 22:21</span>
-          <span class="news-item-title">阿里速卖通与比亚迪达成出海合作，首站落地英国并上架两款车型</span>
+          <span class="news-item-date">12-04 10:12</span>
+          <span class="news-item-title">索尼开始销售官方翻新款 PS5 Slim 游戏机，比全新机型便宜约 100 美元</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-03/10742325.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="语言是时代的传感器。12月1日，《咬文嚼字》编辑部发布“2026年十大流行语”，其中词元、中国购物开箱(China Haul)、一人公司等流行语反映出中国经济发展的新变化、新特点、新动能。" data-title="从“2026年十大流行语”看中国经济新动能" data-date="12-03 21:53" data-source="中国新闻网">
+        <a class="news-item" href="https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming" target="_blank" rel="noopener" data-cat="caijing" data-summary="Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch&#39;s current CEO, said he would be stepping down. Gillett, who in 2019 published a blog post titled &quot;How Gaming Prepared Me for the Business […]" data-title="Twitch’s new CEO says gaming prepared him to become an executive" data-date="12-04 05:33" data-source="The Verge">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-03 21:53</span>
-          <span class="news-item-title">从“2026年十大流行语”看中国经济新动能</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-03/10742295.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社曼谷12月3日电(王茜 李映民)泰国国家旅游局3日启动“100泰铢游泰国”促销项目，鼓励民众在工作日出游，带动国内旅游消费。活动联合全国170多家旅游相关企业，涉及酒店、度假村、餐饮、旅游景点及活动、健康与美容服务等领域。" data-title="泰国启动“100泰铢游泰国”项目提振旅游市场" data-date="12-03 21:48" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-03 21:48</span>
-          <span class="news-item-title">泰国启动“100泰铢游泰国”项目提振旅游市场</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/036/431.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 3 日消息，蔚来 12 月 1 日发布 2026 年三季度财报，第三季度总营收 339.6 亿元，同比增长 55.8%；实现经营利润 1.2 亿元，净利润 8.4 亿元，连续四个季度盈利。财报发布后，蔚来举办小范围媒体沟通会，蔚来创始人、董事长、CEO 李斌，蔚来联合创始人、总裁秦力洪与媒体对话。据新浪科技报道，李斌提到，蔚来旗下三个品牌在各自的细分市场坚持高端定位，并取得了份额的持续提升，前三个季度都是同比量价齐升。从蔚来品牌来看，今年 1 到 10 月份，在成交价 35 万以上的乘用车市场，是不分能源形式位列第一。成交价 30 万以上的新能源市场，蔚来品牌销量占比是 17.4% 也是位列第一。纯电市场，成交价 30 万以上的纯电市场，销量占比接近 40%，这个领先优势" data-title="李斌：三季度蔚来品牌中国平均成交价 43.2 万元，在主流高端品牌排名第一" data-date="12-03 17:08" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-03 17:08</span>
-          <span class="news-item-title">李斌：三季度蔚来品牌中国平均成交价 43.2 万元，在主流高端品牌排名第一</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-03/10742109.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网深圳12月3日电 (索有为 胡俊瑶)2026第八届“第三只眼看中国”国际短视频大赛“跨视界叙中国”创作分享会3日在深圳前海5号楼举行。来自媒体、高校、企业等领域的专家学者和一线创作者，围绕城市国际传播、跨文化影像叙事、企业品牌出海展开三场圆桌对话。" data-title="“第三只眼看中国”短视频大赛分享会聚焦跨文化叙事" data-date="12-03 17:02" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-03 17:02</span>
-          <span class="news-item-title">“第三只眼看中国”短视频大赛分享会聚焦跨文化叙事</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/036/056.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 3 日消息，Perplexity 公司在当地时间周三发布一份详尽的事件复盘报告称，11 月第一周，该公司抵御了一场持续不断、由 AI 加持的网络攻击。大致来看，这是一个并不陌生的攻击套路：攻击者花费数日时间悄悄收集账号凭证，之后向 Perplexity 的服务器大量发送权限提升尝试请求，意图获取足够权限，接管这家企业的亚马逊 Bedrock 账号。这件事特别的地方在于，Perplexity 找到了一台指挥本次攻击的控制服务器，这台服务器被直接暴露在公网当中，也因此让该公司得以十分完整地看清这次攻击行动的全貌。攻击者使用一款名为 Cairn 的开源攻击框架实施进攻，这款框架和近几周引发大量安全事故的 Artex 框架性质相近。IT之家注意到，至少还有另外两家企业遭到了同类攻" data-title="Perplexity 成功抵御 AI 驱动的网络攻击，还摸清了攻击者全套运作细节" data-date="12-03 06:44" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-03 06:44</span>
-          <span class="news-item-title">Perplexity 成功抵御 AI 驱动的网络攻击，还摸清了攻击者全套运作细节</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-02/10741735.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社圣保罗12月2日电 巴西地理统计局2日公布的数据显示，今年第三季度，巴西国内生产总值(GDP)环比下降0.4%，为2021年第二季度以来首次出现季度萎缩，结束连续20个季度增长态势。" data-title="巴西第三季度经济环比下降0.4%" data-date="12-02 23:45" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-02 23:45</span>
-          <span class="news-item-title">巴西第三季度经济环比下降0.4%</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-02/10741731.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="国家气候中心最新监测显示，当前赤道中东太平洋海温仍在高位波动，厄尔尼诺事件处于峰值期。10月，尼诺3.4区海温距平指数为3.34℃，8月至10月海温距平滑动平均值2.96℃。11月，厄尔尼诺海温指数约为3.3℃，预计12月将持续处于峰值状态。此次厄尔尼诺事件强度已超过2014年至2016年的厄尔尼诺事件，为1950年有监测记录以来最强。" data-title="超强厄尔尼诺峰值状态持续！今冬至明夏极端天气风险上升" data-date="12-02 23:19" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-02 23:19</span>
-          <span class="news-item-title">超强厄尔尼诺峰值状态持续！今冬至明夏极端天气风险上升</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-04 05:33</span>
+          <span class="news-item-title">Twitch’s new CEO says gaming prepared him to become an executive</span>
         </a>
   </div>
 </div>
@@ -500,4 +470,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-03 23:10（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-04 10:36（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
