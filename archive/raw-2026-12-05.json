@@ -1,5 +1,27 @@
 [
   {
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "title_zh": "",
+    "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "date": "2026-12-05",
+    "published_time": "05:02",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+    "published_dt_iso": "2026-12-05T05:02:42+08:00"
+  },
+  {
+    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+    "title_zh": "",
+    "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+    "date": "2026-12-05",
+    "published_time": "02:52",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+    "published_dt_iso": "2026-12-05T02:52:15+08:00"
+  },
+  {
     "title": "The biggest obstacle to runaway AI is paying for compute",
     "title_zh": "人工智能失控的最大障碍是计算成本",
     "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
@@ -66,26 +88,48 @@
     "published_dt_iso": "2026-12-04T03:52:11+08:00"
   },
   {
-    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-    "title_zh": "“董事会没有要求我离开。”Jensen Huang表示。",
-    "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-    "date": "2026-12-04",
-    "published_time": "01:36",
-    "source": "TechCrunch",
-    "feed_name": "TechCrunch(AI模型)",
-    "summary": "英伟达首席执行官黄仁勋作证称，他因与一名高管发生婚外情而违反了公司的行为准则，因此从英伟达辞职。",
-    "published_dt_iso": "2026-12-04T01:36:34+08:00"
+    "title": "Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online",
+    "title_zh": "",
+    "link": "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future",
+    "date": "2026-12-05",
+    "published_time": "05:00",
+    "source": "Tom's Hardware",
+    "feed_name": "Tom's Hardware(半导体)",
+    "summary": "Sogen Handa said that they built the website as a form of social activism.",
+    "published_dt_iso": "2026-12-05T05:00:00+08:00"
   },
   {
-    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-    "title_zh": "黄仁勋解释了为什么英伟达将于2025年6月禁用Megaspeed",
-    "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-    "date": "2026-12-04",
-    "published_time": "00:40",
-    "source": "TechCrunch",
-    "feed_name": "TechCrunch(AI模型)",
-    "summary": "Nvidia首席执行官黄仁勋（Jensen Huang）向议员表示，由于担心芯片被走私到中国，Nvidia在2025年6月停止向马来西亚数据中心运营商Megaspeed供应AI芯片，此前该公司曾拒绝Nvidia对其设备进行检查。",
-    "published_dt_iso": "2026-12-04T00:40:08+08:00"
+    "title": "Kioxia CD9P-R 7.68TB SSD Review: Rock-steady Gen 5 performance for read-heavy servers",
+    "title_zh": "",
+    "link": "https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review",
+    "date": "2026-12-05",
+    "published_time": "04:44",
+    "source": "Tom's Hardware",
+    "feed_name": "Tom's Hardware(半导体)",
+    "summary": "The Kioxia CD9P-R 7.68TB E3.S data center SSD beats its rated speeds and holds a steady write rate, though sequential writes cap near 7.2 GB/s.",
+    "published_dt_iso": "2026-12-05T04:44:46+08:00"
+  },
+  {
+    "title": "Gigabyte MO32U24 4K OLED gaming monitor review: Impressive color, brightness, speed, and value",
+    "title_zh": "",
+    "link": "https://www.tomshardware.com/monitors/gaming-monitors/gigabyte-mo32u24-32-inch-4k-oled-gaming-monitor-review",
+    "date": "2026-12-05",
+    "published_time": "02:10",
+    "source": "Tom's Hardware",
+    "feed_name": "Tom's Hardware(半导体)",
+    "summary": "The Gigabyte MO32U24 delivers speed, color, brightness and value in equal measure. It’s a 32-inch QD-OLED with 4K resolution, 240 Hz, Adaptive-Sync, HDR10, DisplayHDR 500 and wide gamut color.",
+    "published_dt_iso": "2026-12-05T02:10:42+08:00"
+  },
+  {
+    "title": "Rockstar submits GTA 6 and previously unseen archive of game’s creation to National Library of France on a hard drive",
+    "title_zh": "",
+    "link": "https://www.tomshardware.com/video-games/rockstar-submits-gta-6-and-previously-unseen-archive-of-games-creation-to-national-library-of-france-on-a-hard-drive-unprecedented-donation-sees-game-sketches-transcripts-internal-documents-immortalized-alongside-mozart-victor-hugo",
+    "date": "2026-12-05",
+    "published_time": "01:15",
+    "source": "Tom's Hardware",
+    "feed_name": "Tom's Hardware(半导体)",
+    "summary": "Rockstar donated a hard drive containing the documentation of how it built GTA VI over eight years, including design files and unreleased working versions of the game.",
+    "published_dt_iso": "2026-12-05T01:15:00+08:00"
   },
   {
     "title": "Lego is finally selling the SMART Brick alone for $30",
@@ -132,48 +176,59 @@
     "published_dt_iso": "2026-12-04T22:16:19+08:00"
   },
   {
-    "title": "Enterprise SSD roadmaps examined: who has dated 512TB drives and 100 million IOPS",
-    "title_zh": "企业级固态硬盘路线图盘点：谁已经推出了512TB硬盘和1亿IOPS？",
-    "link": "https://www.tomshardware.com/pc-components/ssds/enterprise-ssd-roadmaps-examined-245tb-drives-shipping-now-512tb-dated-for-2027-and-the-race-to-100-million-iops-rests-on-pcie-7-0",
-    "date": "2026-12-04",
-    "published_time": "21:00",
-    "source": "Tom's Hardware",
-    "feed_name": "Tom's Hardware(半导体)",
-    "summary": "从 NAND 制造商到 DapuStor、群联和 FADU，按日期列出大型企业级 SSD 路线图在容量和速度方面的表现。",
-    "published_dt_iso": "2026-12-04T21:00:00+08:00"
+    "title": "The Verge’s 2026 holiday gift guide",
+    "title_zh": "The Verge 2026年节日礼品指南",
+    "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+    "date": "2026-12-05",
+    "published_time": "03:27",
+    "source": "The Verge",
+    "feed_name": "The Verge(科技)",
+    "summary": "送礼不仅仅是在确定的消费限额下获取可靠的东西。这是一种爱的表达，一种向别人展示你真正了解他们的方式。但是，这并不意味着您必须自己完成所有工作。有时您只需",
+    "published_dt_iso": "2026-12-05T03:27:07+08:00"
   },
   {
-    "title": "32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer",
-    "title_zh": "一辆1994年的32岁吉普切诺基被改装成一辆由人工智能控制的汽车，配备了由Claude设计的中央计算机。",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more",
-    "date": "2026-12-04",
-    "published_time": "20:10",
-    "source": "Tom's Hardware",
-    "feed_name": "Tom's Hardware(半导体)",
-    "summary": "一位YouTuber为他的1994款吉普切诺基（Jeep Cherokee）添加了AI代理，最初是为了通过排放测试；现在，它能够控制整辆车。",
-    "published_dt_iso": "2026-12-04T20:10:12+08:00"
+    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+    "title_zh": "",
+    "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "date": "2026-12-05",
+    "published_time": "02:45",
+    "source": "The Verge",
+    "feed_name": "The Verge(科技)",
+    "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans s",
+    "published_dt_iso": "2026-12-05T02:45:03+08:00"
   },
   {
-    "title": "UALink adopters drop the technology as Marvell cancels native UALink switches — ‘as they say in the networking business, Ethernet always wins’ says CEO during earnings call",
-    "title_zh": "随着美满电子取消原生UALink交换机，UALink采用者放弃了该技术——“正如网络行业所说，以太网总是赢家”，首席执行官在财报电话会议上表示。",
-    "link": "https://www.tomshardware.com/networking/ualink-adopters-drop-the-technology-as-marvell-cancels-native-ualink-switches-as-they-say-in-the-networking-business-ethernet-always-wins-says-ceo-during-earnings-call",
-    "date": "2026-12-04",
-    "published_time": "20:00",
-    "source": "Tom's Hardware",
-    "feed_name": "Tom's Hardware(半导体)",
-    "summary": "迈威尔放弃开发原生 UALink 交换机，将专注于 UALink-over-Ethernet、用于纵向扩展网络的以太网以及其他用于纵向扩展连接的基于以太网的解决方案。",
-    "published_dt_iso": "2026-12-04T20:00:00+08:00"
+    "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+    "title_zh": "",
+    "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+    "date": "2026-12-05",
+    "published_time": "01:53",
+    "source": "The Verge",
+    "feed_name": "The Verge(科技)",
+    "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 […]",
+    "published_dt_iso": "2026-12-05T01:53:03+08:00"
   },
   {
-    "title": "GameStop’s $100 million Game Informer Vault auction hits a wall as eBay reportedly halts bidding",
-    "title_zh": "据报道，eBay叫停竞价，GameStop的1亿美元Game Informer Vault拍卖受阻",
-    "link": "https://www.tomshardware.com/video-games/gamestops-usd100-million-game-informer-vault-auction-hits-a-wall-as-ebay-reportedly-halts-bidding-relaunched-magazine-steps-in-with-offer-to-turn-35-year-archive-into-a-museum-following-controversial-sale-attempt",
-    "date": "2026-12-04",
-    "published_time": "19:41",
-    "source": "Tom's Hardware",
-    "feed_name": "Tom's Hardware(半导体)",
-    "summary": "据报道，eBay 已叫停 GameStop 备受争议的纪念品拍卖，当时拍卖金额已达到 1 亿美元。这些纪念品由《Game Informer》杂志的员工在 30 多年里积累而成，总数超过 1.4 万件。",
-    "published_dt_iso": "2026-12-04T19:41:55+08:00"
+    "title": "Sonos adds iPhone home screen widgets to its iOS app",
+    "title_zh": "",
+    "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+    "date": "2026-12-05",
+    "published_time": "00:00",
+    "source": "The Verge",
+    "feed_name": "The Verge(科技)",
+    "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you've recently enjoyed with a single tap, while Sonos ",
+    "published_dt_iso": "2026-12-05T00:00:12+08:00"
+  },
+  {
+    "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+    "title_zh": "",
+    "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+    "date": "2026-12-05",
+    "published_time": "00:00",
+    "source": "The Verge",
+    "feed_name": "The Verge(科技)",
+    "summary": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time. This means that any new film […]",
+    "published_dt_iso": "2026-12-05T00:00:00+08:00"
   },
   {
     "title": "Jensen Huang’s testimony does not compute",
@@ -207,61 +262,6 @@
     "feed_name": "The Verge(科技)",
     "summary": "我想我从来没有把Kindle描述为一款令人印象深刻的硬件产品。仔细想想，我不确定自己是否真正描述过Kindle。有什么好说的呢？这么多年来，亚马逊大获成功的电子阅读器一直……",
     "published_dt_iso": "2026-12-04T22:00:00+08:00"
-  },
-  {
-    "title": "DoorDash systems were hacked using ‘automated AI tools’",
-    "title_zh": "DoorDash系统遭“自动化人工智能工具”黑客攻击",
-    "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-    "date": "2026-12-04",
-    "published_time": "21:57",
-    "source": "The Verge",
-    "feed_name": "The Verge(科技)",
-    "summary": "DoorDash披露了一起数据泄露事件，该公司在11月遭受网络攻击后，其用户的地址和联系信息被泄露。根据DoorDash发布的通知，黑客使用自动化人工智能工具访问了其系统，并且",
-    "published_dt_iso": "2026-12-04T21:57:34+08:00"
-  },
-  {
-    "title": "Valve’s canceled indie showcase has left some developers scrambling",
-    "title_zh": "Valve取消独立游戏展会，让一些开发者措手不及",
-    "link": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
-    "date": "2026-12-04",
-    "published_time": "21:00",
-    "source": "The Verge",
-    "feed_name": "The Verge(科技)",
-    "summary": "Sebastian Asaro于2020年开始制作游戏，当时他得知自己即将成为一名父亲，这启发了他创作即将推出的游戏《Barty's Adventure》。他计划在Steam的2月Next Fest活动期间展示这款游戏，这是一场面向游戏的虚拟盛会。",
-    "published_dt_iso": "2026-12-04T21:00:00+08:00"
-  },
-  {
-    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-    "title_zh": "AI视频现在可以重构现实，让人们比以往任何时候都更难分辨什么是真实的",
-    "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-    "date": "2026-12-04",
-    "published_time": "20:00",
-    "source": "The Verge",
-    "feed_name": "The Verge(科技)",
-    "summary": "AI 生成的视频不是真实的。但是，如果一段视频以真实画面开头，向您展示的是真人，但同时又以虚假的摄像机角度来呈现他们，您会有什么感受？在2026年，这不再是一个假设性的想法。最新的视频工具可以使用真实素材",
-    "published_dt_iso": "2026-12-04T20:00:00+08:00"
-  },
-  {
-    "title": "Googlebooks now let you remap Caps Lock",
-    "title_zh": "Googlebooks现在允许您重新映射Caps Lock键",
-    "link": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
-    "date": "2026-12-04",
-    "published_time": "19:02",
-    "source": "The Verge",
-    "feed_name": "The Verge(科技)",
-    "summary": "谷歌解决了Googlebook设备上一个备受诟的问题：现在您可以再次使用专门的Caps Lock键，而无需依赖Shift键或快捷键。2026 年 12 月的 Googlebook 更新增加了重新映射“快速插入”按钮的功能，该按钮……",
-    "published_dt_iso": "2026-12-04T19:02:49+08:00"
-  },
-  {
-    "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-    "title_zh": "特斯拉股东盛赞埃隆·马斯克及其机器人，并避免与SpaceX的合并谈判",
-    "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-    "date": "2026-12-04",
-    "published_time": "08:06",
-    "source": "The Verge",
-    "feed_name": "The Verge(科技)",
-    "summary": "周四在奥斯汀举行的特斯拉年度股东大会上，股东们花了90分钟的时间大肆吹捧埃隆·马斯克的科幻蓝图——自动驾驶出租车、人形机器人大军和“富足”的未来——同时乖乖地忽视了摆在眼前价值3.7万亿美元的“大象”：一个潜在的法律问题。",
-    "published_dt_iso": "2026-12-04T08:06:25+08:00"
   },
   {
     "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT",
@@ -352,6 +352,39 @@
     "published_dt_iso": "2026-12-04T09:39:44+08:00"
   },
   {
+    "title": "黄仁勋证实其婚外情“女主”黄乐曾向英伟达求职，但最终未获录用",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/037/316.htm",
+    "date": "2026-12-05",
+    "published_time": "00:26",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "IT之家 12 月 5 日消息，英伟达 CEO 黄仁勋当地时间 12 月 3 日出席美国参议院银行委员会听证会时，证实黄乐（Alice Huang）曾在两人婚外关系结束后向英伟达寻求工作机会。黄仁勋表示，黄乐提出与其团队会面、介绍自己的想法，黄仁勋将其提议转交公司团队，但团队评估后最终决定不予录用。据 CBS News 报道，共和党参议员戴夫 · 麦考密克在听证会上询问黄仁勋，黄乐求职时两人的关系是否已经结束，以及考虑聘用曾与自己有过婚外关系的客户是否合适。黄仁勋回答称，他最后一次见到她时，黄乐已经从新加坡数据中心企业 Megaspeed 离职，正在考虑下一步的职业方向，并提出“英伟达在中国的地位需要加强”等建议。根据黄仁勋在听证会上的说法，黄乐当时已离开 Megaspeed，曾考虑重新从事",
+    "published_dt_iso": "2026-12-05T00:26:04+08:00"
+  },
+  {
+    "title": "拉瑞安新作《神界》设计细节公开：玩家行动将改变整个世界，衬托得《博德之门 3》像线性游戏",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/037/315.htm",
+    "date": "2026-12-05",
+    "published_time": "00:02",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "IT之家 12 月 5 日消息，拉瑞安工作室正在为新作《神界》（Divinity）打造更加开放、复杂的世界交互系统。拉瑞安创始人兼 CEO 斯温 · 文克（Swen Vincke）表示，相比此前的《博德之门 3》，《神界》的世界设计将更加自由，玩家的行动甚至可能改变整个游戏世界。在 PC Gamer 举办的 PC Gaming Show：Most Wanted 2026 活动中，Swen Vincke、编剧总监 Adam Smith 和艺术总监 Alena Dubrovina 分享了《神界》的最新开发细节。他们表示，团队希望让《博德之门 3》看起来都像是一款线性游戏。《神界》虽然会为玩家设定目标，但从起点到目标之间将提供大量不同的实现方式和路线。更重要的是，玩家的行为能够引发大规模世界变化，",
+    "published_dt_iso": "2026-12-05T00:02:40+08:00"
+  },
+  {
+    "title": "国内航线燃油附加费今日起调整：800 公里以上涨 10 元，800 公里及以下不变",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/037/314.htm",
+    "date": "2026-12-05",
+    "published_time": "00:01",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "IT之家 12 月 5 日消息，自 2026 年 12 月 5 日起，国内航线旅客运输燃油附加费征收标准调整。对于出票日期自 2026 年 12 月 5 日零时起的国内客票：800 公里（含）以下航线，每位旅客燃油附加征收标准调整为 80 元，保持不变800 公里以上航线，每位旅客燃油附加征收标准调整为 150 元，上涨 10 元婴儿旅客免收燃油附加儿童、按民航局规定享受成人公布普通票价 50% 优惠的革命伤残军人、因公致残的人民警察和残疾消防救援人员实行减半收取，800 公里（含）以下航线每位旅客收取 40 元，800 公里以上航线每位旅客收取 70 元燃油附加的征收以原始出票日期为准，客票改期时，燃油附加费不退不补IT之家附今年国内航线燃油附加费（成人）变动如下：时间800 公里以上80",
+    "published_dt_iso": "2026-12-05T00:01:07+08:00"
+  },
+  {
     "title": "美股科技股现抛售潮，英伟达、AMD、博通、英特尔等芯片股集体跌超 8%",
     "title_zh": "",
     "link": "https://www.ithome.com/1/037/313.htm",
@@ -359,11 +392,11 @@
     "published_time": "23:59",
     "source": "IT之家",
     "feed_name": "IT之家(数码芯片)",
-    "summary": "IT之家 12 月 4 日消息，美股科技股及半导体板块今日遭遇明显抛售。在英伟达因可能推迟提交季度 10-Q 文件的消息承压而开盘下跌 9% 后，AMD、博通、英特尔等芯片股也同步走低，一度跌超 8% 以上，费城半导体指数下跌 7.03%。英伟达股价当日大幅下跌后，博通、AMD、CoreWeave 等 AI 相关企业股价也出现下跌。美联社指出，投资者对人工智能领域巨额投入能否带来足够回报的担忧，进一步影响了相关股票表现。",
+    "summary": "IT之家 12 月 4 日消息，美股科技股及半导体板块今日遭遇明显抛售。在英伟达因可能推迟提交季度 10-Q 文件的消息承压而开盘下跌 9% 后，AMD、博通、英特尔等芯片股也同步走低，一度跌超 8% 以上，费城半导体指数下跌 7.03%。IT之家注意到，英伟达股价当日大幅下跌后，博通、AMD、CoreWeave 等 AI 相关企业股价也出现下跌。美联社指出，投资者对人工智能领域巨额投入能否带来足够回报的担忧，进一步影响了相关股票表现。",
     "published_dt_iso": "2026-12-04T23:59:25+08:00"
   },
   {
-    "title": "英伟达美股跌超 9%，公司预计将推迟提交季度财务报告 10",
+    "title": "英伟达美股跌超 9%，公司预计将推迟提交季度财报 10",
     "title_zh": "",
     "link": "https://www.ithome.com/1/037/312.htm",
     "date": "2026-12-04",
@@ -407,39 +440,6 @@
     "published_dt_iso": "2026-12-04T22:53:01+08:00"
   },
   {
-    "title": "1996 年经典游戏《异形三部曲》重制版公布：2027 年登陆全平台，保留原版全部 30 个关卡",
-    "title_zh": "",
-    "link": "https://www.ithome.com/1/037/301.htm",
-    "date": "2026-12-04",
-    "published_time": "22:53",
-    "source": "IT之家",
-    "feed_name": "IT之家(数码芯片)",
-    "summary": "IT之家 12 月 4 日消息，Nightdive Studios 与雅达利宣布，双方将与 20th Century Games 合作推出经典第一人称射击游戏《异形三部曲：终极版》，计划于 2027 年登陆 PS5、PS4、XSX|S、Xbox One、任天堂 Switch 及 NS2、PC 平台。《异形三部曲：终极版》是对 1996 年推出的经典游戏《异形三部曲》的现代化重制，将采用 Nightdive Studios 自研的 KEX 引擎，保留原版全部 30 个关卡，并对画面和游戏功能进行升级。这款游戏以电影《异形》系列为背景，玩家将扮演艾伦 · 雷普利，前往 LV-426 殖民地、监狱设施和废弃飞船三个场景展开冒险，在 30 个关卡中对抗抱脸虫和异形等敌人。游戏还将保留脉冲步枪、智能枪",
-    "published_dt_iso": "2026-12-04T22:53:00+08:00"
-  },
-  {
-    "title": "一加 Turbo 7 Pro 跑分曝光：搭载骁龙 8 Gen5 处理器，本月发布",
-    "title_zh": "",
-    "link": "https://www.ithome.com/1/037/292.htm",
-    "date": "2026-12-04",
-    "published_time": "22:28",
-    "source": "IT之家",
-    "feed_name": "IT之家(数码芯片)",
-    "summary": "IT之家 12 月 4 日消息，一款型号为 OnePlus PYP110 的新机今日现身 Geekbench 跑分平台，预计为即将在本月发布的一加 Turbo 7 Pro。该机在 Geekbench 7.0.0 for Android AArch64 版本中，取得了单核 2321 分，多核 9103 分的成绩，搭载高通骁龙 8 Gen5 处理器，CPU 由 6 Cores @ 3.32 GHz 和 2 Cores @ 3.80 GHz 组成。博主 @数码闲聊站 今日爆料，一加 Turbo7 Pro 手机支持全局 165Hz 超高刷，完全看齐旗舰。此外，他还在评论区透露，新机在游戏方面支持更高的 185Hz 刷新率。随后，一加中国区总裁李杰也确认了这一消息。IT之家注意到，一加手机 12 月 ",
-    "published_dt_iso": "2026-12-04T22:28:00+08:00"
-  },
-  {
-    "title": "印度钢铁巨头 JSW 下场造车，结果首款车型 Combat 从平台到零件全来自中国",
-    "title_zh": "",
-    "link": "https://www.ithome.com/1/037/291.htm",
-    "date": "2026-12-04",
-    "published_time": "22:27",
-    "source": "IT之家",
-    "feed_name": "IT之家(数码芯片)",
-    "summary": "IT之家 12 月 4 日消息，当地时间 12 月 3 日，印度钢铁巨头 JSW 集团旗下 JSW Motors 在孟买发布了其首款自主品牌车型 Combat，并计划在 2027 年销售 10 万辆 Combat。JSW Combat 提供 JX5 和 JX7 两个版本，售价分别为 409.9 万卢比（IT之家注：现汇率约合 29.4 万元人民币）和 429.9 万卢比（现汇率约合 30.8 万元人民币）。据路透社报道，这辆插混 SUV 基于奇瑞捷途 T2 打造，显示出 JSW 在进入汽车市场初期仍高度依赖中国汽车产业链。其动力系统由 1.5T 涡轮增压汽油发动机、两台电动机和 18.4kWh 磷酸铁锂电池组成，综合输出功率约为 355 至 359 马力，综合续航里程超 1100 公里，纯电",
-    "published_dt_iso": "2026-12-04T22:27:44+08:00"
-  },
-  {
     "title": "Fernandes needs to show calmness and manners",
     "title_zh": "费尔南德斯需要表现出冷静和礼貌",
     "link": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
@@ -447,7 +447,7 @@
     "published_time": "23:14",
     "source": "BBC",
     "feed_name": "BBC 英超专栏",
-    "summary": "曼联主帅毛里西奥·波切蒂诺告诉队长布鲁诺·费尔南德斯，他在与裁判交谈时需要注意言行举止。",
+    "summary": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
     "published_dt_iso": "2026-12-04T23:14:51+08:00"
   },
   {
@@ -528,97 +528,97 @@
     "published_dt_iso": "2026-12-03T19:08:51+08:00"
   },
   {
-    "title": "No Drama This End for jubilant Nicholls at Sandown",
-    "title_zh": "尼科尔斯在桑当赛马场轻松获胜",
-    "link": "https://www.skysports.com/racing/news/12040/13619983/sandown-no-drama-this-end-stars-in-esher-for-jubilant-paul-nicholls",
-    "date": "2026-12-04",
-    "published_time": "23:05",
-    "source": "天空体育",
-    "feed_name": "天空体育(转会中心)",
-    "summary": "在桑当举行的Betfair Esher新秀障碍赛中，No Drama This End以一轮完美的跳跃表现，从Aintree的失利中强势反弹，夺得二级赛冠军。",
-    "published_dt_iso": "2026-12-04T23:05:00+08:00"
-  },
-  {
-    "title": "Everton latest: No fresh injury concerns as Tarkowski serves final game of ban",
-    "title_zh": "埃弗顿最新消息：塔尔科夫斯基将服完禁赛的最后一场比赛，没有新的伤病问题",
-    "link": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-    "date": "2026-12-04",
-    "published_time": "22:56",
-    "source": "天空体育",
-    "feed_name": "天空体育(转会中心)",
-    "summary": "",
-    "published_dt_iso": "2026-12-04T22:56:00+08:00"
-  },
-  {
-    "title": "McKenna vs Aleksejevs LIVE! Martin bites Sirenko in heavyweight defeat",
-    "title_zh": "麦肯纳对阵阿列克谢耶夫斯，直播！马丁在重量级比赛中咬了西连科，最终落败",
-    "link": "https://www.skysports.com/boxing/live-blog/12040/13619950/aaron-mckenna-vs-jevgenijs-aleksejevs-boxing-fight-night-updates-results-stream-and-highlights-from-zuffa-boxing-14",
+    "title": "McKenna retains middleweight title with ease as Aleksejevs tweaks shoulder",
+    "title_zh": "",
+    "link": "https://www.skysports.com/boxing/news/12040/13619958/aaron-mckenna-retains-ibf-middleweight-title-with-ease-after-jevgenijs-aleksejevs-tweaks-shoulder-early-on-in-riyadh",
     "date": "2026-12-05",
-    "published_time": "00:00",
+    "published_time": "04:35",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "Aaron McKenna made a successful first defence of the IBF middleweight title as potential future opponent Denzel Bentley watched on in the Sky Sports studio.",
+    "published_dt_iso": "2026-12-05T04:35:00+08:00"
+  },
+  {
+    "title": "Controversial Bamford opener has Sheff Utd in front vs West Ham LIVE!",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/sheffield-united-vs-west-ham-united/live/560722",
+    "date": "2026-12-05",
+    "published_time": "02:30",
     "source": "天空体育",
     "feed_name": "天空体育(转会中心)",
     "summary": "",
-    "published_dt_iso": "2026-12-05T00:00:00+08:00"
+    "published_dt_iso": "2026-12-05T02:30:00+08:00"
   },
   {
-    "title": "Vasseur will not 'copy and paste' Hamilton's Ferrari suggestions into action",
-    "title_zh": "瓦塞尔不会“照搬”汉密尔顿对法拉利的建议",
-    "link": "https://www.skysports.com/f1/news/12040/13619833/lewis-hamilton-ferrari-boss-fred-vasseur-says-he-will-not-copy-and-paste-seven-time-world-champions-suggestions-for-team-into-action",
-    "date": "2026-12-04",
-    "published_time": "23:30",
+    "title": "Trump holds off improved O’Sullivan to reach UK semi",
+    "title_zh": "",
+    "link": "https://www.skysports.com/snooker/news/12040/13619903/uk-championship-judd-trump-edges-much-improved-ronnie-osullivan-to-book-semi-final-clash-with-chang-bingyu",
+    "date": "2026-12-05",
+    "published_time": "01:38",
     "source": "天空体育",
     "feed_name": "天空体育(转会中心)",
-    "summary": "法拉利车队老板弗雷德里克·瓦塞尔（Frederic Vasseur）表示，他不会“照搬照抄”刘易斯·汉密尔顿（Lewis Hamilton）对车队运营的建议。",
-    "published_dt_iso": "2026-12-04T23:30:00+08:00"
+    "summary": "Judd Trump edged a much-improved Ronnie O'Sullivan 6-4 to make the semi-finals of the UK Championship in York.",
+    "published_dt_iso": "2026-12-05T01:38:00+08:00"
   },
   {
-    "title": "Brentford latest: Thiago  in 'really good place' to return for Man City visit",
-    "title_zh": "布伦特福德最新消息：蒂亚戈“状态非常好”，有望在对阵曼城的比赛中复出",
-    "link": "https://www.skysports.com/football/live-blog/12040/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-    "date": "2026-12-04",
-    "published_time": "22:49",
+    "title": "NFL investigating Hurts' medical care after blood clot diagnosis",
+    "title_zh": "",
+    "link": "https://www.skysports.com/nfl/news/12040/13620026/jalen-hurts-nfl-and-players-union-launch-investigation-into-handling-of-quarterbacks-blood-clot-diagnosis",
+    "date": "2026-12-05",
+    "published_time": "01:09",
     "source": "天空体育",
     "feed_name": "天空体育(转会中心)",
-    "summary": "",
-    "published_dt_iso": "2026-12-04T22:49:00+08:00"
+    "summary": "The NFL and NFL Players Association (NFLPA) are officially launching an independent investigation into the Philadelphia Eagles' handling of Jalen Hurts' blood clot diagnosis.",
+    "published_dt_iso": "2026-12-05T01:09:00+08:00"
   },
   {
-    "title": "Ipswich latest: Palacios out 'for a few weeks' with Furlong doubtful for Leeds",
-    "title_zh": "伊普斯维奇最新消息：帕拉西奥斯将缺席“几周”，弗隆出战利兹联成疑",
-    "link": "https://www.skysports.com/football/live-blog/12040/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-    "date": "2026-12-04",
-    "published_time": "22:45",
+    "title": "Woods remains last on day two of PGA Tour return",
+    "title_zh": "",
+    "link": "https://www.skysports.com/golf/news/12040/13620008/pga-tour-tiger-woods-remains-last-on-day-two-of-hero-world-championship-as-scottie-scheffler-matt-fitzpatrick-chase-lead",
+    "date": "2026-12-05",
+    "published_time": "00:30",
     "source": "天空体育",
     "feed_name": "天空体育(转会中心)",
-    "summary": "",
-    "published_dt_iso": "2026-12-04T22:45:00+08:00"
+    "summary": "Tiger Woods showed signs of improvement in the second round of the Hero World Challenge but remains at the bottom of the leaderboard after carding a three-over-par 75 on Friday.",
+    "published_dt_iso": "2026-12-05T00:30:00+08:00"
   },
   {
-    "title": "Forest latest: Milenkovic set to return but McAtee likely to miss rest of year",
-    "title_zh": "诺丁汉森林最新消息：米伦科维奇即将回归，但麦卡蒂可能将缺席本年度剩余比赛",
-    "link": "https://www.skysports.com/football/live-blog/12040/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+    "title": "Abu Dhabi GP: Stroll thumping steering wheel led to Piastri near",
+    "title_zh": "",
+    "link": "https://www.skysports.com/f1/live-blog/12040/13619456/f1-abu-dhabi-gp-live-friday-practice-updates-results-stream-highlights-from-final-2026-formula-1-race-weekend-at-yas-marina-circuit",
     "date": "2026-12-04",
-    "published_time": "22:21",
-    "source": "天空体育",
-    "feed_name": "天空体育(转会中心)",
-    "summary": "",
-    "published_dt_iso": "2026-12-04T22:21:00+08:00"
-  },
-  {
-    "title": "Liverpool latest: Nyoni signs new long",
-    "title_zh": "利物浦最新消息：尼奥尼签下新长约",
-    "link": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-    "date": "2026-12-04",
-    "published_time": "22:05",
+    "published_time": "16:30",
     "source": "天空体育",
     "feed_name": "天空体育(转会中心)",
     "summary": "",
-    "published_dt_iso": "2026-12-04T22:05:00+08:00"
+    "published_dt_iso": "2026-12-04T16:30:00+08:00"
   },
   {
-    "title": "PL talking points: What to look out for this weekend",
-    "title_zh": "英超联赛谈论要点：本周末的看点",
-    "link": "https://www.skysports.com/football/news/11661/13619573/manchester-united-in-the-spotlight-again-and-two-massive-derbies-across-the-north-south-divide-premier-league-talking-points",
+    "title": "DeChambeau endures frustrating round as Rose climbs Nedbank leaderboard",
+    "title_zh": "",
+    "link": "https://www.skysports.com/golf/news/12040/13619902/bryson-dechambeau-suffers-frustrating-second-round-finish-as-justin-rose-surges-up-nedbank-golf-challenge-leaderboard",
+    "date": "2026-12-05",
+    "published_time": "00:31",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "Bryson DeChambeau endured a frustrating finish to his second round on his DP World Tour return at the Nedbank Golf Challenge, finding the water at the ninth to slip back to level par and leave himself seven shots off the lead.",
+    "published_dt_iso": "2026-12-05T00:31:00+08:00"
+  },
+  {
+    "title": "Mercedes mystified by lack of pace after upgrades experiment",
+    "title_zh": "",
+    "link": "https://www.skysports.com/f1/news/12040/13619832/george-russell-fears-mercedes-not-in-abu-dhabi-gp-pole-fight-with-mclaren-red-bull-and-left-looking-for-answers-after-practice",
+    "date": "2026-12-04",
+    "published_time": "22:00",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "George Russell suspects Mercedes may not be in the fight for pole position at the Abu Dhabi Grand Prix just a week on from their dominant showing in Qatar.",
+    "published_dt_iso": "2026-12-04T22:00:00+08:00"
+  },
+  {
+    "title": "PL talking points: Man Utd in spotlight with two huge derbies on Sunday",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/news/11661/13619573/manchester-united-in-the-spotlight-again-and-two-massive-derbies-on-sunday-premier-league-talking-points",
     "date": "2026-12-04",
     "published_time": "21:00",
     "source": "天空体育",
@@ -638,6 +638,39 @@
     "published_dt_iso": "2026-12-04T05:55:00+08:00"
   },
   {
+    "title": "Pochettino warns Fernandes to improve his 'manners' with referees",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/news/11661/13620070/bruno-fernandes-mauricio-pochettino-tells-man-utd-captain-to-improve-his-manners-with-referees",
+    "date": "2026-12-05",
+    "published_time": "03:02",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "Mauricio Pochettino has told Bruno Fernandes he needs to improve his \"manners\" when dealing with referees after the Manchester United captain was booked for dissent during Wednesday's defeat at Newcastle.",
+    "published_dt_iso": "2026-12-05T03:02:00+08:00"
+  },
+  {
+    "title": "What are the actual chances of Man Utd getting relegated?",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/news/11661/13619517/will-man-utd-be-relegated-opta-and-sky-sports-supercomputers-rate-probability-of-going-down-before-coventry-clash",
+    "date": "2026-12-04",
+    "published_time": "19:00",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "Is the once unthinkable prospect of relegation becoming a reality for Manchester United? Defeat to Coventry on Saturday would cause alarm bells to ring louder around Old Trafford.",
+    "published_dt_iso": "2026-12-04T19:00:00+08:00"
+  },
+  {
+    "title": "Man Utd latest: Tielemans defends Lammens and says he is being left 'exposed'",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "date": "2026-12-05",
+    "published_time": "00:00",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "",
+    "published_dt_iso": "2026-12-05T00:00:00+08:00"
+  },
+  {
     "title": "The big transfer dilemmas facing 'desperate' Man Utd in January window",
     "title_zh": "“走投无路”的曼联在1月转会窗口面临的重大转会困境",
     "link": "https://www.skysports.com/football/news/11661/13619591/man-utd-transfer-dilemmas-ahead-of-january-window-that-could-be-decisive-in-premier-league-relegation-battle",
@@ -647,39 +680,6 @@
     "feed_name": "天空体育(英超)",
     "summary": "曼联在1月的转会窗口面临着一系列重大难题，Opta的超级计算机目前将他们降级英超的几率评定为39.4%。",
     "published_dt_iso": "2026-12-04T16:00:00+08:00"
-  },
-  {
-    "title": "Spurs miss Maddison in draw with Fulham",
-    "title_zh": "热刺在与富勒姆的平局中错失麦迪逊",
-    "link": "https://www.skysports.com/football/tottenham-hotspur-vs-fulham/report/559573",
-    "date": "2026-12-04",
-    "published_time": "05:59",
-    "source": "天空体育",
-    "feed_name": "天空体育(英超)",
-    "summary": "罗伯托·德泽尔比选择让关键球员詹姆斯·麦迪逊轮休的那个晚上，卢卡斯·贝格瓦尔的折射射门帮助热刺与富勒姆战成 1-1 平局。",
-    "published_dt_iso": "2026-12-04T05:59:00+08:00"
-  },
-  {
-    "title": "VOTE: What is the biggest Premier League derby?",
-    "title_zh": "投票：英超联赛中哪场德比战最精彩？",
-    "link": "https://www.skysports.com/football/live-blog/11661/13197324/premier-league-team-news-injury-latest-suspensions-previews-and-fantasy-football-live-updates",
-    "date": "2026-12-04",
-    "published_time": "23:40",
-    "source": "天空体育",
-    "feed_name": "天空体育(英超)",
-    "summary": "",
-    "published_dt_iso": "2026-12-04T23:40:00+08:00"
-  },
-  {
-    "title": "Chelsea latest: Alonso on speculation surrounding his job",
-    "title_zh": "切尔西最新消息：阿隆索回应有关其职务的猜测",
-    "link": "https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-    "date": "2026-12-04",
-    "published_time": "02:00",
-    "source": "天空体育",
-    "feed_name": "天空体育(英超)",
-    "summary": "",
-    "published_dt_iso": "2026-12-04T02:00:00+08:00"
   },
   {
     "title": "Liverpool latest: Nyoni signs new long",
@@ -1144,6 +1144,380 @@
     "published_dt_iso": "2026-12-01T15:11:26+08:00"
   },
   {
+    "title": "Jensen Huang’s Testimony Reveals Blind Spot on China",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
+    "date": "2026-12-05",
+    "published_time": "03:49",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "The Nvidia chief’s testimony raised the question of whether his seeming innocence about the security environment was an act, or whether he truly didn’t notice what was happening across the globe.",
+    "published_dt_iso": "2026-12-05T03:49:50+08:00"
+  },
+  {
+    "title": "Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+    "date": "2026-12-04",
+    "published_time": "23:08",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "President Trump plans to visit the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world’s leading producer of advanced chips, on Friday.",
+    "published_dt_iso": "2026-12-04T23:08:25+08:00"
+  },
+  {
+    "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
+    "date": "2026-12-05",
+    "published_time": "04:45",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "The prison sentence was a stunning fall for John Bolton, a hawkish foreign policy expert who clashed with the president as national security adviser in the first Trump administration.",
+    "published_dt_iso": "2026-12-05T04:45:19+08:00"
+  },
+  {
+    "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+    "date": "2026-12-05",
+    "published_time": "04:22",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "Recent intrusions into systems used by the C.I.A., the F.B.I. and the Agriculture Department appear likely to be the work of China-affiliated hackers, officials said.",
+    "published_dt_iso": "2026-12-05T04:22:24+08:00"
+  },
+  {
+    "title": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+    "date": "2026-12-05",
+    "published_time": "04:48",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "Lawyers for former Maj. Nidal Malik Hasan had asked the justices to pause his execution to give him the opportunity challenge his conviction and death sentence in the federal courts.",
+    "published_dt_iso": "2026-12-05T04:48:48+08:00"
+  },
+  {
+    "title": "Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html",
+    "date": "2026-12-05",
+    "published_time": "04:52",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "The center says shuttering the center’s main building is the best way to make necessary repairs. The president suggested they would not begin until his efforts were recognized.",
+    "published_dt_iso": "2026-12-05T04:52:45+08:00"
+  },
+  {
+    "title": "Siding With D.C. and Virginia, Judge Keeps Trump’s Triumphal Arch on Hold",
+    "title_zh": "法官站在华盛顿特区和弗吉尼亚州一边，暂缓特朗普的凯旋门计划",
+    "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html",
+    "date": "2026-12-05",
+    "published_time": "04:45",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "在两个地区的类似项目中，施工已暂时停止，民主党人在掌控国会后准备进一步审查该项目。",
+    "published_dt_iso": "2026-12-05T04:45:37+08:00"
+  },
+  {
+    "title": "Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals",
+    "title_zh": "埃里克·特朗普的新风险投资基金Perigon承诺提供交易的特殊准入权",
+    "link": "https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html",
+    "date": "2026-12-05",
+    "published_time": "02:22",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "特朗普总统的次子加入风险投资行业，与他的哥哥一道，引发了新的利益冲突问题。",
+    "published_dt_iso": "2026-12-05T02:22:18+08:00"
+  },
+  {
+    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+    "title_zh": "“董事会没有要求我离开。”Jensen Huang表示。",
+    "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+    "date": "2026-12-04",
+    "published_time": "01:36",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "英伟达首席执行官黄仁勋作证称，他因与一名高管发生婚外情而违反了公司的行为准则，因此从英伟达辞职。",
+    "published_dt_iso": "2026-12-04T01:36:34+08:00"
+  },
+  {
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "title_zh": "黄仁勋解释了为什么英伟达将于2025年6月禁用Megaspeed",
+    "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "date": "2026-12-04",
+    "published_time": "00:40",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "Nvidia首席执行官黄仁勋（Jensen Huang）向议员表示，由于担心芯片被走私到中国，Nvidia在2025年6月停止向马来西亚数据中心运营商Megaspeed供应AI芯片，此前该公司曾拒绝Nvidia对其设备进行检查。",
+    "published_dt_iso": "2026-12-04T00:40:08+08:00"
+  },
+  {
+    "title": "Enterprise SSD roadmaps examined: who has dated 512TB drives and 100 million IOPS",
+    "title_zh": "企业级固态硬盘路线图盘点：谁已经推出了512TB硬盘和1亿IOPS？",
+    "link": "https://www.tomshardware.com/pc-components/ssds/enterprise-ssd-roadmaps-examined-245tb-drives-shipping-now-512tb-dated-for-2027-and-the-race-to-100-million-iops-rests-on-pcie-7-0",
+    "date": "2026-12-04",
+    "published_time": "21:00",
+    "source": "Tom's Hardware",
+    "feed_name": "Tom's Hardware(半导体)",
+    "summary": "从 NAND 制造商到 DapuStor、群联和 FADU，按日期列出大型企业级 SSD 路线图在容量和速度方面的表现。",
+    "published_dt_iso": "2026-12-04T21:00:00+08:00"
+  },
+  {
+    "title": "32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer",
+    "title_zh": "一辆1994年的32岁吉普切诺基被改装成一辆由人工智能控制的汽车，配备了由Claude设计的中央计算机。",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more",
+    "date": "2026-12-04",
+    "published_time": "20:10",
+    "source": "Tom's Hardware",
+    "feed_name": "Tom's Hardware(半导体)",
+    "summary": "一位YouTuber为他的1994款吉普切诺基（Jeep Cherokee）添加了AI代理，最初是为了通过排放测试；现在，它能够控制整辆车。",
+    "published_dt_iso": "2026-12-04T20:10:12+08:00"
+  },
+  {
+    "title": "UALink adopters drop the technology as Marvell cancels native UALink switches — ‘as they say in the networking business, Ethernet always wins’ says CEO during earnings call",
+    "title_zh": "随着美满电子取消原生UALink交换机，UALink采用者放弃了该技术——“正如网络行业所说，以太网总是赢家”，首席执行官在财报电话会议上表示。",
+    "link": "https://www.tomshardware.com/networking/ualink-adopters-drop-the-technology-as-marvell-cancels-native-ualink-switches-as-they-say-in-the-networking-business-ethernet-always-wins-says-ceo-during-earnings-call",
+    "date": "2026-12-04",
+    "published_time": "20:00",
+    "source": "Tom's Hardware",
+    "feed_name": "Tom's Hardware(半导体)",
+    "summary": "迈威尔放弃开发原生 UALink 交换机，将专注于 UALink-over-Ethernet、用于纵向扩展网络的以太网以及其他用于纵向扩展连接的基于以太网的解决方案。",
+    "published_dt_iso": "2026-12-04T20:00:00+08:00"
+  },
+  {
+    "title": "GameStop’s $100 million Game Informer Vault auction hits a wall as eBay reportedly halts bidding",
+    "title_zh": "据报道，eBay叫停竞价，GameStop的1亿美元Game Informer Vault拍卖受阻",
+    "link": "https://www.tomshardware.com/video-games/gamestops-usd100-million-game-informer-vault-auction-hits-a-wall-as-ebay-reportedly-halts-bidding-relaunched-magazine-steps-in-with-offer-to-turn-35-year-archive-into-a-museum-following-controversial-sale-attempt",
+    "date": "2026-12-04",
+    "published_time": "19:41",
+    "source": "Tom's Hardware",
+    "feed_name": "Tom's Hardware(半导体)",
+    "summary": "据报道，eBay 已叫停 GameStop 备受争议的纪念品拍卖，当时拍卖金额已达到 1 亿美元。这些纪念品由《Game Informer》杂志的员工在 30 多年里积累而成，总数超过 1.4 万件。",
+    "published_dt_iso": "2026-12-04T19:41:55+08:00"
+  },
+  {
+    "title": "DoorDash systems were hacked using ‘automated AI tools’",
+    "title_zh": "DoorDash系统遭“自动化人工智能工具”黑客攻击",
+    "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "date": "2026-12-04",
+    "published_time": "21:57",
+    "source": "The Verge",
+    "feed_name": "The Verge(科技)",
+    "summary": "DoorDash披露了一起数据泄露事件，该公司在11月遭受网络攻击后，其用户的地址和联系信息被泄露。根据DoorDash发布的通知，黑客使用自动化人工智能工具访问了其系统，并且",
+    "published_dt_iso": "2026-12-04T21:57:34+08:00"
+  },
+  {
+    "title": "Valve’s canceled indie showcase has left some developers scrambling",
+    "title_zh": "Valve取消独立游戏展会，让一些开发者措手不及",
+    "link": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+    "date": "2026-12-04",
+    "published_time": "21:00",
+    "source": "The Verge",
+    "feed_name": "The Verge(科技)",
+    "summary": "Sebastian Asaro于2020年开始制作游戏，当时他得知自己即将成为一名父亲，这启发了他创作即将推出的游戏《Barty's Adventure》。他计划在Steam的2月Next Fest活动期间展示这款游戏，这是一场面向游戏的虚拟盛会。",
+    "published_dt_iso": "2026-12-04T21:00:00+08:00"
+  },
+  {
+    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+    "title_zh": "AI视频现在可以重构现实，让人们比以往任何时候都更难分辨什么是真实的",
+    "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "date": "2026-12-04",
+    "published_time": "20:00",
+    "source": "The Verge",
+    "feed_name": "The Verge(科技)",
+    "summary": "AI 生成的视频不是真实的。但是，如果一段视频以真实画面开头，向您展示的是真人，但同时又以虚假的摄像机角度来呈现他们，您会有什么感受？在2026年，这不再是一个假设性的想法。最新的视频工具可以使用真实素材",
+    "published_dt_iso": "2026-12-04T20:00:00+08:00"
+  },
+  {
+    "title": "Googlebooks now let you remap Caps Lock",
+    "title_zh": "Googlebooks现在允许您重新映射Caps Lock键",
+    "link": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
+    "date": "2026-12-04",
+    "published_time": "19:02",
+    "source": "The Verge",
+    "feed_name": "The Verge(科技)",
+    "summary": "谷歌解决了Googlebook设备上一个备受诟的问题：现在您可以再次使用专门的Caps Lock键，而无需依赖Shift键或快捷键。2026 年 12 月的 Googlebook 更新增加了重新映射“快速插入”按钮的功能，该按钮……",
+    "published_dt_iso": "2026-12-04T19:02:49+08:00"
+  },
+  {
+    "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+    "title_zh": "特斯拉股东盛赞埃隆·马斯克及其机器人，并避免与SpaceX的合并谈判",
+    "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+    "date": "2026-12-04",
+    "published_time": "08:06",
+    "source": "The Verge",
+    "feed_name": "The Verge(科技)",
+    "summary": "周四在奥斯汀举行的特斯拉年度股东大会上，股东们花了90分钟的时间大肆吹捧埃隆·马斯克的科幻蓝图——自动驾驶出租车、人形机器人大军和“富足”的未来——同时乖乖地忽视了摆在眼前价值3.7万亿美元的“大象”：一个潜在的法律问题。",
+    "published_dt_iso": "2026-12-04T08:06:25+08:00"
+  },
+  {
+    "title": "1996 年经典游戏《异形三部曲》重制版公布：2027 年登陆全平台，保留原版全部 30 个关卡",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/037/301.htm",
+    "date": "2026-12-04",
+    "published_time": "22:53",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "IT之家 12 月 4 日消息，Nightdive Studios 与雅达利宣布，双方将与 20th Century Games 合作推出经典第一人称射击游戏《异形三部曲：终极版》，计划于 2027 年登陆 PS5、PS4、XSX|S、Xbox One、任天堂 Switch 及 NS2、PC 平台。《异形三部曲：终极版》是对 1996 年推出的经典游戏《异形三部曲》的现代化重制，将采用 Nightdive Studios 自研的 KEX 引擎，保留原版全部 30 个关卡，并对画面和游戏功能进行升级。这款游戏以电影《异形》系列为背景，玩家将扮演艾伦 · 雷普利，前往 LV-426 殖民地、监狱设施和废弃飞船三个场景展开冒险，在 30 个关卡中对抗抱脸虫和异形等敌人。游戏还将保留脉冲步枪、智能枪",
+    "published_dt_iso": "2026-12-04T22:53:00+08:00"
+  },
+  {
+    "title": "一加 Turbo 7 Pro 跑分曝光：搭载骁龙 8 Gen5 处理器，本月发布",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/037/292.htm",
+    "date": "2026-12-04",
+    "published_time": "22:28",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "IT之家 12 月 4 日消息，一款型号为 OnePlus PYP110 的新机今日现身 Geekbench 跑分平台，预计为即将在本月发布的一加 Turbo 7 Pro。该机在 Geekbench 7.0.0 for Android AArch64 版本中，取得了单核 2321 分，多核 9103 分的成绩，搭载高通骁龙 8 Gen5 处理器，CPU 由 6 Cores @ 3.32 GHz 和 2 Cores @ 3.80 GHz 组成。博主 @数码闲聊站 今日爆料，一加 Turbo7 Pro 手机支持全局 165Hz 超高刷，完全看齐旗舰。此外，他还在评论区透露，新机在游戏方面支持更高的 185Hz 刷新率。随后，一加中国区总裁李杰也确认了这一消息。IT之家注意到，一加手机 12 月 ",
+    "published_dt_iso": "2026-12-04T22:28:00+08:00"
+  },
+  {
+    "title": "印度钢铁巨头 JSW 下场造车，结果首款车型 Combat 从平台到零件全来自中国",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/037/291.htm",
+    "date": "2026-12-04",
+    "published_time": "22:27",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "IT之家 12 月 4 日消息，当地时间 12 月 3 日，印度钢铁巨头 JSW 集团旗下 JSW Motors 在孟买发布了其首款自主品牌车型 Combat，并计划在 2027 年销售 10 万辆 Combat。JSW Combat 提供 JX5 和 JX7 两个版本，售价分别为 409.9 万卢比（IT之家注：现汇率约合 29.4 万元人民币）和 429.9 万卢比（现汇率约合 30.8 万元人民币）。据路透社报道，这辆插混 SUV 基于奇瑞捷途 T2 打造，显示出 JSW 在进入汽车市场初期仍高度依赖中国汽车产业链。其动力系统由 1.5T 涡轮增压汽油发动机、两台电动机和 18.4kWh 磷酸铁锂电池组成，综合输出功率约为 355 至 359 马力，综合续航里程超 1100 公里，纯电",
+    "published_dt_iso": "2026-12-04T22:27:44+08:00"
+  },
+  {
+    "title": "No Drama This End for jubilant Nicholls at Sandown",
+    "title_zh": "尼科尔斯在桑当赛马场轻松获胜",
+    "link": "https://www.skysports.com/racing/news/12040/13619983/sandown-no-drama-this-end-stars-in-esher-for-jubilant-paul-nicholls",
+    "date": "2026-12-04",
+    "published_time": "23:05",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "在桑当举行的Betfair Esher新秀障碍赛中，No Drama This End以一轮完美的跳跃表现，从Aintree的失利中强势反弹，夺得二级赛冠军。",
+    "published_dt_iso": "2026-12-04T23:05:00+08:00"
+  },
+  {
+    "title": "Everton latest: No fresh injury concerns as Tarkowski serves final game of ban",
+    "title_zh": "埃弗顿最新消息：塔尔科夫斯基将服完禁赛的最后一场比赛，没有新的伤病问题",
+    "link": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+    "date": "2026-12-04",
+    "published_time": "22:56",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "",
+    "published_dt_iso": "2026-12-04T22:56:00+08:00"
+  },
+  {
+    "title": "McKenna vs Aleksejevs LIVE! Martin bites Sirenko in heavyweight defeat",
+    "title_zh": "麦肯纳对阵阿列克谢耶夫斯，直播！马丁在重量级比赛中咬了西连科，最终落败",
+    "link": "https://www.skysports.com/boxing/live-blog/12040/13619950/aaron-mckenna-vs-jevgenijs-aleksejevs-boxing-fight-night-updates-results-stream-and-highlights-from-zuffa-boxing-14",
+    "date": "2026-12-05",
+    "published_time": "00:00",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "",
+    "published_dt_iso": "2026-12-05T00:00:00+08:00"
+  },
+  {
+    "title": "Vasseur will not 'copy and paste' Hamilton's Ferrari suggestions into action",
+    "title_zh": "瓦塞尔不会“照搬”汉密尔顿对法拉利的建议",
+    "link": "https://www.skysports.com/f1/news/12040/13619833/lewis-hamilton-ferrari-boss-fred-vasseur-says-he-will-not-copy-and-paste-seven-time-world-champions-suggestions-for-team-into-action",
+    "date": "2026-12-04",
+    "published_time": "23:30",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "法拉利车队老板弗雷德里克·瓦塞尔（Frederic Vasseur）表示，他不会“照搬照抄”刘易斯·汉密尔顿（Lewis Hamilton）对车队运营的建议。",
+    "published_dt_iso": "2026-12-04T23:30:00+08:00"
+  },
+  {
+    "title": "Brentford latest: Thiago  in 'really good place' to return for Man City visit",
+    "title_zh": "布伦特福德最新消息：蒂亚戈“状态非常好”，有望在对阵曼城的比赛中复出",
+    "link": "https://www.skysports.com/football/live-blog/12040/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+    "date": "2026-12-04",
+    "published_time": "22:49",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "",
+    "published_dt_iso": "2026-12-04T22:49:00+08:00"
+  },
+  {
+    "title": "Ipswich latest: Palacios out 'for a few weeks' with Furlong doubtful for Leeds",
+    "title_zh": "伊普斯维奇最新消息：帕拉西奥斯将缺席“几周”，弗隆出战利兹联成疑",
+    "link": "https://www.skysports.com/football/live-blog/12040/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+    "date": "2026-12-04",
+    "published_time": "22:45",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "",
+    "published_dt_iso": "2026-12-04T22:45:00+08:00"
+  },
+  {
+    "title": "Forest latest: Milenkovic set to return but McAtee likely to miss rest of year",
+    "title_zh": "诺丁汉森林最新消息：米伦科维奇即将回归，但麦卡蒂可能将缺席本年度剩余比赛",
+    "link": "https://www.skysports.com/football/live-blog/12040/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+    "date": "2026-12-04",
+    "published_time": "22:21",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "",
+    "published_dt_iso": "2026-12-04T22:21:00+08:00"
+  },
+  {
+    "title": "Liverpool latest: Nyoni signs new long",
+    "title_zh": "利物浦最新消息：尼奥尼签下新长约",
+    "link": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "date": "2026-12-04",
+    "published_time": "22:05",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "",
+    "published_dt_iso": "2026-12-04T22:05:00+08:00"
+  },
+  {
+    "title": "PL talking points: What to look out for this weekend",
+    "title_zh": "英超联赛谈论要点：本周末的看点",
+    "link": "https://www.skysports.com/football/news/11661/13619573/manchester-united-in-the-spotlight-again-and-two-massive-derbies-across-the-north-south-divide-premier-league-talking-points",
+    "date": "2026-12-04",
+    "published_time": "21:00",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "12月可能会给一些人带来节日喜悦……但对于其他人来说，赛程密集却像一个残酷的情人。在即将到来的本周末英超联赛的密集赛程之前，天空体育的撰稿人分析了热门话题……",
+    "published_dt_iso": "2026-12-04T21:00:00+08:00"
+  },
+  {
+    "title": "Spurs miss Maddison in draw with Fulham",
+    "title_zh": "热刺在与富勒姆的平局中错失麦迪逊",
+    "link": "https://www.skysports.com/football/tottenham-hotspur-vs-fulham/report/559573",
+    "date": "2026-12-04",
+    "published_time": "05:59",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "罗伯托·德泽尔比选择让关键球员詹姆斯·麦迪逊轮休的那个晚上，卢卡斯·贝格瓦尔的折射射门帮助热刺与富勒姆战成 1-1 平局。",
+    "published_dt_iso": "2026-12-04T05:59:00+08:00"
+  },
+  {
+    "title": "VOTE: What is the biggest Premier League derby?",
+    "title_zh": "投票：英超联赛中哪场德比战最精彩？",
+    "link": "https://www.skysports.com/football/live-blog/11661/13197324/premier-league-team-news-injury-latest-suspensions-previews-and-fantasy-football-live-updates",
+    "date": "2026-12-04",
+    "published_time": "23:40",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "",
+    "published_dt_iso": "2026-12-04T23:40:00+08:00"
+  },
+  {
+    "title": "Chelsea latest: Alonso on speculation surrounding his job",
+    "title_zh": "切尔西最新消息：阿隆索回应有关其职务的猜测",
+    "link": "https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "date": "2026-12-04",
+    "published_time": "02:00",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "",
+    "published_dt_iso": "2026-12-04T02:00:00+08:00"
+  },
+  {
     "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
     "title_zh": "诈骗、诉讼和数据中心：与黄丽（Alice Huang）结婚的男人",
     "link": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
@@ -1177,17 +1551,6 @@
     "published_dt_iso": "2026-12-04T23:13:09+08:00"
   },
   {
-    "title": "Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals",
-    "title_zh": "埃里克·特朗普的新风险投资基金Perigon承诺提供交易的特殊准入权",
-    "link": "https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html",
-    "date": "2026-12-05",
-    "published_time": "00:04",
-    "source": "纽约时报",
-    "feed_name": "纽约时报",
-    "summary": "特朗普总统的次子加入风险投资行业，与他的哥哥一道，引发了新的利益冲突问题。",
-    "published_dt_iso": "2026-12-05T00:04:11+08:00"
-  },
-  {
     "title": "She Lived Out of a Car as a Child. Soon She’ll Lead the Texas Supreme Court.",
     "title_zh": "她小时候曾以车为家。她即将成为德克萨斯州最高法院的首席大法官。",
     "link": "https://www.nytimes.com/2026/12/04/us/maggie-ellis-texas-supreme-court.html",
@@ -1197,17 +1560,6 @@
     "feed_name": "纽约时报",
     "summary": "玛吉·埃利斯是第一位当选高等法院首席大法官的女性，她属于可能重塑德州法律的一批民主党法官。",
     "published_dt_iso": "2026-12-04T18:01:52+08:00"
-  },
-  {
-    "title": "Siding With D.C. and Virginia, Judge Keeps Trump’s Triumphal Arch on Hold",
-    "title_zh": "法官站在华盛顿特区和弗吉尼亚州一边，暂缓特朗普的凯旋门计划",
-    "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html",
-    "date": "2026-12-04",
-    "published_time": "23:30",
-    "source": "纽约时报",
-    "feed_name": "纽约时报",
-    "summary": "在两个地区的类似项目中，施工已暂时停止，民主党人在掌控国会后准备进一步审查该项目。",
-    "published_dt_iso": "2026-12-04T23:30:39+08:00"
   },
   {
     "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",

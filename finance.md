@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">26,874.60</span>
-      <span class="ticker-change down">▼ -2.67%</span>
+      <span class="ticker-price ticker-down">26,895.39</span>
+      <span class="ticker-change down">▼ -2.59%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-05 04:40:57（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-05 05:04:08（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6649</span>
+      <span class="ticker-price ticker-up">6.6659</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 04:40:48（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 05:04:01（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,786.06 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +52.79 (+1.41%)</span>
+      <span class="ticker-price ticker-up">$3,783.80 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change up">▲ +50.53 (+1.35%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 04:40:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 05:03:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$91.73 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -1.21 (-1.31%)</span>
+      <span class="ticker-price ticker-down">$91.77 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -1.17 (-1.26%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 04:41:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 05:03:51（非实时）</div>
   </div>
 </div>
 
@@ -439,23 +439,23 @@ title: 股票财经
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
       <span class="news-category-count">13 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="特朗普总统的次子加入风险投资行业，与他的哥哥一道，引发了新的利益冲突问题。" data-title="Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals" data-date="12-05 00:04" data-source="纽约时报">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="特朗普总统的次子加入风险投资行业，与他的哥哥一道，引发了新的利益冲突问题。" data-title="Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals" data-date="12-05 02:22" data-source="纽约时报">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-05 00:04</span>
+          <span class="news-item-date">12-05 02:22</span>
           <span class="news-item-title">Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/037/313.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 4 日消息，美股科技股及半导体板块今日遭遇明显抛售。在英伟达因可能推迟提交季度 10-Q 文件的消息承压而开盘下跌 9% 后，AMD、博通、英特尔等芯片股也同步走低，一度跌超 8% 以上，费城半导体指数下跌 7.03%。英伟达股价当日大幅下跌后，博通、AMD、CoreWeave 等 AI 相关企业股价也出现下跌。美联社指出，投资者对人工智能领域巨额投入能否带来足够回报的担忧，进一步影响了相关股票表现。" data-title="美股科技股现抛售潮，英伟达、AMD、博通、英特尔等芯片股集体跌超 8%" data-date="12-04 23:59" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/037/313.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 4 日消息，美股科技股及半导体板块今日遭遇明显抛售。在英伟达因可能推迟提交季度 10-Q 文件的消息承压而开盘下跌 9% 后，AMD、博通、英特尔等芯片股也同步走低，一度跌超 8% 以上，费城半导体指数下跌 7.03%。IT之家注意到，英伟达股价当日大幅下跌后，博通、AMD、CoreWeave 等 AI 相关企业股价也出现下跌。美联社指出，投资者对人工智能领域巨额投入能否带来足够回报的担忧，进一步影响了相关股票表现。" data-title="美股科技股现抛售潮，英伟达、AMD、博通、英特尔等芯片股集体跌超 8%" data-date="12-04 23:59" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
           <span class="news-item-date">12-04 23:59</span>
           <span class="news-item-title">美股科技股现抛售潮，英伟达、AMD、博通、英特尔等芯片股集体跌超 8%</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/037/312.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 4 日消息，英伟达美股股价 12 月 4 日大幅下跌，截至IT之家发稿跌幅超过 9%。大部分财经媒体认为，此次市场抛售与英伟达公司可能推迟向美国证券交易委员会（SEC）提交季度财务报告 10-Q 文件的消息有关。Semafor 记者 Rohan Goswami 今日在 X 上发文称，英伟达预计将推迟提交季度 10-Q 文件。路透社称，相关消息传出后，英伟达股价在盘前交易中跌幅超过 6%；公司当时尚未回应路透社的置评请求。英伟达此次需要提交的是截至 10 月 25 日的第三财季 10-Q 报告。公司已于 11 月 17 日公布该季度业绩。按美国证券监管要求，大型加速申报企业通常需要在财季结束后 40 天内提交季度报告，因此 12 月 4 日是此次报告的提交期限。英伟达 CE" data-title="英伟达美股跌超 9%，公司预计将推迟提交季度财务报告 10" data-date="12-04 23:54" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/037/312.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 4 日消息，英伟达美股股价 12 月 4 日大幅下跌，截至IT之家发稿跌幅超过 9%。大部分财经媒体认为，此次市场抛售与英伟达公司可能推迟向美国证券交易委员会（SEC）提交季度财务报告 10-Q 文件的消息有关。Semafor 记者 Rohan Goswami 今日在 X 上发文称，英伟达预计将推迟提交季度 10-Q 文件。路透社称，相关消息传出后，英伟达股价在盘前交易中跌幅超过 6%；公司当时尚未回应路透社的置评请求。英伟达此次需要提交的是截至 10 月 25 日的第三财季 10-Q 报告。公司已于 11 月 17 日公布该季度业绩。按美国证券监管要求，大型加速申报企业通常需要在财季结束后 40 天内提交季度报告，因此 12 月 4 日是此次报告的提交期限。英伟达 CE" data-title="英伟达美股跌超 9%，公司预计将推迟提交季度财报 10" data-date="12-04 23:54" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
           <span class="news-item-date">12-04 23:54</span>
-          <span class="news-item-title">英伟达美股跌超 9%，公司预计将推迟提交季度财务报告 10</span>
+          <span class="news-item-title">英伟达美股跌超 9%，公司预计将推迟提交季度财报 10</span>
         </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-04/10743122.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社伦敦12月4日电 (记者 欧阳开宇)经济合作与发展组织(OECD)4日发布最新经济展望报告，上调英国未来数年经济增长预期，指出英国经济韧性超预期，今明两年增速均将跑赢欧元区整体水平。" data-title="经合组织上调英国经济增长预期" data-date="12-04 23:49" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -530,4 +530,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-05 00:16（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-05 05:03（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
