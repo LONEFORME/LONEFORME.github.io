@@ -1,5 +1,38 @@
 [
   {
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "title_zh": "OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”",
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "date": "2026-12-06",
+    "published_time": "04:22",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "OpenAI和Anthropic发布了一份联合声明，讨论了最近的一项研究，该研究显然引起了联邦安全机构的警觉。",
+    "published_dt_iso": "2026-12-06T04:22:40+08:00"
+  },
+  {
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "title_zh": "YouTube表示，将从订阅收入中剔除“完全由人工智能生成”的曲目",
+    "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "date": "2026-12-06",
+    "published_time": "02:51",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "YouTube没有删除或完全取消AI生成音乐的变现功能。",
+    "published_dt_iso": "2026-12-06T02:51:03+08:00"
+  },
+  {
+    "title": "Jensen Huang does not recall",
+    "title_zh": "Jensen Huang 不记得了",
+    "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "date": "2026-12-06",
+    "published_time": "00:45",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "英伟达首席执行官黄仁勋在国会闭门作证期间138次表示“我不记得”，122次表示“我不知道”。",
+    "published_dt_iso": "2026-12-06T00:45:11+08:00"
+  },
+  {
     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
     "title_zh": "在新的SEC备案文件中，随着对黄仁勋的调查仍在继续，Nvidia将矛头指向了自己的高管。",
     "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
@@ -53,39 +86,6 @@
     "feed_name": "TechCrunch(AI模型)",
     "summary": "黄仁勋前往国会山是为了平息一起芯片走私事件，但结果却适得其反。",
     "published_dt_iso": "2026-12-05T02:52:15+08:00"
-  },
-  {
-    "title": "The biggest obstacle to runaway AI is paying for compute",
-    "title_zh": "人工智能失控的最大障碍是计算成本",
-    "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-    "date": "2026-12-04",
-    "published_time": "21:00",
-    "source": "TechCrunch",
-    "feed_name": "TechCrunch(AI模型)",
-    "summary": "一个出人意料的平凡障碍可能正在阻止人工智能代理不受控制地扩散：找到并支付它们生存所需的算力。",
-    "published_dt_iso": "2026-12-04T21:00:00+08:00"
-  },
-  {
-    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "title_zh": "英伟达首席执行官黄仁勋的信誉在参议院受到打击",
-    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-    "date": "2026-12-04",
-    "published_time": "08:35",
-    "source": "TechCrunch",
-    "feed_name": "TechCrunch(AI模型)",
-    "summary": "两党的参议员都对英伟达首席执行官黄仁勋的信誉提出质疑，就向中国走私芯片、他与特朗普的关系以及他与一位前Megaspeed高管的婚外情向他施压。",
-    "published_dt_iso": "2026-12-04T08:35:52+08:00"
-  },
-  {
-    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "title_zh": "沃伦表示，黄仁勋对国会撒了谎，应受到起诉",
-    "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-    "date": "2026-12-04",
-    "published_time": "08:14",
-    "source": "TechCrunch",
-    "feed_name": "TechCrunch(AI模型)",
-    "summary": "参议院银行委员会的首席民主党议员表示，她将与同事商讨是否将黄静移交司法部，以进行可能的刑事起诉。",
-    "published_dt_iso": "2026-12-04T08:14:12+08:00"
   },
   {
     "title": "Corsair TC80 Gaming Chair Review: A balance of affordability and comfort",
@@ -176,6 +176,28 @@
     "published_dt_iso": "2026-12-05T20:00:00+08:00"
   },
   {
+    "title": "Fortnite launches its ‘next era’ with a new way to play",
+    "title_zh": "《堡垒之夜》以全新玩法开启“下一个时代”",
+    "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+    "date": "2026-12-06",
+    "published_time": "04:33",
+    "source": "The Verge",
+    "feed_name": "The Verge(科技)",
+    "summary": "Epic Games将再次重启《堡垒之夜》，这款游戏的“下一个时代”名为《堡垒之夜：无限》，将带来重大变化。如果你赢得一场大逃杀比赛，你可以带着上一场比赛的装备出现在另一场直播比赛中。当",
+    "published_dt_iso": "2026-12-06T04:33:04+08:00"
+  },
+  {
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "title_zh": "OpenAI和Anthropic发现了互联网加密技术的“弱点”",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "date": "2026-12-06",
+    "published_time": "03:49",
+    "source": "The Verge",
+    "feed_name": "The Verge(科技)",
+    "summary": "OpenAI和Anthropic发布了一份联合声明，表示他们分别发现了互联网安全所依赖的加密技术中的漏洞。这些缺陷根植于我们当前加密系统的数学原理之中。两家公司表示，",
+    "published_dt_iso": "2026-12-06T03:49:32+08:00"
+  },
+  {
     "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
     "title_zh": "Telepathic Instruments联合创始人Charl Laubscher对自己的Google依赖程度感到“恶心”",
     "link": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
@@ -240,28 +262,6 @@
     "feed_name": "The Verge(科技)",
     "summary": "Chamberlain Group通过其LiftMaster、MyQ和Chamberlain品牌在美国生产绝大多数车库门开启器，该公司似乎赋予自己进入您家中并对其所掌握的信息为所欲为的权利。",
     "published_dt_iso": "2026-12-05T07:32:35+08:00"
-  },
-  {
-    "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-    "title_zh": "台积电在亚利桑那州动工兴建第五座芯片制造厂",
-    "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-    "date": "2026-12-05",
-    "published_time": "06:57",
-    "source": "The Verge",
-    "feed_name": "The Verge(科技)",
-    "summary": "据CNBC和美联社报道，台湾积体电路制造股份有限公司（TSMC）于周五在亚利桑那州为其第五家芯片制造厂举行了奠基仪式。唐纳德·特朗普总统与包括苹果公司前首席执行官蒂姆·库克、AMD首席执行官在内的主要科技领袖一同出席了活动。",
-    "published_dt_iso": "2026-12-05T06:57:28+08:00"
-  },
-  {
-    "title": "Drugs aren’t good for everyone",
-    "title_zh": "药物并不适合所有人",
-    "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-    "date": "2026-12-05",
-    "published_time": "06:57",
-    "source": "The Verge",
-    "feed_name": "The Verge(科技)",
-    "summary": "你知道吗，我一直希望有别人来写这篇文章，但时间已经过去很久了，新闻界也已经萎缩得够多了，我这才意识到，我可能是为数不多的几个还在作死的派对女孩之一。好吧，那我就来说说：Som",
-    "published_dt_iso": "2026-12-05T06:57:14+08:00"
   },
   {
     "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
@@ -440,15 +440,48 @@
     "published_dt_iso": "2026-12-05T22:27:11+08:00"
   },
   {
-    "title": "Man Utd v Coventry to kick off at 16:35 after fans blockade training ground",
-    "title_zh": "在球迷封锁训练场后，曼联对考文垂的比赛将于 16:35 开球",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+    "title": "Frank stunned as Palace suffer late heartbreak twice in four days",
+    "title_zh": "水晶宫四天内两次在临近终场时被绝杀，弗兰克感到震惊",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm5y1gl3n5e4o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-06",
-    "published_time": "00:11",
+    "published_time": "02:48",
     "source": "BBC",
     "feed_name": "BBC 英超专栏",
-    "summary": "尽管球迷抗议并阻止球员离开老特拉福德俱乐部的卡灵顿训练基地，但曼联与考文垂城的比赛仍将于周六如期举行。",
-    "published_dt_iso": "2026-12-06T00:11:28+08:00"
+    "summary": "排名垫底的水晶宫在过去几天里曾两次在补时阶段领先，但最终都未能取得胜利。",
+    "published_dt_iso": "2026-12-06T02:48:04+08:00"
+  },
+  {
+    "title": "Lethargic Liverpool struggle to maintain Iraola intensity",
+    "title_zh": "萎靡不振的利物浦苦苦支撑，难以跟上伊拉奥拉的节奏",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-06",
+    "published_time": "00:39",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "在利物浦以 0-3 惨败给切尔西，创下本赛季上半程最差战绩后，本周对安多尼·伊拉奥拉的“长腿”球队来说是一次现实的考验。",
+    "published_dt_iso": "2026-12-06T00:39:43+08:00"
+  },
+  {
+    "title": "Caicedo in midfield, Welbeck up top - Alonso's Chelsea click",
+    "title_zh": "凯塞多在中场，韦尔贝克在前锋——阿隆索的切尔西运转良好",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwm2mr8v3z47o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-06",
+    "published_time": "00:36",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "哈维·阿隆索表示，切尔西在斯坦福桥球场以 3-0 大胜利物浦，打出了“本年度最完美的表现”。",
+    "published_dt_iso": "2026-12-06T00:36:06+08:00"
+  },
+  {
+    "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival",
+    "title_zh": "“人们不看好我”——批评声音助推卡尔弗特-勒温在利兹联的复苏",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-06",
+    "published_time": "04:32",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "当多米尼克·卡尔弗特-勒温于2025年8月来到埃兰路球场时，很少有人能想象到他会改变利兹联的命运，或者重返英格兰队。",
+    "published_dt_iso": "2026-12-06T04:32:02+08:00"
   },
   {
     "title": "Nightmare for Barcola and Caicedo runs show - Chelsea v Liverpool player ratings",
@@ -473,158 +506,125 @@
     "published_dt_iso": "2026-12-05T19:41:23+08:00"
   },
   {
-    "title": "Fernandes needs to show calmness and manners",
-    "title_zh": "费尔南德斯需要表现出冷静和礼貌",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
+    "title": "Bergvall rescues a point for Spurs against Fulham",
+    "title_zh": "伯格瓦尔在对阵富勒姆的比赛中为热刺扳回一分",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c6ly5exzvnpzo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-04",
-    "published_time": "23:14",
+    "published_time": "06:34",
     "source": "BBC",
     "feed_name": "BBC 英超专栏",
-    "summary": "曼联主教练毛里西奥·波切蒂诺呼吁队长布鲁诺·费尔南德斯改善态度，并对裁判多些同理心。",
-    "published_dt_iso": "2026-12-04T23:14:51+08:00"
+    "summary": "状态正佳的前锋罗德里戈·穆尼兹在上半场为富勒姆队取得领先，随后罗伯托·德泽尔比在中场休息时进行了三次换人，激励热刺队通过卢卡斯·贝格瓦尔的折射射门扳平比分。",
+    "published_dt_iso": "2026-12-04T06:34:40+08:00"
   },
   {
-    "title": "'No plans' to loan out teenager Dowman",
-    "title_zh": "“没有计划”将年轻球员多曼外租",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-05",
-    "published_time": "00:00",
+    "title": "Man Utd woes continue with defeat at Newcastle",
+    "title_zh": "曼联在纽卡斯尔失利，颓势仍在延续",
+    "link": "https://www.bbc.co.uk/sport/football/videos/ckn801y02leyo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-03",
+    "published_time": "06:43",
     "source": "BBC",
     "feed_name": "BBC 英超专栏",
-    "summary": "当被问及英超冠军球队是否计划在1月转会窗口外借年轻中场球员马克斯·多曼（Max Dowman）时，阿森纳主教练米克尔·阿尔特塔（Mikel Arteta）表示“没有这样的计划”。",
-    "published_dt_iso": "2026-12-05T00:00:12+08:00"
+    "summary": "曼联本赛季的糟糕开局仍在持续，他们在纽卡斯尔失利，导致新帅毛里西奥·波切蒂诺仍未尝胜绩，球队也落后安全区三分。",
+    "published_dt_iso": "2026-12-03T06:43:32+08:00"
   },
   {
-    "title": "Who has made Troy's Premier League team of the week?",
-    "title_zh": "谁入选了特洛伊本周的英超联赛球队？",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cx5y125y0rr7o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-04",
-    "published_time": "08:04",
-    "source": "BBC",
-    "feed_name": "BBC 英超专栏",
-    "summary": "在本赛季英超联赛的每一轮比赛之后，特洛伊·迪尼（ Troy Deeney ）都给了我们本周最佳球队。你同意他的选择吗？",
-    "published_dt_iso": "2026-12-04T08:04:54+08:00"
-  },
-  {
-    "title": "Football Daily",
-    "title_zh": "",
-    "link": "https://www.bbc.co.uk/sounds/play/p0prl521?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-05",
-    "published_time": "18:04",
-    "source": "BBC",
-    "feed_name": "BBC 英超专栏",
-    "summary": "曼联主教练向我们讲述了他上任后的最初几周",
-    "published_dt_iso": "2026-12-05T18:04:00+08:00"
-  },
-  {
-    "title": "Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
-    "title_zh": "缺少麦迪逊的X因素——“换人狂”德泽尔比为热刺的调整而苦恼",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-04",
-    "published_time": "06:46",
-    "source": "BBC",
-    "feed_name": "BBC 英超专栏",
-    "summary": "在对阵富勒姆的上半场表现不佳后，热刺主教练罗伯托·德泽尔比希望有所改变，他进行了三人换人，并改变了阵型。不幸的是，他真正需要的人却坐在看台上。",
-    "published_dt_iso": "2026-12-04T06:46:44+08:00"
-  },
-  {
-    "title": "Il Etait Temps cruises to Tingle Creek victory at Sandown",
-    "title_zh": "Il Etait Temps在桑当赛马场轻松赢得Tingle Creek大奖赛冠军",
-    "link": "https://www.skysports.com/racing/news/12040/13620345/il-etait-temps-cruises-to-tingle-creek-chase-victory-at-sandown-for-willie-mullins-and-paul-townend",
-    "date": "2026-12-05",
-    "published_time": "23:22",
-    "source": "天空体育",
-    "feed_name": "天空体育(转会中心)",
-    "summary": "在桑当赛马场举行的Betfair Tingle Creek障碍赛中，Il Etait Temps以势不可挡的表现，在两英里障碍赛中展现了其卓越的实力。",
-    "published_dt_iso": "2026-12-05T23:22:00+08:00"
-  },
-  {
-    "title": "Rose one off pace at Nedbank Challenge with DeChambeau lurking",
-    "title_zh": "罗斯在尼德班克挑战赛中领先一杆，德尚博紧随其后",
-    "link": "https://www.skysports.com/golf/news/12040/13620360/nedbank-golf-challenge-justin-rose-one-shot-adrift-ahead-of-final-round-with-bryson-dechambeau-five-strokes-off-lead",
+    "title": "200 days until Women's World Cup 2027: What shape are England in?",
+    "title_zh": "距离 2027 年女足世界杯还有 200 天：英格兰队的状态如何？",
+    "link": "https://www.skysports.com/football/news/12040/13619847/england-verdict-200-days-until-the-start-of-world-cup-2027-in-brazil-how-are-the-lionesses-shaping-up",
     "date": "2026-12-06",
-    "published_time": "00:20",
+    "published_time": "04:10",
     "source": "天空体育",
     "feed_name": "天空体育(转会中心)",
-    "summary": "贾斯汀·罗斯（Justin Rose）在内德班克高尔夫挑战赛（Nedbank Golf Challenge）的最后一轮比赛中落后领先者一杆，而布莱森·德尚博（Bryson DeChambeau）在退出LIV高尔夫并加入DP世界巡回赛后的首场比赛中落后领先者戴维斯·布莱恩特（Davis Bryant）五杆。",
-    "published_dt_iso": "2026-12-06T00:20:00+08:00"
+    "summary": "英格兰队已锁定2027年世界杯参赛资格。距离世界杯在巴西开幕还有 200 多天，萨莉娜·维赫曼的球队目前状态如何？她们是否具备在赛事中走得更远的实力？",
+    "published_dt_iso": "2026-12-06T04:10:00+08:00"
   },
   {
-    "title": "DeChambeau angered by prankster before a golfing masterclass by fan!",
-    "title_zh": "德尚博在球迷高尔夫大师班开课前被恶作剧者激怒！",
-    "link": "https://www.skysports.com/watch/video/13620270/bryson-angered-by-prankster-before-being-taught-a-golfing-masterclass",
-    "date": "2026-12-05",
-    "published_time": "22:06",
+    "title": "Ireland seal 2027 Women's World Cup spot",
+    "title_zh": "爱尔兰锁定 2027 年女足世界杯参赛资格",
+    "link": "https://www.skysports.com/football/news/12040/13620577/womens-world-cup-anna-patten-and-emily-murphy-send-ireland-through",
+    "date": "2026-12-06",
+    "published_time": "04:04",
     "source": "天空体育",
     "feed_name": "天空体育(转会中心)",
-    "summary": "在Nedbank高尔夫挑战赛的第18洞发生了一个离奇的时刻：布莱森·德尚博（Bryson DeChambeau）对一个假装被他的高尔夫球击中的恶作剧者不以为然，他以一位年轻球迷的杂耍教学结束了这一天。",
-    "published_dt_iso": "2026-12-05T22:06:00+08:00"
+    "summary": "爱尔兰共和国连续第二次晋级女足世界杯，都柏林创纪录的观众人数见证了球队以 2-0 战胜波兰，总比分 3-0 获胜。",
+    "published_dt_iso": "2026-12-06T04:04:00+08:00"
   },
   {
-    "title": "Kabral Du Mathan lives up to billing in Sandown's Henry VIII",
-    "title_zh": "Kabral Du Mathan在桑当赛马场的亨利八世赛中不负众望",
-    "link": "https://www.skysports.com/racing/news/12040/13620334/kabral-du-mathan-lives-up-to-billing-in-henry-viii-novices-chase-at-sandown-with-win-for-dan-skelton",
-    "date": "2026-12-05",
-    "published_time": "23:14",
+    "title": "Hearts stretch winning run with rampant win at St Mirren",
+    "title_zh": "哈茨在对阵圣米伦的比赛中大获全胜，延续连胜势头",
+    "link": "https://www.skysports.com/football/st-mirren-vs-hearts/report/558434",
+    "date": "2026-12-06",
+    "published_time": "04:00",
     "source": "天空体育",
     "feed_name": "天空体育(转会中心)",
-    "summary": "在桑当举行的精彩Betfair亨利八世新秀障碍赛中，丹·斯凯尔顿（Dan Skelton）的赛马Kabral Du Mathan在最后两道障碍前跃出两记漂亮的飞越，击败了Cristal d'Estruval，但这场比赛却笼罩着一丝悲伤。",
-    "published_dt_iso": "2026-12-05T23:14:00+08:00"
+    "summary": "哈茨队以 5-0 大胜圣米伦队，继续保持出色的得分势头，在苏格兰超级联赛的冠军争夺战中保持领先。",
+    "published_dt_iso": "2026-12-06T04:00:00+08:00"
   },
   {
-    "title": "Chelsea thrash Liverpool after Barcola is sent off",
-    "title_zh": "巴尔科拉被罚下场后，切尔西大胜利物浦",
-    "link": "https://www.skysports.com/football/chelsea-vs-liverpool/report/559577",
-    "date": "2026-12-05",
-    "published_time": "22:30",
+    "title": "Brighton held at Forest and now four PL games without a win",
+    "title_zh": "布莱顿被诺丁汉森林逼平，目前已在英超联赛中四场不胜",
+    "link": "https://www.skysports.com/football/nottingham-forest-vs-brighton-and-hove-albion/report/559582",
+    "date": "2026-12-06",
+    "published_time": "03:30",
     "source": "天空体育",
     "feed_name": "天空体育(转会中心)",
-    "summary": "切尔西以 3-0 大胜 10 人应战的利物浦，在哈维·阿隆索的带领下首次以精彩的表现连续在主场赢得英超胜利。",
-    "published_dt_iso": "2026-12-05T22:30:00+08:00"
+    "summary": "在城市球场一场精彩的0-0平局后，诺丁汉森林和布莱顿各得一分。",
+    "published_dt_iso": "2026-12-06T03:30:00+08:00"
   },
   {
-    "title": "Hadjar claims maiden F1 pole at Abu Dhabi GP",
-    "title_zh": "哈贾尔在阿布扎比大奖赛上夺得F1首个杆位",
-    "link": "https://www.skysports.com/f1/news/12040/13620179/abu-dhabi-gp-qualifying-isack-hadjar-claims-maiden-f1-pole-after-outpacing-red-bull-team-mate-max-verstappen-at-season-finale",
-    "date": "2026-12-05",
-    "published_time": "23:10",
+    "title": "Man Utd earn first win under Pochettino after protests delay game vs Coventry",
+    "title_zh": "在对阵考文垂的比赛因抗议而延迟后，曼联在波切蒂诺的带领下取得首场胜利",
+    "link": "https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580",
+    "date": "2026-12-06",
+    "published_time": "02:35",
     "source": "天空体育",
     "feed_name": "天空体育(转会中心)",
-    "summary": "在阿布扎比大奖赛排位赛中，伊萨克·哈贾尔（Isack Hadjar）在表现上超越了红牛车队队友马克斯·维斯塔潘（Max Verstappen），获得了自己F1生涯的第一个杆位。",
-    "published_dt_iso": "2026-12-05T23:10:00+08:00"
+    "summary": "尽管球迷抗议导致开球时间延迟，曼联仍在老特拉福德以 3-1 战胜考文垂，结束了 11 场不胜的颓势。",
+    "published_dt_iso": "2026-12-06T02:35:00+08:00"
   },
   {
-    "title": "Abu Dhabi GP Qualifying: Reaction as Hadjar beats Mercedes' to pole LIVE!",
-    "title_zh": "阿布扎比大奖赛排位赛：哈贾尔力压梅赛德斯夺得杆位，现场反应！",
-    "link": "https://www.skysports.com/f1/live-blog/12040/13620185/f1-abu-dhabi-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-final-formula-1-round-of-2026-at-yas-marina-circuit",
-    "date": "2026-12-05",
-    "published_time": "21:10",
+    "title": "Hits and misses: Caicedo energises Chelsea while Liverpool's progress stalls",
+    "title_zh": "喜与忧：凯塞多为切尔西注入活力，利物浦的进步停滞不前",
+    "link": "https://www.skysports.com/football/news/12040/13620207/moises-caicedo-energises-chelsea-as-andoni-iraolas-liverpool-stall-amid-squad-depth-issues-premier-league-hits-and-misses",
+    "date": "2026-12-06",
+    "published_time": "02:00",
     "source": "天空体育",
     "feed_name": "天空体育(转会中心)",
     "summary": "",
-    "published_dt_iso": "2026-12-05T21:10:00+08:00"
+    "published_dt_iso": "2026-12-06T02:00:00+08:00"
   },
   {
-    "title": "Man Utd kick-off delayed after team bus blocked by protesters",
-    "title_zh": "曼联队大巴被抗议者堵住，开球时间推迟",
-    "link": "https://www.skysports.com/football/news/12040/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off",
-    "date": "2026-12-05",
-    "published_time": "20:54",
+    "title": "Brentford and Man City pushing for opener LIVE!",
+    "title_zh": "布伦特福德和曼城力争开门红，敬请观看直播！",
+    "link": "https://www.skysports.com/football/brentford-vs-manchester-city/live/559576",
+    "date": "2026-12-06",
+    "published_time": "02:30",
     "source": "天空体育",
     "feed_name": "天空体育(转会中心)",
-    "summary": "由于一群对俱乐部管理层不满的抗议者阻止球队大巴离开卡灵顿训练基地，曼联与考文垂的英超联赛比赛被推迟至下午4点35分。",
-    "published_dt_iso": "2026-12-05T20:54:00+08:00"
+    "summary": "",
+    "published_dt_iso": "2026-12-06T02:30:00+08:00"
   },
   {
-    "title": "Man Utd vs Coventry to kick off at 4.35pm after protests LIVE!",
-    "title_zh": "曼联对阵考文垂的比赛将在下午4点35分抗议结束后开球，敬请观看直播！",
-    "link": "https://www.skysports.com/football/manchester-united-vs-coventry-city/live/559580",
-    "date": "2026-12-05",
-    "published_time": "21:00",
+    "title": "Forrest scores in 18th consecutive season as Celtic return top",
+    "title_zh": "凯尔特人重返榜首，福雷斯特连续第18个赛季进球",
+    "link": "https://www.skysports.com/football/celtic-vs-st-johnstone/report/558430",
+    "date": "2026-12-06",
+    "published_time": "01:09",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "詹姆斯·福雷斯特连续第18个赛季进球，凯尔特人队以5-1的大比分战胜圣约翰斯顿队，强势重返苏格兰超级联赛榜首。",
+    "published_dt_iso": "2026-12-06T01:09:00+08:00"
+  },
+  {
+    "title": "Hits and misses: Caicedo energises Chelsea while Liverpool's progress stalls",
+    "title_zh": "喜与忧：凯塞多为切尔西注入活力，利物浦的进步停滞不前",
+    "link": "https://www.skysports.com/football/news/11661/13620207/moises-caicedo-energises-chelsea-as-andoni-iraolas-liverpool-stall-amid-squad-depth-issues-premier-league-hits-and-misses",
+    "date": "2026-12-06",
+    "published_time": "02:00",
     "source": "天空体育",
     "feed_name": "天空体育(英超)",
     "summary": "",
-    "published_dt_iso": "2026-12-05T21:00:00+08:00"
+    "published_dt_iso": "2026-12-06T02:00:00+08:00"
   },
   {
     "title": "Man Utd kick-off delayed after team bus blocked by protesters",
@@ -634,30 +634,19 @@
     "published_time": "20:54",
     "source": "天空体育",
     "feed_name": "天空体育(英超)",
-    "summary": "由于一群对俱乐部管理层不满的抗议者阻止球队大巴离开卡灵顿训练基地，曼联与考文垂的英超联赛比赛被推迟至下午4点35分。",
+    "summary": "曼联与考文垂的英超联赛比赛被推迟至下午4点35分，原因是有一群对俱乐部管理层不满的抗议者阻止球队大巴离开卡灵顿训练基地。",
     "published_dt_iso": "2026-12-05T20:54:00+08:00"
   },
   {
-    "title": "PL Predictions: How will your team fare this weekend?",
-    "title_zh": "PL预测：您的团队本周末的表现如何？",
-    "link": "https://www.skysports.com/football/news/11661/13619635/premier-league-predictions-jones-knows-best-bets-newcastle-vs-sunderland-tottenham-vs-arsenal-and-more",
-    "date": "2026-12-04",
-    "published_time": "05:55",
-    "source": "天空体育",
-    "feed_name": "天空体育(英超)",
-    "summary": "我们的顶级投注顾问刘易斯·琼斯（又名Jones Knows）提供他对英超联赛的分析和投注见解。",
-    "published_dt_iso": "2026-12-04T05:55:00+08:00"
-  },
-  {
-    "title": "Bournemouth unbeaten run in jeopardy as Hull double lead LIVE!",
-    "title_zh": "伯恩茅斯的不败纪录岌岌可危，赫尔城取得两球领先，正在直播！",
-    "link": "https://www.skysports.com/football/bournemouth-vs-hull-city/live/559575",
+    "title": "Chelsea thrash Liverpool after Barcola is sent off",
+    "title_zh": "巴尔科拉被罚下场后，切尔西大胜利物浦",
+    "link": "https://www.skysports.com/football/chelsea-vs-liverpool/report/559577",
     "date": "2026-12-05",
-    "published_time": "21:30",
+    "published_time": "22:30",
     "source": "天空体育",
     "feed_name": "天空体育(英超)",
-    "summary": "",
-    "published_dt_iso": "2026-12-05T21:30:00+08:00"
+    "summary": "切尔西以 3-0 大胜 10 人应战的利物浦，在哈维·阿隆索的带领下首次以精彩的表现连续在主场赢得英超胜利。",
+    "published_dt_iso": "2026-12-05T22:30:00+08:00"
   },
   {
     "title": "Liverpool latest: 'Fifty people' not booked for kicking ball away like Barcola",
@@ -669,28 +658,6 @@
     "feed_name": "天空体育(英超)",
     "summary": "",
     "published_dt_iso": "2026-12-04T22:05:00+08:00"
-  },
-  {
-    "title": "Chelsea latest: 'We needed to win this way' - Alonso praises 'complete' performance",
-    "title_zh": "切尔西最新消息：“我们需要以这种方式取胜”——阿隆索称赞“完美”的表现",
-    "link": "https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-    "date": "2026-12-04",
-    "published_time": "02:00",
-    "source": "天空体育",
-    "feed_name": "天空体育(英超)",
-    "summary": "",
-    "published_dt_iso": "2026-12-04T02:00:00+08:00"
-  },
-  {
-    "title": "Ipswich pushing for an equaliser vs Leeds LIVE!",
-    "title_zh": "伊普斯维奇正在对阵利兹联的比赛中全力扳平比分，正在直播！",
-    "link": "https://www.skysports.com/football/leeds-united-vs-ipswich-town/live/559579",
-    "date": "2026-12-05",
-    "published_time": "21:30",
-    "source": "天空体育",
-    "feed_name": "天空体育(英超)",
-    "summary": "",
-    "published_dt_iso": "2026-12-05T21:30:00+08:00"
   },
   {
     "title": "一习话·良法善治｜“树立宪法法律至上、法律面前人人平等的法治理念”",
@@ -1133,6 +1100,28 @@
     "published_dt_iso": "2026-12-03T12:41:13+08:00"
   },
   {
+    "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
+    "title_zh": "胡德堡枪击案凶手尼达尔·哈桑被行刑队枪决",
+    "link": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+    "date": "2026-12-06",
+    "published_time": "04:42",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "前陆军精神病医生尼达尔·马利克·哈桑（Nidal Malik Hasan）于2009年在得克萨斯州胡德堡（Fort Hood）开枪打死13人。",
+    "published_dt_iso": "2026-12-06T04:42:20+08:00"
+  },
+  {
+    "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+    "title_zh": "中美人工智能竞赛让世界其他国家感到紧张",
+    "link": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+    "date": "2026-12-05",
+    "published_time": "13:01",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "随着两个超级大国重塑经济秩序，世界上有许多国家被晾在了一边。这场动荡正在将我们划分为不同的阵营。",
+    "published_dt_iso": "2026-12-05T13:01:08+08:00"
+  },
+  {
     "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
     "title_zh": "英伟达首席执行官表示，他在特朗普5月访华后会见了黄仁勋的母亲黄仁爱",
     "link": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
@@ -1155,17 +1144,6 @@
     "published_dt_iso": "2026-12-05T16:22:37+08:00"
   },
   {
-    "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
-    "title_zh": "中美人工智能竞赛让世界其他国家感到紧张",
-    "link": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
-    "date": "2026-12-05",
-    "published_time": "13:01",
-    "source": "纽约时报",
-    "feed_name": "纽约时报",
-    "summary": "随着两个超级大国重塑经济秩序，世界上有许多国家被晾在了一边。这场动荡正在将我们划分为不同的阵营。",
-    "published_dt_iso": "2026-12-05T13:01:08+08:00"
-  },
-  {
     "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
     "title_zh": "黄在美国国会接受质询后，中国民众表现出同情和愤慨",
     "link": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
@@ -1175,6 +1153,292 @@
     "feed_name": "纽约时报",
     "summary": "一些中国评论员在听证会上看到了种族因素，而分析人士则认为，两党对加强对先进芯片出口管制的共识正在变得更加强硬。",
     "published_dt_iso": "2026-12-05T17:55:43+08:00"
+  },
+  {
+    "title": "The Americans Who Are Giving Up on Polarized Politics",
+    "title_zh": "对两极分化政治感到绝望的美国人",
+    "link": "https://www.nytimes.com/2026/12/05/us/politics/grass-roots-politics.html",
+    "date": "2026-12-05",
+    "published_time": "18:00",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "在特朗普时代走过了十年之后，美国党派纷争的严峻而熟悉的模式可能正在发生变化。",
+    "published_dt_iso": "2026-12-05T18:00:56+08:00"
+  },
+  {
+    "title": "Facing a Younger Challenger, Maxine Waters, 88, Pushes to Keep Her Post",
+    "title_zh": "面对年轻的挑战者，88 岁的麦克斯·沃特斯（Maxine Waters）力争保住自己的职位",
+    "link": "https://www.nytimes.com/2026/12/05/us/politics/maxine-waters-house-of-representatives.html",
+    "date": "2026-12-05",
+    "published_time": "18:02",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "这位女议员无视换代的呼声，希望获得最后一次主持众议院重要委员会的机会。",
+    "published_dt_iso": "2026-12-05T18:02:09+08:00"
+  },
+  {
+    "title": "G.O.P. Leadership Fight Reveals the Party’s Trump Conundrum",
+    "title_zh": "共和党领导层之争揭示了该党对特朗普的困惑",
+    "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html",
+    "date": "2026-12-05",
+    "published_time": "18:01",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "总统亲自挑选的共和党全国委员会主席正面临一项挑战，这场挑战揭示了该党在中期选举惨败后如何向前迈进的分歧。",
+    "published_dt_iso": "2026-12-05T18:01:59+08:00"
+  },
+  {
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "title_zh": "人工智能失控的最大障碍是计算成本",
+    "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "date": "2026-12-04",
+    "published_time": "21:00",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "一个出人意料的平凡障碍可能正在阻止人工智能代理不受控制地扩散：找到并支付它们生存所需的算力。",
+    "published_dt_iso": "2026-12-04T21:00:00+08:00"
+  },
+  {
+    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "title_zh": "英伟达首席执行官黄仁勋的信誉在参议院受到打击",
+    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "date": "2026-12-04",
+    "published_time": "08:35",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "两党的参议员都对英伟达首席执行官黄仁勋的信誉提出质疑，就向中国走私芯片、他与特朗普的关系以及他与一位前Megaspeed高管的婚外情向他施压。",
+    "published_dt_iso": "2026-12-04T08:35:52+08:00"
+  },
+  {
+    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "title_zh": "沃伦表示，黄仁勋对国会撒了谎，应受到起诉",
+    "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "date": "2026-12-04",
+    "published_time": "08:14",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "参议院银行委员会的首席民主党议员表示，她将与同事商讨是否将黄静移交司法部，以进行可能的刑事起诉。",
+    "published_dt_iso": "2026-12-04T08:14:12+08:00"
+  },
+  {
+    "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+    "title_zh": "台积电在亚利桑那州动工兴建第五座芯片制造厂",
+    "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+    "date": "2026-12-05",
+    "published_time": "06:57",
+    "source": "The Verge",
+    "feed_name": "The Verge(科技)",
+    "summary": "据CNBC和美联社报道，台湾积体电路制造股份有限公司（TSMC）于周五在亚利桑那州为其第五家芯片制造厂举行了奠基仪式。唐纳德·特朗普总统与包括苹果公司前首席执行官蒂姆·库克、AMD首席执行官在内的主要科技领袖一同出席了活动。",
+    "published_dt_iso": "2026-12-05T06:57:28+08:00"
+  },
+  {
+    "title": "Drugs aren’t good for everyone",
+    "title_zh": "药物并不适合所有人",
+    "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+    "date": "2026-12-05",
+    "published_time": "06:57",
+    "source": "The Verge",
+    "feed_name": "The Verge(科技)",
+    "summary": "你知道吗，我一直希望有别人来写这篇文章，但时间已经过去很久了，新闻界也已经萎缩得够多了，我这才意识到，我可能是为数不多的几个还在作死的派对女孩之一。好吧，那我就来说说：Som",
+    "published_dt_iso": "2026-12-05T06:57:14+08:00"
+  },
+  {
+    "title": "Man Utd v Coventry to kick off at 16:35 after fans blockade training ground",
+    "title_zh": "在球迷封锁训练场后，曼联对考文垂的比赛将于 16:35 开球",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-06",
+    "published_time": "00:11",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "尽管球迷抗议并阻止球员离开老特拉福德俱乐部的卡灵顿训练基地，但曼联与考文垂城的比赛仍将于周六如期举行。",
+    "published_dt_iso": "2026-12-06T00:11:28+08:00"
+  },
+  {
+    "title": "Fernandes needs to show calmness and manners",
+    "title_zh": "费尔南德斯需要表现出冷静和礼貌",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-04",
+    "published_time": "23:14",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "曼联主教练毛里西奥·波切蒂诺呼吁队长布鲁诺·费尔南德斯改善态度，并对裁判多些同理心。",
+    "published_dt_iso": "2026-12-04T23:14:51+08:00"
+  },
+  {
+    "title": "'No plans' to loan out teenager Dowman",
+    "title_zh": "“没有计划”将年轻球员多曼外租",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-05",
+    "published_time": "00:00",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "当被问及英超冠军球队是否计划在1月转会窗口外借年轻中场球员马克斯·多曼（Max Dowman）时，阿森纳主教练米克尔·阿尔特塔（Mikel Arteta）表示“没有这样的计划”。",
+    "published_dt_iso": "2026-12-05T00:00:12+08:00"
+  },
+  {
+    "title": "Who has made Troy's Premier League team of the week?",
+    "title_zh": "谁入选了特洛伊本周的英超联赛球队？",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cx5y125y0rr7o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-04",
+    "published_time": "08:04",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "在本赛季英超联赛的每一轮比赛之后，特洛伊·迪尼（ Troy Deeney ）都给了我们本周最佳球队。你同意他的选择吗？",
+    "published_dt_iso": "2026-12-04T08:04:54+08:00"
+  },
+  {
+    "title": "Football Daily",
+    "title_zh": "",
+    "link": "https://www.bbc.co.uk/sounds/play/p0prl521?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-05",
+    "published_time": "18:04",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "曼联主教练向我们讲述了他上任后的最初几周",
+    "published_dt_iso": "2026-12-05T18:04:00+08:00"
+  },
+  {
+    "title": "Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
+    "title_zh": "缺少麦迪逊的X因素——“换人狂”德泽尔比为热刺的调整而苦恼",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-04",
+    "published_time": "06:46",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "在对阵富勒姆的上半场表现不佳后，热刺主教练罗伯托·德泽尔比希望有所改变，他进行了三人换人，并改变了阵型。不幸的是，他真正需要的人却坐在看台上。",
+    "published_dt_iso": "2026-12-04T06:46:44+08:00"
+  },
+  {
+    "title": "Il Etait Temps cruises to Tingle Creek victory at Sandown",
+    "title_zh": "Il Etait Temps在桑当赛马场轻松赢得Tingle Creek大奖赛冠军",
+    "link": "https://www.skysports.com/racing/news/12040/13620345/il-etait-temps-cruises-to-tingle-creek-chase-victory-at-sandown-for-willie-mullins-and-paul-townend",
+    "date": "2026-12-05",
+    "published_time": "23:22",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "在桑当赛马场举行的Betfair Tingle Creek障碍赛中，Il Etait Temps以势不可挡的表现，在两英里障碍赛中展现了其卓越的实力。",
+    "published_dt_iso": "2026-12-05T23:22:00+08:00"
+  },
+  {
+    "title": "Rose one off pace at Nedbank Challenge with DeChambeau lurking",
+    "title_zh": "罗斯在尼德班克挑战赛中领先一杆，德尚博紧随其后",
+    "link": "https://www.skysports.com/golf/news/12040/13620360/nedbank-golf-challenge-justin-rose-one-shot-adrift-ahead-of-final-round-with-bryson-dechambeau-five-strokes-off-lead",
+    "date": "2026-12-06",
+    "published_time": "00:20",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "贾斯汀·罗斯（Justin Rose）在内德班克高尔夫挑战赛（Nedbank Golf Challenge）的最后一轮比赛中落后领先者一杆，而布莱森·德尚博（Bryson DeChambeau）在退出LIV高尔夫并加入DP世界巡回赛后的首场比赛中落后领先者戴维斯·布莱恩特（Davis Bryant）五杆。",
+    "published_dt_iso": "2026-12-06T00:20:00+08:00"
+  },
+  {
+    "title": "DeChambeau angered by prankster before a golfing masterclass by fan!",
+    "title_zh": "德尚博在球迷高尔夫大师班开课前被恶作剧者激怒！",
+    "link": "https://www.skysports.com/watch/video/13620270/bryson-angered-by-prankster-before-being-taught-a-golfing-masterclass",
+    "date": "2026-12-05",
+    "published_time": "22:06",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "在Nedbank高尔夫挑战赛的第18洞发生了一个离奇的时刻：布莱森·德尚博（Bryson DeChambeau）对一个假装被他的高尔夫球击中的恶作剧者不以为然，他以一位年轻球迷的杂耍教学结束了这一天。",
+    "published_dt_iso": "2026-12-05T22:06:00+08:00"
+  },
+  {
+    "title": "Kabral Du Mathan lives up to billing in Sandown's Henry VIII",
+    "title_zh": "Kabral Du Mathan在桑当赛马场的亨利八世赛中不负众望",
+    "link": "https://www.skysports.com/racing/news/12040/13620334/kabral-du-mathan-lives-up-to-billing-in-henry-viii-novices-chase-at-sandown-with-win-for-dan-skelton",
+    "date": "2026-12-05",
+    "published_time": "23:14",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "在桑当举行的精彩Betfair亨利八世新秀障碍赛中，丹·斯凯尔顿（Dan Skelton）的赛马Kabral Du Mathan在最后两道障碍前跃出两记漂亮的飞越，击败了Cristal d'Estruval，但这场比赛却笼罩着一丝悲伤。",
+    "published_dt_iso": "2026-12-05T23:14:00+08:00"
+  },
+  {
+    "title": "Hadjar claims maiden F1 pole at Abu Dhabi GP",
+    "title_zh": "哈贾尔在阿布扎比大奖赛上夺得F1首个杆位",
+    "link": "https://www.skysports.com/f1/news/12040/13620179/abu-dhabi-gp-qualifying-isack-hadjar-claims-maiden-f1-pole-after-outpacing-red-bull-team-mate-max-verstappen-at-season-finale",
+    "date": "2026-12-05",
+    "published_time": "23:10",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "在阿布扎比大奖赛排位赛中，伊萨克·哈贾尔（Isack Hadjar）在表现上超越了红牛车队队友马克斯·维斯塔潘（Max Verstappen），获得了自己F1生涯的第一个杆位。",
+    "published_dt_iso": "2026-12-05T23:10:00+08:00"
+  },
+  {
+    "title": "Abu Dhabi GP Qualifying: Reaction as Hadjar beats Mercedes' to pole LIVE!",
+    "title_zh": "阿布扎比大奖赛排位赛：哈贾尔力压梅赛德斯夺得杆位，现场反应！",
+    "link": "https://www.skysports.com/f1/live-blog/12040/13620185/f1-abu-dhabi-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-final-formula-1-round-of-2026-at-yas-marina-circuit",
+    "date": "2026-12-05",
+    "published_time": "21:10",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "",
+    "published_dt_iso": "2026-12-05T21:10:00+08:00"
+  },
+  {
+    "title": "Man Utd kick-off delayed after team bus blocked by protesters",
+    "title_zh": "曼联队大巴被抗议者堵住，开球时间推迟",
+    "link": "https://www.skysports.com/football/news/12040/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off",
+    "date": "2026-12-05",
+    "published_time": "20:54",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "由于一群对俱乐部管理层不满的抗议者阻止球队大巴离开卡灵顿训练基地，曼联与考文垂的英超联赛比赛被推迟至下午4点35分。",
+    "published_dt_iso": "2026-12-05T20:54:00+08:00"
+  },
+  {
+    "title": "Man Utd vs Coventry to kick off at 4.35pm after protests LIVE!",
+    "title_zh": "曼联对阵考文垂的比赛将在下午4点35分抗议结束后开球，敬请观看直播！",
+    "link": "https://www.skysports.com/football/manchester-united-vs-coventry-city/live/559580",
+    "date": "2026-12-05",
+    "published_time": "21:00",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "",
+    "published_dt_iso": "2026-12-05T21:00:00+08:00"
+  },
+  {
+    "title": "PL Predictions: How will your team fare this weekend?",
+    "title_zh": "PL预测：您的团队本周末的表现如何？",
+    "link": "https://www.skysports.com/football/news/11661/13619635/premier-league-predictions-jones-knows-best-bets-newcastle-vs-sunderland-tottenham-vs-arsenal-and-more",
+    "date": "2026-12-04",
+    "published_time": "05:55",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "我们的顶级投注顾问刘易斯·琼斯（又名Jones Knows）提供他对英超联赛的分析和投注见解。",
+    "published_dt_iso": "2026-12-04T05:55:00+08:00"
+  },
+  {
+    "title": "Bournemouth unbeaten run in jeopardy as Hull double lead LIVE!",
+    "title_zh": "伯恩茅斯的不败纪录岌岌可危，赫尔城取得两球领先，正在直播！",
+    "link": "https://www.skysports.com/football/bournemouth-vs-hull-city/live/559575",
+    "date": "2026-12-05",
+    "published_time": "21:30",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "",
+    "published_dt_iso": "2026-12-05T21:30:00+08:00"
+  },
+  {
+    "title": "Chelsea latest: 'We needed to win this way' - Alonso praises 'complete' performance",
+    "title_zh": "切尔西最新消息：“我们需要以这种方式取胜”——阿隆索称赞“完美”的表现",
+    "link": "https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "date": "2026-12-04",
+    "published_time": "02:00",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "",
+    "published_dt_iso": "2026-12-04T02:00:00+08:00"
+  },
+  {
+    "title": "Ipswich pushing for an equaliser vs Leeds LIVE!",
+    "title_zh": "伊普斯维奇正在对阵利兹联的比赛中全力扳平比分，正在直播！",
+    "link": "https://www.skysports.com/football/leeds-united-vs-ipswich-town/live/559579",
+    "date": "2026-12-05",
+    "published_time": "21:30",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "",
+    "published_dt_iso": "2026-12-05T21:30:00+08:00"
   },
   {
     "title": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",

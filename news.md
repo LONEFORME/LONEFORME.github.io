@@ -11,7 +11,7 @@ title: 热点新闻
     </div>
     <div class="news-date-tag">
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-      <span>2026-12-06 00:29 抓取更新</span>
+      <span>2026-12-06 04:44 抓取更新</span>
     </div>
   </div>
   <div class="news-search-bar">
@@ -23,11 +23,11 @@ title: 热点新闻
     <div class="news-channel-bar">
       <button class="channel-btn active" onclick="filterNewsChannel('all', this)">
         <span>🌟 全部动态</span>
-        <span class="channel-count">53</span>
+        <span class="channel-count">60</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('shizheng', this)">
         <span>🏛️ 时政与国际</span>
-        <span class="channel-count">13</span>
+        <span class="channel-count">15</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('keji', this)">
         <span>🤖 AI模型 & 芯片算力</span>
@@ -35,7 +35,7 @@ title: 热点新闻
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('zuqiu', this)">
         <span>⚽ 英超与足球风云</span>
-        <span class="channel-count">10</span>
+        <span class="channel-count">15</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('zonghe', this)">
         <span>📰 综合与社会</span>
@@ -53,10 +53,10 @@ title: 热点新闻
   </div>
 </div>
 <div class="news-overview-bar">
-  <div class="ov-item"><span class="ov-num">53</span><span class="ov-label">今日动态</span></div>
-  <div class="ov-item"><span class="ov-num">8</span><span class="ov-label">独立信源</span></div>
+  <div class="ov-item"><span class="ov-num">60</span><span class="ov-label">今日动态</span></div>
+  <div class="ov-item"><span class="ov-num">9</span><span class="ov-label">独立信源</span></div>
   <div class="ov-item"><span class="ov-num">4</span><span class="ov-label">覆盖频道</span></div>
-  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×15 · 天空体育×10</span><span class="ov-label">TOP 信源</span></div>
+  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×15 · 天空体育×13</span><span class="ov-label">TOP 信源</span></div>
   <div class="ov-note">按来源聚合 · 最近 24 小时精选</div>
 </div>
 <div class="news-hero">
@@ -73,26 +73,26 @@ title: 热点新闻
     <span class="hero-featured-arrow">→</span>
   </a>
   <div class="hero-sub-grid">
-    <a class="hero-sub-card" href="https://www.ithome.com/1/037/558.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 5 日消息，中国科学技术大学潘建伟、朱晓波、彭承志、陈福升等科学家，联合清华大学陈建鑫课题组等，首次在超导体系上成套演示了表面码逻辑运算。这一成果标志着超导量子纠错从“受保护的逻辑存储”迈向“主动的容错逻辑运算”，为通用容错量子计算奠定了关键技术基础。相关成果于 12 月 4 日发表于《科学》（Science）。▲ 基于“Patch”的表面码逻辑操作架构：数据 Patch 存储逻辑比特，辅助 Patch 承担路由与联合测量，魔术态工厂提供非 Clifford 资源；绿色实线框为本工作演示的容错原语层与克利福德门集据中国科学技术大学介绍，容错通用量子计算机需要先通过量子纠错，将多个物理量子比特编码为一个逻辑量子比特，从而降低量子信息存储和处理过程中的错误率。表面码是目前较成" data-title="我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展" data-date="12-05 23:38" data-source="IT之家">
+    <a class="hero-sub-card" href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" target="_blank" rel="noopener" data-cat="keji" data-summary="OpenAI和Anthropic发布了一份联合声明，讨论了最近的一项研究，该研究显然引起了联邦安全机构的警觉。" data-title="OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’" data-date="12-06 04:22" data-source="TechCrunch">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-        <span class="source-badge source-cn">🇨🇳 IT之家</span>
+        <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
       </div>
-      <p class="hero-sub-title">我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展</p>
+      <p class="hero-sub-title">OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”</p>
     </a>
-    <a class="hero-sub-card" href="https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="尽管球迷抗议并阻止球员离开老特拉福德俱乐部的卡灵顿训练基地，但曼联与考文垂城的比赛仍将于周六如期举行。" data-title="Man Utd v Coventry to kick off at 16:35 after fans blockade training ground" data-date="12-06 00:11" data-source="BBC">
+    <a class="hero-sub-card" href="https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="当多米尼克·卡尔弗特-勒温于2025年8月来到埃兰路球场时，很少有人能想象到他会改变利兹联的命运，或者重返英格兰队。" data-title="&#39;People wrote me off&#39; - critics fuel Calvert-Lewin&#39;s Leeds revival" data-date="12-06 04:32" data-source="BBC">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
         <span class="source-badge source-bbc">🇬🇧 BBC</span>
       </div>
-      <p class="hero-sub-title">在球迷封锁训练场后，曼联对考文垂的比赛将于 16:35 开球</p>
+      <p class="hero-sub-title">“人们不看好我”——批评声音助推卡尔弗特-勒温在利兹联的复苏</p>
     </a>
-    <a class="hero-sub-card" href="https://www.skysports.com/golf/news/12040/13620360/nedbank-golf-challenge-justin-rose-one-shot-adrift-ahead-of-final-round-with-bryson-dechambeau-five-strokes-off-lead" target="_blank" rel="noopener" data-cat="zonghe" data-summary="贾斯汀·罗斯（Justin Rose）在内德班克高尔夫挑战赛（Nedbank Golf Challenge）的最后一轮比赛中落后领先者一杆，而布莱森·德尚博（Bryson DeChambeau）在退出LIV高尔夫并加入DP世界巡回赛后的首场比赛中落后领先者戴维斯·布莱恩特（Davis Bryant）五杆。" data-title="Rose one off pace at Nedbank Challenge with DeChambeau lurking" data-date="12-06 00:20" data-source="天空体育">
+    <a class="hero-sub-card" href="https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="前陆军精神病医生尼达尔·马利克·哈桑（Nidal Malik Hasan）于2009年在得克萨斯州胡德堡（Fort Hood）开枪打死13人。" data-title="Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad" data-date="12-06 04:42" data-source="纽约时报">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-        <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+        <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
       </div>
-      <p class="hero-sub-title">罗斯在尼德班克挑战赛中领先一杆，德尚博紧随其后</p>
+      <p class="hero-sub-title">胡德堡枪击案凶手尼达尔·哈桑被行刑队枪决</p>
     </a>
   </div>
 </div>
@@ -101,7 +101,7 @@ title: 热点新闻
     <div class="news-category-header">
       <span class="category-flag">🏛️</span>
       <span class="news-category-title">时政要闻 & 国际动态</span>
-      <span class="news-category-count">13 条</span>
+      <span class="news-category-count">15 条</span>
     </div>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-05/10743553.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="沙特阿拉伯主导的多国联军发言人图尔基·马利基5日在社交媒体上说，联军已开始对也门胡塞武装“采取坚决的军事反击行动”。" data-title="沙特主导联军宣布对胡塞武装展开“坚决的军事行动”" data-date="12-05 23:41" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
@@ -195,6 +195,22 @@ title: 热点新闻
           <span class="news-item-title">特朗普谈对伊军事行动：选举受损是“小代价”，暗示不排除再次动武</span>
           <span class="news-value-point">💡 中新网12月5日电 据《纽约时报》等美媒报道，当地时间4日，美国总统特朗普为对伊朗采取军事行动辩护，称即使这一行动对共和党中期选举造成不利影响，…</span>
         </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/05/us/politics/maxine-waters-house-of-representatives.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="这位女议员无视换代的呼声，希望获得最后一次主持众议院重要委员会的机会。" data-title="Facing a Younger Challenger, Maxine Waters, 88, Pushes to Keep Her Post" data-date="12-05 18:02" data-source="纽约时报">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-05 18:02</span>
+          <span class="news-item-title">面对年轻的挑战者，88 岁的麦克斯·沃特斯（Maxine Waters）力争保住自己的职位</span>
+          <span class="news-item-title-en">Facing a Younger Challenger, Maxine Waters, 88, Pushes to Keep Her Post</span>
+          <span class="news-value-point">💡 这位女议员无视换代的呼声，希望获得最后一次主持众议院重要委员会的机会</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="总统亲自挑选的共和党全国委员会主席正面临一项挑战，这场挑战揭示了该党在中期选举惨败后如何向前迈进的分歧。" data-title="G.O.P. Leadership Fight Reveals the Party’s Trump Conundrum" data-date="12-05 18:01" data-source="纽约时报">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-05 18:01</span>
+          <span class="news-item-title">共和党领导层之争揭示了该党对特朗普的困惑</span>
+          <span class="news-item-title-en">G.O.P. Leadership Fight Reveals the Party’s Trump Conundrum</span>
+          <span class="news-value-point">💡 总统亲自挑选的共和党全国委员会主席正面临一项挑战，这场挑战揭示了该党在中期选举惨败后如何向前迈进的分歧</span>
+        </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
@@ -202,6 +218,30 @@ title: 热点新闻
       <span class="news-category-title">前沿 AI 模型 & 半导体芯片算力 (模型革新 · 芯片巨头动态)</span>
       <span class="news-category-count">15 条</span>
     </div>
+        <a class="news-item" href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" target="_blank" rel="noopener" data-cat="keji" data-summary="OpenAI和Anthropic发布了一份联合声明，讨论了最近的一项研究，该研究显然引起了联邦安全机构的警觉。" data-title="OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’" data-date="12-06 04:22" data-source="TechCrunch">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-06 04:22</span>
+          <span class="news-item-title">OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”</span>
+          <span class="news-item-title-en">OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</span>
+          <span class="news-value-point">💡 OpenAI和Anthropic发布了一份联合声明，讨论了最近的一项研究，该研究显然引起了联邦安全机构的警觉</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography" target="_blank" rel="noopener" data-cat="keji" data-summary="OpenAI和Anthropic发布了一份联合声明，表示他们分别发现了互联网安全所依赖的加密技术中的漏洞。这些缺陷根植于我们当前加密系统的数学原理之中。两家公司表示，" data-title="OpenAI and Anthropic found ‘weaknesses’ in internet cryptography" data-date="12-06 03:49" data-source="The Verge">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-06 03:49</span>
+          <span class="news-item-title">OpenAI和Anthropic发现了互联网加密技术的“弱点”</span>
+          <span class="news-item-title-en">OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</span>
+          <span class="news-value-point">💡 OpenAI和Anthropic发布了一份联合声明，表示他们分别发现了互联网安全所依赖的加密技术中的漏洞</span>
+        </a>
+        <a class="news-item" href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/" target="_blank" rel="noopener" data-cat="keji" data-summary="英伟达首席执行官黄仁勋在国会闭门作证期间138次表示“我不记得”，122次表示“我不知道”。" data-title="Jensen Huang does not recall" data-date="12-06 00:45" data-source="TechCrunch">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-06 00:45</span>
+          <span class="news-item-title">Jensen Huang 不记得了</span>
+          <span class="news-item-title-en">Jensen Huang does not recall</span>
+          <span class="news-value-point">💡 英伟达首席执行官黄仁勋在国会闭门作证期间138次表示“我不记得”，122次表示“我不知道”</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/037/558.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 5 日消息，中国科学技术大学潘建伟、朱晓波、彭承志、陈福升等科学家，联合清华大学陈建鑫课题组等，首次在超导体系上成套演示了表面码逻辑运算。这一成果标志着超导量子纠错从“受保护的逻辑存储”迈向“主动的容错逻辑运算”，为通用容错量子计算奠定了关键技术基础。相关成果于 12 月 4 日发表于《科学》（Science）。▲ 基于“Patch”的表面码逻辑操作架构：数据 Patch 存储逻辑比特，辅助 Patch 承担路由与联合测量，魔术态工厂提供非 Clifford 资源；绿色实线框为本工作演示的容错原语层与克利福德门集据中国科学技术大学介绍，容错通用量子计算机需要先通过量子纠错，将多个物理量子比特编码为一个逻辑量子比特，从而降低量子信息存储和处理过程中的错误率。表面码是目前较成" data-title="我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展" data-date="12-05 23:38" data-source="IT之家">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -290,35 +330,114 @@ title: 热点新闻
           <span class="news-item-title">刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！</span>
           <span class="news-value-point">💡 两条技术路线，寻找四维空间的反例</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html" target="_blank" rel="noopener" data-cat="keji" data-summary="众议院公布了英伟达备受争议的首席执行官黄仁勋先生周二近11个小时的证词记录。" data-title="Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony" data-date="12-05 16:22" data-source="纽约时报">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-05 16:22</span>
-          <span class="news-item-title">黄仁勋闭门国会听证会的五大要点</span>
-          <span class="news-item-title-en">Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony</span>
-          <span class="news-value-point">💡 众议院公布了英伟达备受争议的首席执行官黄仁勋先生周二近11个小时的证词记录</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/515458.html" target="_blank" rel="noopener" data-cat="keji" data-summary="MiniCPM5-15B-A2.5B，了解一下~" data-title="刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑" data-date="12-05 15:43" data-source="量子位">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-05 15:43</span>
-          <span class="news-item-title">刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑</span>
-          <span class="news-value-point">💡 MiniCPM5-15B-A2.5B，了解一下~</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/515393.html" target="_blank" rel="noopener" data-cat="keji" data-summary="CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。" data-title="Claude之父：黄仁勋是个贪婪的人" data-date="12-05 13:16" data-source="量子位">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-05 13:16</span>
-          <span class="news-item-title">Claude之父：黄仁勋是个贪婪的人</span>
-          <span class="news-value-point">💡 CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic</span>
-        </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
       <span class="category-flag">⚽</span>
       <span class="news-category-title">英超与足球风云 (赛况战术 · 转会焦点)</span>
-      <span class="news-category-count">10 条</span>
+      <span class="news-category-count">15 条</span>
     </div>
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="当多米尼克·卡尔弗特-勒温于2025年8月来到埃兰路球场时，很少有人能想象到他会改变利兹联的命运，或者重返英格兰队。" data-title="&#39;People wrote me off&#39; - critics fuel Calvert-Lewin&#39;s Leeds revival" data-date="12-06 04:32" data-source="BBC">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-06 04:32</span>
+          <span class="news-item-title">“人们不看好我”——批评声音助推卡尔弗特-勒温在利兹联的复苏</span>
+          <span class="news-item-title-en">'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival</span>
+          <span class="news-value-point">💡 当多米尼克·卡尔弗特-勒温于2025年8月来到埃兰路球场时，很少有人能想象到他会改变利兹联的命运，或者重返英格兰队</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/12040/13619847/england-verdict-200-days-until-the-start-of-world-cup-2027-in-brazil-how-are-the-lionesses-shaping-up" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="英格兰队已锁定2027年世界杯参赛资格。距离世界杯在巴西开幕还有 200 多天，萨莉娜·维赫曼的球队目前状态如何？她们是否具备在赛事中走得更远的实力？" data-title="200 days until Women&#39;s World Cup 2027: What shape are England in?" data-date="12-06 04:10" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-06 04:10</span>
+          <span class="news-item-title">距离 2027 年女足世界杯还有 200 天：英格兰队的状态如何？</span>
+          <span class="news-item-title-en">200 days until Women's World Cup 2027: What shape are England in?</span>
+          <span class="news-value-point">💡 英格兰队已锁定2027年世界杯参赛资格</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/12040/13620577/womens-world-cup-anna-patten-and-emily-murphy-send-ireland-through" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="爱尔兰共和国连续第二次晋级女足世界杯，都柏林创纪录的观众人数见证了球队以 2-0 战胜波兰，总比分 3-0 获胜。" data-title="Ireland seal 2027 Women&#39;s World Cup spot" data-date="12-06 04:04" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-06 04:04</span>
+          <span class="news-item-title">爱尔兰锁定 2027 年女足世界杯参赛资格</span>
+          <span class="news-item-title-en">Ireland seal 2027 Women's World Cup spot</span>
+          <span class="news-value-point">💡 爱尔兰共和国连续第二次晋级女足世界杯，都柏林创纪录的观众人数见证了球队以 2-0 战胜波兰，总比分 3-0 获胜</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/st-mirren-vs-hearts/report/558434" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="哈茨队以 5-0 大胜圣米伦队，继续保持出色的得分势头，在苏格兰超级联赛的冠军争夺战中保持领先。" data-title="Hearts stretch winning run with rampant win at St Mirren" data-date="12-06 04:00" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-06 04:00</span>
+          <span class="news-item-title">哈茨在对阵圣米伦的比赛中大获全胜，延续连胜势头</span>
+          <span class="news-item-title-en">Hearts stretch winning run with rampant win at St Mirren</span>
+          <span class="news-value-point">💡 哈茨队以 5-0 大胜圣米伦队，继续保持出色的得分势头，在苏格兰超级联赛的冠军争夺战中保持领先</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/nottingham-forest-vs-brighton-and-hove-albion/report/559582" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="在城市球场一场精彩的0-0平局后，诺丁汉森林和布莱顿各得一分。" data-title="Brighton held at Forest and now four PL games without a win" data-date="12-06 03:30" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-06 03:30</span>
+          <span class="news-item-title">布莱顿被诺丁汉森林逼平，目前已在英超联赛中四场不胜</span>
+          <span class="news-item-title-en">Brighton held at Forest and now four PL games without a win</span>
+          <span class="news-value-point">💡 在城市球场一场精彩的0-0平局后，诺丁汉森林和布莱顿各得一分</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/cm5y1gl3n5e4o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="排名垫底的水晶宫在过去几天里曾两次在补时阶段领先，但最终都未能取得胜利。" data-title="Frank stunned as Palace suffer late heartbreak twice in four days" data-date="12-06 02:48" data-source="BBC">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-06 02:48</span>
+          <span class="news-item-title">水晶宫四天内两次在临近终场时被绝杀，弗兰克感到震惊</span>
+          <span class="news-item-title-en">Frank stunned as Palace suffer late heartbreak twice in four days</span>
+          <span class="news-value-point">💡 排名垫底的水晶宫在过去几天里曾两次在补时阶段领先，但最终都未能取得胜利</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="尽管球迷抗议导致开球时间延迟，曼联仍在老特拉福德以 3-1 战胜考文垂，结束了 11 场不胜的颓势。" data-title="Man Utd earn first win under Pochettino after protests delay game vs Coventry" data-date="12-06 02:35" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-06 02:35</span>
+          <span class="news-item-title">在对阵考文垂的比赛因抗议而延迟后，曼联在波切蒂诺的带领下取得首场胜利</span>
+          <span class="news-item-title-en">Man Utd earn first win under Pochettino after protests delay game vs Coventry</span>
+          <span class="news-value-point">💡 尽管球迷抗议导致开球时间延迟，曼联仍在老特拉福德以 3-1 战胜考文垂，结束了 11 场不胜的颓势</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/brentford-vs-manchester-city/live/559576" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Brentford and Man City pushing for opener LIVE!" data-title="Brentford and Man City pushing for opener LIVE!" data-date="12-06 02:30" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-06 02:30</span>
+          <span class="news-item-title">布伦特福德和曼城力争开门红，敬请观看直播！</span>
+          <span class="news-item-title-en">Brentford and Man City pushing for opener LIVE!</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/12040/13620207/moises-caicedo-energises-chelsea-as-andoni-iraolas-liverpool-stall-amid-squad-depth-issues-premier-league-hits-and-misses" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Hits and misses: Caicedo energises Chelsea while Liverpool&#39;s progress stalls" data-title="Hits and misses: Caicedo energises Chelsea while Liverpool&#39;s progress stalls" data-date="12-06 02:00" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-06 02:00</span>
+          <span class="news-item-title">喜与忧：凯塞多为切尔西注入活力，利物浦的进步停滞不前</span>
+          <span class="news-item-title-en">Hits and misses: Caicedo energises Chelsea while Liverpool's progress stalls</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/11661/13620207/moises-caicedo-energises-chelsea-as-andoni-iraolas-liverpool-stall-amid-squad-depth-issues-premier-league-hits-and-misses" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Hits and misses: Caicedo energises Chelsea while Liverpool&#39;s progress stalls" data-title="Hits and misses: Caicedo energises Chelsea while Liverpool&#39;s progress stalls" data-date="12-06 02:00" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-06 02:00</span>
+          <span class="news-item-title">喜与忧：凯塞多为切尔西注入活力，利物浦的进步停滞不前</span>
+          <span class="news-item-title-en">Hits and misses: Caicedo energises Chelsea while Liverpool's progress stalls</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/celtic-vs-st-johnstone/report/558430" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="詹姆斯·福雷斯特连续第18个赛季进球，凯尔特人队以5-1的大比分战胜圣约翰斯顿队，强势重返苏格兰超级联赛榜首。" data-title="Forrest scores in 18th consecutive season as Celtic return top" data-date="12-06 01:09" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-06 01:09</span>
+          <span class="news-item-title">凯尔特人重返榜首，福雷斯特连续第18个赛季进球</span>
+          <span class="news-item-title-en">Forrest scores in 18th consecutive season as Celtic return top</span>
+          <span class="news-value-point">💡 詹姆斯·福雷斯特连续第18个赛季进球，凯尔特人队以5-1的大比分战胜圣约翰斯顿队，强势重返苏格兰超级联赛榜首</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="在利物浦以 0-3 惨败给切尔西，创下本赛季上半程最差战绩后，本周对安多尼·伊拉奥拉的“长腿”球队来说是一次现实的考验。" data-title="Lethargic Liverpool struggle to maintain Iraola intensity" data-date="12-06 00:39" data-source="BBC">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-06 00:39</span>
+          <span class="news-item-title">萎靡不振的利物浦苦苦支撑，难以跟上伊拉奥拉的节奏</span>
+          <span class="news-item-title-en">Lethargic Liverpool struggle to maintain Iraola intensity</span>
+          <span class="news-value-point">💡 在利物浦以 0-3 惨败给切尔西，创下本赛季上半程最差战绩后，本周对安多尼·伊拉奥拉的“长腿”球队来说是一次现实的考验</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/cwm2mr8v3z47o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="哈维·阿隆索表示，切尔西在斯坦福桥球场以 3-0 大胜利物浦，打出了“本年度最完美的表现”。" data-title="Caicedo in midfield, Welbeck up top - Alonso&#39;s Chelsea click" data-date="12-06 00:36" data-source="BBC">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-06 00:36</span>
+          <span class="news-item-title">凯塞多在中场，韦尔贝克在前锋——阿隆索的切尔西运转良好</span>
+          <span class="news-item-title-en">Caicedo in midfield, Welbeck up top - Alonso's Chelsea click</span>
+          <span class="news-value-point">💡 哈维·阿隆索表示，切尔西在斯坦福桥球场以 3-0 大胜利物浦，打出了“本年度最完美的表现”</span>
+        </a>
         <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="尽管球迷抗议并阻止球员离开老特拉福德俱乐部的卡灵顿训练基地，但曼联与考文垂城的比赛仍将于周六如期举行。" data-title="Man Utd v Coventry to kick off at 16:35 after fans blockade training ground" data-date="12-06 00:11" data-source="BBC">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
@@ -335,66 +454,6 @@ title: 热点新闻
           <span class="news-item-title-en">Nightmare for Barcola and Caicedo runs show - Chelsea v Liverpool player ratings</span>
           <span class="news-value-point">💡 凭借莫伊塞斯·凯塞多、埃马纽埃尔·埃梅加和埃斯特瓦奥的进球，切尔西以 3-0 击败了 10 人应战的利物浦</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/football/chelsea-vs-liverpool/report/559577" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="切尔西以 3-0 大胜 10 人应战的利物浦，在哈维·阿隆索的带领下首次以精彩的表现连续在主场赢得英超胜利。" data-title="Chelsea thrash Liverpool after Barcola is sent off" data-date="12-05 22:30" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-05 22:30</span>
-          <span class="news-item-title">巴尔科拉被罚下场后，切尔西大胜利物浦</span>
-          <span class="news-item-title-en">Chelsea thrash Liverpool after Barcola is sent off</span>
-          <span class="news-value-point">💡 切尔西以 3-0 大胜 10 人应战的利物浦，在哈维·阿隆索的带领下首次以精彩的表现连续在主场赢得英超胜利</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/bournemouth-vs-hull-city/live/559575" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Bournemouth unbeaten run in jeopardy as Hull double lead LIVE!" data-title="Bournemouth unbeaten run in jeopardy as Hull double lead LIVE!" data-date="12-05 21:30" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-05 21:30</span>
-          <span class="news-item-title">伯恩茅斯的不败纪录岌岌可危，赫尔城取得两球领先，正在直播！</span>
-          <span class="news-item-title-en">Bournemouth unbeaten run in jeopardy as Hull double lead LIVE!</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/leeds-united-vs-ipswich-town/live/559579" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Ipswich pushing for an equaliser vs Leeds LIVE!" data-title="Ipswich pushing for an equaliser vs Leeds LIVE!" data-date="12-05 21:30" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-05 21:30</span>
-          <span class="news-item-title">伊普斯维奇正在对阵利兹联的比赛中全力扳平比分，正在直播！</span>
-          <span class="news-item-title-en">Ipswich pushing for an equaliser vs Leeds LIVE!</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/manchester-united-vs-coventry-city/live/559580" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Man Utd vs Coventry to kick off at 4.35pm after protests LIVE!" data-title="Man Utd vs Coventry to kick off at 4.35pm after protests LIVE!" data-date="12-05 21:00" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-05 21:00</span>
-          <span class="news-item-title">曼联对阵考文垂的比赛将在下午4点35分抗议结束后开球，敬请观看直播！</span>
-          <span class="news-item-title-en">Man Utd vs Coventry to kick off at 4.35pm after protests LIVE!</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/news/12040/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="由于一群对俱乐部管理层不满的抗议者阻止球队大巴离开卡灵顿训练基地，曼联与考文垂的英超联赛比赛被推迟至下午4点35分。" data-title="Man Utd kick-off delayed after team bus blocked by protesters" data-date="12-05 20:54" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-05 20:54</span>
-          <span class="news-item-title">曼联队大巴被抗议者堵住，开球时间推迟</span>
-          <span class="news-item-title-en">Man Utd kick-off delayed after team bus blocked by protesters</span>
-          <span class="news-value-point">💡 由于一群对俱乐部管理层不满的抗议者阻止球队大巴离开卡灵顿训练基地，曼联与考文垂的英超联赛比赛被推迟至下午4点35分</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/news/11661/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="由于一群对俱乐部管理层不满的抗议者阻止球队大巴离开卡灵顿训练基地，曼联与考文垂的英超联赛比赛被推迟至下午4点35分。" data-title="Man Utd kick-off delayed after team bus blocked by protesters" data-date="12-05 20:54" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-05 20:54</span>
-          <span class="news-item-title">曼联队大巴被抗议者堵住，开球时间推迟</span>
-          <span class="news-item-title-en">Man Utd kick-off delayed after team bus blocked by protesters</span>
-          <span class="news-value-point">💡 由于一群对俱乐部管理层不满的抗议者阻止球队大巴离开卡灵顿训练基地，曼联与考文垂的英超联赛比赛被推迟至下午4点35分</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="纽卡斯尔联队队长丹·伯恩与俱乐部签下新合同，签约至 2028 年夏季。" data-title="Burn extends Newcastle deal until summer of 2028" data-date="12-05 19:41" data-source="BBC">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-05 19:41</span>
-          <span class="news-item-title">伯恩与纽卡斯尔的合同延长至 2028 年夏季</span>
-          <span class="news-item-title-en">Burn extends Newcastle deal until summer of 2028</span>
-          <span class="news-value-point">💡 纽卡斯尔联队队长丹·伯恩与俱乐部签下新合同，签约至 2028 年夏季</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sounds/play/p0prl521?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="曼联主教练向我们讲述了他上任后的最初几周" data-title="Football Daily" data-date="12-05 18:04" data-source="BBC">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-05 18:04</span>
-          <span class="news-item-title">Football Daily</span>
-          <span class="news-value-point">💡 曼联主教练向我们讲述了他上任后的最初几周</span>
-        </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
@@ -402,6 +461,30 @@ title: 热点新闻
       <span class="news-category-title">综合要闻 & 社会动态 (文化社会 · 环保教育 · 历史人文)</span>
       <span class="news-category-count">15 条</span>
     </div>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="前陆军精神病医生尼达尔·马利克·哈桑（Nidal Malik Hasan）于2009年在得克萨斯州胡德堡（Fort Hood）开枪打死13人。" data-title="Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad" data-date="12-06 04:42" data-source="纽约时报">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-06 04:42</span>
+          <span class="news-item-title">胡德堡枪击案凶手尼达尔·哈桑被行刑队枪决</span>
+          <span class="news-item-title-en">Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad</span>
+          <span class="news-value-point">💡 前陆军精神病医生尼达尔·马利克·哈桑（Nidal Malik Hasan）于2009年在得克萨斯州胡德堡（Fort Hood）开枪打死13人</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Epic Games将再次重启《堡垒之夜》，这款游戏的“下一个时代”名为《堡垒之夜：无限》，将带来重大变化。如果你赢得一场大逃杀比赛，你可以带着上一场比赛的装备出现在另一场直播比赛中。当" data-title="Fortnite launches its ‘next era’ with a new way to play" data-date="12-06 04:33" data-source="The Verge">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-06 04:33</span>
+          <span class="news-item-title">《堡垒之夜》以全新玩法开启“下一个时代”</span>
+          <span class="news-item-title-en">Fortnite launches its ‘next era’ with a new way to play</span>
+          <span class="news-value-point">💡 Epic Games将再次重启《堡垒之夜》，这款游戏的“下一个时代”名为《堡垒之夜：无限》，将带来重大变化</span>
+        </a>
+        <a class="news-item" href="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/" target="_blank" rel="noopener" data-cat="zonghe" data-summary="YouTube没有删除或完全取消AI生成音乐的变现功能。" data-title="YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts" data-date="12-06 02:51" data-source="TechCrunch">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-06 02:51</span>
+          <span class="news-item-title">YouTube表示，将从订阅收入中剔除“完全由人工智能生成”的曲目</span>
+          <span class="news-item-title-en">YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</span>
+          <span class="news-value-point">💡 YouTube没有删除或完全取消AI生成音乐的变现功能</span>
+        </a>
         <a class="news-item" href="https://www.skysports.com/golf/news/12040/13620360/nedbank-golf-challenge-justin-rose-one-shot-adrift-ahead-of-final-round-with-bryson-dechambeau-five-strokes-off-lead" target="_blank" rel="noopener" data-cat="zonghe" data-summary="贾斯汀·罗斯（Justin Rose）在内德班克高尔夫挑战赛（Nedbank Golf Challenge）的最后一轮比赛中落后领先者一杆，而布莱森·德尚博（Bryson DeChambeau）在退出LIV高尔夫并加入DP世界巡回赛后的首场比赛中落后领先者戴维斯·布莱恩特（Davis Bryant）五杆。" data-title="Rose one off pace at Nedbank Challenge with DeChambeau lurking" data-date="12-06 00:20" data-source="天空体育">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
@@ -494,32 +577,9 @@ title: 热点新闻
           <span class="news-item-title">沈海高速福鼎隧道着火事故最新消息汇总（现场视频+图片）</span>
           <span class="news-value-point">💡 26名遇难者均为鲁BC3986乘客，隧道内墙体大面积破损变黑，涉事客车被熏黑……沈海高速福鼎隧道着火事故最新消息汇总(现场视频+图片)</span>
         </a>
-        <a class="news-item" href="https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support" target="_blank" rel="noopener" data-cat="zonghe" data-summary="开发者 ages2001 的 WINDRV 让在新型硬件上运行旧版 Windows 变得不再那么痛苦，为旧版操作系统增加了对现代存储、音频和输入设备的支持。" data-title="Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB" data-date="12-05 22:47" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-05 22:47</span>
-          <span class="news-item-title">开发人员使用支持现代音频、磁盘和 USB 的驱动程序，对 45 年历史的 DOS 和 Windows 3.1 进行了改造</span>
-          <span class="news-item-title-en">Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB</span>
-          <span class="news-value-point">💡 开发者 ages2001 的 WINDRV 让在新型硬件上运行旧版 Windows 变得不再那么痛苦，为旧版操作系统增加了对现代存储、音频和输入…</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="克里斯塔·派克（Christa Pike）的处决失败，使全国上下再次将目光聚焦于死刑问题。" data-title="Military’s Firing Squad Follows a Contentious Period of Executions in U.S." data-date="12-05 22:44" data-source="纽约时报">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-05 22:44</span>
-          <span class="news-item-title">美国经历一段有争议的处决时期后，军队成立行刑队</span>
-          <span class="news-item-title-en">Military’s Firing Squad Follows a Contentious Period of Executions in U.S.</span>
-          <span class="news-value-point">💡 克里斯塔·派克（Christa Pike）的处决失败，使全国上下再次将目光聚焦于死刑问题</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/037/552.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 5 日消息，123 云盘于 12 月 1 日宣布对会员体系进行改版，免费用户不再默认获得每月免费下载流量，需购买套餐或做任务拿权益。123 云盘官方昨日发文，对此次改版进行了讲解。首先，123 云盘商品中心将原有的 VIP 一口价模式调整为多种权益套餐，分为基础套餐、分发套餐和仓储套餐三类，旨在让用户按实际需求购买，避免为闲置功能付费。针对轻度使用人群，123 云盘基础套餐连续包月价格为 15 元，相比原有 VIP 的 18 元有所下调。该套餐提供 10TB 自用空间、每月 500GB 自用下载和 1TB 离线下载流量，支持 3 台设备同时登录及上传下载不限速。面向有文件对外分享需求的内容分发者，分发套餐年费在 200 多元。其核心权益包含每月 100GB 分享下载流量、" data-title="123 云盘回应会员改版：按需购买、拒绝多花冤枉钱，基础套餐包月从 18 元降至 15 元" data-date="12-05 22:32" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-05 22:32</span>
-          <span class="news-item-title">123 云盘回应会员改版：按需购买、拒绝多花冤枉钱，基础套餐包月从 18 元降至 15 元</span>
-          <span class="news-value-point">💡 IT之家 12 月 5 日消息，123 云盘于 12 月 1 日宣布对会员体系进行改版，免费用户不再默认获得每月免费下载流量，需购买套餐或做任务…</span>
-        </a>
   </div>
 </div>
 <script defer src="{{ "/assets/js/news-feed.js" | relative_url }}"></script>
 
 
-<p class="news-updated">🕐 抓取更新于 2026-12-06 00:29（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
+<p class="news-updated">🕐 抓取更新于 2026-12-06 04:44（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
