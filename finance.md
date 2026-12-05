@@ -437,8 +437,38 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">13 条精选资讯</span>
+      <span class="news-category-count">15 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/037/497.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 5 日消息，据央视新闻从中国汽车战略与政策研究中心获悉，今年以来，我国氢燃料电池汽车在多层面取得实质性进展，产业走向规模化发展的新阶段。专家表示，今年以来，我国氢燃料电池汽车产业在政策上率先发力，从工业和信息化部等三部门联合启动新一轮氢能综合应用试点，遴选京津冀、大湾区等 5 个城市群后，到目前，全国已有 22 个省市将氢能列入 2026 年重点工作，产业推进的合力明显增强。IT之家获悉，截至 2026 年 11 月，我国氢燃料电池汽车累计纯氢运行里程达 8.9 亿公里，同比增长 27%，累计减少二氧化碳排放量超 6.4 万吨，较同期提高 68%。此外，在自主创新突破上，自主研发的燃料电池发动机功率已突破 400 千瓦，寿命可通过新国标 10000 小时耐久验证，质子交换" data-title="我国氢燃料电池汽车累计纯氢运行里程达 8.9 亿公里，同比增长 27%" data-date="12-05 17:31" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-05 17:31</span>
+          <span class="news-item-title">我国氢燃料电池汽车累计纯氢运行里程达 8.9 亿公里，同比增长 27%</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-05/10743286.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="央视网消息(新闻联播)：习近平总书记指出：“没有农业农村现代化，社会主义现代化就是不全面的。”" data-title="【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化" data-date="12-05 17:24" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-05 17:24</span>
+          <span class="news-item-title">【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-05/10743353.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网马尼拉12月5日电 菲律宾统计局公布的数据显示，受食品、石油及电子产品产量增长带动，菲律宾制造业10月产出增速加快，制造业产量指数(VoPI)同比增长10.3%，高于9月的9%。" data-title="菲律宾10月制造业产出增长加快 同比增长10.3%" data-date="12-05 17:13" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-05 17:13</span>
+          <span class="news-item-title">菲律宾10月制造业产出增长加快 同比增长10.3%</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-05/10743348.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网马尼拉12月5日电 菲律宾统计局4日公布的数据显示，受燃油和食品价格涨幅放缓等因素影响，菲律宾11月通胀率降至7.4%，低于10月的7.8%。不过，住房及水电等生活成本持续上涨，低收入家庭仍面临较大物价压力。" data-title="菲律宾11月通胀率回落至7.4% 燃油及食品价格涨幅放缓" data-date="12-05 17:12" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-05 17:12</span>
+          <span class="news-item-title">菲律宾11月通胀率回落至7.4% 燃油及食品价格涨幅放缓</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-05/10743326.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网杭州12月5日电(张煜欢 胡莘菻)午后，在杭州一处企业园区的楼下，浙江省血液中心的爱心献血车准时停靠在老位置。体检征询、血液初筛、采血等各个区域很快布置妥当，挂着工牌的年轻人从各个楼宇陆续赶来。献血队伍中，有人刚结束一场会议，耳朵上还挂着耳机；有人拎着保温杯，和同事边走边约着一起献血。" data-title="爱心员工的“热血约定”：以“一臂之力”暖一城" data-date="12-05 16:16" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-05 16:16</span>
+          <span class="news-item-title">爱心员工的“热血约定”：以“一臂之力”暖一城</span>
+        </a>
         <a class="news-item" href="https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="特朗普总统的次子加入风险投资行业，与他的哥哥一道，引发了新的利益冲突问题。" data-title="Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals" data-date="12-05 02:22" data-source="纽约时报">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
@@ -499,24 +529,6 @@ title: 股票财经
           <span class="news-item-date">12-04 21:00</span>
           <span class="news-item-title">Enterprise SSD roadmaps examined: who has dated 512TB drives and 100 million IOPS</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/04/us/ilhan-omar-husband-investigation-cannabis.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="一份传票显示，联邦调查人员正在仔细审查一起涉及明尼苏达州民主党议员丈夫蒂姆·迈内特（Tim Mynett）和一家大麻企业的诉讼。" data-title="Subpoena Suggests Prosecutors Are Investigating Ilhan Omar’s Husband" data-date="12-04 18:02" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-04 18:02</span>
-          <span class="news-item-title">Subpoena Suggests Prosecutors Are Investigating Ilhan Omar’s Husband</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/514970.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行" data-title="SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇" data-date="12-04 14:29" data-source="量子位">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-04 14:29</span>
-          <span class="news-item-title">SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/514935.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="2026企业家博鳌论坛系列活动在海南博鳌举行" data-title="面壁智能周树峰：密度定律推动智能从云端走向端侧" data-date="12-04 14:24" data-source="量子位">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-04 14:24</span>
-          <span class="news-item-title">面壁智能周树峰：密度定律推动智能从云端走向端侧</span>
-        </a>
   </div>
 </div>
 
@@ -530,4 +542,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-05 05:03（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-05 17:54（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
