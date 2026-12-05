@@ -437,19 +437,37 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">15 条精选资讯</span>
+      <span class="news-category-count">7 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.ithome.com/1/037/497.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 5 日消息，据央视新闻从中国汽车战略与政策研究中心获悉，今年以来，我国氢燃料电池汽车在多层面取得实质性进展，产业走向规模化发展的新阶段。专家表示，今年以来，我国氢燃料电池汽车产业在政策上率先发力，从工业和信息化部等三部门联合启动新一轮氢能综合应用试点，遴选京津冀、大湾区等 5 个城市群后，到目前，全国已有 22 个省市将氢能列入 2026 年重点工作，产业推进的合力明显增强。IT之家获悉，截至 2026 年 11 月，我国氢燃料电池汽车累计纯氢运行里程达 8.9 亿公里，同比增长 27%，累计减少二氧化碳排放量超 6.4 万吨，较同期提高 68%。此外，在自主创新突破上，自主研发的燃料电池发动机功率已突破 400 千瓦，寿命可通过新国标 10000 小时耐久验证，质子交换" data-title="我国氢燃料电池汽车累计纯氢运行里程达 8.9 亿公里，同比增长 27%" data-date="12-05 17:31" data-source="IT之家">
+        <a class="news-item" href="https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review" target="_blank" rel="noopener" data-cat="caijing" data-summary="Corsair TC80游戏椅是一款经济实惠的选择，它将舒适性置于功能之上。" data-title="Corsair TC80 Gaming Chair Review: A balance of affordability and comfort" data-date="12-06 00:13" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-06 00:13</span>
+          <span class="news-item-title">Corsair TC80 Gaming Chair Review: A balance of affordability and comfort</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/037/554.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 5 日消息，据央视新闻报道，12 月 3 日至 4 日，2026 国际能源发展论坛在北京举行。论坛上发布的《世界与中国能源展望报告（2026 版）》显示，依托国内产能稳步抬升、能源自给水平持续提高，我国一次能源需求将在 2035 年达到 52 亿吨标油的峰值，2060 年能源自给率提升至 95%。IT之家从报道获悉，今年前三季度，我国能源安全保障能力持续增强，煤炭、原油、天然气产供储体系更加健全，能源进口多元可控。原煤产量 34.5 亿吨，原油产量 1.65 亿吨，天然气产量 1967 亿立方米，与全球近 50 个国家开展油气贸易合作。国家能源局国际合作司司长魏晓威表示，在这轮国际能源市场震荡中，国内能源供应和价格总体平稳，民生用能未受影响，为全球能源市场稳定注入了确定性" data-title="2060 年我国能源自给率将提升至 95%，2035 年一次能源需求达峰" data-date="12-05 22:59" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-05 17:31</span>
-          <span class="news-item-title">我国氢燃料电池汽车累计纯氢运行里程达 8.9 亿公里，同比增长 27%</span>
+          <span class="news-item-date">12-05 22:59</span>
+          <span class="news-item-title">2060 年我国能源自给率将提升至 95%，2035 年一次能源需求达峰</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-05/10743286.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="央视网消息(新闻联播)：习近平总书记指出：“没有农业农村现代化，社会主义现代化就是不全面的。”" data-title="【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化" data-date="12-05 17:24" data-source="中国新闻网">
+        <a class="news-item" href="https://www.ithome.com/1/037/551.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 5 日消息，据韩联社报道，韩国电池行业 4 日消息，SK 集团旗下电池公司 SK on 于今年 8 月签署协议，拟以 3.36 亿元人民币出售其所持有的北京电控爱思开科技有限公司（简称“电控爱思开科技”）全部 49% 股权。交易完成后，SK on 在华生产基地将仅剩盐城一处。IT之家从报道获悉，电控爱思开科技由 SK on 与北汽集团于 2013 年合资成立。该公司 2019 年在常州建成的工厂，是 SK 集团在华首个电芯生产基地。此次股权转让的买方为北汽集团设立的特殊目的公司。SK on 表示，交易手续仍在办理中。交割完成后，电控爱思开科技将由北汽集团全资持有。报道提到，SK on 今年 6 月出售其持有的惠州生产企业的全部股权。此次常州项目剥离，标志着其在华生产基地将" data-title="SK on 电池拟出售常州合资厂股权，在华基地仅剩盐城" data-date="12-05 22:27" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-05 22:27</span>
+          <span class="news-item-title">SK on 电池拟出售常州合资厂股权，在华基地仅剩盐城</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-05/10743528.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社广东珠海12月5日电 (记者 蔡敏婕)第十六届中国国际航空航天博览会(下称：中国航展)将于12月7日在珠海开幕。中新社记者5日探营看到，海内外参展企业此次带来的各类新产品已在展区“就位”。" data-title="探营第十六届中国航展：一展三区重器集结 多项首秀看点足" data-date="12-05 22:23" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-05 17:24</span>
-          <span class="news-item-title">【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化</span>
+          <span class="news-item-date">12-05 22:23</span>
+          <span class="news-item-title">探营第十六届中国航展：一展三区重器集结 多项首秀看点足</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-05/10743502.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网珠海12月5日电 (记者 蔡敏婕)第十六届中国国际航空航天博览会(下称：中国航展)将于11月7日在珠海开幕。中新网记者5日探营看到，海内外参展企业此次带来的新产品已在展区“就位”。" data-title="探营第十六届中国航展：一展三区重器集结 多项首秀看点足" data-date="12-05 20:50" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-05 20:50</span>
+          <span class="news-item-title">探营第十六届中国航展：一展三区重器集结 多项首秀看点足</span>
         </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-05/10743353.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网马尼拉12月5日电 菲律宾统计局公布的数据显示，受食品、石油及电子产品产量增长带动，菲律宾制造业10月产出增速加快，制造业产量指数(VoPI)同比增长10.3%，高于9月的9%。" data-title="菲律宾10月制造业产出增长加快 同比增长10.3%" data-date="12-05 17:13" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -457,77 +475,11 @@ title: 股票财经
           <span class="news-item-date">12-05 17:13</span>
           <span class="news-item-title">菲律宾10月制造业产出增长加快 同比增长10.3%</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-05/10743348.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网马尼拉12月5日电 菲律宾统计局4日公布的数据显示，受燃油和食品价格涨幅放缓等因素影响，菲律宾11月通胀率降至7.4%，低于10月的7.8%。不过，住房及水电等生活成本持续上涨，低收入家庭仍面临较大物价压力。" data-title="菲律宾11月通胀率回落至7.4% 燃油及食品价格涨幅放缓" data-date="12-05 17:12" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-05 17:12</span>
-          <span class="news-item-title">菲律宾11月通胀率回落至7.4% 燃油及食品价格涨幅放缓</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-05/10743326.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网杭州12月5日电(张煜欢 胡莘菻)午后，在杭州一处企业园区的楼下，浙江省血液中心的爱心献血车准时停靠在老位置。体检征询、血液初筛、采血等各个区域很快布置妥当，挂着工牌的年轻人从各个楼宇陆续赶来。献血队伍中，有人刚结束一场会议，耳朵上还挂着耳机；有人拎着保温杯，和同事边走边约着一起献血。" data-title="爱心员工的“热血约定”：以“一臂之力”暖一城" data-date="12-05 16:16" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-05 16:16</span>
-          <span class="news-item-title">爱心员工的“热血约定”：以“一臂之力”暖一城</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="特朗普总统的次子加入风险投资行业，与他的哥哥一道，引发了新的利益冲突问题。" data-title="Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals" data-date="12-05 02:22" data-source="纽约时报">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="随着两个超级大国重塑经济秩序，世界上有许多国家被晾在了一边。这场动荡正在将我们划分为不同的阵营。" data-title="U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous" data-date="12-05 13:01" data-source="纽约时报">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-05 02:22</span>
-          <span class="news-item-title">Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/037/313.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 4 日消息，美股科技股及半导体板块今日遭遇明显抛售。在英伟达因可能推迟提交季度 10-Q 文件的消息承压而开盘下跌 9% 后，AMD、博通、英特尔等芯片股也同步走低，一度跌超 8% 以上，费城半导体指数下跌 7.03%。IT之家注意到，英伟达股价当日大幅下跌后，博通、AMD、CoreWeave 等 AI 相关企业股价也出现下跌。美联社指出，投资者对人工智能领域巨额投入能否带来足够回报的担忧，进一步影响了相关股票表现。" data-title="美股科技股现抛售潮，英伟达、AMD、博通、英特尔等芯片股集体跌超 8%" data-date="12-04 23:59" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-04 23:59</span>
-          <span class="news-item-title">美股科技股现抛售潮，英伟达、AMD、博通、英特尔等芯片股集体跌超 8%</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/037/312.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 4 日消息，英伟达美股股价 12 月 4 日大幅下跌，截至IT之家发稿跌幅超过 9%。大部分财经媒体认为，此次市场抛售与英伟达公司可能推迟向美国证券交易委员会（SEC）提交季度财务报告 10-Q 文件的消息有关。Semafor 记者 Rohan Goswami 今日在 X 上发文称，英伟达预计将推迟提交季度 10-Q 文件。路透社称，相关消息传出后，英伟达股价在盘前交易中跌幅超过 6%；公司当时尚未回应路透社的置评请求。英伟达此次需要提交的是截至 10 月 25 日的第三财季 10-Q 报告。公司已于 11 月 17 日公布该季度业绩。按美国证券监管要求，大型加速申报企业通常需要在财季结束后 40 天内提交季度报告，因此 12 月 4 日是此次报告的提交期限。英伟达 CE" data-title="英伟达美股跌超 9%，公司预计将推迟提交季度财报 10" data-date="12-04 23:54" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-04 23:54</span>
-          <span class="news-item-title">英伟达美股跌超 9%，公司预计将推迟提交季度财报 10</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-04/10743122.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社伦敦12月4日电 (记者 欧阳开宇)经济合作与发展组织(OECD)4日发布最新经济展望报告，上调英国未来数年经济增长预期，指出英国经济韧性超预期，今明两年增速均将跑赢欧元区整体水平。" data-title="经合组织上调英国经济增长预期" data-date="12-04 23:49" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-04 23:49</span>
-          <span class="news-item-title">经合组织上调英国经济增长预期</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-04/10743117.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社东京12月4日电 (记者 朱晨曦)日本经济产业大臣赤泽亮正4日表示，由于对外宣传和推广机构“酷日本”亏损严重，日本政府拟提前撤销该机构，时间预计在2028年前后。" data-title="日本外宣机构“酷日本”将被撤销" data-date="12-04 23:46" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-04 23:46</span>
-          <span class="news-item-title">日本外宣机构“酷日本”将被撤销</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market" target="_blank" rel="noopener" data-cat="caijing" data-summary="由于持续的供应链问题，Valve在备货Steam Deck方面举步维艰，而AMD则重新推出了面向经济型笔记本电脑的APU——Ryzen 5 7525U。" data-title="AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops" data-date="12-04 22:45" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-04 22:45</span>
-          <span class="news-item-title">AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-04/10743115.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="当地时间12月4日，联合国粮食及农业组织(粮农组织)发布的数据显示，受食糖和谷物价格回落影响，11月全球食品价格指数平均为132.0点，较10月修订值下降1.3%。这一指数仍比去年同期高5.4%，比2022年3月的历史峰值低17.6%。" data-title="联合国粮农组织：11月全球食品价格指数环比下降1.3%" data-date="12-04 22:43" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-04 22:43</span>
-          <span class="news-item-title">联合国粮农组织：11月全球食品价格指数环比下降1.3%</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/037/291.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 4 日消息，当地时间 12 月 3 日，印度钢铁巨头 JSW 集团旗下 JSW Motors 在孟买发布了其首款自主品牌车型 Combat，并计划在 2027 年销售 10 万辆 Combat。JSW Combat 提供 JX5 和 JX7 两个版本，售价分别为 409.9 万卢比（IT之家注：现汇率约合 29.4 万元人民币）和 429.9 万卢比（现汇率约合 30.8 万元人民币）。据路透社报道，这辆插混 SUV 基于奇瑞捷途 T2 打造，显示出 JSW 在进入汽车市场初期仍高度依赖中国汽车产业链。其动力系统由 1.5T 涡轮增压汽油发动机、两台电动机和 18.4kWh 磷酸铁锂电池组成，综合输出功率约为 355 至 359 马力，综合续航里程超 1100 公里，纯电" data-title="印度钢铁巨头 JSW 下场造车，结果首款车型 Combat 从平台到零件全来自中国" data-date="12-04 22:27" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-04 22:27</span>
-          <span class="news-item-title">印度钢铁巨头 JSW 下场造车，结果首款车型 Combat 从平台到零件全来自中国</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-04/10743105.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网兰州12月4日电 (戴文昌)初冬时节，兰州经开区收费站寒风阵阵，一条崭新高速公路沿黄土塬起伏延展。4日，由中铁城投投资建设的G1816乌玛高速兰州中通道北环路连接线23.4公里路段建成通车仪式举行，项目累计通车里程达到41.7公里，新区南收费站至兰州北环路单程车程缩短约半小时。" data-title="黄土塬上“绣”通途 兰州中通道缘何先行通车" data-date="12-04 22:26" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-04 22:26</span>
-          <span class="news-item-title">黄土塬上“绣”通途 兰州中通道缘何先行通车</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/pc-components/ssds/enterprise-ssd-roadmaps-examined-245tb-drives-shipping-now-512tb-dated-for-2027-and-the-race-to-100-million-iops-rests-on-pcie-7-0" target="_blank" rel="noopener" data-cat="caijing" data-summary="从 NAND 制造商到 DapuStor、群联和 FADU，按日期列出大型企业级 SSD 路线图在容量和速度方面的表现。" data-title="Enterprise SSD roadmaps examined: who has dated 512TB drives and 100 million IOPS" data-date="12-04 21:00" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-04 21:00</span>
-          <span class="news-item-title">Enterprise SSD roadmaps examined: who has dated 512TB drives and 100 million IOPS</span>
+          <span class="news-item-date">12-05 13:01</span>
+          <span class="news-item-title">U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous</span>
         </a>
   </div>
 </div>
@@ -542,4 +494,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-05 17:54（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-06 00:29（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
