@@ -439,6 +439,18 @@ title: 股票财经
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
       <span class="news-category-count">7 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-06/10743705.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="央视网消息(新闻联播)：习近平总书记指出，构建新发展格局，迫切需要加快建设高效规范、公平竞争、充分开放的全国统一大市场。“十五五”开局之年，多地聚焦重点难点，加力破除地方保护和市场分割，制约经济循环的堵点卡点加速打通，全国统一大市场建设不断向纵深推进，为经济高质量发展注入强劲动能。" data-title="【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进" data-date="12-06 16:26" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-06 16:26</span>
+          <span class="news-item-title">【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-06/10743649.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网圣保罗12月6日电 (记者 林春茵)2026巴西圣保罗首届华人电商生态展暨电商高峰论坛5日在圣保罗北方会展中心开幕。为期两天的展会汇聚中巴电商平台、供应链企业、专业服务商及华商卖家，旨在推动传统贸易数字化转型，促进中巴产业资源对接，共建健康、可持续的电商生态。" data-title="巴西首届华人电商生态展开幕 中巴共享数字经贸发展新机遇" data-date="12-06 13:49" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-06 13:49</span>
+          <span class="news-item-title">巴西首届华人电商生态展开幕 中巴共享数字经贸发展新机遇</span>
+        </a>
         <a class="news-item" href="https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review" target="_blank" rel="noopener" data-cat="caijing" data-summary="Corsair TC80游戏椅是一款经济实惠的选择，它将舒适性置于功能之上。" data-title="Corsair TC80 Gaming Chair Review: A balance of affordability and comfort" data-date="12-06 00:13" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
@@ -469,18 +481,6 @@ title: 股票财经
           <span class="news-item-date">12-05 20:50</span>
           <span class="news-item-title">探营第十六届中国航展：一展三区重器集结 多项首秀看点足</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-05/10743353.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网马尼拉12月5日电 菲律宾统计局公布的数据显示，受食品、石油及电子产品产量增长带动，菲律宾制造业10月产出增速加快，制造业产量指数(VoPI)同比增长10.3%，高于9月的9%。" data-title="菲律宾10月制造业产出增长加快 同比增长10.3%" data-date="12-05 17:13" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-05 17:13</span>
-          <span class="news-item-title">菲律宾10月制造业产出增长加快 同比增长10.3%</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="随着两个超级大国重塑经济秩序，世界上有许多国家被晾在了一边。这场动荡正在将我们划分为不同的阵营。" data-title="U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous" data-date="12-05 13:01" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-05 13:01</span>
-          <span class="news-item-title">U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous</span>
-        </a>
   </div>
 </div>
 
@@ -494,4 +494,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-06 04:44（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-06 17:34（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
