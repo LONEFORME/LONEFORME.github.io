@@ -437,49 +437,37 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">7 条精选资讯</span>
+      <span class="news-category-count">5 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-06/10743705.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="央视网消息(新闻联播)：习近平总书记指出，构建新发展格局，迫切需要加快建设高效规范、公平竞争、充分开放的全国统一大市场。“十五五”开局之年，多地聚焦重点难点，加力破除地方保护和市场分割，制约经济循环的堵点卡点加速打通，全国统一大市场建设不断向纵深推进，为经济高质量发展注入强劲动能。" data-title="【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进" data-date="12-06 16:26" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-06 16:26</span>
-          <span class="news-item-title">【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-06/10743649.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网圣保罗12月6日电 (记者 林春茵)2026巴西圣保罗首届华人电商生态展暨电商高峰论坛5日在圣保罗北方会展中心开幕。为期两天的展会汇聚中巴电商平台、供应链企业、专业服务商及华商卖家，旨在推动传统贸易数字化转型，促进中巴产业资源对接，共建健康、可持续的电商生态。" data-title="巴西首届华人电商生态展开幕 中巴共享数字经贸发展新机遇" data-date="12-06 13:49" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-06 13:49</span>
-          <span class="news-item-title">巴西首届华人电商生态展开幕 中巴共享数字经贸发展新机遇</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review" target="_blank" rel="noopener" data-cat="caijing" data-summary="Corsair TC80游戏椅是一款经济实惠的选择，它将舒适性置于功能之上。" data-title="Corsair TC80 Gaming Chair Review: A balance of affordability and comfort" data-date="12-06 00:13" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-06 00:13</span>
-          <span class="news-item-title">Corsair TC80 Gaming Chair Review: A balance of affordability and comfort</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/037/554.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 5 日消息，据央视新闻报道，12 月 3 日至 4 日，2026 国际能源发展论坛在北京举行。论坛上发布的《世界与中国能源展望报告（2026 版）》显示，依托国内产能稳步抬升、能源自给水平持续提高，我国一次能源需求将在 2035 年达到 52 亿吨标油的峰值，2060 年能源自给率提升至 95%。IT之家从报道获悉，今年前三季度，我国能源安全保障能力持续增强，煤炭、原油、天然气产供储体系更加健全，能源进口多元可控。原煤产量 34.5 亿吨，原油产量 1.65 亿吨，天然气产量 1967 亿立方米，与全球近 50 个国家开展油气贸易合作。国家能源局国际合作司司长魏晓威表示，在这轮国际能源市场震荡中，国内能源供应和价格总体平稳，民生用能未受影响，为全球能源市场稳定注入了确定性" data-title="2060 年我国能源自给率将提升至 95%，2035 年一次能源需求达峰" data-date="12-05 22:59" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/037/793.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，爆料称苹果公司正在进行关于为人工智能助手打造应用商店的内部讨论。其中一种设想是，当用户下载某个 iPhone 应用时，相关的智能助手也会自动安装到用户设备上 —— 就像现在的 iMessage 扩展功能一样。IT之家从文中获悉，古尔曼提到，与 2007 年苹果为移动计算重新设计软件不同，公司内部似乎没有动力为这个新时代重新设计 iOS。相反，过去几年，苹果一直在现有基于应用的操作系统和界面中叠加人工智能技术和 Siri 助手功能，而非从根本上重新思考其软件以适应新的计算范式。他认为，苹果有财务上的理由犹豫不决：颠覆应用以支持人工智能代理，可能会危及其每年超过 200 亿美元（IT之家注：现汇率约合" data-title="古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店" data-date="12-06 23:44" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-05 22:59</span>
-          <span class="news-item-title">2060 年我国能源自给率将提升至 95%，2035 年一次能源需求达峰</span>
+          <span class="news-item-date">12-06 23:44</span>
+          <span class="news-item-title">古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/037/551.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 5 日消息，据韩联社报道，韩国电池行业 4 日消息，SK 集团旗下电池公司 SK on 于今年 8 月签署协议，拟以 3.36 亿元人民币出售其所持有的北京电控爱思开科技有限公司（简称“电控爱思开科技”）全部 49% 股权。交易完成后，SK on 在华生产基地将仅剩盐城一处。IT之家从报道获悉，电控爱思开科技由 SK on 与北汽集团于 2013 年合资成立。该公司 2019 年在常州建成的工厂，是 SK 集团在华首个电芯生产基地。此次股权转让的买方为北汽集团设立的特殊目的公司。SK on 表示，交易手续仍在办理中。交割完成后，电控爱思开科技将由北汽集团全资持有。报道提到，SK on 今年 6 月出售其持有的惠州生产企业的全部股权。此次常州项目剥离，标志着其在华生产基地将" data-title="SK on 电池拟出售常州合资厂股权，在华基地仅剩盐城" data-date="12-05 22:27" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/037/790.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 6 日消息，据外媒 CNBC 报道，美国股市今日迎来重要里程碑，纳斯达克和 NYSE Arca 证券交易所将正式转向每周 5 天、每天 23 小时交易模式，让美股市场进一步向全球投资者全天候开放。长期以来，美股交易时间基本都是美东时间 9:30 至 16:00，在此之外提供有限的盘前、盘后交易。此次调整让交易窗口大幅延长，新增美东时间 21:00 至次日 04:00 的隔夜交易时段，每晚 20:00 至 21:00 交易暂停，以进行系统维护。大摩分析师 Michael Cyprys 对此表示：“消费者越来越习惯随时获取服务。人们可以午夜在亚马逊下单、即时转账，或者在需要时使用几乎任何数字服务，但金融市场仍然受到相对有限的交易时间约束。美国股票市场正在跟上这种趋势。”同时美" data-title="美股里程碑：纳斯达克和 NYSE Arca 证券交易所正式启动 23 小时交易模式，近乎全天候开放" data-date="12-06 23:20" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-05 22:27</span>
-          <span class="news-item-title">SK on 电池拟出售常州合资厂股权，在华基地仅剩盐城</span>
+          <span class="news-item-date">12-06 23:20</span>
+          <span class="news-item-title">美股里程碑：纳斯达克和 NYSE Arca 证券交易所正式启动 23 小时交易模式，近乎全天候开放</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-05/10743528.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社广东珠海12月5日电 (记者 蔡敏婕)第十六届中国国际航空航天博览会(下称：中国航展)将于12月7日在珠海开幕。中新社记者5日探营看到，海内外参展企业此次带来的各类新产品已在展区“就位”。" data-title="探营第十六届中国航展：一展三区重器集结 多项首秀看点足" data-date="12-05 22:23" data-source="中国新闻网">
+        <a class="news-item" href="https://www.ithome.com/1/037/789.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 6 日消息，Axcel 最近在日本市场推出 Daylight 傻瓜胶片相机。这款产品主打廉价，售价 3,000 日元（IT之家注：现汇率约合 124.7 元人民币），配备 28mm 镜头。据介绍，这款相机的尺寸是 120 × 40 × 65mm，可以轻松放入外套口袋，重量仅 85g。该机配备 28mm 镜头，固定 f/8 光圈和 1/120 秒快门速度，标称对焦距离为 1.2 米至无限远，光学取景器的视野覆盖率约为 70%。同时，该相机并没有任何电器部件，采用手动过片，没有内置闪光灯。官方建议用户尽量在晴天使用这款相机，由于曝光参数无法调节，即使是一片飘过的云，也可能对最终照片的效果产生明显影响。虽然这款相机本身不贵，但 35mm 胶卷的价格如今并不便宜。再考虑到相机本身" data-title="Axcel 推出 Daylight 傻瓜胶片相机：无闪光灯、固定快门" data-date="12-06 23:06" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-05 22:23</span>
-          <span class="news-item-title">探营第十六届中国航展：一展三区重器集结 多项首秀看点足</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-06 23:06</span>
+          <span class="news-item-title">Axcel 推出 Daylight 傻瓜胶片相机：无闪光灯、固定快门</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-05/10743502.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网珠海12月5日电 (记者 蔡敏婕)第十六届中国国际航空航天博览会(下称：中国航展)将于11月7日在珠海开幕。中新网记者5日探营看到，海内外参展企业此次带来的新产品已在展区“就位”。" data-title="探营第十六届中国航展：一展三区重器集结 多项首秀看点足" data-date="12-05 20:50" data-source="中国新闻网">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="化工行业已迫使政府部门免除大量污染企业遵守新法规的义务。" data-title="Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens." data-date="12-06 22:39" data-source="纽约时报">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-05 20:50</span>
-          <span class="news-item-title">探营第十六届中国航展：一展三区重器集结 多项首秀看点足</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-06 22:39</span>
+          <span class="news-item-title">Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="该国一些最大的环保组织未能阻止一项旨在加快能源项目审批的两党法案，这引发了人们对其影响力和策略的质疑。" data-title="Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook" data-date="12-06 03:43" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-06 03:43</span>
+          <span class="news-item-title">Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook</span>
         </a>
   </div>
 </div>
@@ -494,4 +482,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-06 17:34（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-07 00:30（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
