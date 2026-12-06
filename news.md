@@ -11,7 +11,7 @@ title: 热点新闻
     </div>
     <div class="news-date-tag">
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-      <span>2026-12-07 00:30 抓取更新</span>
+      <span>2026-12-07 04:45 抓取更新</span>
     </div>
   </div>
   <div class="news-search-bar">
@@ -23,7 +23,7 @@ title: 热点新闻
     <div class="news-channel-bar">
       <button class="channel-btn active" onclick="filterNewsChannel('all', this)">
         <span>🌟 全部动态</span>
-        <span class="channel-count">58</span>
+        <span class="channel-count">60</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('shizheng', this)">
         <span>🏛️ 时政与国际</span>
@@ -31,7 +31,7 @@ title: 热点新闻
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('keji', this)">
         <span>🤖 AI模型 & 芯片算力</span>
-        <span class="channel-count">13</span>
+        <span class="channel-count">15</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('zuqiu', this)">
         <span>⚽ 英超与足球风云</span>
@@ -53,46 +53,47 @@ title: 热点新闻
   </div>
 </div>
 <div class="news-overview-bar">
-  <div class="ov-item"><span class="ov-num">58</span><span class="ov-label">今日动态</span></div>
+  <div class="ov-item"><span class="ov-num">60</span><span class="ov-label">今日动态</span></div>
   <div class="ov-item"><span class="ov-num">9</span><span class="ov-label">独立信源</span></div>
   <div class="ov-item"><span class="ov-num">4</span><span class="ov-label">覆盖频道</span></div>
-  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×17 · 天空体育×12</span><span class="ov-label">TOP 信源</span></div>
+  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">天空体育×15 · 中国新闻网×13</span><span class="ov-label">TOP 信源</span></div>
   <div class="ov-note">按来源聚合 · 最近 24 小时精选</div>
 </div>
 <div class="news-hero">
   <div class="news-hero-badge">🔥 今日头条焦点</div>
-  <a class="hero-featured-card" href="https://www.chinanews.com.cn/gj/2026/12-06/10743944.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="新华社北京12月5日电 最新民意调查结果显示，美国民众对美军的信心跌至新低，越来越多人怀疑美军是否有能力打赢战争。" data-title="民调：美国人对美军信心跌至新低" data-date="12-06 23:20" data-source="中国新闻网">
+  <a class="hero-featured-card" href="https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="参议员查克·舒默宣布退休后，人们对他领导能力表示赞扬，但进步派人士一直批评他支持以色列以及在医疗保健政策上的立场。" data-title="Chuck Schumer Announces Retirement After Recent Criticisms From Democrats" data-date="12-07 03:58" data-source="纽约时报">
     <div class="hero-featured-body">
       <div class="hero-featured-meta">
         <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-        <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-        <span class="hero-featured-date">🕒 12-06 23:20</span>
+        <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+        <span class="hero-featured-date">🕒 12-07 03:58</span>
       </div>
-      <h2 class="hero-featured-title">民调：美国人对美军信心跌至新低</h2>
+      <h2 class="hero-featured-title">查克·舒默在最近受到民主党批评后宣布退休</h2>
+      <div class="hero-featured-title-en">Chuck Schumer Announces Retirement After Recent Criticisms From Democrats</div>
     </div>
     <span class="hero-featured-arrow">→</span>
   </a>
   <div class="hero-sub-grid">
-    <a class="hero-sub-card" href="https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music" target="_blank" rel="noopener" data-cat="keji" data-summary="YouTube正在取消其平台上由人工智能生成的音乐的变现功能。在此之前，Tidal和Deezer等其他流媒体平台已采取措施，将大多数完全由人工智能生成的音乐从其版权费池中移除。它还将推出一项新的……" data-title="YouTube is demonetizing AI music" data-date="12-07 00:21" data-source="The Verge">
+    <a class="hero-sub-card" href="https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/" target="_blank" rel="noopener" data-cat="keji" data-summary="美国司法部长在多个周日新闻节目中出面为英伟达辩护。" data-title="Attorney General Todd Blanche doesn’t think Nvidia committed any crimes" data-date="12-07 04:29" data-source="TechCrunch">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-        <span class="source-badge source-theverge">🌐 The Verge</span>
+        <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
       </div>
-      <p class="hero-sub-title">YouTube正在取消AI音乐的变现功能</p>
+      <p class="hero-sub-title">总检察长Todd Blanche认为Nvidia没有犯下任何罪行</p>
     </a>
-    <a class="hero-sub-card" href="https://www.skysports.com/football/live-blog/12040/13620815/euro-2028-qualifying-draw-live-england-scotland-wales-northern-ireland-and-republic-of-ireland-to-find-out-opponents" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Euro 2028 qualfying draw LIVE!" data-title="Euro 2028 qualfying draw LIVE!" data-date="12-07 00:15" data-source="天空体育">
+    <a class="hero-sub-card" href="https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Spurs latest: De Zerbi apologises to Arteta over celebrations" data-title="Spurs latest: De Zerbi apologises to Arteta over celebrations" data-date="12-07 04:20" data-source="天空体育">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
         <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
       </div>
-      <p class="hero-sub-title">2028年欧洲杯预选赛抽签直播！</p>
+      <p class="hero-sub-title">热刺最新消息：德泽尔比就庆祝行为向阿尔特塔道歉</p>
     </a>
-    <a class="hero-sub-card" href="https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="这位来自纽约的民主党人拒绝承诺离任，直到他确保自己能在下一届国会中担任多数党领袖的职位，并表示他希望按照自己的意愿退休。" data-title="Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half" data-date="12-07 00:17" data-source="纽约时报">
+    <a class="hero-sub-card" href="https://www.skysports.com/darts/news/12040/13620964/mitchell-lawrie-16-retains-wdf-world-darts-youth-title-as-franko-giuliani-claims-mens-championship" target="_blank" rel="noopener" data-cat="zonghe" data-summary="米切尔·劳里（Mitchell Lawrie）卫冕了WDF世界飞镖青年组冠军，而弗兰科·朱利亚尼（Franko Giuliani）——他在男子组冠军赛半决赛中将这位16岁小将淘汰出局——则在周日的Lakeside决赛中夺冠。" data-title="Lawrie retains Lakeside youth title as Giuliani wins WDF Darts final" data-date="12-07 03:21" data-source="天空体育">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-        <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+        <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
       </div>
-      <p class="hero-sub-title">参议院民主党领袖查克·舒默将于2028年退休，结束近半个世纪的政治生涯</p>
+      <p class="hero-sub-title">朱利亚尼赢得WDF飞镖决赛，劳里仍保持Lakeside青年组冠军头衔</p>
     </a>
   </div>
 </div>
@@ -103,6 +104,14 @@ title: 热点新闻
       <span class="news-category-title">时政要闻 & 国际动态</span>
       <span class="news-category-count">15 条</span>
     </div>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="参议员查克·舒默宣布退休后，人们对他领导能力表示赞扬，但进步派人士一直批评他支持以色列以及在医疗保健政策上的立场。" data-title="Chuck Schumer Announces Retirement After Recent Criticisms From Democrats" data-date="12-07 03:58" data-source="纽约时报">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-07 03:58</span>
+          <span class="news-item-title">查克·舒默在最近受到民主党批评后宣布退休</span>
+          <span class="news-item-title-en">Chuck Schumer Announces Retirement After Recent Criticisms From Democrats</span>
+          <span class="news-value-point">💡 参议员查克·舒默宣布退休后，人们对他领导能力表示赞扬，但进步派人士一直批评他支持以色列以及在医疗保健政策上的立场</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-06/10743944.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="新华社北京12月5日电 最新民意调查结果显示，美国民众对美军的信心跌至新低，越来越多人怀疑美军是否有能力打赢战争。" data-title="民调：美国人对美军信心跌至新低" data-date="12-06 23:20" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -203,20 +212,53 @@ title: 热点新闻
           <span class="news-item-title">中国新一代大推力军用涡扇发动机“天山”将在中国航展首次亮相</span>
           <span class="news-value-point">💡 中新网珠海12月6日电 (记者 孙自法)记者12月6日从中国航空发动机集团有限公司(中国航发)获悉，标志着中国大推力军用涡扇发动机整体达到国际先…</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-06/10743880.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社北京12月6日电 (记者 马帅莎)据中国国家航天局消息，为充分发挥标准化引领带动作用，推动重复使用运载火箭高质量发展和高水平安全，国家航天局12月6日正式发布《重复使用运载火箭标准体系(1.0版)》。" data-title="中国为重复使用火箭设立标准体系" data-date="12-06 20:55" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-06 20:55</span>
-          <span class="news-item-title">中国为重复使用火箭设立标准体系</span>
-          <span class="news-value-point">💡 中新社北京12月6日电 (记者 马帅莎)据中国国家航天局消息，为充分发挥标准化引领带动作用，推动重复使用运载火箭高质量发展和高水平安全，国家航天…</span>
-        </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
       <span class="category-flag">🤖</span>
       <span class="news-category-title">前沿 AI 模型 & 半导体芯片算力 (模型革新 · 芯片巨头动态)</span>
-      <span class="news-category-count">13 条</span>
+      <span class="news-category-count">15 条</span>
     </div>
+        <a class="news-item" href="https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/" target="_blank" rel="noopener" data-cat="keji" data-summary="美国司法部长在多个周日新闻节目中出面为英伟达辩护。" data-title="Attorney General Todd Blanche doesn’t think Nvidia committed any crimes" data-date="12-07 04:29" data-source="TechCrunch">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-07 04:29</span>
+          <span class="news-item-title">总检察长Todd Blanche认为Nvidia没有犯下任何罪行</span>
+          <span class="news-item-title-en">Attorney General Todd Blanche doesn’t think Nvidia committed any crimes</span>
+          <span class="news-value-point">💡 美国司法部长在多个周日新闻节目中出面为英伟达辩护</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html" target="_blank" rel="noopener" data-cat="keji" data-summary="这位习惯于主导辩论走向的总统误判了英伟达丑闻的政治影响，正在中期选举后的华盛顿体会到自己权力的局限性。" data-title="For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality" data-date="12-07 03:53" data-source="纽约时报">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-07 03:53</span>
+          <span class="news-item-title">对特朗普而言，两党就黄晓松一事爆发争论凸显了令人痛苦的新现实</span>
+          <span class="news-item-title-en">For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality</span>
+          <span class="news-value-point">💡 这位习惯于主导辩论走向的总统误判了英伟达丑闻的政治影响，正在中期选举后的华盛顿体会到自己权力的局限性</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store" target="_blank" rel="noopener" data-cat="keji" data-summary="我们知道，苹果正在争分夺秒地将Siri打造成一个具备完全自主性的AI聊天机器人，并正努力将其与第三方服务整合。此前有传言称，这些第三方扩展功能可能会在App Store中拥有自己的专区。但最新的……" data-title="Apple could build an App Store for AI agents" data-date="12-07 03:11" data-source="The Verge">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-07 03:11</span>
+          <span class="news-item-title">苹果公司可以为人工智能代理构建一个App Store</span>
+          <span class="news-item-title-en">Apple could build an App Store for AI agents</span>
+          <span class="news-value-point">💡 我们知道，苹果正在争分夺秒地将Siri打造成一个具备完全自主性的AI聊天机器人，并正努力将其与第三方服务整合</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html" target="_blank" rel="noopener" data-cat="keji" data-summary="“我甚至都不知道她是一名间谍。”总检察长周日说道，他指的是英伟达（Nvidia）的掌门人黄仁勋（Jensen Huang）承认与其有染的女子。" data-title="Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk" data-date="12-07 02:07" data-source="纽约时报">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-07 02:07</span>
+          <span class="news-item-title">Todd Blanche 表示，没有证据表明英伟达首席执行官黄仁勋构成国家安全风险</span>
+          <span class="news-item-title-en">Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk</span>
+          <span class="news-value-point">💡 “我甚至都不知道她是一名间谍</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html" target="_blank" rel="noopener" data-cat="keji" data-summary="随着批评声音的日益高涨，北卡罗来纳州参议员汤姆·蒂利斯（Thom Tillis）周日表示，商务部长霍华德·卢特尼克（Howard Lutnick）“需要下台”。" data-title="GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China" data-date="12-07 00:41" data-source="纽约时报">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-07 00:41</span>
+          <span class="news-item-title">共和党议员加大对卢特尼克的施压，要求其就英伟达芯片出口至中国一事作出回应</span>
+          <span class="news-item-title-en">GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China</span>
+          <span class="news-value-point">💡 随着批评声音的日益高涨，北卡罗来纳州参议员汤姆·蒂利斯（Thom Tillis）周日表示，商务部长霍华德·卢特尼克（Howard Lutnick…</span>
+        </a>
         <a class="news-item" href="https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music" target="_blank" rel="noopener" data-cat="keji" data-summary="YouTube正在取消其平台上由人工智能生成的音乐的变现功能。在此之前，Tidal和Deezer等其他流媒体平台已采取措施，将大多数完全由人工智能生成的音乐从其版权费池中移除。它还将推出一项新的……" data-title="YouTube is demonetizing AI music" data-date="12-07 00:21" data-source="The Verge">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-theverge">🌐 The Verge</span>
@@ -264,6 +306,14 @@ title: 热点新闻
           <span class="news-item-title-en">Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux</span>
           <span class="news-value-point">💡 Linux 上的开源 Nvidia GPU 驱动程序获得了一个专注于桌面和游戏用途的 Windows 分支</span>
         </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html" target="_blank" rel="noopener" data-cat="keji" data-summary="英伟达首席执行官黄仁勋在国会接受质询，被问及他是否了解中国法律要求像黄仁勋的女儿黄乐妍（Alice Huang）这样的中国公民配合国家情报工作。" data-title="Do Chinese Citizens Have to Tell All to the Communist Party?" data-date="12-06 16:05" data-source="纽约时报">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-06 16:05</span>
+          <span class="news-item-title">中国公民是否必须向共产党坦白一切？</span>
+          <span class="news-item-title-en">Do Chinese Citizens Have to Tell All to the Communist Party?</span>
+          <span class="news-value-point">💡 英伟达首席执行官黄仁勋在国会接受质询，被问及他是否了解中国法律要求像黄仁勋的女儿黄乐妍（Alice Huang）这样的中国公民配合国家情报工作</span>
+        </a>
         <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cr5y14z96pgeo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="keji" data-summary="这两家公司表示，他们发现了安全系统中的漏洞，并已将此情况揭露给美国国家安全局。" data-title="OpenAI与Anthropic表示，其研究发现促使美国发布加密技术警告" data-date="12-06 12:35" data-source="BBC">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
@@ -285,38 +335,6 @@ title: 热点新闻
           <span class="news-item-title">AI人工智能能破解数学界最大谜团，但谁有资格获得100万美元奖金呢？</span>
           <span class="news-value-point">💡 数学家与AI合作破解了数学届中历史最悠久的难题之一——黎曼猜想，但功劳归谁呢</span>
         </a>
-        <a class="news-item" href="https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party" target="_blank" rel="noopener" data-cat="keji" data-summary="Pioneer Works是一家位于布鲁克林红钩区的非营利艺术场所，在主办Palantir的假日派对后，该场所正面临强烈抵制，并被迫道歉。包括DJ Haram等驻场艺术家在内的数十位艺术家公开反对Pioneer Works。" data-title="Brooklyn art space faces backlash after hosting Palantir holiday party" data-date="12-06 06:46" data-source="The Verge">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-06 06:46</span>
-          <span class="news-item-title">布鲁克林艺术空间在举办Palantir假日派对后遭遇强烈反弹</span>
-          <span class="news-item-title-en">Brooklyn art space faces backlash after hosting Palantir holiday party</span>
-          <span class="news-value-point">💡 Pioneer Works是一家位于布鲁克林红钩区的非营利艺术场所，在主办Palantir的假日派对后，该场所正面临强烈抵制，并被迫道歉</span>
-        </a>
-        <a class="news-item" href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" target="_blank" rel="noopener" data-cat="keji" data-summary="OpenAI和Anthropic发布了一份联合声明，讨论了最近的一项研究，该研究显然引起了联邦安全机构的警觉。" data-title="OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’" data-date="12-06 04:22" data-source="TechCrunch">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">12-06 04:22</span>
-          <span class="news-item-title">OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”</span>
-          <span class="news-item-title-en">OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</span>
-          <span class="news-value-point">💡 OpenAI和Anthropic发布了一份联合声明，讨论了最近的一项研究，该研究显然引起了联邦安全机构的警觉</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography" target="_blank" rel="noopener" data-cat="keji" data-summary="OpenAI和Anthropic发布了一份联合声明，表示他们分别发现了互联网安全所依赖的加密技术中的漏洞。这些缺陷根植于我们当前加密系统的数学原理之中。两家公司表示，" data-title="OpenAI and Anthropic found ‘weaknesses’ in internet cryptography" data-date="12-06 03:49" data-source="The Verge">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-06 03:49</span>
-          <span class="news-item-title">OpenAI和Anthropic发现了互联网加密技术的“弱点”</span>
-          <span class="news-item-title-en">OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</span>
-          <span class="news-value-point">💡 OpenAI和Anthropic发布了一份联合声明，表示他们分别发现了互联网安全所依赖的加密技术中的漏洞</span>
-        </a>
-        <a class="news-item" href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/" target="_blank" rel="noopener" data-cat="keji" data-summary="英伟达首席执行官黄仁勋在国会闭门作证期间138次表示“我不记得”，122次表示“我不知道”。" data-title="Jensen Huang does not recall" data-date="12-06 00:45" data-source="TechCrunch">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">12-06 00:45</span>
-          <span class="news-item-title">Jensen Huang 不记得了</span>
-          <span class="news-item-title-en">Jensen Huang does not recall</span>
-          <span class="news-value-point">💡 英伟达首席执行官黄仁勋在国会闭门作证期间138次表示“我不记得”，122次表示“我不知道”</span>
-        </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
@@ -324,121 +342,121 @@ title: 热点新闻
       <span class="news-category-title">英超与足球风云 (赛况战术 · 转会焦点)</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.skysports.com/football/live-blog/12040/13620815/euro-2028-qualifying-draw-live-england-scotland-wales-northern-ireland-and-republic-of-ireland-to-find-out-opponents" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Euro 2028 qualfying draw LIVE!" data-title="Euro 2028 qualfying draw LIVE!" data-date="12-07 00:15" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Spurs latest: De Zerbi apologises to Arteta over celebrations" data-title="Spurs latest: De Zerbi apologises to Arteta over celebrations" data-date="12-07 04:20" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-07 00:15</span>
-          <span class="news-item-title">2028年欧洲杯预选赛抽签直播！</span>
-          <span class="news-item-title-en">Euro 2028 qualfying draw LIVE!</span>
+          <span class="news-item-date">12-07 04:20</span>
+          <span class="news-item-title">热刺最新消息：德泽尔比就庆祝行为向阿尔特塔道歉</span>
+          <span class="news-item-title-en">Spurs latest: De Zerbi apologises to Arteta over celebrations</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/football/everton-vs-fulham/report/559578" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="肯尼·特特的晚期头球攻门帮助富勒姆在古迪逊公园球场以 2-2 战平埃弗顿，让主场球迷感到不满。" data-title="Boos at Everton as Fulham level late through Tete" data-date="12-07 00:05" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/football/news/12040/13620960/spurs-1-1-arsenal-jamie-redknapp-says-tottenham-behaving-like-a-big-club-as-roberto-de-zerbi-sees-signs-of-a-top-team" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="杰米·雷德克纳普表示，在北伦敦德比中与阿森纳1-1战平后，托特纳姆热刺“开始表现得像一支豪门俱乐部”。" data-title="Redknapp: Spurs starting to behave like a big club" data-date="12-07 03:50" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-07 00:05</span>
-          <span class="news-item-title">富勒姆凭借特特的进球在比赛后期扳平比分，埃弗顿球迷发出嘘声</span>
-          <span class="news-item-title-en">Boos at Everton as Fulham level late through Tete</span>
-          <span class="news-value-point">💡 肯尼·特特的晚期头球攻门帮助富勒姆在古迪逊公园球场以 2-2 战平埃弗顿，让主场球迷感到不满</span>
+          <span class="news-item-date">12-07 03:50</span>
+          <span class="news-item-title">雷德克纳普：热刺开始表现得像一支豪门球队</span>
+          <span class="news-item-title-en">Redknapp: Spurs starting to behave like a big club</span>
+          <span class="news-value-point">💡 杰米·雷德克纳普表示，在北伦敦德比中与阿森纳1-1战平后，托特纳姆热刺“开始表现得像一支豪门俱乐部”</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/live/559583" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Maddison and Rice back as Spurs face Arsenal LIVE!" data-title="Maddison and Rice back as Spurs face Arsenal LIVE!" data-date="12-06 23:00" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/football/news/11661/13620960/spurs-1-1-arsenal-jamie-redknapp-says-tottenham-behaving-like-a-big-club-as-roberto-de-zerbi-sees-signs-of-a-top-team" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="杰米·雷德克纳普表示，在北伦敦德比中与阿森纳1-1战平后，托特纳姆热刺“开始表现得像一支豪门俱乐部”。" data-title="Redknapp: Spurs starting to behave like a big club" data-date="12-07 03:50" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-06 23:00</span>
-          <span class="news-item-title">热刺迎战阿森纳，麦迪逊和赖斯回归！敬请观看直播！</span>
-          <span class="news-item-title-en">Maddison and Rice back as Spurs face Arsenal LIVE!</span>
+          <span class="news-item-date">12-07 03:50</span>
+          <span class="news-item-title">雷德克纳普：热刺开始表现得像一支豪门球队</span>
+          <span class="news-item-title-en">Redknapp: Spurs starting to behave like a big club</span>
+          <span class="news-value-point">💡 杰米·雷德克纳普表示，在北伦敦德比中与阿森纳1-1战平后，托特纳姆热刺“开始表现得像一支豪门俱乐部”</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/football/newcastle-united-vs-sunderland/live/559581" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Sunderland hold on to beat 10" data-title="Sunderland hold on to beat 10" data-date="12-06 22:09" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/football/live-blog/11661/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Man City latest: Mancini claims to &#39;not have problem&#39; as judgement names him 325 times" data-title="Man City latest: Mancini claims to &#39;not have problem&#39; as judgement names him 325 times" data-date="12-07 03:45" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-06 22:09</span>
-          <span class="news-item-title">桑德兰坚持不懈，取得 10 连胜</span>
-          <span class="news-item-title-en">Sunderland hold on to beat 10</span>
+          <span class="news-item-date">12-07 03:45</span>
+          <span class="news-item-title">曼城最新消息：曼奇尼声称“没有问题”，尽管判决书提到了他325次</span>
+          <span class="news-item-title-en">Man City latest: Mancini claims to 'not have problem' as judgement names him 325 times</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/football/news/12040/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="根据最新未编辑的调查结果，曼城高管“一再撒谎”并“试图误导”一个独立委员会，使其相信存在违反英超联赛规则的财务违规行为。" data-title="Premier League releases full judgement behind Man City guilty verdict" data-date="12-06 21:50" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/football/live-blog/11661/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Arsenal latest: Arteta says Gunners creating more chances but stats say otherwise" data-title="Arsenal latest: Arteta says Gunners creating more chances but stats say otherwise" data-date="12-07 03:42" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-06 21:50</span>
-          <span class="news-item-title">英超联赛公布了对曼城定罪判决的完整判决书</span>
-          <span class="news-item-title-en">Premier League releases full judgement behind Man City guilty verdict</span>
-          <span class="news-value-point">💡 根据最新未编辑的调查结果，曼城高管“一再撒谎”并“试图误导”一个独立委员会，使其相信存在违反英超联赛规则的财务违规行为</span>
+          <span class="news-item-date">12-07 03:42</span>
+          <span class="news-item-title">阿森纳最新消息：阿尔特塔表示枪手创造了更多机会，但统计数据却显示并非如此</span>
+          <span class="news-item-title-en">Arsenal latest: Arteta says Gunners creating more chances but stats say otherwise</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/football/news/11661/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="根据最新未编辑的调查结果，曼城高管“一再撒谎”并“试图误导”一个独立委员会，使其相信存在违反英超联赛规则的财务违规行为。" data-title="Premier League releases full judgement behind Man City guilty verdict" data-date="12-06 21:50" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-06 21:50</span>
-          <span class="news-item-title">英超联赛公布了对曼城定罪判决的完整判决书</span>
-          <span class="news-item-title-en">Premier League releases full judgement behind Man City guilty verdict</span>
-          <span class="news-value-point">💡 根据最新未编辑的调查结果，曼城高管“一再撒谎”并“试图误导”一个独立委员会，使其相信存在违反英超联赛规则的财务违规行为</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="曼联联席主席阿维·格雷泽（Avi Glazer）谈到了导致周六英超联赛与考文垂的比赛推迟95分钟的抗议活动。" data-title="Glazer &#39;doesn&#39;t blame&#39; fans for frustration, but what next for Man Utd?" data-date="12-06 19:59" data-source="BBC">
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/c94gndrd8dmzo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="纽卡斯尔后卫阿马尔·德迪奇（Amar Dedic）在替补上场后遭遇了噩梦般的第一场泰恩-威尔德比战，他在被罚下场前造成了一粒点球。" data-title="&#39;Brainless and unprofessional&#39; - Dedic sorry for 154 seconds of chaos" data-date="12-07 03:26" data-source="BBC">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-06 19:59</span>
-          <span class="news-item-title">格雷泽家族“不怪”球迷感到沮丧，但曼联接下来该怎么办？</span>
-          <span class="news-item-title-en">Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?</span>
-          <span class="news-value-point">💡 曼联联席主席阿维·格雷泽（Avi Glazer）谈到了导致周六英超联赛与考文垂的比赛推迟95分钟的抗议活动</span>
+          <span class="news-item-date">12-07 03:26</span>
+          <span class="news-item-title">“愚蠢且不专业”——Dedic为154秒的混乱道歉</span>
+          <span class="news-item-title-en">'Brainless and unprofessional' - Dedic sorry for 154 seconds of chaos</span>
+          <span class="news-value-point">💡 纽卡斯尔后卫阿马尔·德迪奇（Amar Dedic）在替补上场后遭遇了噩梦般的第一场泰恩-威尔德比战，他在被罚下场前造成了一粒点球</span>
         </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="在准备迎接北伦敦德比对阵阿森纳的比赛之际，托特纳姆热刺门将安托宁·金斯基（Antonin Kinsky）正满怀期待地展望未来，而非回首过去，因为他已经将职业生涯的低谷抛在了身后。" data-title="How Kinsky became Tottenham&#39;s &#39;warrior&#39; goalkeeper" data-date="12-06 15:45" data-source="BBC">
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="新文件显示，在收到英超联赛对其指控的初步裁定后，曼城在夏季完成了五名球员的签约，总价值达4.2亿英镑。" data-title="Man City spent £420m on players after learning of charges verdict" data-date="12-07 03:23" data-source="BBC">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-06 15:45</span>
-          <span class="news-item-title">金斯基是如何成为托特纳姆热刺的“战士”门将的</span>
-          <span class="news-item-title-en">How Kinsky became Tottenham's 'warrior' goalkeeper</span>
-          <span class="news-value-point">💡 在准备迎接北伦敦德比对阵阿森纳的比赛之际，托特纳姆热刺门将安托宁·金斯基（Antonin Kinsky）正满怀期待地展望未来，而非回首过去，因为…</span>
+          <span class="news-item-date">12-07 03:23</span>
+          <span class="news-item-title">曼城在获悉指控裁决后斥资 4.2 亿英镑购入球员</span>
+          <span class="news-item-title-en">Man City spent £420m on players after learning of charges verdict</span>
+          <span class="news-value-point">💡 新文件显示，在收到英超联赛对其指控的初步裁定后，曼城在夏季完成了五名球员的签约，总价值达4.2亿英镑</span>
         </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="布伦特福德 1-1 曼城：英超争冠集团继续失分" data-title="The lowest-quality title race in years? Man City and Co stumble again" data-date="12-06 07:50" data-source="BBC">
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="BBC体育频道梳理了独立委员会针对曼城财务违规行为所作出的958页判决书中的要点。" data-title="The powerful figures and detail behind Man City deception" data-date="12-07 02:46" data-source="BBC">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-06 07:50</span>
-          <span class="news-item-title">多年来最差的冠军争夺战？曼城等球队再次失利</span>
-          <span class="news-item-title-en">The lowest-quality title race in years? Man City and Co stumble again</span>
-          <span class="news-value-point">💡 布伦特福德 1-1 曼城：英超争冠集团继续失分</span>
+          <span class="news-item-date">12-07 02:46</span>
+          <span class="news-item-title">曼城欺诈背后的强权人物和细节</span>
+          <span class="news-item-title-en">The powerful figures and detail behind Man City deception</span>
+          <span class="news-value-point">💡 BBC体育频道梳理了独立委员会针对曼城财务违规行为所作出的958页判决书中的要点</span>
         </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="布伦特福德前锋伊戈尔·蒂亚戈在第 88 分钟扳平比分，让曼城未能将与英超领头羊阿森纳的积分差距缩小到 1 分。" data-title="Brentford&#39;s Igor Thiago snatches late equaliser against Man City" data-date="12-06 06:39" data-source="BBC">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-06 06:39</span>
-          <span class="news-item-title">布伦特福德的伊戈尔·蒂亚戈在对阵曼城的比赛中上演绝平</span>
-          <span class="news-item-title-en">Brentford's Igor Thiago snatches late equaliser against Man City</span>
-          <span class="news-value-point">💡 布伦特福德前锋伊戈尔·蒂亚戈在第 88 分钟扳平比分，让曼城未能将与英超领头羊阿森纳的积分差距缩小到 1 分</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="曼联以 3-1 的绝对优势战胜考文垂，自 8 月以来首次在英超联赛中取胜。由于早些时候球迷的抗议活动，开球时间推迟了95分钟。" data-title="Man Utd claim first win under Pochettino against Coventry" data-date="12-06 06:31" data-source="BBC">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-06 06:31</span>
-          <span class="news-item-title">曼联在波切蒂诺的带领下首次战胜考文垂</span>
-          <span class="news-item-title-en">Man Utd claim first win under Pochettino against Coventry</span>
-          <span class="news-value-point">💡 曼联以 3-1 的绝对优势战胜考文垂，自 8 月以来首次在英超联赛中取胜</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="布伦特福德和曼城球员在英超联赛 1-1 平局中的评分。" data-title="Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City" data-date="12-06 05:58" data-source="BBC">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-06 05:58</span>
-          <span class="news-item-title">安德森表现出色，伊戈尔·蒂亚戈收获进球——布伦特福德对曼城的球员评分</span>
-          <span class="news-item-title-en">Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City</span>
-          <span class="news-value-point">💡 布伦特福德和曼城球员在英超联赛 1-1 平局中的评分</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/cm5y1gl3n5e4o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="排名垫底的水晶宫在过去几天里曾两次在补时阶段领先，但最终都未能取得胜利。" data-title="Frank stunned as Palace suffer late heartbreak twice in four days" data-date="12-06 02:48" data-source="BBC">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-06 02:48</span>
-          <span class="news-item-title">水晶宫四天内两次在临近终场时被绝杀，弗兰克感到震惊</span>
-          <span class="news-item-title-en">Frank stunned as Palace suffer late heartbreak twice in four days</span>
-          <span class="news-value-point">💡 排名垫底的水晶宫在过去几天里曾两次在补时阶段领先，但最终都未能取得胜利</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="尽管球迷抗议导致开球时间延迟，曼联仍在老特拉福德以 3-1 战胜考文垂，结束了 11 场不胜的颓势。" data-title="Man Utd earn first win under Pochettino after protests delay game vs Coventry" data-date="12-06 02:35" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/watch/video/13620940/spurs-1-1-arsenal-premier-league-highlights" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="免费观看：热刺在英超联赛中对阵阿森纳的比赛精彩集锦。" data-title="Gabriel cancels out Kudus wonder strike in dramatic derby draw" data-date="12-07 02:37" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-06 02:35</span>
-          <span class="news-item-title">在对阵考文垂的比赛因抗议而延迟后，曼联在波切蒂诺的带领下取得首场胜利</span>
-          <span class="news-item-title-en">Man Utd earn first win under Pochettino after protests delay game vs Coventry</span>
-          <span class="news-value-point">💡 尽管球迷抗议导致开球时间延迟，曼联仍在老特拉福德以 3-1 战胜考文垂，结束了 11 场不胜的颓势</span>
+          <span class="news-item-date">12-07 02:37</span>
+          <span class="news-item-title">加布里埃尔扳平库杜斯的精彩进球，德比战以戏剧性平局收场</span>
+          <span class="news-item-title-en">Gabriel cancels out Kudus wonder strike in dramatic derby draw</span>
+          <span class="news-value-point">💡 免费观看：热刺在英超联赛中对阵阿森纳的比赛精彩集锦</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/football/news/11661/13620207/moises-caicedo-energises-chelsea-as-andoni-iraolas-liverpool-stall-amid-squad-depth-issues-premier-league-hits-and-misses" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Hits and misses: Caicedo energises Chelsea while Liverpool&#39;s progress stalls" data-title="Hits and misses: Caicedo energises Chelsea while Liverpool&#39;s progress stalls" data-date="12-06 02:00" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/report/559583" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="在托特纳姆热刺体育场进行的比赛中，加布里埃尔化解了穆罕默德·库杜斯的一记精彩倒钩射门，以 1-1 的平局结束了比赛，使托特纳姆热刺未能取得四年来的首场北伦敦德比胜利。" data-title="Gabriel header denies Spurs north London derby win" data-date="12-07 02:30" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-06 02:00</span>
-          <span class="news-item-title">喜与忧：凯塞多为切尔西注入活力，利物浦的进步停滞不前</span>
-          <span class="news-item-title-en">Hits and misses: Caicedo energises Chelsea while Liverpool's progress stalls</span>
+          <span class="news-item-date">12-07 02:30</span>
+          <span class="news-item-title">加布里埃尔的头球攻门让热刺无缘北伦敦德比胜利</span>
+          <span class="news-item-title-en">Gabriel header denies Spurs north London derby win</span>
+          <span class="news-value-point">💡 在托特纳姆热刺体育场进行的比赛中，加布里埃尔化解了穆罕默德·库杜斯的一记精彩倒钩射门，以 1-1 的平局结束了比赛，使托特纳姆热刺未能取得四年来…</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="托特纳姆热刺和阿森纳球员在英超联赛 1-1 平局中的评分。" data-title="Tonali&#39;s all-action display but no Havertz threat - Tottenham v Arsenal ratings" data-date="12-07 02:29" data-source="BBC">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-07 02:29</span>
+          <span class="news-item-title">托纳利表现全面，但哈弗茨未构成威胁——热刺对阵阿森纳球员评分</span>
+          <span class="news-item-title-en">Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings</span>
+          <span class="news-value-point">💡 托特纳姆热刺和阿森纳球员在英超联赛 1-1 平局中的评分</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/watch/video/13620920/goal-gabriel-74-tottenham-hotspur-1-1-arsenal" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="热刺对阵阿森纳：加布里埃尔头球攻入赖斯的任意球，扳平比分！" data-title="Gabriel heads home Rice free" data-date="12-07 02:06" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-07 02:06</span>
+          <span class="news-item-title">加布里埃尔无缘出场，将回家休整</span>
+          <span class="news-item-title-en">Gabriel heads home Rice free</span>
+          <span class="news-value-point">💡 热刺对阵阿森纳：加布里埃尔头球攻入赖斯的任意球，扳平比分</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/live-blog/11661/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Sunderland latest: Le Bris praises patched-up side after another Magpies win" data-title="Sunderland latest: Le Bris praises patched-up side after another Magpies win" data-date="12-07 02:00" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-07 02:00</span>
+          <span class="news-item-title">桑德兰最新消息：勒布里斯在喜鹊队再次获胜后称赞了临时拼凑的阵容</span>
+          <span class="news-item-title-en">Sunderland latest: Le Bris praises patched-up side after another Magpies win</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/cj62pd236rk9o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="摩根·罗杰斯表示，批评他的切尔西队友科尔·帕尔默的人“根本不知道自己在说什么”。" data-title="Palmer criticism &#39;ridiculous&#39; says team" data-date="12-07 01:00" data-source="BBC">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-07 01:00</span>
+          <span class="news-item-title">车队称对帕尔默的批评“荒谬”</span>
+          <span class="news-item-title-en">Palmer criticism 'ridiculous' says team</span>
+          <span class="news-value-point">💡 摩根·罗杰斯表示，批评他的切尔西队友科尔·帕尔默的人“根本不知道自己在说什么”</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/rugby-union/news/12040/13620871/gallagher-prem-rugby-sale-draw-with-exeter-after-second-half-fightback" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="在周日的精彩对决中，索尔队在下半场从21-7落后的局面中上演了激动人心的反击，最终与埃克塞特队战成平局，这两支赛季初在加拉格尔英超联赛中苦苦挣扎的球队平分秋色。" data-title="Sale stage second-half fightback to draw with Exeter" data-date="12-07 00:32" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-07 00:32</span>
+          <span class="news-item-title">塞浦路斯队在下半场奋力反击，与埃克塞特队战成平局</span>
+          <span class="news-item-title-en">Sale stage second-half fightback to draw with Exeter</span>
+          <span class="news-value-point">💡 在周日的精彩对决中，索尔队在下半场从21-7落后的局面中上演了激动人心的反击，最终与埃克塞特队战成平局，这两支赛季初在加拉格尔英超联赛中苦苦挣扎…</span>
         </a>
   </div>
   <div class="news-category">
@@ -447,6 +465,62 @@ title: 热点新闻
       <span class="news-category-title">综合要闻 & 社会动态 (文化社会 · 环保教育 · 历史人文)</span>
       <span class="news-category-count">15 条</span>
     </div>
+        <a class="news-item" href="https://www.skysports.com/darts/news/12040/13620964/mitchell-lawrie-16-retains-wdf-world-darts-youth-title-as-franko-giuliani-claims-mens-championship" target="_blank" rel="noopener" data-cat="zonghe" data-summary="米切尔·劳里（Mitchell Lawrie）卫冕了WDF世界飞镖青年组冠军，而弗兰科·朱利亚尼（Franko Giuliani）——他在男子组冠军赛半决赛中将这位16岁小将淘汰出局——则在周日的Lakeside决赛中夺冠。" data-title="Lawrie retains Lakeside youth title as Giuliani wins WDF Darts final" data-date="12-07 03:21" data-source="天空体育">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-07 03:21</span>
+          <span class="news-item-title">朱利亚尼赢得WDF飞镖决赛，劳里仍保持Lakeside青年组冠军头衔</span>
+          <span class="news-item-title-en">Lawrie retains Lakeside youth title as Giuliani wins WDF Darts final</span>
+          <span class="news-value-point">💡 米切尔·劳里（Mitchell Lawrie）卫冕了WDF世界飞镖青年组冠军，而弗兰科·朱利亚尼（Franko Giuliani）——他在男子组…</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died" target="_blank" rel="noopener" data-cat="zonghe" data-summary="早在1964年，詹姆斯·T·拉塞尔（James T. Russell）就提出了用光束取代留声机唱针并以数字方式存储音乐的想法。他甚至还开发了一种纠错过程，可以回溯数字编码的音乐并消除杂音。" data-title="The uncredited father of the CD has died" data-date="12-07 02:25" data-source="The Verge">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-07 02:25</span>
+          <span class="news-item-title">CD的幕后功臣去世了</span>
+          <span class="news-item-title-en">The uncredited father of the CD has died</span>
+          <span class="news-value-point">💡 早在1964年，詹姆斯·T·拉塞尔（James T. Russell）就提出了用光束取代留声机唱针并以数字方式存储音乐的想法</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/06/nyregion/ny-rape-law-voluntary-intoxication.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="支持修改法律的人士表示，一项被搁置了七年的法案本可以帮助检察官在康奈尔大学强奸案调查中提出指控。" data-title="How Democrats Have Blocked Efforts to Strengthen New York’s Rape Law" data-date="12-07 02:22" data-source="纽约时报">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-07 02:22</span>
+          <span class="news-item-title">民主党人如何阻挠加强纽约州强奸法的努力</span>
+          <span class="news-item-title-en">How Democrats Have Blocked Efforts to Strengthen New York’s Rape Law</span>
+          <span class="news-value-point">💡 支持修改法律的人士表示，一项被搁置了七年的法案本可以帮助检察官在康奈尔大学强奸案调查中提出指控</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/watch/video/13620917/gareth-southgate-former-england-boss-explains-trip-to-seattle-seahawks-training" target="_blank" rel="noopener" data-cat="zonghe" data-summary="前英格兰队主教练加雷斯·索斯盖特（Gareth Southgate）透露了他为何前往观看卫冕超级碗冠军西雅图海鹰队训练的原因。" data-title="&#39;A great insight for me&#39; - Southgate explains visit to Seattle Seahawks" data-date="12-07 02:02" data-source="天空体育">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-07 02:02</span>
+          <span class="news-item-title">“对我来说是一次很好的启发”——索斯盖特解释了他对西雅图海鹰队的访问</span>
+          <span class="news-item-title-en">'A great insight for me' - Southgate explains visit to Seattle Seahawks</span>
+          <span class="news-value-point">💡 前英格兰队主教练加雷斯·索斯盖特（Gareth Southgate）透露了他为何前往观看卫冕超级碗冠军西雅图海鹰队训练的原因</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/cricket/news/12040/13620869/ben-mayes-hits-175-for-england-lions-vs-south-africa-a-as-tourists-clinch-50-over-series-win" target="_blank" rel="noopener" data-cat="zonghe" data-summary="19岁的本·梅耶斯（Ben Mayes）为英格兰狮队打出了精彩的175分，帮助球队在与南非A队的最后一场50回合比赛中以最后一球惊险获胜，从而以2-1的比分赢得系列赛。" data-title="Mayes hits 175 as England Lions clinch series win over South Africa A" data-date="12-07 01:44" data-source="天空体育">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-07 01:44</span>
+          <span class="news-item-title">梅耶斯攻下175分，英格兰狮队赢得与南非A队的系列赛胜利</span>
+          <span class="news-item-title-en">Mayes hits 175 as England Lions clinch series win over South Africa A</span>
+          <span class="news-value-point">💡 19岁的本·梅耶斯（Ben Mayes）为英格兰狮队打出了精彩的175分，帮助球队在与南非A队的最后一场50回合比赛中以最后一球惊险获胜，从而以…</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="与太平洋气候模式相关的干旱、高温和野火已使森林和土壤对二氧化碳的吸收量急剧减少。" data-title="El Niño Is Weakening a Key Natural Defense Against Warming" data-date="12-07 00:46" data-source="纽约时报">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-07 00:46</span>
+          <span class="news-item-title">厄尔尼诺现象正在削弱抵御变暖的关键自然防御机制</span>
+          <span class="news-item-title-en">El Niño Is Weakening a Key Natural Defense Against Warming</span>
+          <span class="news-value-point">💡 与太平洋气候模式相关的干旱、高温和野火已使森林和土壤对二氧化碳的吸收量急剧减少</span>
+        </a>
+        <a class="news-item" href="https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/" target="_blank" rel="noopener" data-cat="zonghe" data-summary="就连 Pangram 的首席执行官 Max Spero 也认为，将该初创公司的 AI 检测工具视为“万无一失”是错误的。" data-title="Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’" data-date="12-07 00:32" data-source="TechCrunch">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-07 00:32</span>
+          <span class="news-item-title">Pangram首席执行官表示，我们不应“假装”其AI检测器“万无一失”</span>
+          <span class="news-item-title-en">Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’</span>
+          <span class="news-value-point">💡 就连 Pangram 的首席执行官 Max Spero 也认为，将该初创公司的 AI 检测工具视为“万无一失”是错误的</span>
+        </a>
         <a class="news-item" href="https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="这位来自纽约的民主党人拒绝承诺离任，直到他确保自己能在下一届国会中担任多数党领袖的职位，并表示他希望按照自己的意愿退休。" data-title="Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half" data-date="12-07 00:17" data-source="纽约时报">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
@@ -506,61 +580,9 @@ title: 热点新闻
           <span class="news-item-title">新疆有“面”！它们是中餐申遗的一员</span>
           <span class="news-value-point">💡 石榴云/新疆日报记者 银璐</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/racing/news/12040/13620823/lulamba-nicky-hendersons-back-in-business-with-peterborough-chase-win-at-huntingdon" target="_blank" rel="noopener" data-cat="zonghe" data-summary="在亨廷登举行的Sky Bet彼得伯勒大奖赛中，Lulamba克服了一两次不稳定的跳跃，在本赛季成功回归，并在此过程中稳稳地将自己置于国王乔治大奖赛的视野中。" data-title="Lulamba back in business with Peterborough win" data-date="12-06 23:19" data-source="天空体育">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-06 23:19</span>
-          <span class="news-item-title">卢兰巴凭借战胜彼得伯勒重回胜利轨道</span>
-          <span class="news-item-title-en">Lulamba back in business with Peterborough win</span>
-          <span class="news-value-point">💡 在亨廷登举行的Sky Bet彼得伯勒大奖赛中，Lulamba克服了一两次不稳定的跳跃，在本赛季成功回归，并在此过程中稳稳地将自己置于国王乔治大奖…</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/f1/news/12040/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli" target="_blank" rel="noopener" data-cat="zonghe" data-summary="在倒数第二圈超越奥斯卡·皮亚斯特里后，马克斯·维斯塔潘赢得了激动人心的赛季收官之战阿布扎比大奖赛。" data-title="Verstappen wins thrilling F1 season" data-date="12-06 23:00" data-source="天空体育">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-06 23:00</span>
-          <span class="news-item-title">维斯塔潘赢得激动人心的F1赛季冠军</span>
-          <span class="news-item-title-en">Verstappen wins thrilling F1 season</span>
-          <span class="news-value-point">💡 在倒数第二圈超越奥斯卡·皮亚斯特里后，马克斯·维斯塔潘赢得了激动人心的赛季收官之战阿布扎比大奖赛</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/037/787.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 6 日消息，当地时间 12 月 2 日，2026 微软 Excel 世界锦标赛（MEWC）决赛在美国拉斯维加斯举办，中国选手张云翼（Zhang Yunyi）成功击败澳大利亚选手 Andrew Ngai，成为新一届 Excel 世界冠军，获得 2 万美元（IT之家注：现汇率约合 13.4 万元人民币）奖金及冠军腰带。IT之家了解到，本次总决赛一共有 12 名选手晋级，比赛考题为 Stubborn Snails（顽固蜗牛），时长 40 分钟。赛事采用淘汰制，每隔 5 分钟淘汰积分榜排名最后的选手，直到剩余 6 人，随后进入最后 10 分钟的冠军争夺战。这套考题包含 140 道题目和 5 道加分题，题目背景是玩家发现了老式游戏机 Bloom 8，其处理器已经损坏，玩家需要用 E" data-title="中国选手张云翼夺得 2026 微软 Excel 世界锦标赛冠军，斩获 2 万美元奖金" data-date="12-06 22:55" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-06 22:55</span>
-          <span class="news-item-title">中国选手张云翼夺得 2026 微软 Excel 世界锦标赛冠军，斩获 2 万美元奖金</span>
-          <span class="news-value-point">💡 IT之家 12 月 6 日消息，当地时间 12 月 2 日，2026 微软 Excel 世界锦标赛（MEWC）决赛在美国拉斯维加斯举办，中国选手…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-06/10743932.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新社哈尔滨12月6日电 (记者 王妮娜)2026—2027冰雪旅游产品推介会6日在哈尔滨启幕，立足国际视野展示哈尔滨冰雪大世界、太阳岛雪博会等景区的全新亮点，一批新场景、新玩法今冬集中亮相，向全球游客发出冬日邀约。" data-title="哈尔滨冰雪季推介会启幕  新玩法新场景邀约全球客" data-date="12-06 22:50" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-06 22:50</span>
-          <span class="news-item-title">哈尔滨冰雪季推介会启幕  新玩法新场景邀约全球客</span>
-          <span class="news-value-point">💡 中新社哈尔滨12月6日电 (记者 王妮娜)2026—2027冰雪旅游产品推介会6日在哈尔滨启幕，立足国际视野展示哈尔滨冰雪大世界、太阳岛雪博会等…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-06/10743929.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新社广西柳州12月6日电 题：千年侗寨过侗年 鼓楼笙歌引客来" data-title="（走进中国乡村）千年侗寨过侗年 鼓楼笙歌引客来" data-date="12-06 22:49" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-06 22:49</span>
-          <span class="news-item-title">（走进中国乡村）千年侗寨过侗年 鼓楼笙歌引客来</span>
-          <span class="news-value-point">💡 中新社广西柳州12月6日电 题：千年侗寨过侗年 鼓楼笙歌引客来</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-06/10743924.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新社重庆12月6日电 (记者 肖江川)随着最后一片T梁架设完成，世界跨径最大钢拱桥——重庆武隆至两江新区高速公路凤来大溪河特大桥主体工程6日宣告完工。" data-title="世界跨径最大钢拱桥凤来大溪河特大桥主体工程完工" data-date="12-06 22:47" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-06 22:47</span>
-          <span class="news-item-title">世界跨径最大钢拱桥凤来大溪河特大桥主体工程完工</span>
-          <span class="news-value-point">💡 中新社重庆12月6日电 (记者 肖江川)随着最后一片T梁架设完成，世界跨径最大钢拱桥——重庆武隆至两江新区高速公路凤来大溪河特大桥主体工程6日宣…</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration" target="_blank" rel="noopener" data-cat="zonghe" data-summary="一种名为EpiPad的新型设备让用户能够通过前臂与设备进行交互，从而实现对设备的控制。" data-title="Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad" data-date="12-06 22:40" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-06 22:40</span>
-          <span class="news-item-title">腕部雷达将您的前臂变成一个多指、力敏的触控板</span>
-          <span class="news-item-title-en">Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad</span>
-          <span class="news-value-point">💡 一种名为EpiPad的新型设备让用户能够通过前臂与设备进行交互，从而实现对设备的控制</span>
-        </a>
   </div>
 </div>
 <script defer src="{{ "/assets/js/news-feed.js" | relative_url }}"></script>
 
 
-<p class="news-updated">🕐 抓取更新于 2026-12-07 00:30（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
+<p class="news-updated">🕐 抓取更新于 2026-12-07 04:45（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>

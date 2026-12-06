@@ -437,7 +437,7 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">5 条精选资讯</span>
+      <span class="news-category-count">4 条精选资讯</span>
     </div>
         <a class="news-item" href="https://www.ithome.com/1/037/793.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，爆料称苹果公司正在进行关于为人工智能助手打造应用商店的内部讨论。其中一种设想是，当用户下载某个 iPhone 应用时，相关的智能助手也会自动安装到用户设备上 —— 就像现在的 iMessage 扩展功能一样。IT之家从文中获悉，古尔曼提到，与 2007 年苹果为移动计算重新设计软件不同，公司内部似乎没有动力为这个新时代重新设计 iOS。相反，过去几年，苹果一直在现有基于应用的操作系统和界面中叠加人工智能技术和 Siri 助手功能，而非从根本上重新思考其软件以适应新的计算范式。他认为，苹果有财务上的理由犹豫不决：颠覆应用以支持人工智能代理，可能会危及其每年超过 200 亿美元（IT之家注：现汇率约合" data-title="古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店" data-date="12-06 23:44" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -463,12 +463,6 @@ title: 股票财经
           <span class="news-item-date">12-06 22:39</span>
           <span class="news-item-title">Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="该国一些最大的环保组织未能阻止一项旨在加快能源项目审批的两党法案，这引发了人们对其影响力和策略的质疑。" data-title="Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook" data-date="12-06 03:43" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-06 03:43</span>
-          <span class="news-item-title">Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook</span>
-        </a>
   </div>
 </div>
 
@@ -482,4 +476,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-07 00:30（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-07 04:45（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
