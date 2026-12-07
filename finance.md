@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6665</span>
+      <span class="ticker-price ticker-up">6.6653</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 17:37:07（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 18:39:48（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,788.25 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -6.67 (-0.18%)</span>
+      <span class="ticker-price ticker-down">$3,771.82 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -23.10 (-0.61%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 17:37:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 18:39:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$92.22 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +0.59 (+0.65%)</span>
+      <span class="ticker-price ticker-up">$92.13 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +0.50 (+0.54%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 17:37:23（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 18:39:58（非实时）</div>
   </div>
 </div>
 
@@ -437,8 +437,32 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">4 条精选资讯</span>
+      <span class="news-category-count">8 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/038/240.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 7 日消息，安徽蔚来总经理余东明今日发文，合肥警方发布网络谣言案例，涉及对车企的造谣者已被行政处罚。2026 年 11 月，网民缪某、秦某为博取流量，在某投资平台及论坛编造发布“某车企拖欠供应商账款数百亿，已实质性暴雷”等不实信息。该不实内容被大量转发和讨论，直接影响该企业声誉，扰乱了正常的市场秩序。目前，缪某、秦某已被合肥市公安机关依法予以行政处罚。据IT之家此前报道，蔚来 2026 年第三季度财报数据显示，蔚来公司第三季度实现经营利润 1.2 亿元、净利润 8.4 亿元，均创历史新高，连续四个季度实现盈利。第三季度总营收 339.6 亿元，同比增长 55.8%；毛利总额 58.5 亿元，同比增长 93.6%。" data-title="蔚来余东明：合肥警方发布网络谣言案例，涉及对车企的造谣者已被行政处罚" data-date="12-07 18:28" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-07 18:28</span>
+          <span class="news-item-title">蔚来余东明：合肥警方发布网络谣言案例，涉及对车企的造谣者已被行政处罚</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/038/197.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 7 日消息，英国通信管理局（Ofcom）今天表示，美国企业 Meta 已同意在英国推出一系列保护青少年的网络安全措施。IT之家了解到，此次调整将影响 Facebook 和 Instagram 上年龄 13 至 17 岁的用户。Meta 将隐藏这些青少年用户的好友、关注列表，其他人将无法查看英国青少年在平台上与哪些人建立了联系。同时，Meta 还将在 Facebook 和 Instagram 关闭鼓励青少年扩大社交网络的提示功能。该公司计划在 12 月中旬落实第一批调整，第二批调整计划在明年 2 月初跟进。此次调整是在英国通信管理局施压后进行的。" data-title="Meta 将在英国推出防网络诱骗措施，隐藏青少年用户好友、关注列表" data-date="12-07 17:51" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-07 17:51</span>
+          <span class="news-item-title">Meta 将在英国推出防网络诱骗措施，隐藏青少年用户好友、关注列表</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-07/10744372.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网合肥12月7日电(记者 张俊)一片几百纳米厚、能弯折的薄膜，靠室内灯光就能发电。记者7日从中国科学技术大学先进技术研究院获悉，该院科研团队研发的硒硫化锑薄膜光伏材料在室内光下转换效率突破20%，目前已开始小规模应用测试。" data-title="中国科研团队研发新型光伏材料 可穿戴还能上太空" data-date="12-07 17:47" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-07 17:47</span>
+          <span class="news-item-title">中国科研团队研发新型光伏材料 可穿戴还能上太空</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cqx2ed315z22o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="这些游戏引起了我们的注意，它们也反映了整体电子游戏业的现况。" data-title="2026年游戏大盘点：爆款、失利与遗珠" data-date="12-07 16:37" data-source="BBC">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-07 16:37</span>
+          <span class="news-item-title">2026年游戏大盘点：爆款、失利与遗珠</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/037/793.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，爆料称苹果公司正在进行关于为人工智能助手打造应用商店的内部讨论。其中一种设想是，当用户下载某个 iPhone 应用时，相关的智能助手也会自动安装到用户设备上 —— 就像现在的 iMessage 扩展功能一样。IT之家从文中获悉，古尔曼提到，与 2007 年苹果为移动计算重新设计软件不同，公司内部似乎没有动力为这个新时代重新设计 iOS。相反，过去几年，苹果一直在现有基于应用的操作系统和界面中叠加人工智能技术和 Siri 助手功能，而非从根本上重新思考其软件以适应新的计算范式。他认为，苹果有财务上的理由犹豫不决：颠覆应用以支持人工智能代理，可能会危及其每年超过 200 亿美元（IT之家注：现汇率约合" data-title="古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店" data-date="12-06 23:44" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -476,4 +500,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-07 04:45（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-07 18:38（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
