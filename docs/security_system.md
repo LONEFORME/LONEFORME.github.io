@@ -152,7 +152,7 @@ flowchart TD
    计算旋转对齐后鼻尖点相对于双眼几何中心在水平轴的偏离比例：
    $$\text{offset} = \frac{x'_{\text{nose}} - x'_{\text{mid}}}{x'_{\text{re}} - x'_{\text{mid}}}, \quad \text{Yaw} = \text{clip}(\text{offset} \times 45.0^\circ, -60^\circ, 60^\circ)$$
 3. **动态侧脸过滤机制**：  
-   - 默认采用工业门禁标准阈值 **$|\text{Yaw}| \le 35.0^\circ$**；
+   - 默认采用工业门禁标准阈值 **$\left|\text{Yaw}\right| \le 35.0^\circ$**；
    - 侧脸超标时立即拦截：不提取 512 维深度特征、不比对、不开门，画面标注黄框提示“请正对摄像头”；
    - 仅当正脸相似度 $\ge 0.450$ 且门禁处于静止关闭状态时，方可拉起自动开门动作并自动抓拍存底。
 
