@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">26,895.39</span>
-      <span class="ticker-change down">▼ -2.59%</span>
+      <span class="ticker-price ticker-down">26,448.73</span>
+      <span class="ticker-change down">▼ -1.66%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-05 09:16:24（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-08 04:58:27（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6669</span>
+      <span class="ticker-price ticker-up">6.6675</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 21:04:09（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 04:58:21（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,758.76 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -36.16 (-0.95%)</span>
+      <span class="ticker-price ticker-down">$3,781.12 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -13.80 (-0.36%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 21:04:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 04:58:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥805.69 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -1.46 (-0.18%)</span>
+      <span class="ticker-price ticker-down">¥805.00 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -2.15 (-0.27%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 21:04:07（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:26:13（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$91.76 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +0.13 (+0.14%)</span>
+      <span class="ticker-price ticker-down">$89.52 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -2.11 (-2.31%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 21:04:18（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 04:58:22（非实时）</div>
   </div>
 </div>
 
@@ -439,53 +439,53 @@ title: 股票财经
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
       <span class="news-category-count">8 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.ithome.com/1/038/240.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 7 日消息，安徽蔚来总经理余东明今日发文，合肥警方发布网络谣言案例，涉及对车企的造谣者已被行政处罚。2026 年 11 月，网民缪某、秦某为博取流量，在某投资平台及论坛编造发布“某车企拖欠供应商账款数百亿，已实质性暴雷”等不实信息。该不实内容被大量转发和讨论，直接影响该企业声誉，扰乱了正常的市场秩序。目前，缪某、秦某已被合肥市公安机关依法予以行政处罚。据IT之家此前报道，蔚来 2026 年第三季度财报数据显示，蔚来公司第三季度实现经营利润 1.2 亿元、净利润 8.4 亿元，均创历史新高，连续四个季度实现盈利。第三季度总营收 339.6 亿元，同比增长 55.8%；毛利总额 58.5 亿元，同比增长 93.6%。" data-title="蔚来余东明：合肥警方发布网络谣言案例，涉及对车企的造谣者已被行政处罚" data-date="12-07 18:28" data-source="IT之家">
+        <a class="news-item" href="https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy" target="_blank" rel="noopener" data-cat="caijing" data-summary="《GTA VI》的重磅发布减少了以建议零售价（MSRP）出售的游戏机的供应量。许多商店都乐于以比正常价格高出数百美元的价格向您出售一台。索尼的PS Direct网站上数字版游戏机又补货了，售价为$" data-title="The PlayStation 5 is back in stock" data-date="12-08 03:04" data-source="The Verge">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-07 18:28</span>
-          <span class="news-item-title">蔚来余东明：合肥警方发布网络谣言案例，涉及对车企的造谣者已被行政处罚</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-08 03:04</span>
+          <span class="news-item-title">The PlayStation 5 is back in stock</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/038/197.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 7 日消息，英国通信管理局（Ofcom）今天表示，美国企业 Meta 已同意在英国推出一系列保护青少年的网络安全措施。IT之家了解到，此次调整将影响 Facebook 和 Instagram 上年龄 13 至 17 岁的用户。Meta 将隐藏这些青少年用户的好友、关注列表，其他人将无法查看英国青少年在平台上与哪些人建立了联系。同时，Meta 还将在 Facebook 和 Instagram 关闭鼓励青少年扩大社交网络的提示功能。该公司计划在 12 月中旬落实第一批调整，第二批调整计划在明年 2 月初跟进。此次调整是在英国通信管理局施压后进行的。" data-title="Meta 将在英国推出防网络诱骗措施，隐藏青少年用户好友、关注列表" data-date="12-07 17:51" data-source="IT之家">
+        <a class="news-item" href="https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library" target="_blank" rel="noopener" data-cat="caijing" data-summary="Light, the company behind the minimalist Light Phone, is officially launching its new app store-like Tool Library that lets users add more capabilities to their devices for free. The hub offers more than 40 open-source tools built on LightOS, ranging from internet radio streaming and to-do lists to tip calculators, audiobooks, and brain games. Firs" data-title="The Light Phone is getting its own kind of app store" data-date="12-08 00:00" data-source="The Verge">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-07 17:51</span>
-          <span class="news-item-title">Meta 将在英国推出防网络诱骗措施，隐藏青少年用户好友、关注列表</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-08 00:00</span>
+          <span class="news-item-title">The Light Phone is getting its own kind of app store</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-07/10744372.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网合肥12月7日电(记者 张俊)一片几百纳米厚、能弯折的薄膜，靠室内灯光就能发电。记者7日从中国科学技术大学先进技术研究院获悉，该院科研团队研发的硒硫化锑薄膜光伏材料在室内光下转换效率突破20%，目前已开始小规模应用测试。" data-title="中国科研团队研发新型光伏材料 可穿戴还能上太空" data-date="12-07 17:47" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-07/10744563.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社厦门12月7日电 中共中央台办、国务院台办主任宋涛7日在福建厦门会见2026两岸企业家峰会年会与会台湾企业家代表。" data-title="宋涛会见2026两岸企业家峰会年会与会台湾企业家代表" data-date="12-07 22:13" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-07 17:47</span>
-          <span class="news-item-title">中国科研团队研发新型光伏材料 可穿戴还能上太空</span>
+          <span class="news-item-date">12-07 22:13</span>
+          <span class="news-item-title">宋涛会见2026两岸企业家峰会年会与会台湾企业家代表</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-07/10744554.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社雅加达12月7日电 (李志全 魏之强)由中国企业投资建设的印度尼西亚巨港垃圾焚烧发电项目7日正式投入运营。这是印尼首座投运的垃圾焚烧发电项目。" data-title="中企打造的印尼首座垃圾焚烧发电项目投入运营" data-date="12-07 21:59" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-07 21:59</span>
+          <span class="news-item-title">中企打造的印尼首座垃圾焚烧发电项目投入运营</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-07/10744527.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网眉山12月7日电 (轩瑾婉)7日，“万千气象看四川·产业向新 民生向暖”主题采访活动启动仪式在四川眉山举行。本次活动组织媒体记者深入四川多地，聚焦产业发展、文旅融合、教育医疗等领域，实地记录四川高质量发展新成效和民生改善新变化。" data-title="“万千气象看四川·产业向新 民生向暖”主题采访活动在四川眉山启动" data-date="12-07 21:27" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-07 21:27</span>
+          <span class="news-item-title">“万千气象看四川·产业向新 民生向暖”主题采访活动在四川眉山启动</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/elon-musk-says-unannounced-starlink-v4-satellites-will-beat-undersea-cables-jpmorgan-ceo-jamie-dimon-eager-to-test-spacex-network-amid-russia-china-and-iran-cable-threats" target="_blank" rel="noopener" data-cat="caijing" data-summary="据埃隆·马斯克（Elon Musk）透露，SpaceX将能够利用未来的V4卫星“超越”海底电缆。此前，摩根大通首席执行官杰米·戴蒙（Jamie Dimon）曾表达过他对支撑全球金融网络的电缆安全问题的担忧。" data-title="Elon Musk says unannounced Starlink V4 satellites will &#39;beat&#39; undersea cables" data-date="12-07 21:24" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-07 21:24</span>
+          <span class="news-item-title">Elon Musk says unannounced Starlink V4 satellites will 'beat' undersea cables</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-07/10744491.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="记者从国家发展改革委组织召开的2027年春运工作预备会议上了解到，2027年春运期间，预计人员流动规模高位运行，自驾出行仍占主导，出行需求更加多元，新能源汽车充电需求进一步增长，特别是区域性、阶段性低温雨雪冰冻等极端天气可能对运输服务保障带来一定压力。" data-title="国家发展改革委：强化2027年春运运力安排等准备工作" data-date="12-07 20:57" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-07 20:57</span>
+          <span class="news-item-title">国家发展改革委：强化2027年春运运力安排等准备工作</span>
         </a>
         <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cqx2ed315z22o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="这些游戏引起了我们的注意，它们也反映了整体电子游戏业的现况。" data-title="2026年游戏大盘点：爆款、失利与遗珠" data-date="12-07 16:37" data-source="BBC">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
           <span class="news-item-date">12-07 16:37</span>
           <span class="news-item-title">2026年游戏大盘点：爆款、失利与遗珠</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/037/793.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，爆料称苹果公司正在进行关于为人工智能助手打造应用商店的内部讨论。其中一种设想是，当用户下载某个 iPhone 应用时，相关的智能助手也会自动安装到用户设备上 —— 就像现在的 iMessage 扩展功能一样。IT之家从文中获悉，古尔曼提到，与 2007 年苹果为移动计算重新设计软件不同，公司内部似乎没有动力为这个新时代重新设计 iOS。相反，过去几年，苹果一直在现有基于应用的操作系统和界面中叠加人工智能技术和 Siri 助手功能，而非从根本上重新思考其软件以适应新的计算范式。他认为，苹果有财务上的理由犹豫不决：颠覆应用以支持人工智能代理，可能会危及其每年超过 200 亿美元（IT之家注：现汇率约合" data-title="古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店" data-date="12-06 23:44" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-06 23:44</span>
-          <span class="news-item-title">古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/037/790.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 6 日消息，据外媒 CNBC 报道，美国股市今日迎来重要里程碑，纳斯达克和 NYSE Arca 证券交易所将正式转向每周 5 天、每天 23 小时交易模式，让美股市场进一步向全球投资者全天候开放。长期以来，美股交易时间基本都是美东时间 9:30 至 16:00，在此之外提供有限的盘前、盘后交易。此次调整让交易窗口大幅延长，新增美东时间 21:00 至次日 04:00 的隔夜交易时段，每晚 20:00 至 21:00 交易暂停，以进行系统维护。大摩分析师 Michael Cyprys 对此表示：“消费者越来越习惯随时获取服务。人们可以午夜在亚马逊下单、即时转账，或者在需要时使用几乎任何数字服务，但金融市场仍然受到相对有限的交易时间约束。美国股票市场正在跟上这种趋势。”同时美" data-title="美股里程碑：纳斯达克和 NYSE Arca 证券交易所正式启动 23 小时交易模式，近乎全天候开放" data-date="12-06 23:20" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-06 23:20</span>
-          <span class="news-item-title">美股里程碑：纳斯达克和 NYSE Arca 证券交易所正式启动 23 小时交易模式，近乎全天候开放</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/037/789.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 6 日消息，Axcel 最近在日本市场推出 Daylight 傻瓜胶片相机。这款产品主打廉价，售价 3,000 日元（IT之家注：现汇率约合 124.7 元人民币），配备 28mm 镜头。据介绍，这款相机的尺寸是 120 × 40 × 65mm，可以轻松放入外套口袋，重量仅 85g。该机配备 28mm 镜头，固定 f/8 光圈和 1/120 秒快门速度，标称对焦距离为 1.2 米至无限远，光学取景器的视野覆盖率约为 70%。同时，该相机并没有任何电器部件，采用手动过片，没有内置闪光灯。官方建议用户尽量在晴天使用这款相机，由于曝光参数无法调节，即使是一片飘过的云，也可能对最终照片的效果产生明显影响。虽然这款相机本身不贵，但 35mm 胶卷的价格如今并不便宜。再考虑到相机本身" data-title="Axcel 推出 Daylight 傻瓜胶片相机：无闪光灯、固定快门" data-date="12-06 23:06" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-06 23:06</span>
-          <span class="news-item-title">Axcel 推出 Daylight 傻瓜胶片相机：无闪光灯、固定快门</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="化工行业已迫使政府部门免除大量污染企业遵守新法规的义务。" data-title="Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens." data-date="12-06 22:39" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-06 22:39</span>
-          <span class="news-item-title">Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.</span>
         </a>
   </div>
 </div>
@@ -500,4 +500,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-07 18:38（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-08 04:56（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
