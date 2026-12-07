@@ -11,7 +11,9 @@ permissions:
   contents: write
 
 concurrency:
-  group: news-digest
+  # 独立于 news-digest：GitHub 定时任务本来就可能延迟数小时，
+  # 共组会让行情被新闻任务挤掉；push 冲突由脚本内的 pull --rebase + 重试兜底。
+  group: quotes
   cancel-in-progress: false
 
 jobs:

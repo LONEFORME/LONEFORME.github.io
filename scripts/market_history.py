@@ -64,7 +64,8 @@ def fetch_period(code, period):
         response = requests.get(
             "https://quotes.sina.cn/cn/api/jsonp_v2.php/var/"
             "CN_MarketDataService.getKLineData",
-            params={"symbol": code, "scale": 60, "ma": "no", "datalen": 240},
+            # 前端只画最后 90 根，留 30 根余量即可（原 240 根纯属冗余）
+            params={"symbol": code, "scale": 60, "ma": "no", "datalen": 120},
             headers={"Referer": "https://finance.sina.com.cn",
                      "User-Agent": "Mozilla/5.0"}, timeout=18)
         response.raise_for_status()
@@ -74,7 +75,8 @@ def fetch_period(code, period):
         return normalize_bars(json.loads(match.group(1)), period, "新浪财经")
     response = requests.get(
         "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
-        params={"param": f"{code},{period},,,{640 if period == 'day' else 180},qfq"},
+        # 前端最多显示 90 根（月 K 48 根）；250 日约一年、120 周约两年半足够
+        params={"param": f"{code},{period},,,{250 if period == 'day' else 120},qfq"},
         headers={"User-Agent": "Mozilla/5.0"}, timeout=18)
     response.raise_for_status()
     payload = response.json()
@@ -119,6 +121,20 @@ def refresh(output=OUTPUT):
                 print(f"[kline] {code} {period}: kept previous data ({error})")
     if not any(market["periods"] for market in markets.values()):
         raise RuntimeError("No usable OHLC data; keeping the existing snapshot")
+
+    # 收盘后 K 线不再变化；若 bars 与上一份快照完全一致，就别写文件。
+    # 旧实现每次刷新 fetchedAt 都变 -> 文件必变 -> bot 每 3 小时产生一次空提交。
+    if output.exists() and previous.get("markets"):
+        def _same_bars(code, period, data):
+            old = previous["markets"].get(code, {}).get("periods", {}).get(period)
+            return bool(old) and old.get("bars") == data.get("bars")
+
+        if all(_same_bars(code, period, data)
+               for code, market in markets.items()
+               for period, data in market["periods"].items()):
+            print("[kline] bars unchanged; keep existing snapshot")
+            return previous
+
     result = {"schemaVersion": 1, "markets": markets}
     output.parent.mkdir(parents=True, exist_ok=True)
     temporary = output.with_suffix(".tmp")

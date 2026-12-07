@@ -47,6 +47,25 @@ class MarketHistoryTests(unittest.TestCase):
             self.assertEqual(result["markets"]["sh000001"]["periods"],
                              previous["markets"]["sh000001"]["periods"])
 
+    def test_unchanged_bars_do_not_rewrite_file(self):
+        bars = [{"time": "2026-11-12", "open": 10, "close": 11,
+                 "high": 12, "low": 9, "volume": 100}]
+        previous = {"schemaVersion": 1, "markets": {"sh000001": {
+            "name": "上证指数", "periods": {"day": {
+                "fetchedAt": "2026-11-12T00:00:00+00:00", "source": "test",
+                "bars": bars}}}}}
+        with tempfile.TemporaryDirectory() as directory:
+            target = Path(directory) / "history.json"
+            target.write_text(json.dumps(previous), encoding="utf-8")
+            before = target.stat().st_mtime_ns
+            fresh = {"bars": [dict(b) for b in bars], "source": "test",
+                     "fetchedAt": "2026-11-13T00:00:00+00:00"}
+            with patch.object(mh, "fetch_period", return_value=fresh), patch("builtins.print"):
+                result = mh.refresh(target)
+            self.assertEqual(target.stat().st_mtime_ns, before)
+            self.assertEqual(result["markets"]["sh000001"]["periods"]["day"]["fetchedAt"],
+                             "2026-11-12T00:00:00+00:00")
+
     def test_no_data_failure_does_not_create_fake_snapshot(self):
         with tempfile.TemporaryDirectory() as directory:
             target = Path(directory) / "history.json"
