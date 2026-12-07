@@ -2317,9 +2317,9 @@ body {
 }
 
 .copy-code-btn.copied {
-  color: #00ff88;
-  border-color: #00ff88;
-  background: rgba(0, 255, 136, 0.2);
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+  background: var(--color-primary-dim);
 }
 
 .code-block-wrapper pre {
@@ -3990,9 +3990,9 @@ html {
 }
 
 #doc-toc a.active {
-  color: #00ff88;
+  color: var(--color-primary);
   font-weight: 600;
-  background: rgba(0, 255, 136, 0.12);
+  background: var(--color-primary-dim);
 }
 
 [data-theme="light"] #doc-toc a.active {
