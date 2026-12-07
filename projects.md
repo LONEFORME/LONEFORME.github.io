@@ -31,7 +31,7 @@ title: 项目
         • 有限状态机（FSM）三级威胁仲裁：MONITOR 监控 → WARN 预警 → ALARM 告警
       </div>
       <div class="card-footer-row">
-        <a href="/docs/security_system" class="card-link">技术方案设计</a>
+        <a href="/docs/security_system#perception" class="card-link">感知与推理方案</a>
         <span class="card-status">🔒 专有工程</span>
       </div>
     </div>
@@ -49,7 +49,7 @@ title: 项目
         • FastAPI + 10Hz WebSocket 全双工大屏，双路 720P MJPEG 视频推流 + FIFO 50张自动抓拍相册
       </div>
       <div class="card-footer-row">
-        <a href="/docs/security_system" class="card-link">技术方案设计</a>
+        <a href="/docs/security_system#execution" class="card-link">执行与大屏方案</a>
         <span class="card-status">🔒 专有工程</span>
       </div>
     </div>
