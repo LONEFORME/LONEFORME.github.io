@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">26,666.14</span>
-      <span class="ticker-change up">▲ +0.80%</span>
+      <span class="ticker-price ticker-up">26,658.66</span>
+      <span class="ticker-change up">▲ +0.77%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-09 02:05:53（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-09 03:42:16（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6747</span>
+      <span class="ticker-price ticker-up">6.6752</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 02:05:53（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 03:42:15（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,770.97 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -9.93 (-0.26%)</span>
+      <span class="ticker-price ticker-down">$3,769.43 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -11.47 (-0.30%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 02:05:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 03:42:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥808.56 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -3.25 (-0.40%)</span>
+      <span class="ticker-price ticker-down">¥810.43 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -1.38 (-0.17%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 02:05:51（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:24:09（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$90.11 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +0.22 (+0.25%)</span>
+      <span class="ticker-price ticker-up">$90.69 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +0.80 (+0.89%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 02:06:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 03:42:26（非实时）</div>
   </div>
 </div>
 
@@ -437,79 +437,43 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">12 条精选资讯</span>
+      <span class="news-category-count">6 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-08/10745103.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月8日电 据外媒报道，美国企业家马斯克8日在社交媒体平台X上表示，将向在美国纽约遇袭身亡的中国公民梁杰财捐款。" data-title="马斯克表态：将向梁杰财捐款" data-date="12-08 20:21" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-08 20:21</span>
-          <span class="news-item-title">马斯克表态：将向梁杰财捐款</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-08/10744942.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="12月7日，中共中央政治局召开会议，分析研究2027年经济工作。当天，多家外国媒体围绕宏观政策基调、扩大内需与就业优先、资本市场稳定机制以及产业升级等内容展开报道。外媒普遍认为，此次会议释放了政策连续性和稳定性的明确信号，为2027年中国经济工作定下了积极基调。" data-title="全球媒体聚焦｜外媒热议中国经济发展保持稳健态势" data-date="12-08 16:30" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-08 16:30</span>
-          <span class="news-item-title">全球媒体聚焦｜外媒热议中国经济发展保持稳健态势</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/515904.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作" data-title="比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局" data-date="12-08 10:39" data-source="量子位">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-08 10:39</span>
-          <span class="news-item-title">比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/515899.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长" data-title="比亚迪11月销量超50万辆创新高 连续7个月同比增长" data-date="12-08 10:34" data-source="量子位">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-08 10:34</span>
-          <span class="news-item-title">比亚迪11月销量超50万辆创新高 连续7个月同比增长</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-08/10744660.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中国执行信息公开网近日显示，广州雅拉源健康产业有限公司新增多则被执行人信息，因违反财产报告制度被列入失信被执行人名单。相关案件生效法律文书确定的义务包括支付工资及解除劳动关系经济补偿金等，每案涉及金额从数千元到数万元不等，履行情况均为全部未履行。" data-title="假洋牌优思益所属公司成失信被执行人" data-date="12-08 09:43" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-08 09:43</span>
-          <span class="news-item-title">假洋牌优思益所属公司成失信被执行人</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-08/10744593.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社金边12月8日电 (张堰林 杨强)柬埔寨首相洪玛奈当地时间7日表示，柬埔寨将继续实施开放天空政策，扩大该国与东盟地区乃至全世界的航空连接，通过双边和多边合作促进航空运输自由化，提升柬民航业竞争力，支持国家经济发展。" data-title="柬埔寨继续实施开放天空政策支持经济发展" data-date="12-08 05:54" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-08 05:54</span>
-          <span class="news-item-title">柬埔寨继续实施开放天空政策支持经济发展</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy" target="_blank" rel="noopener" data-cat="caijing" data-summary="《GTA VI》的重磅发布减少了以建议零售价（MSRP）出售的游戏机的供应量。许多商店都乐于以比正常价格高出数百美元的价格向您出售一台。索尼的PS Direct网站上数字版游戏机又补货了，售价为$" data-title="The PlayStation 5 is back in stock" data-date="12-08 03:04" data-source="The Verge">
+        <a class="news-item" href="https://www.theverge.com/news/1052007/data-center-coalition-standards" target="_blank" rel="noopener" data-cat="caijing" data-summary="数据中心联盟发布了一套由其成员负责遵守的六项标准，这是该行业为应对数据中心在美国各地社区引发的强烈不满而采取的又一项举措。该联盟的成员包括亚马逊网络服务（Amazon Web Services）。" data-title="A data center trade group set new standards for companies" data-date="12-09 02:46" data-source="The Verge">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-08 03:04</span>
-          <span class="news-item-title">The PlayStation 5 is back in stock</span>
+          <span class="news-item-date">12-09 02:46</span>
+          <span class="news-item-title">A data center trade group set new standards for companies</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-07/10744563.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社厦门12月7日电 中共中央台办、国务院台办主任宋涛7日在福建厦门会见2026两岸企业家峰会年会与会台湾企业家代表。" data-title="宋涛会见2026两岸企业家峰会年会与会台湾企业家代表" data-date="12-07 22:13" data-source="中国新闻网">
+        <a class="news-item" href="https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/" target="_blank" rel="noopener" data-cat="caijing" data-summary="没有哪条规定说它选择耳机作为外形规格来满足记笔记的需求，因为人们已经习惯于随身携带耳机。" data-title="Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity" data-date="12-09 00:00" data-source="TechCrunch">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-09 00:00</span>
+          <span class="news-item-title">Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-08/10745199.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网珠海12月8日电 (记者 孙自法)第十六届中国国际航空航天博览会(中国航展)12月8日进入第二天，主题为“智航行远·从心出发”的中国航发2026年通航动力品牌发布暨产品推介大会当天举行，“智航动力”全新发布，赋能低空经济发展，提供全谱系动力系统和全生命周期服务的通航动力整体解决方案。" data-title="助力低空经济发展 “智航动力”在中国航展发布" data-date="12-08 23:27" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-07 22:13</span>
-          <span class="news-item-title">宋涛会见2026两岸企业家峰会年会与会台湾企业家代表</span>
+          <span class="news-item-date">12-08 23:27</span>
+          <span class="news-item-title">助力低空经济发展 “智航动力”在中国航展发布</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-07/10744554.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社雅加达12月7日电 (李志全 魏之强)由中国企业投资建设的印度尼西亚巨港垃圾焚烧发电项目7日正式投入运营。这是印尼首座投运的垃圾焚烧发电项目。" data-title="中企打造的印尼首座垃圾焚烧发电项目投入运营" data-date="12-07 21:59" data-source="中国新闻网">
+        <a class="news-item" href="https://www.ithome.com/1/038/942.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 8 日消息，乘联分会今日公布的 2026 年 11 月份全国乘用车市场分析报告显示，11 月乘用车批发销量超两万辆的车型有 28 个。其中新能源车型占绝对主力地位。IT之家注意到，小米澎程 N90 汽车的 11 月批发销量超两万辆，达 20,038 辆。据IT之家此前报道，小米汽车官方本月初宣布，2026 年 11 月，小米汽车交付量超过 50,000 台。今年 11 月底，在 2026 广州国际车展上，小米汽车副总裁李肖爽宣布，截至 11 月 26 日，小米澎程系列已交付超 6 万台。" data-title="乘联分会数据披露：小米澎程 N90 汽车 11 月批发销量超两万辆" data-date="12-08 23:25" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-07 21:59</span>
-          <span class="news-item-title">中企打造的印尼首座垃圾焚烧发电项目投入运营</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-08 23:25</span>
+          <span class="news-item-title">乘联分会数据披露：小米澎程 N90 汽车 11 月批发销量超两万辆</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-07/10744527.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网眉山12月7日电 (轩瑾婉)7日，“万千气象看四川·产业向新 民生向暖”主题采访活动启动仪式在四川眉山举行。本次活动组织媒体记者深入四川多地，聚焦产业发展、文旅融合、教育医疗等领域，实地记录四川高质量发展新成效和民生改善新变化。" data-title="“万千气象看四川·产业向新 民生向暖”主题采访活动在四川眉山启动" data-date="12-07 21:27" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-07 21:27</span>
-          <span class="news-item-title">“万千气象看四川·产业向新 民生向暖”主题采访活动在四川眉山启动</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/tech-industry/elon-musk-says-unannounced-starlink-v4-satellites-will-beat-undersea-cables-jpmorgan-ceo-jamie-dimon-eager-to-test-spacex-network-amid-russia-china-and-iran-cable-threats" target="_blank" rel="noopener" data-cat="caijing" data-summary="据埃隆·马斯克（Elon Musk）透露，SpaceX将能够利用未来的V4卫星“超越”海底电缆。此前，摩根大通首席执行官杰米·戴蒙（Jamie Dimon）曾表达过他对支撑全球金融网络的电缆安全问题的担忧。" data-title="Elon Musk says unannounced Starlink V4 satellites will &#39;beat&#39; undersea cables" data-date="12-07 21:24" data-source="Tom's Hardware">
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included" target="_blank" rel="noopener" data-cat="caijing" data-summary="Dodge 动能指数显示，非住宅建筑施工量同比增长近 26%，增长主要归功于数据中心项目。" data-title="US data center capacity set to nearly double by 2028 despite bans and moratoriums" data-date="12-08 22:29" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-07 21:24</span>
-          <span class="news-item-title">Elon Musk says unannounced Starlink V4 satellites will 'beat' undersea cables</span>
+          <span class="news-item-date">12-08 22:29</span>
+          <span class="news-item-title">US data center capacity set to nearly double by 2028 despite bans and moratoriums</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-07/10744491.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="记者从国家发展改革委组织召开的2027年春运工作预备会议上了解到，2027年春运期间，预计人员流动规模高位运行，自驾出行仍占主导，出行需求更加多元，新能源汽车充电需求进一步增长，特别是区域性、阶段性低温雨雪冰冻等极端天气可能对运输服务保障带来一定压力。" data-title="国家发展改革委：强化2027年春运运力安排等准备工作" data-date="12-07 20:57" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-08/10745145.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网东京12月8日电 (记者 朱晨曦)日本内阁府8日发布的修正数据显示，日本今年第三季度实际国内生产总值(GDP)环比下降0.2%，按年率计算萎缩0.8%。" data-title="日本三季度GDP按年率计算萎缩0.8%" data-date="12-08 21:26" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-07 20:57</span>
-          <span class="news-item-title">国家发展改革委：强化2027年春运运力安排等准备工作</span>
+          <span class="news-item-date">12-08 21:26</span>
+          <span class="news-item-title">日本三季度GDP按年率计算萎缩0.8%</span>
         </a>
   </div>
 </div>
@@ -524,4 +488,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-08 20:29（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-09 03:40（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
