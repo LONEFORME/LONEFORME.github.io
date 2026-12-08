@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">26,658.66</span>
-      <span class="ticker-change up">▲ +0.77%</span>
+      <span class="ticker-price ticker-up">26,691.38</span>
+      <span class="ticker-change up">▲ +0.90%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-09 03:42:16（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-09 06:30:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6752</span>
-      <span class="ticker-change up">▲ +0 bp</span>
+      <span class="ticker-price ticker-down">6.6741</span>
+      <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 03:42:15（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 07:39:57（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,769.43 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -11.47 (-0.30%)</span>
+      <span class="ticker-price ticker-down">$3,753.73 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -4.93 (-0.13%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 03:42:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 07:40:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$90.69 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +0.80 (+0.89%)</span>
+      <span class="ticker-price ticker-up">$90.78 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +0.89 (+0.99%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 03:42:26（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 07:00:00（非实时）</div>
   </div>
 </div>
 
@@ -437,8 +437,32 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">6 条精选资讯</span>
+      <span class="news-category-count">10 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/038/960.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 9 日消息，据路透社报道，英国计划禁止未满 16 岁人群使用社交媒体，涉及的平台或将涵盖 TikTok 到 Pinterest，数量多达 200 个。当地时间 7 日，英国政府表示，如果企业删除被认定有害于儿童的功能，就可以不受禁令限制。这项禁令定于 2027 年 5 月生效，监管重点将放在无限滚动、成瘾性算法以及用户之间的联系等功能上，而非直接公布受影响的企业名单。预计纳入禁令范围的平台包括 Meta 旗下的 Facebook、Instagram 和 Threads，谷歌旗下的 YouTube，以及 Snapchat、TikTok、Reddit、亚马逊旗下直播平台 Twitch、Discord 和 Pinterest。英国首相安迪 · 伯纳姆直言：“大型科技公司不能在没" data-title="英国青少年社媒禁令将涵盖 200 个平台，若想豁免就得移除“成瘾”功能" data-date="12-09 07:15" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-09 07:15</span>
+          <span class="news-item-title">英国青少年社媒禁令将涵盖 200 个平台，若想豁免就得移除“成瘾”功能</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/038/957.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 9 日消息，受内存及其他零部件价格上涨的影响，全球智能手机市场增速放缓。这迫使手机厂商提高产品售价并下调销售目标。在这一背景下，硬件制造商 Nothing 正通过推出其首款 AI 设备来丰富产品线：这是一款售价 199 美元（IT之家注：现汇率约合 1,329 元人民币）的耳机，具备会议录音和转录功能。该公司首席执行官 Carl Pei 在简报会上表示，Nothing 希望为“专业消费者（prosumers）”打造一款具备上下文感知能力的产品。他透露，公司已经建立了成熟的供应链合作关系，并且具备足够的灵活性，可以在音频和智能手机之外探索新的硬件市场。“我认为我们得出的一个洞察是：不要强迫用户去习惯一种他们必须每天佩戴、每天充电的全新设备。我们的生活已经足够复杂了，为什么不" data-title="Nothing 推出其首款 AI 设备 Ear (note)：199 美元耳机支持会议录音转录" data-date="12-09 07:05" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-09 07:05</span>
+          <span class="news-item-title">Nothing 推出其首款 AI 设备 Ear (note)：199 美元耳机支持会议录音转录</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-09/10745236.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月9日电 美国财政部网站当地时间8日发布新闻稿称，美国财政部外国资产控制办公室宣布对一个全球非法运输协助网络实施制裁，目标包括与伊朗相关网络有关联的个人、实体和船只。" data-title="涉及石油 美国财政部宣布针对伊朗新制裁" data-date="12-09 06:50" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-09 06:50</span>
+          <span class="news-item-title">涉及石油 美国财政部宣布针对伊朗新制裁</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/038/953.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 9 日消息，新思科技今日发布 2026 财年（2025 年 11 月 1 日～2026 年 10 月 31 日）全年及第四财季（2026 年 8 月 1 日～2026 年 10 月 31 日）报告：2026 财年全年营业总收入：97.74 亿美元（IT之家注：现汇率约合 652.87 亿元人民币），同比增长 38.56%毛利润：71.58 亿美元（现汇率约合 478.16 亿元人民币），同比增长 31.81%毛利率：73.24%，同比下降 3.74 个百分点归母净利润：7.9 亿美元（现汇率约合 52.76 亿元人民币），同比下降 40.88%经营现金流：32.94 亿美元（现汇率约合 220 亿元人民币）自由现金流：30.36 亿美元（现汇率约合 202.8 亿元人民币" data-title="新思科技 2026 财年全年归母净利润 7.9 亿美元，同比下降 40.88%" data-date="12-09 06:48" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-09 06:48</span>
+          <span class="news-item-title">新思科技 2026 财年全年归母净利润 7.9 亿美元，同比下降 40.88%</span>
+        </a>
         <a class="news-item" href="https://www.theverge.com/news/1052007/data-center-coalition-standards" target="_blank" rel="noopener" data-cat="caijing" data-summary="数据中心联盟发布了一套由其成员负责遵守的六项标准，这是该行业为应对数据中心在美国各地社区引发的强烈不满而采取的又一项举措。该联盟的成员包括亚马逊网络服务（Amazon Web Services）。" data-title="A data center trade group set new standards for companies" data-date="12-09 02:46" data-source="The Verge">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-theverge">🌐 The Verge</span>
@@ -488,4 +512,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-09 03:40（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-09 07:39（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
