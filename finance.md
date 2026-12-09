@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,618.89</span>
-      <span class="ticker-change down">▼ -0.57%</span>
+      <span class="ticker-price ticker-down">3,635.07</span>
+      <span class="ticker-change down">▼ -0.12%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-09 11:35:57（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-09 15:35:57（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">10,618.93</span>
-      <span class="ticker-change down">▼ -1.39%</span>
+      <span class="ticker-price ticker-down">10,667.45</span>
+      <span class="ticker-change down">▼ -0.94%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-09 11:35:27（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-09 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">2,293.57</span>
-      <span class="ticker-change down">▼ -1.81%</span>
+      <span class="ticker-price ticker-down">2,304.29</span>
+      <span class="ticker-change down">▼ -1.35%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-09 11:35:42（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-09 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">1,367.63</span>
-      <span class="ticker-change up">▲ +0.11%</span>
+      <span class="ticker-price ticker-up">1,381.00</span>
+      <span class="ticker-change up">▲ +1.09%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-09 11:36:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-09 15:35:39（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,512.66</span>
-      <span class="ticker-change down">▼ -1.02%</span>
+      <span class="ticker-price ticker-down">3,523.02</span>
+      <span class="ticker-change down">▼ -0.72%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6758</span>
-      <span class="ticker-change up">▲ +0 bp</span>
+      <span class="ticker-price ticker-down">6.6734</span>
+      <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 11:39:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 21:51:53（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,771.53 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +12.87 (+0.34%)</span>
+      <span class="ticker-price ticker-up">$3,779.42 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change up">▲ +20.76 (+0.55%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 11:38:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 21:51:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥809.27 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -2.54 (-0.31%)</span>
+      <span class="ticker-price ticker-up">¥810.71 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change up">▲ +3.47 (+0.43%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 11:38:47（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 21:51:49（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">22,392.91</span>
-      <span class="ticker-change down">▼ -0.71%</span>
+      <span class="ticker-price ticker-down">22,443.29</span>
+      <span class="ticker-change down">▼ -0.48%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$90.86 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +0.11 (+0.12%)</span>
+      <span class="ticker-price ticker-up">$91.09 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +0.34 (+0.38%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 11:39:12（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 21:52:10（非实时）</div>
   </div>
 </div>
 
@@ -437,8 +437,56 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">10 条精选资讯</span>
+      <span class="news-category-count">15 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/039/521.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 9 日消息，法拉第未来刚刚发布公告，回应纳斯达克退市通知，并披露了申请听证会、恢复上市合规及业务战略调整等最新进展。FF 表示，恢复纳斯达克持续上市标准合规是当前首要任务，正在推进相关计划，并认为能够按照计划执行。据介绍，公司已在 12 月 7 日截止日期前向纳斯达克听证委员会提交听证申请。在听证委员会作出决定之前，公司的普通股将继续在纳斯达克交易。收到退市通知本身并不意味着股票交易立即停止。此前，法拉第未来于 11 月 30 日收到纳斯达克上市资格部门通知。由于公司普通股收盘买入价连续 30 个交易日低于每股 1 美元，不符合纳斯达克上市规则 5550 (a)(2) 的最低股价要求。考虑到公司已于 2026 年 7 月 24 日完成 1 拆 150 的反向拆股，纳斯达克" data-title="法拉第未来申请纳斯达克听证会：12 月 15 日审议最高 80 合 1 反向拆股，贾跃亭工资按加州最低标准执行" data-date="12-09 21:37" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-09 21:37</span>
+          <span class="news-item-title">法拉第未来申请纳斯达克听证会：12 月 15 日审议最高 80 合 1 反向拆股，贾跃亭工资按加州最低标准执行</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/039/520.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 9 日消息，张雪机车创始人张雪 12 月 8 日现身广东佛山顺德美的空调总部大楼，出席张雪机车和美的合作签约仪式。据第一财经日报报道，张雪在接受采访时表示，张雪机车的摩托车从累计产量达 10 万台到未来四年后要年产 100 万台，最大瓶颈在自己的系统管理能力，他最想向美的集团董事长兼总裁方洪波请教的是公司治理的方法。张雪说：“可能是老板本身的能力。因为在十万台体量的时候，我完全可以驾驭，但是当百万台的时候（就难说）。刚才我问美的有多少人，说有二十万人，把我吓死了。我管两千人都累死了。”张雪认为，自己需要突破的天花板是系统管理能力。“我计划去挖一个牛逼（厉害）的人，来帮助我，一起突破，因为我们不是每个人都一定擅长（管理）。我逮住我擅长的使劲干，我不擅长的可以找人来补充。这个" data-title="张雪考虑两三年内聘请 CEO 或 COO：自己专注产品，目标年产百万台摩托车" data-date="12-09 21:34" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-09 21:34</span>
+          <span class="news-item-title">张雪考虑两三年内聘请 CEO 或 COO：自己专注产品，目标年产百万台摩托车</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-09/10745805.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社厦门12月9日电 (记者 朱贺 刘子衿)2026两岸企业家峰会年会9日在厦门闭幕。峰会大陆方面副理事长张平表示，要立足产业合作载体，多做打基础、利长远的事，让台胞台企从合作中真切受益、拉近心理距离。" data-title="2026两岸企业家峰会年会在厦门闭幕" data-date="12-09 21:27" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-09 21:27</span>
+          <span class="news-item-title">2026两岸企业家峰会年会在厦门闭幕</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-09/10745704.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社马尼拉12月9日电 (记者 周璟)亚洲开发银行9日发布《2026年亚洲发展展望》更新报告，维持9月对亚太发展中经济体2026年经济增长5%的预测，同时将2027年增长预期下调0.1个百分点至5%。" data-title="亚行预测亚太发展中经济体今明两年经济增长5%" data-date="12-09 20:27" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-09 20:27</span>
+          <span class="news-item-title">亚行预测亚太发展中经济体今明两年经济增长5%</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-09/10745729.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网海口12月9日电 (王晓斌 陈英清)一吨生活垃圾，焚烧可发三百多度电，炉渣里还能提取出金属，最后的飞灰则被送进水泥窑变废为宝。这是记者近日在海南生活垃圾处置一线看到的真实场景。通过一条串联起来的产业链，海南的生活垃圾实现了从废弃物到“城市矿山”的循环利用之旅。" data-title="海南：生活垃圾是“城市矿山”，多重利用“吃干榨尽”" data-date="12-09 20:04" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-09 20:04</span>
+          <span class="news-item-title">海南：生活垃圾是“城市矿山”，多重利用“吃干榨尽”</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="人们普遍预计，央行将在今年的最后一次会议上再次加息。" data-title="What to Watch at the Federal Reserve’s December Meeting" data-date="12-09 18:03" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-09 18:03</span>
+          <span class="news-item-title">What to Watch at the Federal Reserve’s December Meeting</span>
+        </a>
+        <a class="news-item" href="https://www.qbitai.com/2026/12/516185.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="构建智能的前沿，以及用智能去构建的前沿" data-title="暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体" data-date="12-09 18:02" data-source="量子位">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-techcrunch">🧠 量子位</span>
+          <span class="news-item-date">12-09 18:02</span>
+          <span class="news-item-title">暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="据知情人士透露，特朗普总统于周六晚间与美联储理事会成员进行了沟通。" data-title="Trump Wrote Directly to Fed Officials to Push for Lower Rates" data-date="12-09 11:57" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-09 11:57</span>
+          <span class="news-item-title">Trump Wrote Directly to Fed Officials to Push for Lower Rates</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/038/960.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 9 日消息，据路透社报道，英国计划禁止未满 16 岁人群使用社交媒体，涉及的平台或将涵盖 TikTok 到 Pinterest，数量多达 200 个。当地时间 7 日，英国政府表示，如果企业删除被认定有害于儿童的功能，就可以不受禁令限制。这项禁令定于 2027 年 5 月生效，监管重点将放在无限滚动、成瘾性算法以及用户之间的联系等功能上，而非直接公布受影响的企业名单。预计纳入禁令范围的平台包括 Meta 旗下的 Facebook、Instagram 和 Threads，谷歌旗下的 YouTube，以及 Snapchat、TikTok、Reddit、亚马逊旗下直播平台 Twitch、Discord 和 Pinterest。英国首相安迪 · 伯纳姆直言：“大型科技公司不能在没" data-title="英国青少年社媒禁令将涵盖 200 个平台，若想豁免就得移除“成瘾”功能" data-date="12-09 07:15" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -481,24 +529,6 @@ title: 股票财经
           <span class="news-item-date">12-08 23:27</span>
           <span class="news-item-title">助力低空经济发展 “智航动力”在中国航展发布</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/038/942.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 8 日消息，乘联分会今日公布的 2026 年 11 月份全国乘用车市场分析报告显示，11 月乘用车批发销量超两万辆的车型有 28 个。其中新能源车型占绝对主力地位。IT之家注意到，小米澎程 N90 汽车的 11 月批发销量超两万辆，达 20,038 辆。据IT之家此前报道，小米汽车官方本月初宣布，2026 年 11 月，小米汽车交付量超过 50,000 台。今年 11 月底，在 2026 广州国际车展上，小米汽车副总裁李肖爽宣布，截至 11 月 26 日，小米澎程系列已交付超 6 万台。" data-title="乘联分会数据披露：小米澎程 N90 汽车 11 月批发销量超两万辆" data-date="12-08 23:25" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-08 23:25</span>
-          <span class="news-item-title">乘联分会数据披露：小米澎程 N90 汽车 11 月批发销量超两万辆</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included" target="_blank" rel="noopener" data-cat="caijing" data-summary="Dodge 动能指数显示，非住宅建筑施工量同比增长近 26%，增长主要归功于数据中心项目。" data-title="US data center capacity set to nearly double by 2028 despite bans and moratoriums" data-date="12-08 22:29" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-08 22:29</span>
-          <span class="news-item-title">US data center capacity set to nearly double by 2028 despite bans and moratoriums</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-08/10745145.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网东京12月8日电 (记者 朱晨曦)日本内阁府8日发布的修正数据显示，日本今年第三季度实际国内生产总值(GDP)环比下降0.2%，按年率计算萎缩0.8%。" data-title="日本三季度GDP按年率计算萎缩0.8%" data-date="12-08 21:26" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-08 21:26</span>
-          <span class="news-item-title">日本三季度GDP按年率计算萎缩0.8%</span>
-        </a>
   </div>
 </div>
 
@@ -512,4 +542,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-09 07:39（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-09 21:50（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
