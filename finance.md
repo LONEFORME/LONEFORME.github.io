@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">26,464.30</span>
-      <span class="ticker-change down">▼ -0.85%</span>
+      <span class="ticker-price ticker-up">26,852.44</span>
+      <span class="ticker-change up">▲ +0.60%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-10 04:36:11（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-10 06:30:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6766</span>
+      <span class="ticker-price ticker-up">6.6738</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 04:36:09（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 06:40:31（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,782.22 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +23.56 (+0.63%)</span>
+      <span class="ticker-price ticker-up">$3,832.58 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change up">▲ +73.92 (+1.97%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 04:36:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 05:59:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$89.49 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -1.26 (-1.39%)</span>
+      <span class="ticker-price ticker-down">$89.99 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -0.76 (-0.84%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 04:36:11（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 06:38:44（非实时）</div>
   </div>
 </div>
 
@@ -437,19 +437,61 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">15 条精选资讯</span>
+      <span class="news-category-count">11 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.ithome.com/1/039/521.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 9 日消息，法拉第未来刚刚发布公告，回应纳斯达克退市通知，并披露了申请听证会、恢复上市合规及业务战略调整等最新进展。FF 表示，恢复纳斯达克持续上市标准合规是当前首要任务，正在推进相关计划，并认为能够按照计划执行。据介绍，公司已在 12 月 7 日截止日期前向纳斯达克听证委员会提交听证申请。在听证委员会作出决定之前，公司的普通股将继续在纳斯达克交易。收到退市通知本身并不意味着股票交易立即停止。此前，法拉第未来于 11 月 30 日收到纳斯达克上市资格部门通知。由于公司普通股收盘买入价连续 30 个交易日低于每股 1 美元，不符合纳斯达克上市规则 5550 (a)(2) 的最低股价要求。考虑到公司已于 2026 年 7 月 24 日完成 1 拆 150 的反向拆股，纳斯达克" data-title="法拉第未来申请纳斯达克听证会：12 月 15 日审议最高 80 合 1 反向拆股，贾跃亭工资按加州最低标准执行" data-date="12-09 21:37" data-source="IT之家">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="The Federal Reserve on Wednesday made clear that it had more work to do to tame elevated inflation, despite President Trump’s calls for rate cuts." data-title="Fed Raises Rates as Officials Signal More Increases Ahead" data-date="12-10 06:23" data-source="纽约时报">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-09 21:37</span>
-          <span class="news-item-title">法拉第未来申请纳斯达克听证会：12 月 15 日审议最高 80 合 1 反向拆股，贾跃亭工资按加州最低标准执行</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-10 06:23</span>
+          <span class="news-item-title">Fed Raises Rates as Officials Signal More Increases Ahead</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/039/520.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 9 日消息，张雪机车创始人张雪 12 月 8 日现身广东佛山顺德美的空调总部大楼，出席张雪机车和美的合作签约仪式。据第一财经日报报道，张雪在接受采访时表示，张雪机车的摩托车从累计产量达 10 万台到未来四年后要年产 100 万台，最大瓶颈在自己的系统管理能力，他最想向美的集团董事长兼总裁方洪波请教的是公司治理的方法。张雪说：“可能是老板本身的能力。因为在十万台体量的时候，我完全可以驾驭，但是当百万台的时候（就难说）。刚才我问美的有多少人，说有二十万人，把我吓死了。我管两千人都累死了。”张雪认为，自己需要突破的天花板是系统管理能力。“我计划去挖一个牛逼（厉害）的人，来帮助我，一起突破，因为我们不是每个人都一定擅长（管理）。我逮住我擅长的使劲干，我不擅长的可以找人来补充。这个" data-title="张雪考虑两三年内聘请 CEO 或 COO：自己专注产品，目标年产百万台摩托车" data-date="12-09 21:34" data-source="IT之家">
+        <a class="news-item" href="https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/" target="_blank" rel="noopener" data-cat="caijing" data-summary="Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion." data-title="AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z" data-date="12-10 06:19" data-source="TechCrunch">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-10 06:19</span>
+          <span class="news-item-title">AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-10/10745877.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="当地时间12月9日，美联储主席凯文·沃什在货币政策会议后的新闻发布会上表示，尽管美国经济依然强劲且具有韧性，劳动力市场保持稳定，但通胀水平持续高于目标，价格上涨已波及52%的商品和服务，通胀呈现出更为普遍的特征。" data-title="美联储主席：通胀水平依然过高 给美民众带来沉重负担" data-date="12-10 06:17" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-10 06:17</span>
+          <span class="news-item-title">美联储主席：通胀水平依然过高 给美民众带来沉重负担</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-10/10745873.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="12月9日，俄罗斯外交部发言人扎哈罗娃在例行记者会上表示，根据俄总统普京委托，俄外长拉夫罗夫将率俄代表团出席12月14日至15日在美国迈阿密举行的二十国集团领导人峰会。代表团成员包括总统办公厅领导层及相关专家、俄外交部及经济部门官员。" data-title="俄外交部：俄外长将率团出席二十国集团峰会" data-date="12-10 05:59" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-10 05:59</span>
+          <span class="news-item-title">俄外交部：俄外长将率团出席二十国集团峰会</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-10/10745872.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="当地时间12月9日，美国联邦储备委员会以12票赞成、0票反对的结果，宣布将联邦基金利率目标区间上调25个基点，到4.00%至4.25%。这是美联储9月中旬启动加息以来第二次加息，符合市场预期。" data-title="美联储宣布加息25个基点" data-date="12-10 05:56" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-10 05:56</span>
+          <span class="news-item-title">美联储宣布加息25个基点</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-10/10745871.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社雅加达12月9日电 (记者 李志全)由中印尼企业合建的电动汽车电池工厂9日在印度尼西亚西爪哇省卡拉旺产业园区举行投产仪式。印尼总统普拉博沃表示，该项目的顺利投产再次证明，印尼与中国的合作对实现互利共赢非常重要。" data-title="中印尼合建电动汽车电池工厂投产" data-date="12-10 05:54" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-10 05:54</span>
+          <span class="news-item-title">中印尼合建电动汽车电池工厂投产</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/039/575.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 10 日消息，Adobe今日发布 2026 财年（2025年11月29日～2026年11月27日）全年及第四财季（2026年8月29日～2026年11月27日）报告： 2026 财年全年 营业总收入：266.42 亿美元（IT之家注：现汇率约合 1781 亿元人民币），同比增长 12% 毛利润：236.87 亿美元（现汇率约合 1583.46 亿元人民币），同比增长 11.64% 毛利率：88.91%，同比下降 0.36 个百分点 归母净利润：72.93 亿美元（现汇率约合 487.53 亿元人民币），同比增长 2.29% 经营现金流：104.5 亿美元（现汇率约合 698.58 亿元人民币） 基本每股收益：18.29 美元（现汇率约合 122.27 元人民币） 稀释每股" data-title="Adobe 2026 财年全年归母净利润 72.93 亿美元，同比增长 2.29%" data-date="12-10 05:11" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-09 21:34</span>
-          <span class="news-item-title">张雪考虑两三年内聘请 CEO 或 COO：自己专注产品，目标年产百万台摩托车</span>
+          <span class="news-item-date">12-10 05:11</span>
+          <span class="news-item-title">Adobe 2026 财年全年归母净利润 72.93 亿美元，同比增长 2.29%</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power." data-title="November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates" data-date="12-10 04:37" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-10 04:37</span>
+          <span class="news-item-title">November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/039/548.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 9 日消息，华为智选车产品总监（享界系列）彭磊今日发文宣布，享界 G9 成为 50 万以上不分能源形式 SUV 的 TOP3。彭磊分享的销量数据显示，在该销量榜中，问界 M9 以 8548 台位列第一、蔚来 ES9 则以 6406 台位居第二。鸿蒙智行享界 G9 位列第三，销量为 6084 台。IT之家注意到，彭磊还预告享界 G9 将推出“开门红”版本（根据过往推送经验来看，预计会在新年前后发布）。另外，他透露该车 12 月第一周交付了 1255 辆。作为参考，12 月 8 日上午，享界汽车宣布：鸿蒙智行首款科技豪华硬派 SUV—— 享界 G9 的累计交付量突破 10000 台。该车已于今年 8 月上市发布，首发搭载鸿蒙智行智能全地形系统、800V 全主动可断开稳定杆、自" data-title="华为智选车产品总监彭磊宣布享界 G9 冲进 50 万级 SUV 销量前三，将推“开门红”版本升级" data-date="12-09 23:52" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-09 23:52</span>
+          <span class="news-item-title">华为智选车产品总监彭磊宣布享界 G9 冲进 50 万级 SUV 销量前三，将推“开门红”版本升级</span>
         </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-09/10745805.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社厦门12月9日电 (记者 朱贺 刘子衿)2026两岸企业家峰会年会9日在厦门闭幕。峰会大陆方面副理事长张平表示，要立足产业合作载体，多做打基础、利长远的事，让台胞台企从合作中真切受益、拉近心理距离。" data-title="2026两岸企业家峰会年会在厦门闭幕" data-date="12-09 21:27" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -457,77 +499,11 @@ title: 股票财经
           <span class="news-item-date">12-09 21:27</span>
           <span class="news-item-title">2026两岸企业家峰会年会在厦门闭幕</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-09/10745704.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社马尼拉12月9日电 (记者 周璟)亚洲开发银行9日发布《2026年亚洲发展展望》更新报告，维持9月对亚太发展中经济体2026年经济增长5%的预测，同时将2027年增长预期下调0.1个百分点至5%。" data-title="亚行预测亚太发展中经济体今明两年经济增长5%" data-date="12-09 20:27" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-09 20:27</span>
-          <span class="news-item-title">亚行预测亚太发展中经济体今明两年经济增长5%</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-09/10745729.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网海口12月9日电 (王晓斌 陈英清)一吨生活垃圾，焚烧可发三百多度电，炉渣里还能提取出金属，最后的飞灰则被送进水泥窑变废为宝。这是记者近日在海南生活垃圾处置一线看到的真实场景。通过一条串联起来的产业链，海南的生活垃圾实现了从废弃物到“城市矿山”的循环利用之旅。" data-title="海南：生活垃圾是“城市矿山”，多重利用“吃干榨尽”" data-date="12-09 20:04" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-09 20:04</span>
-          <span class="news-item-title">海南：生活垃圾是“城市矿山”，多重利用“吃干榨尽”</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="人们普遍预计，央行将在今年的最后一次会议上再次加息。" data-title="What to Watch at the Federal Reserve’s December Meeting" data-date="12-09 18:03" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-09 18:03</span>
-          <span class="news-item-title">What to Watch at the Federal Reserve’s December Meeting</span>
-        </a>
         <a class="news-item" href="https://www.qbitai.com/2026/12/516185.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="构建智能的前沿，以及用智能去构建的前沿" data-title="暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体" data-date="12-09 18:02" data-source="量子位">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-techcrunch">🧠 量子位</span>
           <span class="news-item-date">12-09 18:02</span>
           <span class="news-item-title">暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="据知情人士透露，特朗普总统于周六晚间与美联储理事会成员进行了沟通。" data-title="Trump Wrote Directly to Fed Officials to Push for Lower Rates" data-date="12-09 11:57" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-09 11:57</span>
-          <span class="news-item-title">Trump Wrote Directly to Fed Officials to Push for Lower Rates</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/038/960.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 9 日消息，据路透社报道，英国计划禁止未满 16 岁人群使用社交媒体，涉及的平台或将涵盖 TikTok 到 Pinterest，数量多达 200 个。当地时间 7 日，英国政府表示，如果企业删除被认定有害于儿童的功能，就可以不受禁令限制。这项禁令定于 2027 年 5 月生效，监管重点将放在无限滚动、成瘾性算法以及用户之间的联系等功能上，而非直接公布受影响的企业名单。预计纳入禁令范围的平台包括 Meta 旗下的 Facebook、Instagram 和 Threads，谷歌旗下的 YouTube，以及 Snapchat、TikTok、Reddit、亚马逊旗下直播平台 Twitch、Discord 和 Pinterest。英国首相安迪 · 伯纳姆直言：“大型科技公司不能在没" data-title="英国青少年社媒禁令将涵盖 200 个平台，若想豁免就得移除“成瘾”功能" data-date="12-09 07:15" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-09 07:15</span>
-          <span class="news-item-title">英国青少年社媒禁令将涵盖 200 个平台，若想豁免就得移除“成瘾”功能</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/038/957.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 9 日消息，受内存及其他零部件价格上涨的影响，全球智能手机市场增速放缓。这迫使手机厂商提高产品售价并下调销售目标。在这一背景下，硬件制造商 Nothing 正通过推出其首款 AI 设备来丰富产品线：这是一款售价 199 美元（IT之家注：现汇率约合 1,329 元人民币）的耳机，具备会议录音和转录功能。该公司首席执行官 Carl Pei 在简报会上表示，Nothing 希望为“专业消费者（prosumers）”打造一款具备上下文感知能力的产品。他透露，公司已经建立了成熟的供应链合作关系，并且具备足够的灵活性，可以在音频和智能手机之外探索新的硬件市场。“我认为我们得出的一个洞察是：不要强迫用户去习惯一种他们必须每天佩戴、每天充电的全新设备。我们的生活已经足够复杂了，为什么不" data-title="Nothing 推出其首款 AI 设备 Ear (note)：199 美元耳机支持会议录音转录" data-date="12-09 07:05" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-09 07:05</span>
-          <span class="news-item-title">Nothing 推出其首款 AI 设备 Ear (note)：199 美元耳机支持会议录音转录</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-09/10745236.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月9日电 美国财政部网站当地时间8日发布新闻稿称，美国财政部外国资产控制办公室宣布对一个全球非法运输协助网络实施制裁，目标包括与伊朗相关网络有关联的个人、实体和船只。" data-title="涉及石油 美国财政部宣布针对伊朗新制裁" data-date="12-09 06:50" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-09 06:50</span>
-          <span class="news-item-title">涉及石油 美国财政部宣布针对伊朗新制裁</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/038/953.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 9 日消息，新思科技今日发布 2026 财年（2025 年 11 月 1 日～2026 年 10 月 31 日）全年及第四财季（2026 年 8 月 1 日～2026 年 10 月 31 日）报告：2026 财年全年营业总收入：97.74 亿美元（IT之家注：现汇率约合 652.87 亿元人民币），同比增长 38.56%毛利润：71.58 亿美元（现汇率约合 478.16 亿元人民币），同比增长 31.81%毛利率：73.24%，同比下降 3.74 个百分点归母净利润：7.9 亿美元（现汇率约合 52.76 亿元人民币），同比下降 40.88%经营现金流：32.94 亿美元（现汇率约合 220 亿元人民币）自由现金流：30.36 亿美元（现汇率约合 202.8 亿元人民币" data-title="新思科技 2026 财年全年归母净利润 7.9 亿美元，同比下降 40.88%" data-date="12-09 06:48" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-09 06:48</span>
-          <span class="news-item-title">新思科技 2026 财年全年归母净利润 7.9 亿美元，同比下降 40.88%</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/news/1052007/data-center-coalition-standards" target="_blank" rel="noopener" data-cat="caijing" data-summary="数据中心联盟发布了一套由其成员负责遵守的六项标准，这是该行业为应对数据中心在美国各地社区引发的强烈不满而采取的又一项举措。该联盟的成员包括亚马逊网络服务（Amazon Web Services）。" data-title="A data center trade group set new standards for companies" data-date="12-09 02:46" data-source="The Verge">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-09 02:46</span>
-          <span class="news-item-title">A data center trade group set new standards for companies</span>
-        </a>
-        <a class="news-item" href="https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/" target="_blank" rel="noopener" data-cat="caijing" data-summary="没有哪条规定说它选择耳机作为外形规格来满足记笔记的需求，因为人们已经习惯于随身携带耳机。" data-title="Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity" data-date="12-09 00:00" data-source="TechCrunch">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">12-09 00:00</span>
-          <span class="news-item-title">Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-08/10745199.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网珠海12月8日电 (记者 孙自法)第十六届中国国际航空航天博览会(中国航展)12月8日进入第二天，主题为“智航行远·从心出发”的中国航发2026年通航动力品牌发布暨产品推介大会当天举行，“智航动力”全新发布，赋能低空经济发展，提供全谱系动力系统和全生命周期服务的通航动力整体解决方案。" data-title="助力低空经济发展 “智航动力”在中国航展发布" data-date="12-08 23:27" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-08 23:27</span>
-          <span class="news-item-title">助力低空经济发展 “智航动力”在中国航展发布</span>
         </a>
   </div>
 </div>
@@ -542,4 +518,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-09 21:50（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-10 06:40（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
