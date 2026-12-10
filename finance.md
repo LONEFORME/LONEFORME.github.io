@@ -31,7 +31,7 @@ title: 股票财经
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-10 15:35:57（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-10 15:43:57（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -76,7 +76,7 @@ title: 股票财经
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-10 15:35:39（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-10 15:43:39（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">26,852.44</span>
-      <span class="ticker-change up">▲ +0.60%</span>
+      <span class="ticker-price ticker-down">26,356.95</span>
+      <span class="ticker-change down">▼ -1.85%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-10 09:16:51（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-11 00:06:30（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6734</span>
+      <span class="ticker-price ticker-up">6.6797</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 17:23:58（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 00:06:20（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,761.11 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -71.47 (-1.86%)</span>
+      <span class="ticker-price ticker-down">$3,746.87 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -85.71 (-2.24%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 17:23:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 00:06:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">¥811.58 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change up">▲ +4.34 (+0.54%)</span>
+      <span class="ticker-price ticker-down">¥802.30 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -9.07 (-1.12%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 15:30:01（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 00:06:06（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$89.74 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +0.04 (+0.05%)</span>
+      <span class="ticker-price ticker-down">$89.40 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -0.30 (-0.33%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 17:24:04（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 00:06:37（非实时）</div>
   </div>
 </div>
 
@@ -437,97 +437,85 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">15 条精选资讯</span>
+      <span class="news-category-count">13 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-10/10745991.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="#8203;开局定势，关涉全局。“十五五”开局之年的中国经济，汇聚万千目光，同时也呈现出多元观察视角。" data-title="一见·读懂开局之年的“稳”与“进”" data-date="12-10 11:20" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-10/10746604.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社华盛顿12月10日电 美国劳工部10日发布数据称，美国11月消费者价格指数(CPI)环比下降0.1%，同比上涨3.7%。" data-title="美国11月CPI环比下降0.1%" data-date="12-10 23:56" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-10 11:20</span>
-          <span class="news-item-title">一见·读懂开局之年的“稳”与“进”</span>
+          <span class="news-item-date">12-10 23:56</span>
+          <span class="news-item-title">美国11月CPI环比下降0.1%</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-10/10745945.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社圣保罗12月9日电 巴西中央银行货币政策委员会9日一致决定，将基准利率维持在13.75%不变。" data-title="巴西央行维持基准利率13.75%不变" data-date="12-10 11:13" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-10/10746578.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网兰州12月10日电 (记者 冯志军)在黄土高原区抓旱作高效，在河西走廊抓戈壁节水，在黄河上游抓特色种养，在陇东南抓山地农业……作为中国现代寒旱特色农业先行基地，甘肃更具辨识度的“牛羊菜果薯药粮种”八大产业集群全产业链产值今年预计突破6500亿元。" data-title="甘肃现代寒旱特色农业更具辨识促“甘味”出海" data-date="12-10 23:43" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-10 11:13</span>
-          <span class="news-item-title">巴西央行维持基准利率13.75%不变</span>
+          <span class="news-item-date">12-10 23:43</span>
+          <span class="news-item-title">甘肃现代寒旱特色农业更具辨识促“甘味”出海</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-10/10745938.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网华盛顿12月9日电 12月8日，中国驻美国大使馆应邀参加华盛顿特区罗纳德·里根大厦和国际贸易中心举行的第13届“冬日国际”(Winternational)大使馆展会。70余国驻美使馆及相关机构现场设展，集中展示各国特色文化、传统工艺和旅游资源，吸引超万名当地民众参观互动。" data-title="中国驻美国使馆参加2026年“冬日国际”大使馆展会活动" data-date="12-10 11:12" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-10/10746575.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网银川12月10日电(记者 于晶)12月10日，记者从宁夏回族自治区人力资源和社会保障厅获悉，自2024年8月宁夏启动城乡居民养老保险集体经济补助试点工作以来，该项试点现已实现县级全覆盖，累计为103个村社3.2万名参保群众发放补助86万元。" data-title="宁夏城乡居民养老保险集体经济补助实现县级试点全覆盖" data-date="12-10 23:40" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-10 11:12</span>
-          <span class="news-item-title">中国驻美国使馆参加2026年“冬日国际”大使馆展会活动</span>
+          <span class="news-item-date">12-10 23:40</span>
+          <span class="news-item-title">宁夏城乡居民养老保险集体经济补助实现县级试点全覆盖</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-10/10746013.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="2026中国经济特别报道 努力为人民群众多办实事" data-title="努力为人民群众多办实事" data-date="12-10 10:43" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-10 10:43</span>
-          <span class="news-item-title">努力为人民群众多办实事</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="尽管特朗普总统呼吁降息，但美联储周三明确表示，要遏制高企的通胀，还有更多工作要做。" data-title="Fed Raises Rates as Officials Signal More Increases Ahead" data-date="12-10 06:23" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-10 06:23</span>
-          <span class="news-item-title">Fed Raises Rates as Officials Signal More Increases Ahead</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-10/10745877.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="当地时间12月9日，美联储主席凯文·沃什在货币政策会议后的新闻发布会上表示，尽管美国经济依然强劲且具有韧性，劳动力市场保持稳定，但通胀水平持续高于目标，价格上涨已波及52%的商品和服务，通胀呈现出更为普遍的特征。" data-title="美联储主席：通胀水平依然过高 给美民众带来沉重负担" data-date="12-10 06:17" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-10 06:17</span>
-          <span class="news-item-title">美联储主席：通胀水平依然过高 给美民众带来沉重负担</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-10/10745873.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="12月9日，俄罗斯外交部发言人扎哈罗娃在例行记者会上表示，根据俄总统普京委托，俄外长拉夫罗夫将率俄代表团出席12月14日至15日在美国迈阿密举行的二十国集团领导人峰会。代表团成员包括总统办公厅领导层及相关专家、俄外交部及经济部门官员。" data-title="俄外交部：俄外长将率团出席二十国集团峰会" data-date="12-10 05:59" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-10 05:59</span>
-          <span class="news-item-title">俄外交部：俄外长将率团出席二十国集团峰会</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-10/10745872.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="当地时间12月9日，美国联邦储备委员会以12票赞成、0票反对的结果，宣布将联邦基金利率目标区间上调25个基点，到4.00%至4.25%。这是美联储9月中旬启动加息以来第二次加息，符合市场预期。" data-title="美联储宣布加息25个基点" data-date="12-10 05:56" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-10 05:56</span>
-          <span class="news-item-title">美联储宣布加息25个基点</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-10/10745871.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社雅加达12月9日电 (记者 李志全)由中印尼企业合建的电动汽车电池工厂9日在印度尼西亚西爪哇省卡拉旺产业园区举行投产仪式。印尼总统普拉博沃表示，该项目的顺利投产再次证明，印尼与中国的合作对实现互利共赢非常重要。" data-title="中印尼合建电动汽车电池工厂投产" data-date="12-10 05:54" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-10 05:54</span>
-          <span class="news-item-title">中印尼合建电动汽车电池工厂投产</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/039/575.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 10 日消息，Adobe今日发布 2026 财年（2025年11月29日～2026年11月27日）全年及第四财季（2026年8月29日～2026年11月27日）报告： 2026 财年全年 营业总收入：266.42 亿美元（IT之家注：现汇率约合 1781 亿元人民币），同比增长 12% 毛利润：236.87 亿美元（现汇率约合 1583.46 亿元人民币），同比增长 11.64% 毛利率：88.91%，同比下降 0.36 个百分点 归母净利润：72.93 亿美元（现汇率约合 487.53 亿元人民币），同比增长 2.29% 经营现金流：104.5 亿美元（现汇率约合 698.58 亿元人民币） 基本每股收益：18.29 美元（现汇率约合 122.27 元人民币） 稀释每股" data-title="Adobe 2026 财年全年归母净利润 72.93 亿美元，同比增长 2.29%" data-date="12-10 05:11" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/040/191.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 10 日消息，Epic 游戏商城 2026 年圣诞假日特惠免费游戏活动正式开启，首款神秘游戏现已揭晓，为育碧《碧海黑帆》（Skull and Bones）豪华版，但中国区可能有所不同。本次免费领取活动于北京时间 12 月 11 日 0:00 开始，持续至 12 月 18 日 0:00。玩家可在活动期间免费领取，入库后永久保留。本次赠送的是《碧海黑帆》豪华版，该版本在美国市场的常规售价为 39.99 美元（IT之家注：现汇率约合 267.4 元人民币），Steam 国区售价 137 元。豪华版包含游戏本体，以及 Libertine 船长服装套装、Born With It 和 Stay Alive 两款表情动作，还有 Pissed 和 Sea of Tears 两款船只烟花。" data-title="Epic 游戏商城 2026 圣诞 15 连送第一弹：《碧海黑帆》豪华版免费领" data-date="12-10 23:36" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-10 05:11</span>
-          <span class="news-item-title">Adobe 2026 财年全年归母净利润 72.93 亿美元，同比增长 2.29%</span>
+          <span class="news-item-date">12-10 23:36</span>
+          <span class="news-item-title">Epic 游戏商城 2026 圣诞 15 连送第一弹：《碧海黑帆》豪华版免费领</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="由于高企的通胀和较高的抵押贷款利率侵蚀了购买力，购房者只能袖手旁观。" data-title="November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates" data-date="12-10 04:37" data-source="纽约时报">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-10/10746557.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网儋州12月10日电(记者 符宇群)企业诉求“企呼即应”、政务服务实现“儋洋通办”、审批改革做“减法”、城市配套持续加码……在海南自贸港建设进程中，儋州以全生命周期安商惠企服务为抓手，不断破除跨区域壁垒、释放制度创新红利，让市场主体安心经营、产业集聚成势。" data-title="“企呼即应、接诉即办” 海南儋州以改革活水护航企业发展" data-date="12-10 23:09" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-10 23:09</span>
+          <span class="news-item-title">“企呼即应、接诉即办” 海南儋州以改革活水护航企业发展</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-10/10746550.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网漳州12月10日电 (记者 张金川)“法治是最好的营商环境。”福建省漳州市中级人民法院审判委员会专职委员林银木10日表示，近年来漳州两级法院直面被执行企业“生存难”、财产“变现难”、信用“修复难”等痛点，构建全周期涉企执行工作体系，努力让胜诉企业权益及时兑现、让困境企业获得重生机会、让失信主体受到应有惩戒。" data-title="护航企业发展 福建漳州持续深化构建全周期涉企执行工作体系建设" data-date="12-10 22:57" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-10 22:57</span>
+          <span class="news-item-title">护航企业发展 福建漳州持续深化构建全周期涉企执行工作体系建设</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="周三，美联储官员发出一个明确的信号，即他们对遏制通胀的态度非常严肃，即使他们坚持认为可以在不损害劳动力市场的情况下做到这一点。" data-title="Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates" data-date="12-10 22:49" data-source="纽约时报">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-10 04:37</span>
-          <span class="news-item-title">November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates</span>
+          <span class="news-item-date">12-10 22:49</span>
+          <span class="news-item-title">Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="很少有经济学家赞同特朗普总统的观点，即高利率正在抑制经济增长并威胁引发财政“灾难”。" data-title="Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher." data-date="12-10 03:05" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-10 03:05</span>
-          <span class="news-item-title">Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/pc-components/pc-cases/formula-v-line-air-power-g10-case-review" target="_blank" rel="noopener" data-cat="caijing" data-summary="Air Power G10是Formula V Line在北美推出的首款机箱，是一款经济型中塔机箱，配备可旋转的前置风扇和可3D打印的格栅。它有足够空间容纳大多数组件，并配备四个ARGB风扇，售价为90-100美元。" data-title="Formula V Line Air Power G10 case review: Adjustable front fans and a modular bottom on a budget" data-date="12-10 00:00" data-source="Tom's Hardware">
+        <a class="news-item" href="https://www.tomshardware.com/3d-printing/japanese-rail-company-reveals-3d-printed-earthquake-resistant-railway-platform-modular-design-can-be-built-overnight-made-up-of-just-two-parts" target="_blank" rel="noopener" data-cat="caijing" data-summary="一群日本公司开发出了他们声称是世界上首个3D打印的铁路站台。" data-title="Japanese rail company reveals 3D-printed earthquake-resistant railway platform" data-date="12-10 21:53" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-10 00:00</span>
-          <span class="news-item-title">Formula V Line Air Power G10 case review: Adjustable front fans and a modular bottom on a budget</span>
+          <span class="news-item-date">12-10 21:53</span>
+          <span class="news-item-title">Japanese rail company reveals 3D-printed earthquake-resistant railway platform</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/039/548.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 9 日消息，华为智选车产品总监（享界系列）彭磊今日发文宣布，享界 G9 成为 50 万以上不分能源形式 SUV 的 TOP3。彭磊分享的销量数据显示，在该销量榜中，问界 M9 以 8548 台位列第一、蔚来 ES9 则以 6406 台位居第二。鸿蒙智行享界 G9 位列第三，销量为 6084 台。IT之家注意到，彭磊还预告享界 G9 将推出“开门红”版本（根据过往推送经验来看，预计会在新年前后发布）。另外，他透露该车 12 月第一周交付了 1255 辆。作为参考，12 月 8 日上午，享界汽车宣布：鸿蒙智行首款科技豪华硬派 SUV—— 享界 G9 的累计交付量突破 10000 台。该车已于今年 8 月上市发布，首发搭载鸿蒙智行智能全地形系统、800V 全主动可断开稳定杆、自" data-title="华为智选车产品总监彭磊宣布享界 G9 冲进 50 万级 SUV 销量前三，将推“开门红”版本升级" data-date="12-09 23:52" data-source="IT之家">
+        <a class="news-item" href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/" target="_blank" rel="noopener" data-cat="caijing" data-summary="在不到六个月的时间里，Conduct的估值飙升了4.5倍，原因是投资者加大了对企业AI驱动的软件现代化的投入。" data-title="Palantir alums hit $1.35B valuation betting on what AI coding tools miss" data-date="12-10 21:00" data-source="TechCrunch">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-09 23:52</span>
-          <span class="news-item-title">华为智选车产品总监彭磊宣布享界 G9 冲进 50 万级 SUV 销量前三，将推“开门红”版本升级</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-10 21:00</span>
+          <span class="news-item-title">Palantir alums hit $1.35B valuation betting on what AI coding tools miss</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-09/10745805.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社厦门12月9日电 (记者 朱贺 刘子衿)2026两岸企业家峰会年会9日在厦门闭幕。峰会大陆方面副理事长张平表示，要立足产业合作载体，多做打基础、利长远的事，让台胞台企从合作中真切受益、拉近心理距离。" data-title="2026两岸企业家峰会年会在厦门闭幕" data-date="12-09 21:27" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-10/10746405.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网伦敦12月10日电 (记者 欧阳开宇)“江村故事的世界回响”中英学术交流活动日前在伦敦政治经济学院老礼堂举行。" data-title="“江村故事的世界回响”中英学术交流活动在伦敦举行" data-date="12-10 20:02" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-09 21:27</span>
-          <span class="news-item-title">2026两岸企业家峰会年会在厦门闭幕</span>
+          <span class="news-item-date">12-10 20:02</span>
+          <span class="news-item-title">“江村故事的世界回响”中英学术交流活动在伦敦举行</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/desktops/pc-building/thrifty-homelabber-spends-just-usd385-on-a-massive-25tb-home-server-after-trawling-through-ebay-and-local-markets-for-two-years-system-offers-hybrid-storage-of-20tb-hdd-5tb-ssds-for-media-server-backups-and-games" target="_blank" rel="noopener" data-cat="caijing" data-summary="一位Reddit用户分享了他的经济型家用服务器配置，该配置以不到385美元的价格实现了25TB的混合SSD/HDD存储。" data-title="Homelabber sources dream 25TB home server for less than $385 by scouring eBay and local markets for two years" data-date="12-10 19:59" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-10 19:59</span>
+          <span class="news-item-title">Homelabber sources dream 25TB home server for less than $385 by scouring eBay and local markets for two years</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="大多数经济数据仍然采用几十年前开发的方法来编制，但新方法可以使统计数据更加可靠。" data-title="Tools to Measure the Economy Are Getting an Upgrade" data-date="12-10 18:04" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-10 18:04</span>
+          <span class="news-item-title">Tools to Measure the Economy Are Getting an Upgrade</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cwz0kj427yvzo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="美国联邦储备局的利率决策影响广泛，从房屋贷款到汽车贷款都会受到影响。" data-title="美联储升息，特朗普要求降息：这意味着什么？" data-date="12-10 13:28" data-source="BBC">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-10 13:28</span>
+          <span class="news-item-title">美联储升息，特朗普要求降息：这意味着什么？</span>
         </a>
   </div>
 </div>
@@ -542,4 +530,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-10 11:24（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-11 00:04（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
