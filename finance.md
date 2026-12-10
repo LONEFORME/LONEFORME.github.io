@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,635.07</span>
-      <span class="ticker-change down">▼ -0.12%</span>
+      <span class="ticker-price ticker-up">3,673.96</span>
+      <span class="ticker-change up">▲ +1.07%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-09 15:35:57（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-10 11:27:17（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">10,667.45</span>
-      <span class="ticker-change down">▼ -0.94%</span>
+      <span class="ticker-price ticker-up">10,914.67</span>
+      <span class="ticker-change up">▲ +2.32%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-09 15:00:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-10 11:27:18（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">2,304.29</span>
-      <span class="ticker-change down">▼ -1.35%</span>
+      <span class="ticker-price ticker-up">2,379.14</span>
+      <span class="ticker-change up">▲ +3.25%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-09 15:00:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-10 11:27:18（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">1,381.00</span>
-      <span class="ticker-change up">▲ +1.09%</span>
+      <span class="ticker-price ticker-up">1,439.46</span>
+      <span class="ticker-change up">▲ +4.23%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-09 15:35:39（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-10 11:27:18（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,523.02</span>
-      <span class="ticker-change down">▼ -0.72%</span>
+      <span class="ticker-price ticker-up">3,581.45</span>
+      <span class="ticker-change up">▲ +1.66%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -105,7 +105,7 @@ title: 股票财经
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-10 06:30:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-10 09:16:51（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6738</span>
-      <span class="ticker-change up">▲ +0 bp</span>
+      <span class="ticker-price ticker-down">6.6705</span>
+      <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 06:40:31（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 11:27:13（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,832.58 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +73.92 (+1.97%)</span>
+      <span class="ticker-price ticker-down">$3,786.65 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -45.93 (-1.20%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 05:59:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 11:27:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">¥810.52 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change up">▲ +3.28 (+0.41%)</span>
+      <span class="ticker-price ticker-up">¥812.20 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change up">▲ +4.96 (+0.61%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 02:28:43（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 11:27:08（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">22,443.29</span>
-      <span class="ticker-change down">▼ -0.48%</span>
+      <span class="ticker-price ticker-up">22,465.94</span>
+      <span class="ticker-change up">▲ +0.10%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$89.99 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -0.76 (-0.84%)</span>
+      <span class="ticker-price ticker-down">$89.60 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -0.10 (-0.12%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 06:38:44（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 11:26:59（非实时）</div>
   </div>
 </div>
 
@@ -437,19 +437,37 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">11 条精选资讯</span>
+      <span class="news-category-count">15 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="The Federal Reserve on Wednesday made clear that it had more work to do to tame elevated inflation, despite President Trump’s calls for rate cuts." data-title="Fed Raises Rates as Officials Signal More Increases Ahead" data-date="12-10 06:23" data-source="纽约时报">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-10/10745991.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="#8203;开局定势，关涉全局。“十五五”开局之年的中国经济，汇聚万千目光，同时也呈现出多元观察视角。" data-title="一见·读懂开局之年的“稳”与“进”" data-date="12-10 11:20" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-10 11:20</span>
+          <span class="news-item-title">一见·读懂开局之年的“稳”与“进”</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-10/10745945.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社圣保罗12月9日电 巴西中央银行货币政策委员会9日一致决定，将基准利率维持在13.75%不变。" data-title="巴西央行维持基准利率13.75%不变" data-date="12-10 11:13" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-10 11:13</span>
+          <span class="news-item-title">巴西央行维持基准利率13.75%不变</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-10/10745938.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网华盛顿12月9日电 12月8日，中国驻美国大使馆应邀参加华盛顿特区罗纳德·里根大厦和国际贸易中心举行的第13届“冬日国际”(Winternational)大使馆展会。70余国驻美使馆及相关机构现场设展，集中展示各国特色文化、传统工艺和旅游资源，吸引超万名当地民众参观互动。" data-title="中国驻美国使馆参加2026年“冬日国际”大使馆展会活动" data-date="12-10 11:12" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-10 11:12</span>
+          <span class="news-item-title">中国驻美国使馆参加2026年“冬日国际”大使馆展会活动</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-10/10746013.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="2026中国经济特别报道 努力为人民群众多办实事" data-title="努力为人民群众多办实事" data-date="12-10 10:43" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-10 10:43</span>
+          <span class="news-item-title">努力为人民群众多办实事</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="尽管特朗普总统呼吁降息，但美联储周三明确表示，要遏制高企的通胀，还有更多工作要做。" data-title="Fed Raises Rates as Officials Signal More Increases Ahead" data-date="12-10 06:23" data-source="纽约时报">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
           <span class="news-item-date">12-10 06:23</span>
           <span class="news-item-title">Fed Raises Rates as Officials Signal More Increases Ahead</span>
-        </a>
-        <a class="news-item" href="https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/" target="_blank" rel="noopener" data-cat="caijing" data-summary="Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion." data-title="AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z" data-date="12-10 06:19" data-source="TechCrunch">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">12-10 06:19</span>
-          <span class="news-item-title">AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z</span>
         </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-10/10745877.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="当地时间12月9日，美联储主席凯文·沃什在货币政策会议后的新闻发布会上表示，尽管美国经济依然强劲且具有韧性，劳动力市场保持稳定，但通胀水平持续高于目标，价格上涨已波及52%的商品和服务，通胀呈现出更为普遍的特征。" data-title="美联储主席：通胀水平依然过高 给美民众带来沉重负担" data-date="12-10 06:17" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -481,11 +499,23 @@ title: 股票财经
           <span class="news-item-date">12-10 05:11</span>
           <span class="news-item-title">Adobe 2026 财年全年归母净利润 72.93 亿美元，同比增长 2.29%</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power." data-title="November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates" data-date="12-10 04:37" data-source="纽约时报">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="由于高企的通胀和较高的抵押贷款利率侵蚀了购买力，购房者只能袖手旁观。" data-title="November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates" data-date="12-10 04:37" data-source="纽约时报">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
           <span class="news-item-date">12-10 04:37</span>
           <span class="news-item-title">November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="很少有经济学家赞同特朗普总统的观点，即高利率正在抑制经济增长并威胁引发财政“灾难”。" data-title="Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher." data-date="12-10 03:05" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-10 03:05</span>
+          <span class="news-item-title">Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/pc-components/pc-cases/formula-v-line-air-power-g10-case-review" target="_blank" rel="noopener" data-cat="caijing" data-summary="Air Power G10是Formula V Line在北美推出的首款机箱，是一款经济型中塔机箱，配备可旋转的前置风扇和可3D打印的格栅。它有足够空间容纳大多数组件，并配备四个ARGB风扇，售价为90-100美元。" data-title="Formula V Line Air Power G10 case review: Adjustable front fans and a modular bottom on a budget" data-date="12-10 00:00" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-10 00:00</span>
+          <span class="news-item-title">Formula V Line Air Power G10 case review: Adjustable front fans and a modular bottom on a budget</span>
         </a>
         <a class="news-item" href="https://www.ithome.com/1/039/548.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 9 日消息，华为智选车产品总监（享界系列）彭磊今日发文宣布，享界 G9 成为 50 万以上不分能源形式 SUV 的 TOP3。彭磊分享的销量数据显示，在该销量榜中，问界 M9 以 8548 台位列第一、蔚来 ES9 则以 6406 台位居第二。鸿蒙智行享界 G9 位列第三，销量为 6084 台。IT之家注意到，彭磊还预告享界 G9 将推出“开门红”版本（根据过往推送经验来看，预计会在新年前后发布）。另外，他透露该车 12 月第一周交付了 1255 辆。作为参考，12 月 8 日上午，享界汽车宣布：鸿蒙智行首款科技豪华硬派 SUV—— 享界 G9 的累计交付量突破 10000 台。该车已于今年 8 月上市发布，首发搭载鸿蒙智行智能全地形系统、800V 全主动可断开稳定杆、自" data-title="华为智选车产品总监彭磊宣布享界 G9 冲进 50 万级 SUV 销量前三，将推“开门红”版本升级" data-date="12-09 23:52" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -498,12 +528,6 @@ title: 股票财经
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
           <span class="news-item-date">12-09 21:27</span>
           <span class="news-item-title">2026两岸企业家峰会年会在厦门闭幕</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/516185.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="构建智能的前沿，以及用智能去构建的前沿" data-title="暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体" data-date="12-09 18:02" data-source="量子位">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-09 18:02</span>
-          <span class="news-item-title">暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体</span>
         </a>
   </div>
 </div>
@@ -518,4 +542,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-10 06:40（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-10 11:24（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
