@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,626.67</span>
-      <span class="ticker-change down">▼ -0.71%</span>
+      <span class="ticker-price ticker-down">3,629.10</span>
+      <span class="ticker-change down">▼ -0.65%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-11 14:02:23（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-11 15:35:57（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">10,679.23</span>
-      <span class="ticker-change down">▼ -1.07%</span>
+      <span class="ticker-price ticker-down">10,684.36</span>
+      <span class="ticker-change down">▼ -1.03%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-11 14:02:24（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-11 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">2,314.66</span>
-      <span class="ticker-change down">▼ -1.05%</span>
+      <span class="ticker-price ticker-down">2,316.96</span>
+      <span class="ticker-change down">▼ -0.96%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-11 14:02:24（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-11 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">1,348.77</span>
-      <span class="ticker-change down">▼ -2.77%</span>
+      <span class="ticker-price ticker-down">1,347.97</span>
+      <span class="ticker-change down">▼ -2.82%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-11 14:02:24（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-11 15:35:39（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,539.78</span>
-      <span class="ticker-change down">▼ -0.26%</span>
+      <span class="ticker-price ticker-up">3,560.25</span>
+      <span class="ticker-change up">▲ +0.31%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">25,980.12</span>
-      <span class="ticker-change down">▼ -3.25%</span>
+      <span class="ticker-price ticker-up">26,402.57</span>
+      <span class="ticker-change up">▲ +1.63%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-11 09:19:33（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-12 01:17:49（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">6.6825</span>
-      <span class="ticker-change down">▼ -0 bp</span>
+      <span class="ticker-price ticker-up">6.6845</span>
+      <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 14:02:18（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 01:17:34（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,655.69 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -27.01 (-0.73%)</span>
+      <span class="ticker-price ticker-up">$3,714.86 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change up">▲ +32.16 (+0.87%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 14:02:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 01:17:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥785.69 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -25.68 (-3.17%)</span>
+      <span class="ticker-price ticker-up">¥799.31 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change up">▲ +9.81 (+1.24%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 14:02:21（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 01:17:50（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">22,204.71</span>
-      <span class="ticker-change down">▼ -0.98%</span>
+      <span class="ticker-price ticker-down">22,227.41</span>
+      <span class="ticker-change down">▼ -0.88%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$87.21 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -2.97 (-3.30%)</span>
+      <span class="ticker-price ticker-down">$84.94 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -5.24 (-5.81%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 14:02:30（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 01:17:51（非实时）</div>
   </div>
 </div>
 
@@ -437,97 +437,61 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">15 条精选资讯</span>
+      <span class="news-category-count">9 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-11/10746777.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="亚太经合组织(APEC)第三十三次领导人非正式会议及相关活动11月在广东深圳举行。美国库恩基金会主席罗伯特·劳伦斯·库恩在接受本报记者专访时表示，深圳APEC会议着力推动区域各方达成一系列务实成果，以降低长期制约投资活动的不确定性，释放积极信号，具有重要意义。" data-title="“中国与APEC实现了互利共赢”（APEC中国年：开放 创新 合作）——访美国库恩基金会主席罗伯特·劳伦斯·库恩" data-date="12-11 11:42" data-source="中国新闻网">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="此举正值特朗普政府试图敦促国会落实一些关税以保护关键产业之际。" data-title="Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War" data-date="12-12 00:05" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-12 00:05</span>
+          <span class="news-item-title">Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="特朗普总统签署的一项法律简化了能源公司长期寻求的基础设施项目的联邦审批流程。" data-title="New Permitting Law Will Lead to More Power Lines and Pipelines" data-date="12-11 23:27" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-11 23:27</span>
+          <span class="news-item-title">New Permitting Law Will Lead to More Power Lines and Pipelines</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-11/10747240.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网绥芬河12月11日电 (王琳 田晓慧)11日，7匹优质俄罗斯马匹经绥芬河公路口岸，运抵由黑龙江绥兴国际贸易集团有限公司建设运营的进境马属动物隔离检疫场，接受为期30天的标准化隔离检疫。" data-title="黑龙江首批俄罗斯进境马匹抵达绥芬河" data-date="12-11 23:22" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-11 11:42</span>
-          <span class="news-item-title">“中国与APEC实现了互利共赢”（APEC中国年：开放 创新 合作）——访美国库恩基金会主席罗伯特·劳伦斯·库恩</span>
+          <span class="news-item-date">12-11 23:22</span>
+          <span class="news-item-title">黑龙江首批俄罗斯进境马匹抵达绥芬河</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-11/10746712.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="新华社北京12月10日电(记者叶书宏)2001年12月11日，中国正式成为世界贸易组织第143个成员，开启了深度融入经济全球化的进程。习近平主席在2026年亚太经合组织工商领导人峰会上深刻指出，25年来，中国全面履行“入世”承诺，在实现自身发展的同时同世界各国共享机遇、共促发展。25载春华秋实，开放的种子长成参天大树。“入世”，是中国改革开放史上的重要里程碑，更是重塑全球经济版图的关键转折点。这一历史抉择，不仅深刻改变了中国，也极大惠及世界，有力印证了开放融通、互利共赢的时代潮流。" data-title="新华时评丨加入世贸组织25载，开放中国惠及世界" data-date="12-11 11:20" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-11 11:20</span>
-          <span class="news-item-title">新华时评丨加入世贸组织25载，开放中国惠及世界</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-11/10746695.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中央经济工作会议12月9日至10日在北京举行。习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作。" data-title="从中央经济工作会议看2027年经济工作如何发力" data-date="12-11 11:20" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-11 11:20</span>
-          <span class="news-item-title">从中央经济工作会议看2027年经济工作如何发力</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-11/10746755.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="近期，金融监管部门发布风险提示，提醒消费者警惕非法代理理赔行为。从医院、事故现场的蹲点搭讪，到网络平台的“全额理赔”虚假宣传，再到伪造材料、截留赔款等违法操作，非法代理理赔利用消费者急于理赔的心理，表面上承诺“代办维权”，实际上可能导致消费者钱财受损、理赔延误，甚至承担法律风险。治理这一乱象，既要依法打击非法行为、堵住风险漏洞，更要补齐理赔服务短板、畅通正规渠道，实现标本兼治。" data-title="整治代办理赔乱象不能只靠“擦亮眼睛”" data-date="12-11 11:18" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-11 11:18</span>
-          <span class="news-item-title">整治代办理赔乱象不能只靠“擦亮眼睛”</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-11/10746708.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网柏林12月11日电 德国联邦统计局10日公布的数据显示，2025年，德国每六个私人家庭中就有一个以上(17%，即650万户家庭)配备了智能能源管理系统，如智能恒温器、电力计量设备或智能照明设备。" data-title="德国六分之一家庭配备智能能源管理系统" data-date="12-11 10:51" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-11 10:51</span>
-          <span class="news-item-title">德国六分之一家庭配备智能能源管理系统</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/040/227.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 11 日消息，据路透社报道，面对发展速度更快的中国竞争对手，当地时间 10 日，本田宣布 49 岁的工程师四灶真人（四灶真人）出任新任社长。四灶真人将成为本田半个多世纪以来最年轻的社长。他希望让本田重新焕发“年轻活力”，找回“自由、开放的精神”。四灶真人（左）拥有自动驾驶技术研发背景，将于 2027 年 4 月接替三部敏宏（右）出任社长，三部敏宏则转任会长。“我认为，自己的职责是让管理层能够迅速应对变化，并具备高度的灵活性。”此次换帅正值本田努力走出上市以来首次年度亏损之际。此前，电动汽车业务的大额减值以及中国市场销量疲软，使本田遭遇经营困境。电动汽车业务重组给本田造成的损失超过 120 亿美元（IT之家注：现汇率约合 802.58 亿元人民币），在传统车企承担的同类成本" data-title="本田“半世纪来最年轻”新任社长四灶真人：希望为公司重振青春活力" data-date="12-11 08:19" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/040/780.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 11 日消息，福特汽车确认其全新中型皮卡命名为“前线”（Frontline），计划于 2027 年上市。这款皮卡定位低于 Ranger，主要面向全球商用及工作用车市场。它主打实用、耐用和低成本，福特希望借此应对中国车企在全球皮卡市场带来的竞争。福特汽车表示，部分消费者需要比现有产品更实用的皮卡，目标客户包括政府及企业车队、农场经营者、林业从业者、个体经营者和建筑行业人员等。这些用户更看重车辆的可靠性、耐用性和维护成本，而非偏向生活方式的配置与设计。福特全球皮卡业务总经理 Sondra Sutton-Phung 表示，公司通过与零售客户、企业经营者及车队管理人员交流，发现市场存在一类需求：用户只需要一辆能够满足日常工作需求、不会带来额外复杂度的皮卡。Frontline 正是" data-title="福特公布全新中型皮卡 Frontline：计划 2027 年亮相，材料成本比 Ranger 低两成" data-date="12-11 23:22" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-11 08:19</span>
-          <span class="news-item-title">本田“半世纪来最年轻”新任社长四灶真人：希望为公司重振青春活力</span>
+          <span class="news-item-date">12-11 23:22</span>
+          <span class="news-item-title">福特公布全新中型皮卡 Frontline：计划 2027 年亮相，材料成本比 Ranger 低两成</span>
         </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cm8682p0xw7vo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="所罗门群岛与澳洲签署历史性条约，排除外国军事基地并将澳洲定为首选安全伙伴，专家认为此举限制北京安全存在，但中国经济影响力仍在。" data-title="从所罗门群岛条约到针对港人间谍案 当前中澳关系的六大看点" data-date="12-11 08:11" data-source="BBC">
+        <a class="news-item" href="https://www.ithome.com/1/040/779.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 11 日消息，据特斯拉 Robotaxi 官方 X 账号，Cybercab 无人驾驶出租车于当地时间 12 月 10 日 11 时在美国佛罗里达州迈阿密上线，为该车型第三座运营城市，也是首个得州以外城市。据官方账号及早期乘客应用报价，目前迈阿密 Cybercab 行程为 5 美元（IT之家注：现汇率约合 33.4 元人民币）。官方未说明该价格持续时间，也未公布迈阿密车队规模。Cybercab 为两座车型，无方向盘、无踏板，专为无人驾驶载客设计。IT之家注意到，Model Y 版 Robotaxi 自 7 月 3 日起在迈阿密运营；12 月 7 日，特斯拉将当地服务区域扩大逾一倍至约 125 平方英里，首次覆盖迈阿密海滩。值得一提的是，此前 Cybercab 仅在奥斯汀、达" data-title="特斯拉 Cybercab 无人驾驶出租车登陆迈阿密，5 美元即可乘坐" data-date="12-11 23:19" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-11 23:19</span>
+          <span class="news-item-title">特斯拉 Cybercab 无人驾驶出租车登陆迈阿密，5 美元即可乘坐</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-11/10747230.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网马尼拉12月11日电 菲律宾比索11日对美元汇率持续走弱，盘中一度跌至1美元兑64.25比索，刷新历史盘中低点。菲律宾比索对美元汇率当日收于1美元兑64.075比索，较前一交易日的64.065略有走弱。" data-title="菲律宾比索对美元汇率盘中再创新低" data-date="12-11 23:14" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-11 23:14</span>
+          <span class="news-item-title">菲律宾比索对美元汇率盘中再创新低</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-11/10747212.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网吉林12月11日电 (记者 苍雁 石洪宇)由奥地利企业代表及政界人士组成的奥地利冬季运动代表团，11日来到吉林省吉林市，参加奥地利冬季运动日活动，与中方业界对接交流，挖掘冰雪产业合作机遇。" data-title="奥地利政企代表团走进吉林 深化冰雪产业务实合作" data-date="12-11 23:00" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-11 23:00</span>
+          <span class="news-item-title">奥地利政企代表团走进吉林 深化冰雪产业务实合作</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/040/768.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 11 日消息，据IT之家小伙伴反馈，汇丰香港 App 鸿蒙版上架华为应用市场，名称为“香港汇丰流动理财应用程序尝鲜版”。应用介绍称，香港汇丰流动理财应用程序尝鲜版（汇丰香港 App）为汇丰客户而设，让您便捷、安全地随时随地处理日常理财需要。主要功能：新客户可以通过应用程序开立账户，无需亲身前往分行（只限香港客户）；以应用程序内置的流动保安编码及生物认证功能，安全地登录及确认交易；轻松付款及转账到亲友和自己的账户；账户余额、信用卡结欠、保单详情及强积金，一目了然；一站式查阅投资表现及快速处理交易。该应用采用鸿蒙版全新首页，为在香港使用而设计，由香港上海汇丰银行有限公司（“汇丰香港”）提供。" data-title="汇丰香港 App 鸿蒙版上架华为应用市场" data-date="12-11 22:59" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-11 22:59</span>
+          <span class="news-item-title">汇丰香港 App 鸿蒙版上架华为应用市场</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="亚洲协会在发给BBC中文的分析中预计，2027年中国增长目标将定在4.5%左右；北京将维持大体支持性的财政和货币立场，但财政赤字不会大幅扩张。" data-title="中央经济工作会议定调2027：就业跃升为最大关切" data-date="12-11 19:19" data-source="BBC">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-11 08:11</span>
-          <span class="news-item-title">从所罗门群岛条约到针对港人间谍案 当前中澳关系的六大看点</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/10/us/politics/republicans-restrictions-loans-trump-family-ties.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="一项国防政策法案将禁止进出口银行向总统、其子女和一些内阁成员有投资的公司提供贷款。" data-title="G.O.P.-Led Bill Would Restrict Some Loans to Companies With Trump Family Ties" data-date="12-11 07:15" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-11 07:15</span>
-          <span class="news-item-title">G.O.P.-Led Bill Would Restrict Some Loans to Companies With Trump Family Ties</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="周四，标普500指数下跌近3%，创下近三周以来的最大单日跌幅，原因是投资者为进一步加息做好准备。" data-title="Stocks Sink on Inflation Fears and Sign of A.I. Slowdown" data-date="12-11 06:11" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-11 06:11</span>
-          <span class="news-item-title">Stocks Sink on Inflation Fears and Sign of A.I. Slowdown</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026" target="_blank" rel="noopener" data-cat="caijing" data-summary="编者注，12月10日：索尼和亚马逊似乎都已售罄PlayStation 5数字版，至少目前是这样。本季索尼的PlayStation 5非常难找到有现货。您可以将原因归咎于“内存大灾难”，它" data-title="The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)" data-date="12-11 05:57" data-source="The Verge">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-11 05:57</span>
-          <span class="news-item-title">The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="尽管能源成本对其他领域造成了压力，且消费者持续消费，但随着油价下跌，消费物价指数也略有下降。" data-title="Inflation Eased in November, but Price Increases Remain Widespread" data-date="12-11 01:36" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-11 01:36</span>
-          <span class="news-item-title">Inflation Eased in November, but Price Increases Remain Widespread</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-10/10746604.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社华盛顿12月10日电 美国劳工部10日发布数据称，美国11月消费者价格指数(CPI)环比下降0.1%，同比上涨3.7%。" data-title="美国11月CPI环比下降0.1%" data-date="12-10 23:56" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-10 23:56</span>
-          <span class="news-item-title">美国11月CPI环比下降0.1%</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-10/10746578.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网兰州12月10日电 (记者 冯志军)在黄土高原区抓旱作高效，在河西走廊抓戈壁节水，在黄河上游抓特色种养，在陇东南抓山地农业……作为中国现代寒旱特色农业先行基地，甘肃更具辨识度的“牛羊菜果薯药粮种”八大产业集群全产业链产值今年预计突破6500亿元。" data-title="甘肃现代寒旱特色农业更具辨识促“甘味”出海" data-date="12-10 23:43" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-10 23:43</span>
-          <span class="news-item-title">甘肃现代寒旱特色农业更具辨识促“甘味”出海</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-10/10746575.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网银川12月10日电(记者 于晶)12月10日，记者从宁夏回族自治区人力资源和社会保障厅获悉，自2024年8月宁夏启动城乡居民养老保险集体经济补助试点工作以来，该项试点现已实现县级全覆盖，累计为103个村社3.2万名参保群众发放补助86万元。" data-title="宁夏城乡居民养老保险集体经济补助实现县级试点全覆盖" data-date="12-10 23:40" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-10 23:40</span>
-          <span class="news-item-title">宁夏城乡居民养老保险集体经济补助实现县级试点全覆盖</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/040/191.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 10 日消息，Epic 游戏商城 2026 年圣诞假日特惠免费游戏活动正式开启，首款神秘游戏现已揭晓，为育碧《碧海黑帆》（Skull and Bones）豪华版，但中国区可能有所不同。本次免费领取活动于北京时间 12 月 11 日 0:00 开始，持续至 12 月 18 日 0:00。玩家可在活动期间免费领取，入库后永久保留。本次赠送的是《碧海黑帆》豪华版，该版本在美国市场的常规售价为 39.99 美元（IT之家注：现汇率约合 267.4 元人民币），Steam 国区售价 137 元。豪华版包含游戏本体，以及 Libertine 船长服装套装、Born With It 和 Stay Alive 两款表情动作，还有 Pissed 和 Sea of Tears 两款船只烟花。" data-title="Epic 游戏商城 2026 圣诞 15 连送第一弹：《碧海黑帆》豪华版免费领" data-date="12-10 23:36" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-10 23:36</span>
-          <span class="news-item-title">Epic 游戏商城 2026 圣诞 15 连送第一弹：《碧海黑帆》豪华版免费领</span>
+          <span class="news-item-date">12-11 19:19</span>
+          <span class="news-item-title">中央经济工作会议定调2027：就业跃升为最大关切</span>
         </a>
   </div>
 </div>
@@ -542,4 +506,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-11 14:00（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-12 01:15（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
