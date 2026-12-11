@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">26,356.95</span>
-      <span class="ticker-change down">▼ -1.85%</span>
+      <span class="ticker-price ticker-down">25,980.12</span>
+      <span class="ticker-change down">▼ -3.25%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-11 00:06:30（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-11 06:30:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6797</span>
-      <span class="ticker-change up">▲ +0 bp</span>
+      <span class="ticker-price ticker-down">6.6812</span>
+      <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 00:06:20（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 08:31:16（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,746.87 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -85.71 (-2.24%)</span>
+      <span class="ticker-price ticker-down">$3,656.65 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -26.05 (-0.71%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 00:06:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 08:31:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥802.30 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -9.07 (-1.12%)</span>
+      <span class="ticker-price ticker-down">¥800.21 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -11.16 (-1.38%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 00:06:06（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:19:04（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$89.40 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -0.30 (-0.33%)</span>
+      <span class="ticker-price ticker-down">$89.50 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -0.20 (-0.22%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 00:06:37（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 06:59:55（非实时）</div>
   </div>
 </div>
 
@@ -437,8 +437,44 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">13 条精选资讯</span>
+      <span class="news-category-count">15 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/040/227.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 11 日消息，据路透社报道，面对发展速度更快的中国竞争对手，当地时间 10 日，本田宣布 49 岁的工程师四灶真人（四灶真人）出任新任社长。四灶真人将成为本田半个多世纪以来最年轻的社长。他希望让本田重新焕发“年轻活力”，找回“自由、开放的精神”。四灶真人（左）拥有自动驾驶技术研发背景，将于 2027 年 4 月接替三部敏宏（右）出任社长，三部敏宏则转任会长。“我认为，自己的职责是让管理层能够迅速应对变化，并具备高度的灵活性。”此次换帅正值本田努力走出上市以来首次年度亏损之际。此前，电动汽车业务的大额减值以及中国市场销量疲软，使本田遭遇经营困境。电动汽车业务重组给本田造成的损失超过 120 亿美元（IT之家注：现汇率约合 802.58 亿元人民币），在传统车企承担的同类成本" data-title="本田“半世纪来最年轻”新任社长四灶真人：希望为公司重振青春活力" data-date="12-11 08:19" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-11 08:19</span>
+          <span class="news-item-title">本田“半世纪来最年轻”新任社长四灶真人：希望为公司重振青春活力</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cm8682p0xw7vo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="所罗门群岛与澳洲签署历史性条约，排除外国军事基地并将澳洲定为首选安全伙伴，专家认为此举限制北京安全存在，但中国经济影响力仍在。" data-title="从所罗门群岛条约到针对港人间谍案 当前中澳关系的六大看点" data-date="12-11 08:11" data-source="BBC">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-11 08:11</span>
+          <span class="news-item-title">从所罗门群岛条约到针对港人间谍案 当前中澳关系的六大看点</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="The S&amp;P 500 fell nearly 3 percent on Thursday, its worst one-day drop in almost three weeks, as investors braced for more interest rate increases." data-title="Stocks Sink on Inflation Fears and Sign of A.I. Slowdown" data-date="12-11 06:11" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-11 06:11</span>
+          <span class="news-item-title">Stocks Sink on Inflation Fears and Sign of A.I. Slowdown</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026" target="_blank" rel="noopener" data-cat="caijing" data-summary="Editor’s note, December 10th: Both Sony and Amazon appear to have sold out of the PlayStation 5 Digital Edition, at least for the time being. Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases, or the continued […]" data-title="The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)" data-date="12-11 05:57" data-source="The Verge">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-11 05:57</span>
+          <span class="news-item-title">The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban" target="_blank" rel="noopener" data-cat="caijing" data-summary="This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P after the FCC launched an investigation, partly based on our reporting that the Xtra doesn&#39;t just clone […]" data-title="The FCC has failed to whack DJI’s latest mole" data-date="12-11 04:00" data-source="The Verge">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-11 04:00</span>
+          <span class="news-item-title">The FCC has failed to whack DJI’s latest mole</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="The Consumer Price Index ticked down with sinking oil prices, even as energy costs weighed on other areas and consumers kept spending." data-title="Inflation Eased in November, but Price Increases Remain Widespread" data-date="12-11 01:36" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-11 01:36</span>
+          <span class="news-item-title">Inflation Eased in November, but Price Increases Remain Widespread</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-10/10746604.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社华盛顿12月10日电 美国劳工部10日发布数据称，美国11月消费者价格指数(CPI)环比下降0.1%，同比上涨3.7%。" data-title="美国11月CPI环比下降0.1%" data-date="12-10 23:56" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -493,30 +529,6 @@ title: 股票财经
           <span class="news-item-date">12-10 21:00</span>
           <span class="news-item-title">Palantir alums hit $1.35B valuation betting on what AI coding tools miss</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-10/10746405.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网伦敦12月10日电 (记者 欧阳开宇)“江村故事的世界回响”中英学术交流活动日前在伦敦政治经济学院老礼堂举行。" data-title="“江村故事的世界回响”中英学术交流活动在伦敦举行" data-date="12-10 20:02" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-10 20:02</span>
-          <span class="news-item-title">“江村故事的世界回响”中英学术交流活动在伦敦举行</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/desktops/pc-building/thrifty-homelabber-spends-just-usd385-on-a-massive-25tb-home-server-after-trawling-through-ebay-and-local-markets-for-two-years-system-offers-hybrid-storage-of-20tb-hdd-5tb-ssds-for-media-server-backups-and-games" target="_blank" rel="noopener" data-cat="caijing" data-summary="一位Reddit用户分享了他的经济型家用服务器配置，该配置以不到385美元的价格实现了25TB的混合SSD/HDD存储。" data-title="Homelabber sources dream 25TB home server for less than $385 by scouring eBay and local markets for two years" data-date="12-10 19:59" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-10 19:59</span>
-          <span class="news-item-title">Homelabber sources dream 25TB home server for less than $385 by scouring eBay and local markets for two years</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="大多数经济数据仍然采用几十年前开发的方法来编制，但新方法可以使统计数据更加可靠。" data-title="Tools to Measure the Economy Are Getting an Upgrade" data-date="12-10 18:04" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-10 18:04</span>
-          <span class="news-item-title">Tools to Measure the Economy Are Getting an Upgrade</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cwz0kj427yvzo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="美国联邦储备局的利率决策影响广泛，从房屋贷款到汽车贷款都会受到影响。" data-title="美联储升息，特朗普要求降息：这意味着什么？" data-date="12-10 13:28" data-source="BBC">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-10 13:28</span>
-          <span class="news-item-title">美联储升息，特朗普要求降息：这意味着什么？</span>
-        </a>
   </div>
 </div>
 
@@ -530,4 +542,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-11 00:04（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-11 08:30（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
