@@ -8,7 +8,7 @@
 **访问地址：[loneforme.github.io](https://loneforme.github.io)**
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-已部署-222?logo=githubpages)](https://loneforme.github.io)
-[![Site stack](https://img.shields.io/badge/Site-Jekyll%20%2B%20VitePress-CC342D)](https://jekyllrb.com)
+[![Site stack](https://img.shields.io/badge/Site-Jekyll-CC342D)](https://jekyllrb.com)
 [![News](https://img.shields.io/badge/每日新闻-自动更新-green.svg)]()
 [![Finance](https://img.shields.io/badge/财经看板-行情快照-blue.svg)]()
 [![License](https://img.shields.io/badge/License-PolyForm--NC--1.0.0-red)](#许可证)
@@ -90,11 +90,6 @@ LONEFORME.github.io/
 │   ├── _includes/
 │   │   └── card-mini.html      # 迷你卡片组件
 │   └── Gemfile                 # GitHub Pages 本地预览依赖
-│
-├── 🚁 VitePress 知识库
-│   ├── .vitepress/config.mjs   # 源目录 drone-src/，输出目录 drone/
-│   ├── drone-src/              # 无人机知识库 Markdown 源文件
-│   └── drone/                  # 构建产物，线上路径 /drone/
 │
 ├── 🎨 静态资源
 │   ├── assets/css/custom.css
@@ -184,7 +179,7 @@ RSS 信源（11个）
 
 ## 🔧 本地运行
 
-根目录由 GitHub Pages/Jekyll 渲染；无人机知识库是独立的 VitePress 子站，源码和构建产物分别位于 `drone-src/` 与 `drone/`。
+本站由 GitHub Pages/Jekyll 渲染。无人机知识库已拆分为独立私有仓 [drone-knowledge-base](https://github.com/LONEFORME/drone-knowledge-base)，不再随本站构建与发布。
 
 ```bash
 # 克隆仓库
@@ -203,15 +198,12 @@ bundle exec jekyll serve
 ### 更新静态资源
 
 ```bash
-# 构建无人机知识库到 drone/
-pnpm install
-pnpm build
-
 # 重新打包 3D 查看器所需的 Three.js 模块到 assets/js/
+pnpm install
 pnpm run build:viewer-assets
 ```
 
-提交 VitePress 内容变更时一并提交更新后的 `drone/`；调整 3D 查看器依赖时一并提交 `assets/js/three-viewer-deps.bundle.js`。
+调整 3D 查看器依赖时一并提交 `assets/js/three-viewer-deps.bundle.js`。
 
 ### 手动运行新闻更新脚本
 

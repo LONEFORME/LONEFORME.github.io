@@ -4,12 +4,9 @@
   "description": "LONEFORME 个人技术网站 · 机器人感知与无人机全栈知识库",
   "type": "module",
   "scripts": {
-    "dev": "vitepress dev",
-    "build": "vitepress build",
     "build:viewer-assets": "vite build --config vite.viewer.config.mjs",
     "build:market-assets": "vite build --config vite.market.config.mjs",
     "dev:site": "node scripts/preview-site.mjs",
-    "preview": "vitepress preview"
   },
   "devDependencies": {
     "gray-matter": "4.0.3",
