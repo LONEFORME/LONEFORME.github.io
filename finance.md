@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,629.10</span>
-      <span class="ticker-change down">▼ -0.65%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-11 15:35:57（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">10,684.36</span>
-      <span class="ticker-change down">▼ -1.03%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-11 15:00:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">2,316.96</span>
-      <span class="ticker-change down">▼ -0.96%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-11 15:00:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">1,347.97</span>
-      <span class="ticker-change down">▼ -2.82%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-11 15:35:39（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">3,560.25</span>
-      <span class="ticker-change up">▲ +0.31%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">26,312.85</span>
-      <span class="ticker-change up">▲ +1.28%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-12 06:30:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6840</span>
-      <span class="ticker-change up">▲ +0 bp</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 05:59:59（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,729.70 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +47.00 (+1.28%)</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 05:55:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">¥799.60 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change up">▲ +10.10 (+1.28%)</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 02:30:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">22,227.41</span>
-      <span class="ticker-change down">▼ -0.88%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -170,8 +170,8 @@ title: 股票财经
       <span class="ticker-code">DJIA</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">46,247.29</span>
-      <span class="ticker-change up">▲ +0.65%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <div class="ticker-footer">
       <span>美股蓝筹风向标</span>
@@ -184,8 +184,8 @@ title: 股票财经
       <span class="ticker-code">FTSE</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">9,284.83</span>
-      <span class="ticker-change up">▲ +0.77%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <div class="ticker-footer">
       <span>欧洲市场开盘参照</span>
@@ -198,8 +198,8 @@ title: 股票财经
       <span class="ticker-code">N225</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">44,946.64</span>
-      <span class="ticker-change down">▼ -0.90%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <div class="ticker-footer">
       <span>亚太早盘情绪指标</span>
@@ -212,8 +212,8 @@ title: 股票财经
       <span class="ticker-code">SPX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6,643.70</span>
-      <span class="ticker-change up">▲ +0.59%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <div class="ticker-footer">
       <span>美股大盘核心基准</span>
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$84.43 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -5.75 (-6.37%)</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 06:59:49（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
   </div>
 </div>
 
@@ -437,12 +437,36 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">9 条精选资讯</span>
+      <span class="news-category-count">13 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="此举正值特朗普政府试图敦促国会落实一些关税以保护关键产业之际。" data-title="Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War" data-date="12-12 00:05" data-source="纽约时报">
+        <a class="news-item" href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/" target="_blank" rel="noopener" data-cat="caijing" data-summary="Hyprlabs, the company co-founded by Tim Kentley-Klay, says it&#39;s committed to a business model that eliminates delivery fees for customers." data-title="Zoox co-founder’s newest project is a shape-shifting delivery robot" data-date="12-12 08:11" data-source="TechCrunch">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-12 08:11</span>
+          <span class="news-item-title">Zoox co-founder’s newest project is a shape-shifting delivery robot</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/040/804.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 12 日消息，米其林标杆级夏季轮胎迎来换代。当地时间 12 月 10 日，米其林正式发布全新 Pilot Sport S 6，接替多年来广泛使用的 Pilot Sport 4 S。Pilot Sport S 6 将于 2027 年 3 月上市，首发提供 51 种规格，适配范围覆盖众多高性能车型，米其林希望通过这款轮胎，兼顾日常公路驾驶与赛道驾驶需求。随着 Pilot Sport S 6 到来，米其林也将结束 Pilot Sport 4 S 的生产。作为多年来跑车和运动型轿车的常见配套轮胎，Pilot Sport 4 S 将由 S 6 直接接替，不会继续与新款并行销售。米其林北美公司消费者业务营销副总裁奥默 · 韦斯曼认为，新产品回应了现代跑车对轮胎性能不断提高的要求。“随" data-title="米其林标杆级夏季胎 Pilot Sport 4 S 迎来继任者，全新 S 6 将主打公路与赛道兼顾" data-date="12-12 08:05" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-12 08:05</span>
+          <span class="news-item-title">米其林标杆级夏季胎 Pilot Sport 4 S 迎来继任者，全新 S 6 将主打公路与赛道兼顾</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser" target="_blank" rel="noopener" data-cat="caijing" data-summary="The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic&#39;s website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline &quot;A helping hand.&quot; An accompanying image reveals the robot is about the size of a […]" data-title="Matic is making a robot with arms" data-date="12-12 04:46" data-source="The Verge">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-12 04:46</span>
+          <span class="news-item-title">Matic is making a robot with arms</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy" target="_blank" rel="noopener" data-cat="caijing" data-summary="Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was &quot;substantial doubt&quot; it could continue. At the time, the Harley-Davidson spin-off raised concerns about &quot;recurring operating losses&quot; and &quot;negative cash flows,&quot; and said it had formed a restructuring committee to look into solution" data-title="Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy" data-date="12-12 03:55" data-source="The Verge">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-12 03:55</span>
+          <span class="news-item-title">Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="The move comes as the Trump administration tries to encourage Congress to cement in place some duties to protect vital industries." data-title="Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War" data-date="12-12 02:29" data-source="纽约时报">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-12 00:05</span>
+          <span class="news-item-date">12-12 02:29</span>
           <span class="news-item-title">Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War</span>
         </a>
         <a class="news-item" href="https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="特朗普总统签署的一项法律简化了能源公司长期寻求的基础设施项目的联邦审批流程。" data-title="New Permitting Law Will Lead to More Power Lines and Pipelines" data-date="12-11 23:27" data-source="纽约时报">
@@ -506,4 +530,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-12 01:15（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-12 08:43（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
