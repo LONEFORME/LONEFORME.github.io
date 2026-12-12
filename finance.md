@@ -437,97 +437,55 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">15 条精选资讯</span>
+      <span class="news-category-count">8 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-12/10747374.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社北京12月12日电 (记者 郭超凯)记者12日从中国公安部获悉，近日，公安部指挥河北、湖北两省公安机关侦破4起涉敏感化学品案件，抓获犯罪嫌疑人26名，涉案金额450万元(人民币，下同)，依法严厉打击非法经营、违规销售敏感化学品等违法犯罪。" data-title="冀鄂两省公安侦破4起涉敏感化学品案件 嫌疑人向境外销售兴奋剂" data-date="12-12 13:10" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-12/10747645.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="11日，日本首相高市早苗针对“安保三文件”修订等事宜召开记者会。高市早苗表示，拟将2027财年起5年的防卫费总额定为约66.3万亿日元(约合2.75万亿元人民币)，这一数字较现行计划的43万亿日元大幅增加。" data-title="总台记者观察丨日本拟大幅增加防卫费遭舆论批评" data-date="12-12 23:44" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 13:10</span>
-          <span class="news-item-title">冀鄂两省公安侦破4起涉敏感化学品案件 嫌疑人向境外销售兴奋剂</span>
+          <span class="news-item-date">12-12 23:44</span>
+          <span class="news-item-title">总台记者观察丨日本拟大幅增加防卫费遭舆论批评</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-12/10747354.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网圣保罗12月12日电(记者 林春茵)中国贸促会驻巴西代表处首席代表、巴西中资企业协会秘书长李东成11日接受中新社记者采访时表示，第五届中国国际供应链促进博览会(以下简称“链博会”)筹备工作已全面启动，巴西推介工作正积极展开。中国贸促会期待更多巴西企业借助链博会拓展对华合作，从传统商品贸易向产业链供应链深度协作延伸。" data-title="第五届链博会在巴西推介 巴企冀对华产业链合作" data-date="12-12 13:07" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 13:07</span>
-          <span class="news-item-title">第五届链博会在巴西推介 巴企冀对华产业链合作</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-12/10747336.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网巴黎12月12日电 (龚梦婷)据法国媒体报道，法国政府与巴黎机场集团于当地时间10日签署“2027—2034年经济监管合同”，计划向戴高乐机场、奥利机场和布尔歇机场投资82亿欧元，资金将通过航空公司缴纳的机场费用筹集。法国交通部长菲利普·塔巴罗表示，这是一项致力于提升法国吸引力的庞大工程。" data-title="法国政府与巴黎机场集团签署82亿欧元投资合同" data-date="12-12 13:07" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 13:07</span>
-          <span class="news-item-title">法国政府与巴黎机场集团签署82亿欧元投资合同</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/040/893.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 12 日消息，据央视新闻报道，广珠（澳）高铁鹤洲至横琴段项目今天（12 日）在横琴粤澳深度合作区正式开工。作为国家高铁主通道的重要组成部分，该项目将补齐珠江西岸轨道交通短板，加速澳门接入全国高铁网络，为琴澳一体化高质量发展注入新动能。报道指出，广珠（澳）高铁是国家“八纵八横”高速铁路网中京哈 — 京港澳主通道的关键段落，同时纳入国家“十五五”规划纲要、粤港澳大湾区基础设施互联互通规划等多项国家级重点规划，是服务澳门融入国家发展大局、支撑横琴合作区建设的战略性门户工程、民心工程。IT之家得知，本次开工的鹤洲至横琴段为项目先行实施段，线路全长 15.6 公里，总投资超 97 亿元，北段衔接在建珠海至肇庆高铁，是打通珠海西部、横琴、澳门对外高铁通道的关键枢纽段落。项目规划建设兼" data-title="广珠（澳）高铁鹤洲至横琴段正式开工，加速澳门接入全国高铁网络" data-date="12-12 13:06" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/041/053.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 12 日消息，12 月 12 日，2026 FIA 国际汽联年度颁奖盛典（FIA Awards）在上海西岸国际会展中心举行，这是该盛典首次落地中国。据比亚迪官方透露，活动现场，FIA 主席穆罕默德 · 本 · 苏拉耶姆（H.E. Mohammed Ben Sulayem）向比亚迪集团品牌及公关处总经理李云飞、仰望汽车总经理胡晓庆颁发仰望 U9X 极速纪录徽章和认证证书。11 月，仰望 U9X 以 503.17km/h 的极速成绩，刷新全球量产纯电汽车单向极速纪录，展现中国新能源汽车在极致性能领域的技术突破。▲ 穆罕默德 · 本 · 苏拉耶姆与比亚迪集团品牌及公关处总经理李云飞▲ 仰望汽车总经理胡晓庆与穆罕默德 · 本 · 苏拉耶姆活动现场，比亚迪集团携仰望 U9X、仰望" data-title="FIA 国际汽联主席为比亚迪仰望 U9X 颁发证书，503.17km/h 刷新全球量产纯电汽车单向极速纪录" data-date="12-12 23:06" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-12 13:06</span>
-          <span class="news-item-title">广珠（澳）高铁鹤洲至横琴段正式开工，加速澳门接入全国高铁网络</span>
+          <span class="news-item-date">12-12 23:06</span>
+          <span class="news-item-title">FIA 国际汽联主席为比亚迪仰望 U9X 颁发证书，503.17km/h 刷新全球量产纯电汽车单向极速纪录</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-12/10747361.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网合肥12月12日电 (记者 赵强)新能源汽车、高端装备制造等产业加速出海，法律服务如何跟上产业脚步？安徽的答案是：把法律服务嵌进产业链。" data-title="安徽创新“产业链+涉外法律服务”模式 为皖企出海护航" data-date="12-12 12:55" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 12:55</span>
-          <span class="news-item-title">安徽创新“产业链+涉外法律服务”模式 为皖企出海护航</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-12/10747353.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月12日电 据哈尔滨市人民政府网站12日消息，哈尔滨市联合调查组发布情况通报。通报称，12月11日，媒体报道了哈尔滨市有关企业宰销濒死猪肉问题后，哈尔滨市高度重视，立即召开专题会议，成立联合调查组，连夜开展调查取证，现已控制了相关责任人，查封了有关现场，案件正在深入调查中，将根据调查结果依法依规严肃处理。" data-title="哈尔滨通报“企业宰销濒死猪肉”：已控制相关责任人" data-date="12-12 12:53" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 12:53</span>
-          <span class="news-item-title">哈尔滨通报“企业宰销濒死猪肉”：已控制相关责任人</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-12/10747344.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="总台记者12月10日获悉，日本政府拟在年内修订的“安保三文件”中明确提出，到2031财年，将安保相关经费提升至相当于2026财年国内生产总值(GDP)的3%，实际规模接近当前水平的两倍。日本2027财年起五年的安保相关经费总额或超过80万亿日元。" data-title="闪评｜日本安保经费拟翻倍 军事扩张野心挤压民生" data-date="12-12 12:04" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 12:04</span>
-          <span class="news-item-title">闪评｜日本安保经费拟翻倍 军事扩张野心挤压民生</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-12/10747335.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="国际人士表示，“十五五”开局之年，中国经济展现出强劲韧性。期待中国以自身发展的稳定性和持续推进高水平对外开放，为全球经济注入新动能、增添新活力。" data-title="国际人士表示中国经济展现强劲韧性 为全球经济注入新动能" data-date="12-12 11:37" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 11:37</span>
-          <span class="news-item-title">国际人士表示中国经济展现强劲韧性 为全球经济注入新动能</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-12/10747315.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中央经济工作会议12月9日至10日在北京举行。习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作。总书记的重要讲话，为我们把握新情况、争取主动权，扎实做好明年经济工作指明了前进方向、提供了重要遵循。" data-title="【央视快评】不断续写“两大奇迹”新篇章" data-date="12-12 11:32" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 11:32</span>
-          <span class="news-item-title">【央视快评】不断续写“两大奇迹”新篇章</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-12/10747318.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="高质量发展是全面建设社会主义现代化国家的首要任务。刚刚召开的中央经济工作会议提出，深入实施区域协调发展战略、区域重大战略，培育壮大高质量发展增长极和动力源。" data-title="经纬线·三个引擎 一盘大棋｜京津冀协同发展" data-date="12-12 11:15" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 11:15</span>
-          <span class="news-item-title">经纬线·三个引擎 一盘大棋｜京津冀协同发展</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-12/10747323.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月12日电 据公安部微信公众号消息，近年来，国家禁毒办多次发布通告提醒相关企业和个人严格遵守国家相关法律法规，防范境外法律风险。然而，国内仍有个别不法分子为谋取高额利润，向境外贩运兴奋剂类物质等敏感化学品，造成重大涉毒风险。" data-title="公安部公布4起涉敏感化学品典型案件" data-date="12-12 10:31" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 10:31</span>
-          <span class="news-item-title">公安部公布4起涉敏感化学品典型案件</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/040/804.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 12 日消息，米其林标杆级夏季轮胎迎来换代。当地时间 12 月 10 日，米其林正式发布全新 Pilot Sport S 6，接替多年来广泛使用的 Pilot Sport 4 S。Pilot Sport S 6 将于 2027 年 3 月上市，首发提供 51 种规格，适配范围覆盖众多高性能车型，米其林希望通过这款轮胎，兼顾日常公路驾驶与赛道驾驶需求。随着 Pilot Sport S 6 到来，米其林也将结束 Pilot Sport 4 S 的生产。作为多年来跑车和运动型轿车的常见配套轮胎，Pilot Sport 4 S 将由 S 6 直接接替，不会继续与新款并行销售。米其林北美公司消费者业务营销副总裁奥默 · 韦斯曼认为，新产品回应了现代跑车对轮胎性能不断提高的要求。“随" data-title="米其林标杆级夏季胎 Pilot Sport 4 S 迎来继任者，全新 S 6 将主打公路与赛道兼顾" data-date="12-12 08:05" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/041/050.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 12 日消息，埃隆 · 马斯克旗下隧道挖掘公司 The Boring Company 今日宣布，已完成拉斯维加斯 Vegas Loop 地下交通网络的一段新隧道施工。这条隧道未来投入使用后，将为 Vegas Loop 新增两个车站，其中包括内华达大学拉斯维加斯分校（UNLV）首个设在校园内的车站。The Boring Company 今日发文称，其 Prufrock-1 隧道掘进设备已在拉斯维加斯完成贯通，这是该设备在当地完成的第 8 条隧道。马斯克随后转发了这条消息，并表示公司将在拉斯维加斯新增两个车站。公开报道显示，这座校园车站的建设计划此前经历过波折。内华达大学拉斯维加斯分校曾拒绝 The Boring Company 早期提出的校园车站方案，该校临时校长克里斯 ·" data-title="马斯克 The Boring 无聊公司打通拉斯维加斯最新隧道，UNLV 首个校园车站将加入" data-date="12-12 22:58" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-12 08:05</span>
-          <span class="news-item-title">米其林标杆级夏季胎 Pilot Sport 4 S 迎来继任者，全新 S 6 将主打公路与赛道兼顾</span>
+          <span class="news-item-date">12-12 22:58</span>
+          <span class="news-item-title">马斯克 The Boring 无聊公司打通拉斯维加斯最新隧道，UNLV 首个校园车站将加入</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="此举正值特朗普政府试图鼓励国会落实一些关税，以保护关键产业。" data-title="Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War" data-date="12-12 02:29" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-12 02:29</span>
-          <span class="news-item-title">Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="特朗普总统签署的一项法律简化了能源公司长期寻求的基础设施项目的联邦审批流程。" data-title="New Permitting Law Will Lead to More Power Lines and Pipelines" data-date="12-11 23:27" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-11 23:27</span>
-          <span class="news-item-title">New Permitting Law Will Lead to More Power Lines and Pipelines</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-11/10747240.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网绥芬河12月11日电 (王琳 田晓慧)11日，7匹优质俄罗斯马匹经绥芬河公路口岸，运抵由黑龙江绥兴国际贸易集团有限公司建设运营的进境马属动物隔离检疫场，接受为期30天的标准化隔离检疫。" data-title="黑龙江首批俄罗斯进境马匹抵达绥芬河" data-date="12-11 23:22" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-12/10747626.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="昨天(10日)闭幕的中央经济工作会议指出，要持续筑牢农业农村发展基础。专家表示，发展的形势越复杂，越要筑牢“三农”基本盘，增强发展底气和信心。" data-title="定调2027 中国经济这样干丨筑牢“三农”基本盘 增强发展底气和信心" data-date="12-12 22:37" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-11 23:22</span>
-          <span class="news-item-title">黑龙江首批俄罗斯进境马匹抵达绥芬河</span>
+          <span class="news-item-date">12-12 22:37</span>
+          <span class="news-item-title">定调2027 中国经济这样干丨筑牢“三农”基本盘 增强发展底气和信心</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-12/10747607.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="｜联播+｜12月9日至10日，中央经济工作会议在北京举行，习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年任务。" data-title="联播+｜定调2027：新部署里的民生主线" data-date="12-12 21:49" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-12 21:49</span>
+          <span class="news-item-title">联播+｜定调2027：新部署里的民生主线</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-12/10747599.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中央经济工作会议12月9日至10日在北京举行，习近平总书记出席会议并发表重要讲话，为2027年中国经济领航定向、谋篇布局。" data-title="第一观察｜多个维度领会明年经济工作要把握的重大问题" data-date="12-12 21:43" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-12 21:43</span>
+          <span class="news-item-title">第一观察｜多个维度领会明年经济工作要把握的重大问题</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-12/10747584.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网十堰12月12日电 (李秀文 刘雪琴 张倩龙)新时代研学旅行大会暨2026研学产业发展会议12日在湖北武当山开幕。约300位来自政、产、学、研等领域的精英翘楚、专家学者等齐聚一堂，共同探讨研学旅行产业高质量发展新路径。" data-title="新时代研学旅行大会在湖北武当山举行" data-date="12-12 21:29" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-12 21:29</span>
+          <span class="news-item-title">新时代研学旅行大会在湖北武当山举行</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-12/10747559.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="今年是中国正式加入世界贸易组织(WTO)25周年。2001年12月11日，中国正式成为世贸组织第143个成员。" data-title="全球媒体聚焦 | 美媒：中国加入世贸组织 美国是受益方" data-date="12-12 20:10" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-12 20:10</span>
+          <span class="news-item-title">全球媒体聚焦 | 美媒：中国加入世贸组织 美国是受益方</span>
         </a>
   </div>
 </div>
@@ -542,4 +500,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-12 13:59（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-13 00:10（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
