@@ -437,8 +437,26 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">8 条精选资讯</span>
+      <span class="news-category-count">11 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/041/062.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 13 日消息，Rockstar Games 于 11 月 19 日正式推出《GTA 6》，游戏登陆 PS5 和 XBOX Series X｜S 平台，发售后迅速吸引数百万玩家，创下相当亮眼的首发成绩。考虑到该作的超高人气，以及其作为年度重磅游戏的市场地位，外界原本预计短期内很难看到相关折扣。不过，游戏发售仅数周后，便已开始降价促销。综合外媒 NotebookCheck 报道，美国电商平台 Woot 目前针对 PS5 版《GTA 6》标准版推出 13% 折扣活动，优惠后售价为 69.99 美元（IT之家注：现汇率约合 468.4 元人民币），作为参考，游戏原价为 79.99 美元（现汇率约合 535.3 元人民币），折后约省 10 美元（现汇率约合 66.9 元人民币）。需" data-title="部分经销商开始打折销售《GTA6》兑换码，游戏标准版价格从 79.99 美元降至 69.99 美元" data-date="12-13 07:05" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-13 07:05</span>
+          <span class="news-item-title">部分经销商开始打折销售《GTA6》兑换码，游戏标准版价格从 79.99 美元降至 69.99 美元</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/041/057.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 13 日消息，宝马 M4 CSL 已经不再保持纽博格林北环赛道（Nordschleife）的中型车圈速纪录了。梅赛德斯-AMG CLE 646 跑出了 7:14.616 的成绩，比 M4 CSL 此前保持了三年多的 7:18.137 基准成绩快了 3.521 秒。奔驰其实在 7 月 28 日就跑出了这个成绩，但直到本周才对外公布。虽然 M4 CSL 依然是纽北最快的量产宝马，但现在的级别纪录已经属于这款仅限量生产 30 台的车型。IT之家注意到，这两款车都是后驱轿跑，但除此之外，它们在工程思路上截然不同。CLE 646 搭载一台 4.0 升双涡轮增压 V8 发动机，额定功率 646 匹马力（PS），换算下来是 637 匹马力（hp，475 kW）。而 M4 CSL 的 3" data-title="超越宝马 M4 CSL，梅赛德斯‑AMG CLE 646 刷新纽北中型车圈速纪录" data-date="12-13 06:47" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-13 06:47</span>
+          <span class="news-item-title">超越宝马 M4 CSL，梅赛德斯‑AMG CLE 646 刷新纽北中型车圈速纪录</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-13/10747651.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="当地时间12月12日，中国驻塞尔维亚大使馆发布安全提醒。当天凌晨，贝尔格莱德郊区奥布雷诺瓦茨区一家军工厂发生爆炸，附近两家中资企业受到波及，20余名中方员工不同程度受伤，均无生命危险。塞消防、警察、医务人员赴现场救援，火势已得到控制，善后工作正平稳有序进行。塞内务部发布紧急安全警报，封锁附近道路交通，提醒居民采取相应防范措施。" data-title="我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险" data-date="12-13 06:08" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-13 06:08</span>
+          <span class="news-item-title">我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-12/10747645.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="11日，日本首相高市早苗针对“安保三文件”修订等事宜召开记者会。高市早苗表示，拟将2027财年起5年的防卫费总额定为约66.3万亿日元(约合2.75万亿元人民币)，这一数字较现行计划的43万亿日元大幅增加。" data-title="总台记者观察丨日本拟大幅增加防卫费遭舆论批评" data-date="12-12 23:44" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -500,4 +518,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-13 00:10（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-13 07:17（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>

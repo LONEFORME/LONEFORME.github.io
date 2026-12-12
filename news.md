@@ -11,7 +11,7 @@ title: 热点新闻
     </div>
     <div class="news-date-tag">
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-      <span>2026-12-13 00:10 抓取更新</span>
+      <span>2026-12-13 07:17 抓取更新</span>
     </div>
   </div>
   <div class="news-search-bar">
@@ -23,7 +23,7 @@ title: 热点新闻
     <div class="news-channel-bar">
       <button class="channel-btn active" onclick="filterNewsChannel('all', this)">
         <span>🌟 全部动态</span>
-        <span class="channel-count">44</span>
+        <span class="channel-count">59</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('shizheng', this)">
         <span>🏛️ 时政与国际</span>
@@ -31,11 +31,11 @@ title: 热点新闻
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('keji', this)">
         <span>🤖 AI模型 & 芯片算力</span>
-        <span class="channel-count">6</span>
+        <span class="channel-count">14</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('zuqiu', this)">
         <span>⚽ 英超与足球风云</span>
-        <span class="channel-count">8</span>
+        <span class="channel-count">15</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('zonghe', this)">
         <span>📰 综合与社会</span>
@@ -53,47 +53,46 @@ title: 热点新闻
   </div>
 </div>
 <div class="news-overview-bar">
-  <div class="ov-item"><span class="ov-num">44</span><span class="ov-label">今日动态</span></div>
-  <div class="ov-item"><span class="ov-num">7</span><span class="ov-label">独立信源</span></div>
+  <div class="ov-item"><span class="ov-num">59</span><span class="ov-label">今日动态</span></div>
+  <div class="ov-item"><span class="ov-num">9</span><span class="ov-label">独立信源</span></div>
   <div class="ov-item"><span class="ov-num">4</span><span class="ov-label">覆盖频道</span></div>
-  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×14 · 天空体育×9</span><span class="ov-label">TOP 信源</span></div>
+  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×11 · Tom's Hardware×10</span><span class="ov-label">TOP 信源</span></div>
   <div class="ov-note">按来源聚合 · 最近 24 小时精选</div>
 </div>
 <div class="news-hero">
   <div class="news-hero-badge">🔥 今日头条焦点</div>
-  <a class="hero-featured-card" href="https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="国土安全部部长的备忘录是在司法部和联邦调查局对如何调查移民执法人员枪击事件感到沮丧之际发布的。" data-title="ICE Claims Authority to Investigate Its Own Shootings" data-date="12-12 23:35" data-source="纽约时报">
+  <a class="hero-featured-card" href="https://www.chinanews.com.cn/gj/2026/12-13/10747650.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="当地时间12月12日，美国总统特朗普签署短期拨款法案，避免联邦政府停摆，并为大部分联邦政府机构提供资金至2027年3月19日。" data-title="特朗普签署短期拨款法案 避免美国政府停摆" data-date="12-13 06:07" data-source="中国新闻网">
     <div class="hero-featured-body">
       <div class="hero-featured-meta">
         <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-        <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-        <span class="hero-featured-date">🕒 12-12 23:35</span>
+        <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+        <span class="hero-featured-date">🕒 12-13 06:07</span>
       </div>
-      <h2 class="hero-featured-title">移民和海关执法局声称有权调查其自身的枪击事件</h2>
-      <div class="hero-featured-title-en">ICE Claims Authority to Investigate Its Own Shootings</div>
+      <h2 class="hero-featured-title">特朗普签署短期拨款法案 避免美国政府停摆</h2>
     </div>
     <span class="hero-featured-arrow">→</span>
   </a>
   <div class="hero-sub-grid">
-    <a class="hero-sub-card" href="https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work" target="_blank" rel="noopener" data-cat="keji" data-summary="随着一款未发布的酷睿Ultra 9 4970K BFC在Geekbench公开基准测试数据库中亮相，与AMD现有的锐龙9 9950X3D2正面交锋，英特尔下一代处理器的发布显得尤为引人注目。" data-title="Intel&#39;s first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results., challenges AMD&#39;s X3D" data-date="12-12 23:40" data-source="Tom's Hardware">
+    <a class="hero-sub-card" href="https://www.ithome.com/1/041/063.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 13 日消息，当地时间周六，OpenAI 公布了对十多个长期悬而未决的数学问题的解决方案，进一步扩充了这家 AI 巨头宣称已攻克的重大数学谜题名单。OpenAI 表示，其模型在本次发布中解决的问题包括广义黎曼猜想（extended Riemann Hypothesis）和数论方程。尽管 Anthropic 公司的数学家莱文特 · 阿尔珀格（Levent Alpöge）曾在 11 月解决过黎曼猜想，但 OpenAI 称，他们现在用另一种方法解决了该问题。IT之家注意到，OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）在社交平台 X 上转发了研究负责人丹 · 罗伯茨（Dan Roberts）关于新解决方案的声明，并配文：“享受吧！”（enjoy!）OpenA" data-title="OpenAI 称用内部模型解决了多个数学难题，含广义黎曼猜想新证明" data-date="12-13 07:08" data-source="IT之家">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-        <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+        <span class="source-badge source-cn">🇨🇳 IT之家</span>
       </div>
-      <p class="hero-sub-title">英特尔首款针对游戏优化的芯片配备超大L3缓存，在Geekbench早期测试结果中亮相，向AMD的X3D发起挑战。</p>
+      <p class="hero-sub-title">OpenAI 称用内部模型解决了多个数学难题，含广义黎曼猜想新证明</p>
     </a>
-    <a class="hero-sub-card" href="https://www.skysports.com/football/manchester-city-vs-chelsea/live/559592" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Man City vs Chelsea build" data-title="Man City vs Chelsea build" data-date="12-12 23:30" data-source="天空体育">
+    <a class="hero-sub-card" href="https://www.skysports.com/football/news/12040/13623224/arsenal-transfer-news-real-madrid-star-vinicius-jr-off-the-table-as-club-draw-up-eight-man-january-shortlist-of-forward-targets-paper-talk" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="周日报纸上的头条新闻和转会传闻……" data-title="Papers: Arsenal put eight forwards on shortlist but Vini Jr off the table" data-date="12-13 06:10" data-source="天空体育">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
         <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
       </div>
-      <p class="hero-sub-title">曼城对阵切尔西阵容</p>
+      <p class="hero-sub-title">媒体报道：阿森纳将八名前锋列入候选名单，但维尼修斯不在其中</p>
     </a>
-    <a class="hero-sub-card" href="https://www.tomshardware.com/pc-components/ram/read-toms-hardware-ad-free-and-dive-into-this-weeks-premium-exclusives-flash-prices-drop-testing-memory-speeds-on-zen-5-ai-memory-offloading-and-qwen4-goes-local" target="_blank" rel="noopener" data-cat="zonghe" data-summary="我们将回顾您可能错过的所有有关我们高级订阅服务的内容，包括围绕AM5 CPU最佳内存速度的大量测试、对闪存价格是否会下降的探讨，以及更多内容。" data-title="Read Tom&#39;s Hardware ad-free and dive into this week&#39;s Premium exclusives" data-date="12-13 00:05" data-source="Tom's Hardware">
+    <a class="hero-sub-card" href="https://www.skysports.com/golf/news/12040/13623053/grant-thornton-invitational-lottie-woad-and-alex-fitzpatrick-tie-foursomes-record-to-take-three-shot-lead-in-mixed-team-event" target="_blank" rel="noopener" data-cat="zonghe" data-summary="英国组合亚历克斯·菲茨帕特里克（Alex Fitzpatrick）和洛蒂·沃德（Lottie Woad）在最后七个洞打出低于标准杆七杆的成绩，以低于标准杆八杆的64杆追平四人赛纪录，并在格兰特·桑顿邀请赛（Grant Thornton Invitational）上取得三杆领先。" data-title="Woad and Fitzpatrick tie foursomes record for three-shot lead in mixed team event" data-date="12-13 07:14" data-source="天空体育">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-        <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+        <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
       </div>
-      <p class="hero-sub-title">阅读无广告的 Tom's Hardware，深入了解本周的尊享独家内容</p>
+      <p class="hero-sub-title">沃德和菲茨帕特里克在混合团体赛中以三杆领先的优势平了四人组的纪录</p>
     </a>
   </div>
 </div>
@@ -104,13 +103,50 @@ title: 热点新闻
       <span class="news-category-title">时政要闻 & 国际动态</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="国土安全部部长的备忘录是在司法部和联邦调查局对如何调查移民执法人员枪击事件感到沮丧之际发布的。" data-title="ICE Claims Authority to Investigate Its Own Shootings" data-date="12-12 23:35" data-source="纽约时报">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-13/10747650.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="当地时间12月12日，美国总统特朗普签署短期拨款法案，避免联邦政府停摆，并为大部分联邦政府机构提供资金至2027年3月19日。" data-title="特朗普签署短期拨款法案 避免美国政府停摆" data-date="12-13 06:07" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-13 06:07</span>
+          <span class="news-item-title">特朗普签署短期拨款法案 避免美国政府停摆</span>
+          <span class="news-value-point">💡 当地时间12月12日，美国总统特朗普签署短期拨款法案，避免联邦政府停摆，并为大部分联邦政府机构提供资金至2027年3月19日</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-13/10747649.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="当地时间12月12日，据美国方面消息，以色列总理埃森科特当天任命现任以色列驻德国大使罗恩·普罗索尔为新任驻美国大使。以色列官员表示，这项任命由埃森科特和新任外交部长拉皮德共同决定。" data-title="以色列总理任命新任驻美大使" data-date="12-13 05:59" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-13 05:59</span>
+          <span class="news-item-title">以色列总理任命新任驻美大使</span>
+          <span class="news-value-point">💡 当地时间12月12日，据美国方面消息，以色列总理埃森科特当天任命现任以色列驻德国大使罗恩·普罗索尔为新任驻美国大使</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-13/10747648.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社伦敦12月12日电 (记者 欧阳开宇)世界长寿纪录研究机构朗维奎斯特12日发布消息称，此前被认定为全球有记录在世最长寿者的英国女性埃塞尔·卡特哈姆，已于当地时间10日去世，享年117岁零111天。" data-title="全球有记录在世最长寿老人卡特哈姆离世 享年117岁" data-date="12-13 05:58" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-13 05:58</span>
+          <span class="news-item-title">全球有记录在世最长寿老人卡特哈姆离世 享年117岁</span>
+          <span class="news-value-point">💡 中新社伦敦12月12日电 (记者 欧阳开宇)世界长寿纪录研究机构朗维奎斯特12日发布消息称，此前被认定为全球有记录在世最长寿者的英国女性埃塞尔·…</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="2024 年，特朗普总统在这两个选区均以超过 30 个百分点的优势获胜。如果民主党获胜，该党将在国会中赢得第 261 和 262 个席位。" data-title="The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday." data-date="12-13 05:23" data-source="纽约时报">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-12 23:35</span>
+          <span class="news-item-date">12-13 05:23</span>
+          <span class="news-item-title">最后的中期选举：关于周六路易斯安那州众议院决胜选举的须知事项。</span>
+          <span class="news-item-title-en">The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.</span>
+          <span class="news-value-point">💡 2024 年，特朗普总统在这两个选区均以超过 30 个百分点的优势获胜</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="国土安全部部长的备忘录是在司法部和联邦调查局对如何调查移民执法人员枪击事件感到沮丧之际发布的。" data-title="ICE Claims Authority to Investigate Its Own Shootings" data-date="12-13 02:21" data-source="纽约时报">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-13 02:21</span>
           <span class="news-item-title">移民和海关执法局声称有权调查其自身的枪击事件</span>
           <span class="news-item-title-en">ICE Claims Authority to Investigate Its Own Shootings</span>
           <span class="news-value-point">💡 国土安全部部长的备忘录是在司法部和联邦调查局对如何调查移民执法人员枪击事件感到沮丧之际发布的</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="随着两党开始为后特朗普时代重新定位，华盛顿正进入一个以不确定性和代际更替为标志的两年过渡期。" data-title="‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations" data-date="12-13 01:59" data-source="纽约时报">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-13 01:59</span>
+          <span class="news-item-title">“谁将成为下一任总统？” 总统竞选是几代人以来最开放的一次</span>
+          <span class="news-item-title-en">‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations</span>
+          <span class="news-value-point">💡 随着两党开始为后特朗普时代重新定位，华盛顿正进入一个以不确定性和代际更替为标志的两年过渡期</span>
         </a>
         <a class="news-item" href="https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="塞尔维亚官员尚未缩小这起致命爆炸的可能原因范围。国防部长表示：“必须确定每个人的责任，无一例外。”" data-title="Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion" data-date="12-12 23:32" data-source="纽约时报">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
@@ -176,49 +212,60 @@ title: 热点新闻
           <span class="news-item-title">外媒：塞尔维亚爆炸事故已致7人死亡 1300人受伤</span>
           <span class="news-value-point">💡 中新网12月12日电 据法新社报道，据最新初步统计，当地时间12日凌晨在塞尔维亚首都贝尔格莱德郊区发生的军工厂爆炸事故已造成7人死亡，另有130…</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-12/10747526.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月12日电 据英国广播公司(BBC)报道，当地时间12月12日，塞尔维亚卫生部最新通报称，贝尔格莱德各医疗机构已接诊巴里奇军工厂爆炸事故伤者超过1000人，其中122人留院接受“治疗和观察”。" data-title="外媒：塞尔维亚爆炸事故已致超1000人受伤" data-date="12-12 19:18" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 19:18</span>
-          <span class="news-item-title">外媒：塞尔维亚爆炸事故已致超1000人受伤</span>
-          <span class="news-value-point">💡 中新网12月12日电 据英国广播公司(BBC)报道，当地时间12月12日，塞尔维亚卫生部最新通报称，贝尔格莱德各医疗机构已接诊巴里奇军工厂爆炸事…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-12/10747501.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中国新闻周刊作者：李知默" data-title="“回到废墟上的家”" data-date="12-12 18:25" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 18:25</span>
-          <span class="news-item-title">“回到废墟上的家”</span>
-          <span class="news-value-point">💡 中国新闻周刊作者：李知默</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="在第二个任期内，特朗普总统在关键机构中安插了更多不需要参议院批准的盟友，随着文职队伍的缩减，这有助于推动他的议程。" data-title="Trump Expands Use of Political Appointees Across Federal Government" data-date="12-12 18:00" data-source="纽约时报">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-12 18:00</span>
-          <span class="news-item-title">特朗普扩大在联邦政府各部门使用政治任命人员的范围</span>
-          <span class="news-item-title-en">Trump Expands Use of Political Appointees Across Federal Government</span>
-          <span class="news-value-point">💡 在第二个任期内，特朗普总统在关键机构中安插了更多不需要参议院批准的盟友，随着文职队伍的缩减，这有助于推动他的议程</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-12/10747479.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网北京12月12日电 据塞尔维亚广播电视台报道，12月12日凌晨，塞尔维亚首都贝尔格莱德西南约20公里处的巴里奇地区一家军工厂发生剧烈爆炸，已造成700多人受伤，当地居民已被疏散。" data-title="塞尔维亚一军工厂爆炸“几乎被夷为平地” 已确认一名消防员殉职、700余人受伤" data-date="12-12 17:54" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 17:54</span>
-          <span class="news-item-title">塞尔维亚一军工厂爆炸“几乎被夷为平地” 已确认一名消防员殉职、700余人受伤</span>
-          <span class="news-value-point">💡 中新网北京12月12日电 据塞尔维亚广播电视台报道，12月12日凌晨，塞尔维亚首都贝尔格莱德西南约20公里处的巴里奇地区一家军工厂发生剧烈爆炸，…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-12/10747476.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网金边12月12日电 (张堰林 杨强)柬埔寨商业博彩管理委员会秘书处当地时间11日发布公告称，截至今年11月30日，该委员会决定吊销全国22家赌场的营业执照，并暂停27家赌场的营业执照。" data-title="柬埔寨吊销或暂停全国49家赌场营业执照" data-date="12-12 17:39" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 17:39</span>
-          <span class="news-item-title">柬埔寨吊销或暂停全国49家赌场营业执照</span>
-          <span class="news-value-point">💡 中新网金边12月12日电 (张堰林 杨强)柬埔寨商业博彩管理委员会秘书处当地时间11日发布公告称，截至今年11月30日，该委员会决定吊销全国22…</span>
-        </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
       <span class="category-flag">🤖</span>
       <span class="news-category-title">前沿 AI 模型 & 半导体芯片算力 (模型革新 · 芯片巨头动态)</span>
-      <span class="news-category-count">6 条</span>
+      <span class="news-category-count">14 条</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/041/063.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 13 日消息，当地时间周六，OpenAI 公布了对十多个长期悬而未决的数学问题的解决方案，进一步扩充了这家 AI 巨头宣称已攻克的重大数学谜题名单。OpenAI 表示，其模型在本次发布中解决的问题包括广义黎曼猜想（extended Riemann Hypothesis）和数论方程。尽管 Anthropic 公司的数学家莱文特 · 阿尔珀格（Levent Alpöge）曾在 11 月解决过黎曼猜想，但 OpenAI 称，他们现在用另一种方法解决了该问题。IT之家注意到，OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）在社交平台 X 上转发了研究负责人丹 · 罗伯茨（Dan Roberts）关于新解决方案的声明，并配文：“享受吧！”（enjoy!）OpenA" data-title="OpenAI 称用内部模型解决了多个数学难题，含广义黎曼猜想新证明" data-date="12-13 07:08" data-source="IT之家">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-13 07:08</span>
+          <span class="news-item-title">OpenAI 称用内部模型解决了多个数学难题，含广义黎曼猜想新证明</span>
+          <span class="news-value-point">💡 IT之家 12 月 13 日消息，当地时间周六，OpenAI 公布了对十多个长期悬而未决的数学问题的解决方案，进一步扩充了这家 AI 巨头宣称已…</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher" target="_blank" rel="noopener" data-cat="keji" data-summary="ERCOT的审计显示，在429家大负荷申请方中，只有143家有实际客户排队使用其设施。" data-title="Two-thirds of planned Texas data centers don’t have customers yet as &#39;phantom&#39; AI projects increase" data-date="12-13 04:05" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-13 04:05</span>
+          <span class="news-item-title">随着“幽灵”人工智能项目的增加，三分之二的德州计划数据中心尚无客户</span>
+          <span class="news-item-title-en">Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase</span>
+          <span class="news-value-point">💡 ERCOT的审计显示，在429家大负荷申请方中，只有143家有实际客户排队使用其设施</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games" target="_blank" rel="noopener" data-cat="keji" data-summary="安全公司Tracebit展示了，在某些情况下，视频游戏可能会分散负责实施网络攻击的AI代理的注意力。在实验环境中，研究人员要求几个智能体对一个存在漏洞的AWS环境进行安全评估。" data-title="Researchers derailed AI cyberattacks with video games" data-date="12-13 03:13" data-source="The Verge">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-13 03:13</span>
+          <span class="news-item-title">研究人员通过视频游戏挫败了人工智能网络攻击</span>
+          <span class="news-item-title-en">Researchers derailed AI cyberattacks with video games</span>
+          <span class="news-value-point">💡 安全公司Tracebit展示了，在某些情况下，视频游戏可能会分散负责实施网络攻击的AI代理的注意力</span>
+        </a>
+        <a class="news-item" href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank" rel="noopener" data-cat="keji" data-summary="OpenAI和Anthropic的前安全员工正在推动立法，以放缓尖端人工智能的发展，他们表示担心实验室内部的竞争压力会削弱确保人工智能安全的努力。" data-title="Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers" data-date="12-13 02:00" data-source="TechCrunch">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-13 02:00</span>
+          <span class="news-item-title">OpenAI和Anthropic的前安全内部人士向立法者求助，以期约束其前雇主</span>
+          <span class="news-item-title-en">Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</span>
+          <span class="news-value-point">💡 OpenAI和Anthropic的前安全员工正在推动立法，以放缓尖端人工智能的发展，他们表示担心实验室内部的竞争压力会削弱确保人工智能安全的努力</span>
+        </a>
+        <a class="news-item" href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" target="_blank" rel="noopener" data-cat="keji" data-summary="据报道，OpenAI 在 11 月未能实现大部分收入目标。" data-title="OpenAI reportedly sees major revenue slowdown" data-date="12-13 01:27" data-source="TechCrunch">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-13 01:27</span>
+          <span class="news-item-title">据报道，OpenAI的收入大幅放缓</span>
+          <span class="news-item-title-en">OpenAI reportedly sees major revenue slowdown</span>
+          <span class="news-value-point">💡 据报道，OpenAI 在 11 月未能实现大部分收入目标</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures" target="_blank" rel="noopener" data-cat="keji" data-summary="OpenAI 用芝麻粒和观看电视的秒数来衡量其环境影响，而不是用数据中心对社区的实际影响来衡量。在最近一周发布的一份新技术报告和博客文章中，OpenAI透露，一次ChatGPT查询u" data-title="OpenAI’s new water and power numbers are missing the big picture" data-date="12-13 01:24" data-source="The Verge">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-13 01:24</span>
+          <span class="news-item-title">OpenAI 的新用水量和用电量数据没有反映出整体情况</span>
+          <span class="news-item-title-en">OpenAI’s new water and power numbers are missing the big picture</span>
+          <span class="news-value-point">💡 OpenAI 用芝麻粒和观看电视的秒数来衡量其环境影响，而不是用数据中心对社区的实际影响来衡量</span>
+        </a>
         <a class="news-item" href="https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work" target="_blank" rel="noopener" data-cat="keji" data-summary="随着一款未发布的酷睿Ultra 9 4970K BFC在Geekbench公开基准测试数据库中亮相，与AMD现有的锐龙9 9950X3D2正面交锋，英特尔下一代处理器的发布显得尤为引人注目。" data-title="Intel&#39;s first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results., challenges AMD&#39;s X3D" data-date="12-12 23:40" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
@@ -259,81 +306,151 @@ title: 热点新闻
           <span class="news-item-title-en">AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video</span>
           <span class="news-value-point">💡 Xusheng Li 破解了 HDCP 2.x 拷贝保护，在 303 台显示器的公用固件中留下了 12 个私钥，其中包括三星和 LG 的显示器</span>
         </a>
-        <a class="news-item" href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video" target="_blank" rel="noopener" data-cat="keji" data-summary="现在，Google 的 SynthID 检测器还可以识别 C2PA 内容凭证，从而标记更多由 AI 生成或 AI 编辑的媒体内容，并提供有关其制作方式的背景信息。SynthID 是 Google 开发的一种水印方法，可以指示上传内容是否……" data-title="Google’s SynthID Detector is checking for C2PA metadata now" data-date="12-12 07:13" data-source="The Verge">
+        <a class="news-item" href="https://www.qbitai.com/2026/12/516713.html" target="_blank" rel="noopener" data-cat="keji" data-summary="机器人必须及时应对变化" data-title="通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027" data-date="12-12 12:21" data-source="量子位">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-12 07:13</span>
-          <span class="news-item-title">Google 的 SynthID 检测器正在检查 C2PA 元数据</span>
-          <span class="news-item-title-en">Google’s SynthID Detector is checking for C2PA metadata now</span>
-          <span class="news-value-point">💡 现在，Google 的 SynthID 检测器还可以识别 C2PA 内容凭证，从而标记更多由 AI 生成或 AI 编辑的媒体内容，并提供有关其制…</span>
+          <span class="source-badge source-techcrunch">🧠 量子位</span>
+          <span class="news-item-date">12-12 12:21</span>
+          <span class="news-item-title">通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027</span>
+          <span class="news-value-point">💡 机器人必须及时应对变化</span>
+        </a>
+        <a class="news-item" href="https://www.qbitai.com/2026/12/516705.html" target="_blank" rel="noopener" data-cat="keji" data-summary="从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”" data-title="听懂，正在成为端侧智能的“第一瓶颈”" data-date="12-12 10:52" data-source="量子位">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-techcrunch">🧠 量子位</span>
+          <span class="news-item-date">12-12 10:52</span>
+          <span class="news-item-title">听懂，正在成为端侧智能的“第一瓶颈”</span>
+          <span class="news-value-point">💡 从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”</span>
+        </a>
+        <a class="news-item" href="https://www.qbitai.com/2026/12/516677.html" target="_blank" rel="noopener" data-cat="keji" data-summary="把自家生态整闭环了…" data-title="京东这个Personal Agent，已经进化到替我尽孝了" data-date="12-12 10:40" data-source="量子位">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-techcrunch">🧠 量子位</span>
+          <span class="news-item-date">12-12 10:40</span>
+          <span class="news-item-title">京东这个Personal Agent，已经进化到替我尽孝了</span>
+          <span class="news-value-point">💡 把自家生态整闭环了…</span>
         </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
       <span class="category-flag">⚽</span>
       <span class="news-category-title">英超与足球风云 (赛况战术 · 转会焦点)</span>
-      <span class="news-category-count">8 条</span>
+      <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.skysports.com/football/manchester-city-vs-chelsea/live/559592" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Man City vs Chelsea build" data-title="Man City vs Chelsea build" data-date="12-12 23:30" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/football/news/12040/13623224/arsenal-transfer-news-real-madrid-star-vinicius-jr-off-the-table-as-club-draw-up-eight-man-january-shortlist-of-forward-targets-paper-talk" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="周日报纸上的头条新闻和转会传闻……" data-title="Papers: Arsenal put eight forwards on shortlist but Vini Jr off the table" data-date="12-13 06:10" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-12 23:30</span>
-          <span class="news-item-title">曼城对阵切尔西阵容</span>
-          <span class="news-item-title-en">Man City vs Chelsea build</span>
+          <span class="news-item-date">12-13 06:10</span>
+          <span class="news-item-title">媒体报道：阿森纳将八名前锋列入候选名单，但维尼修斯不在其中</span>
+          <span class="news-item-title-en">Papers: Arsenal put eight forwards on shortlist but Vini Jr off the table</span>
+          <span class="news-value-point">💡 周日报纸上的头条新闻和转会传闻……</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/football/chelsea-women-vs-london-city-lionesses/report/575834" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="在斯坦福桥球场，不败的切尔西队以 5-1 大胜伦敦城狮鹫队，展现出统治力，在英超女足联赛积分榜上领先五分。" data-title="Chelsea thrash London City to go five points clear at top of WSL" data-date="12-12 23:00" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/football/live-blog/11661/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Man City latest: Things haven&#39;t gone our way, says Anderson" data-title="Man City latest: Things haven&#39;t gone our way, says Anderson" data-date="12-13 05:55" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-12 23:00</span>
-          <span class="news-item-title">切尔西大胜伦敦城，在英超女足联赛中领先五分</span>
-          <span class="news-item-title-en">Chelsea thrash London City to go five points clear at top of WSL</span>
-          <span class="news-value-point">💡 在斯坦福桥球场，不败的切尔西队以 5-1 大胜伦敦城狮鹫队，展现出统治力，在英超女足联赛积分榜上领先五分</span>
+          <span class="news-item-date">12-13 05:55</span>
+          <span class="news-item-title">曼城最新消息：安德森表示，事情没有按我们的预期发展</span>
+          <span class="news-item-title-en">Man City latest: Things haven't gone our way, says Anderson</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/football/liverpool-vs-leeds-united/live/559591" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Isak fires over with Liverpool vs Leeds goalless LIVE!" data-title="Isak fires over with Liverpool vs Leeds goalless LIVE!" data-date="12-12 21:30" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-12 21:30</span>
-          <span class="news-item-title">利物浦对阵利兹联的比赛中，伊萨克射门高出，目前双方仍未破门，正在直播中！</span>
-          <span class="news-item-title-en">Isak fires over with Liverpool vs Leeds goalless LIVE!</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/ipswich-town-vs-newcastle-united/live/559590" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Ipswich booed off at HT with Newcastle cruising LIVE!" data-title="Ipswich booed off at HT with Newcastle cruising LIVE!" data-date="12-12 21:30" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-12 21:30</span>
-          <span class="news-item-title">伊普斯维奇在中场休息时被嘘下场，纽卡斯尔轻松获胜，正在直播！</span>
-          <span class="news-item-title-en">Ipswich booed off at HT with Newcastle cruising LIVE!</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="曼城主教练恩佐·马雷斯卡（Enzo Maresca）表示，他对在切尔西的经历“非常满意”，但如果周六他战胜了前东家，他也会庆祝。" data-title="Maresca faces Chelsea reunion after bitter separation" data-date="12-12 15:54" data-source="BBC">
+        <a class="news-item" href="https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="曼城与切尔西的比赛以戏剧性的3-3平局收场，这总结了恩佐·马雷斯卡执教的球队本赛季的混乱表现，而101分钟的比赛过程则概括了他们在场上场下都缺乏掌控力的情况。" data-title="Drama, chaos and uncertainty - a game to sum up Man City&#39;s season" data-date="12-13 05:19" data-source="BBC">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-12 15:54</span>
-          <span class="news-item-title">马雷斯卡在经历痛苦的分离后将与切尔西重聚</span>
-          <span class="news-item-title-en">Maresca faces Chelsea reunion after bitter separation</span>
-          <span class="news-value-point">💡 曼城主教练恩佐·马雷斯卡（Enzo Maresca）表示，他对在切尔西的经历“非常满意”，但如果周六他战胜了前东家，他也会庆祝</span>
+          <span class="news-item-date">12-13 05:19</span>
+          <span class="news-item-title">戏剧性、混乱和不确定性——一场总结曼城本赛季的游戏</span>
+          <span class="news-item-title-en">Drama, chaos and uncertainty - a game to sum up Man City's season</span>
+          <span class="news-value-point">💡 曼城与切尔西的比赛以戏剧性的3-3平局收场，这总结了恩佐·马雷斯卡执教的球队本赛季的混乱表现，而101分钟的比赛过程则概括了他们在场上场下都缺乏…</span>
         </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="过去两周凸显了利物浦阵容的薄弱之处，以及必须解决的弱点。" data-title="Busy schedule exposes Liverpool squad - will they act in January?" data-date="12-12 15:33" data-source="BBC">
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="在伊蒂哈德球场一场跌宕起伏、争议不断的英超联赛中，利维·科尔威尔在比赛结束前六分钟的乌龙球帮助曼城以 3-3 战平切尔西。" data-title="Man City draw with Chelsea in six-goal thriller after late own goal" data-date="12-13 05:01" data-source="BBC">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-12 15:33</span>
-          <span class="news-item-title">繁忙的赛程让利物浦阵容捉襟见肘——他们会在1月份采取行动吗？</span>
-          <span class="news-item-title-en">Busy schedule exposes Liverpool squad - will they act in January?</span>
-          <span class="news-value-point">💡 过去两周凸显了利物浦阵容的薄弱之处，以及必须解决的弱点</span>
+          <span class="news-item-date">12-13 05:01</span>
+          <span class="news-item-title">曼城在最后时刻的乌龙球后，与切尔西上演六球大战，最终握手言和</span>
+          <span class="news-item-title-en">Man City draw with Chelsea in six-goal thriller after late own goal</span>
+          <span class="news-value-point">💡 在伊蒂哈德球场一场跌宕起伏、争议不断的英超联赛中，利维·科尔威尔在比赛结束前六分钟的乌龙球帮助曼城以 3-3 战平切尔西</span>
         </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/c6074y703ld1o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="英超联赛提醒各俱乐部，如果球员踢倒标志筒，仍将被出示黄牌。" data-title="Clubs reminded kicking spare balls will be punished" data-date="12-12 01:42" data-source="BBC">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-12 01:42</span>
-          <span class="news-item-title">俱乐部提醒称，踢备用球将被处罚</span>
-          <span class="news-item-title-en">Clubs reminded kicking spare balls will be punished</span>
-          <span class="news-value-point">💡 英超联赛提醒各俱乐部，如果球员踢倒标志筒，仍将被出示黄牌</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/news/11661/13622733/enzo-fernandez-praises-man-city-boss-enzo-maresca-ahead-of-their-reunion-with-former-club-chelsea" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="恩佐·费尔南德斯向恩佐·马雷斯卡致敬，这对曼城组合将于周六迎战他们的前俱乐部切尔西。" data-title="Fernandez pays tribute to Maresca ahead of Chelsea reunion" data-date="12-12 01:10" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Chelsea latest: Rogers explains his and Palmer&#39;s goal celebration" data-title="Chelsea latest: Rogers explains his and Palmer&#39;s goal celebration" data-date="12-13 04:35" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-12 01:10</span>
-          <span class="news-item-title">费尔南德斯在与切尔西重逢前向马雷斯卡致敬</span>
-          <span class="news-item-title-en">Fernandez pays tribute to Maresca ahead of Chelsea reunion</span>
-          <span class="news-value-point">💡 恩佐·费尔南德斯向恩佐·马雷斯卡致敬，这对曼城组合将于周六迎战他们的前俱乐部切尔西</span>
+          <span class="news-item-date">12-13 04:35</span>
+          <span class="news-item-title">切尔西最新消息：罗杰斯解释他和帕尔默的进球庆祝动作</span>
+          <span class="news-item-title-en">Chelsea latest: Rogers explains his and Palmer's goal celebration</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/watch/video/13623209/kilmarnock-3-1-dundee-scottish-premiership-highlights" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="观看基尔马诺克与邓迪之间苏格兰足球超级联赛的精彩集锦。" data-title="Kilmarnock 3" data-date="12-13 04:34" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-13 04:34</span>
+          <span class="news-item-title">基尔马诺克 3</span>
+          <span class="news-item-title-en">Kilmarnock 3</span>
+          <span class="news-value-point">💡 观看基尔马诺克与邓迪之间苏格兰足球超级联赛的精彩集锦</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="曼城与切尔西在伊蒂哈德球场以 3-3 的惊人比分握手言和，恩佐·马雷斯卡未能战胜他不到一年前离开的球队。" data-title="Man City and Chelsea share dramatic draw as VAR takes centre stage again" data-date="12-13 04:00" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-13 04:00</span>
+          <span class="news-item-title">曼城与切尔西战成平局，VAR再次成为焦点</span>
+          <span class="news-item-title-en">Man City and Chelsea share dramatic draw as VAR takes centre stage again</span>
+          <span class="news-value-point">💡 曼城与切尔西在伊蒂哈德球场以 3-3 的惊人比分握手言和，恩佐·马雷斯卡未能战胜他不到一年前离开的球队</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="马蒂亚斯·费尔南德斯-帕尔多为纽卡斯尔打入了他在英超的首粒进球，客队在波特曼路球场以 3-0 大胜伊普斯维奇镇。这场失利让伊普斯维奇跌入英超降级区。" data-title="Ipswich drop into relegation zone as Newcastle cruise to victory" data-date="12-13 03:59" data-source="BBC">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-13 03:59</span>
+          <span class="news-item-title">纽卡斯尔轻松取胜，伊普斯维奇跌入降级区</span>
+          <span class="news-item-title-en">Ipswich drop into relegation zone as Newcastle cruise to victory</span>
+          <span class="news-value-point">💡 马蒂亚斯·费尔南德斯-帕尔多为纽卡斯尔打入了他在英超的首粒进球，客队在波特曼路球场以 3-0 大胜伊普斯维奇镇</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Jaidon Anthony和Keane Lewis-Potter早早破门，帮助布伦特福德在与同城对手富勒姆的比赛中以2-0轻松取胜。这场胜利使客队跻身英超前四。" data-title="Brentford move into top four with comfortable win at Fulham" data-date="12-13 03:59" data-source="BBC">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-13 03:59</span>
+          <span class="news-item-title">布伦特福德轻松战胜富勒姆，跻身前四</span>
+          <span class="news-item-title-en">Brentford move into top four with comfortable win at Fulham</span>
+          <span class="news-value-point">💡 Jaidon Anthony和Keane Lewis-Potter早早破门，帮助布伦特福德在与同城对手富勒姆的比赛中以2-0轻松取胜</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="利物浦的状态持续低迷，在英超联赛中，他们在安菲尔德球场与利兹联队以 0-0 战平。" data-title="Liverpool frustrated by Leeds in goalless draw at Anfield" data-date="12-13 03:59" data-source="BBC">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-13 03:59</span>
+          <span class="news-item-title">利物浦在安菲尔德球场与利兹联队以 0:0 握手言和，感到沮丧</span>
+          <span class="news-item-title-en">Liverpool frustrated by Leeds in goalless draw at Anfield</span>
+          <span class="news-value-point">💡 利物浦的状态持续低迷，在英超联赛中，他们在安菲尔德球场与利兹联队以 0-0 战平</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/c3qj5x9r1w2yo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="布伦特福德后卫基恩·刘易斯-波特在英格兰主帅托马斯·图赫尔的注视下攻入一球，在对阵富勒姆的比赛中表现抢眼。" data-title="Lewis-Potter catches the eye in front of Tuchel" data-date="12-13 03:54" data-source="BBC">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-13 03:54</span>
+          <span class="news-item-title">刘易斯-波特在图赫尔面前大放异彩</span>
+          <span class="news-item-title-en">Lewis-Potter catches the eye in front of Tuchel</span>
+          <span class="news-value-point">💡 布伦特福德后卫基恩·刘易斯-波特在英格兰主帅托马斯·图赫尔的注视下攻入一球，在对阵富勒姆的比赛中表现抢眼</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/falkirk-vs-aberdeen/report/558437" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="在与阿伯丁队以 0-0 战平后，法尔柯克队在苏格兰超级联赛中连续四场不胜。" data-title="Falkirk fail to win again in Aberdeen stalemate" data-date="12-13 03:46" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-13 03:46</span>
+          <span class="news-item-title">法尔柯克在阿伯丁的僵局中再次未能取胜</span>
+          <span class="news-item-title-en">Falkirk fail to win again in Aberdeen stalemate</span>
+          <span class="news-value-point">💡 在与阿伯丁队以 0-0 战平后，法尔柯克队在苏格兰超级联赛中连续四场不胜</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/dundee-united-vs-st-mirren/report/558436" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="邓迪联队在主场联赛中的糟糕表现仍在持续，他们在坦纳迪斯球场以 0-2 的比分轻松不敌苦苦挣扎的圣米伦队。" data-title="Dundee United&#39;s home woes continue with defeat to St Mirren" data-date="12-13 03:43" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-13 03:43</span>
+          <span class="news-item-title">邓迪联队主场苦战再败，不敌圣米伦队</span>
+          <span class="news-item-title-en">Dundee United's home woes continue with defeat to St Mirren</span>
+          <span class="news-value-point">💡 邓迪联队在主场联赛中的糟糕表现仍在持续，他们在坦纳迪斯球场以 0-2 的比分轻松不敌苦苦挣扎的圣米伦队</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="曼城和切尔西球员在激动人心的英超联赛3-3平局中的评分。" data-title="Rogers and Palmer shine against former club - Man City v Chelsea player ratings" data-date="12-13 03:34" data-source="BBC">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-13 03:34</span>
+          <span class="news-item-title">罗杰斯和帕尔默在对阵前东家时大放异彩——曼城对阵切尔西球员评分</span>
+          <span class="news-item-title-en">Rogers and Palmer shine against former club - Man City v Chelsea player ratings</span>
+          <span class="news-value-point">💡 曼城和切尔西球员在激动人心的英超联赛3-3平局中的评分</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/kilmarnock-vs-dundee/report/558439" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="格雷格·基尔蒂在下半场梅开二度，为新任基尔马诺克主帅大卫·格雷带来了当之无愧的3-1胜利，这是他在橄榄球公园的首秀。" data-title="Gray victorious in first game as Killie come from behind to beat Dundee" data-date="12-13 03:28" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-13 03:28</span>
+          <span class="news-item-title">格雷在第一场比赛中获胜，基尔马诺克队后来居上，击败邓迪队</span>
+          <span class="news-item-title-en">Gray victorious in first game as Killie come from behind to beat Dundee</span>
+          <span class="news-value-point">💡 格雷格·基尔蒂在下半场梅开二度，为新任基尔马诺克主帅大卫·格雷带来了当之无愧的3-1胜利，这是他在橄榄球公园的首秀</span>
         </a>
   </div>
   <div class="news-category">
@@ -342,121 +459,124 @@ title: 热点新闻
       <span class="news-category-title">综合要闻 & 社会动态 (文化社会 · 环保教育 · 历史人文)</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.tomshardware.com/pc-components/ram/read-toms-hardware-ad-free-and-dive-into-this-weeks-premium-exclusives-flash-prices-drop-testing-memory-speeds-on-zen-5-ai-memory-offloading-and-qwen4-goes-local" target="_blank" rel="noopener" data-cat="zonghe" data-summary="我们将回顾您可能错过的所有有关我们高级订阅服务的内容，包括围绕AM5 CPU最佳内存速度的大量测试、对闪存价格是否会下降的探讨，以及更多内容。" data-title="Read Tom&#39;s Hardware ad-free and dive into this week&#39;s Premium exclusives" data-date="12-13 00:05" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-13 00:05</span>
-          <span class="news-item-title">阅读无广告的 Tom's Hardware，深入了解本周的尊享独家内容</span>
-          <span class="news-item-title-en">Read Tom's Hardware ad-free and dive into this week's Premium exclusives</span>
-          <span class="news-value-point">💡 我们将回顾您可能错过的所有有关我们高级订阅服务的内容，包括围绕AM5 CPU最佳内存速度的大量测试、对闪存价格是否会下降的探讨，以及更多内容</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/watch/video/13623021/kimi-antonelli-lifts-2026-f1-drivers-championship-trophy-at-fia-awards" target="_blank" rel="noopener" data-cat="zonghe" data-summary="基米·安东内利在国际汽联颁奖典礼上领取了他的2026年F1车手总冠军奖杯，在向梅赛德斯车队致敬时表示“这仅仅是个开始”。" data-title="&#39;This is just the beginning&#39; - Antonelli receives his Drivers&#39; Championship trophy" data-date="12-12 23:36" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/golf/news/12040/13623053/grant-thornton-invitational-lottie-woad-and-alex-fitzpatrick-tie-foursomes-record-to-take-three-shot-lead-in-mixed-team-event" target="_blank" rel="noopener" data-cat="zonghe" data-summary="英国组合亚历克斯·菲茨帕特里克（Alex Fitzpatrick）和洛蒂·沃德（Lottie Woad）在最后七个洞打出低于标准杆七杆的成绩，以低于标准杆八杆的64杆追平四人赛纪录，并在格兰特·桑顿邀请赛（Grant Thornton Invitational）上取得三杆领先。" data-title="Woad and Fitzpatrick tie foursomes record for three-shot lead in mixed team event" data-date="12-13 07:14" data-source="天空体育">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-12 23:36</span>
-          <span class="news-item-title">“这仅仅是个开始”——安东内利接过车手冠军奖杯</span>
-          <span class="news-item-title-en">'This is just the beginning' - Antonelli receives his Drivers' Championship trophy</span>
-          <span class="news-value-point">💡 基米·安东内利在国际汽联颁奖典礼上领取了他的2026年F1车手总冠军奖杯，在向梅赛德斯车队致敬时表示“这仅仅是个开始”</span>
+          <span class="news-item-date">12-13 07:14</span>
+          <span class="news-item-title">沃德和菲茨帕特里克在混合团体赛中以三杆领先的优势平了四人组的纪录</span>
+          <span class="news-item-title-en">Woad and Fitzpatrick tie foursomes record for three-shot lead in mixed team event</span>
+          <span class="news-value-point">💡 英国组合亚历克斯·菲茨帕特里克（Alex Fitzpatrick）和洛蒂·沃德（Lottie Woad）在最后七个洞打出低于标准杆七杆的成绩，以…</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/054.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 12 日消息，领克 900L 旗舰大七座 SUV 今晚发布，本次发布会还预告了一款新车 —— 首款量产性能 SUV。预告视频显示了车身侧面设计，可以看到新车采用较为低趴的造型设计，车顶搭载激光雷达，预计支持高阶辅助驾驶功能。此外，该车前脸预计采用家族式设计语言。目前，官方暂未公布新车的命名以及上市时间，IT之家也会持续关注并带来跟进报道。" data-title="领克预告首款量产性能 SUV，配车顶激光雷达" data-date="12-12 23:23" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/041/061.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 13 日消息，亚马逊（Amazon）、Wing、Zipline 等公司在 2026 年将配送无人机业务扩展至全美各地，与此同时，美国联邦航空管理局（FAA）收到的噪音投诉量比去年增加了近 300 起。由社区主导的无人机追踪服务 DroneAware 的创始人丹尼尔 · 泰勒（Daniel Taylor）在接受 Ars Technica 采访时表示，正是配送无人机的出现，促使一些社区主动搭建接收器并将其加入 DroneAware 网络。泰勒还透露了该网络探测到的各大运营商无人机数量等内部信息。随着无人机配送业务的扩张，FAA 在 2026 年前九个月共收到 449 起无人机噪音投诉，而 2025 年全年仅为 165 起。尽管 FAA 并未区分无人机的具体类型，但从 FAA" data-title="美国配送无人机大规模扩张，居民噪音投诉量激增" data-date="12-13 07:01" data-source="IT之家">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-12 23:23</span>
-          <span class="news-item-title">领克预告首款量产性能 SUV，配车顶激光雷达</span>
-          <span class="news-value-point">💡 IT之家 12 月 12 日消息，领克 900L 旗舰大七座 SUV 今晚发布，本次发布会还预告了一款新车 —— 首款量产性能 SUV</span>
+          <span class="news-item-date">12-13 07:01</span>
+          <span class="news-item-title">美国配送无人机大规模扩张，居民噪音投诉量激增</span>
+          <span class="news-value-point">💡 IT之家 12 月 13 日消息，亚马逊（Amazon）、Wing、Zipline 等公司在 2026 年将配送无人机业务扩展至全美各地，与此同…</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/052.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 12 日消息，德国马克斯 · 普朗克多学科科学研究所与哥廷根大学的研究人员近日实现了一项量子物理领域的新突破：首次在实验中实现自由电子与光子之间的量子纠缠，并利用电子显微镜对这一纠缠态进行了制备和测量。相关成果已于当地时间 12 月 9 日发表于《自然 · 物理学》。▲ 一个自由电子（绿色）在量子力学叠加态下沿纳米棱镜的两条路径运动。在通过过程中，它会产生一个光子（红色），其偏振取决于电子的运动路径。曲线（从红色到绿色）表示电子与光子之间的纠缠。量子纠缠是指两个或多个粒子形成一种特殊的量子关联，使其中一个粒子的状态无法脱离其他粒子的状态单独描述。即使粒子之间相隔较远，这种关联仍然存在。量子纠缠也是量子通信、量子传感和量子信息处理等技术的重要基础。光子是光的基本粒子，电子则" data-title="科学家首次实现自由电子与光子之间的量子纠缠" data-date="12-12 23:05" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/041/060.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 13 日消息，据外媒 carbuzz 报道，电动汽车制造商极星（Polestar）现已正式结束旗下首款纯电动车型极星 2 的生产，官方计划于 2027 年正式发布新一代极星 2。极星 CEO 迈克尔 · 洛舍勒表示“极星 2 一直是我们业务的基石，帮助极星成长为今天的品牌”。不过他并未透露新车的具体信息，仅确认其计划于 2027 年推出。值得注意的是，新一代极星 2 尚未正式亮相，其车型规划此前就经历过一番调整。2024 年，极星曾宣布将由极星 7 接替极星 2。与采用五门掀背车设计的极星 2 不同，极星 7 定位为传统跨界 SUV，原计划在沃尔沃位于斯洛伐克的新工厂投产。直到 2025 年底，极星才确认这款继任车型最终仍将沿用极星 2 的名称。洛舍勒没有透露新车将采用何" data-title="极星旗下首款纯电动车型 Polestar 2 停产，CEO 预热新一代车型将于 2027 年推出" data-date="12-13 07:00" data-source="IT之家">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-12 23:05</span>
-          <span class="news-item-title">科学家首次实现自由电子与光子之间的量子纠缠</span>
-          <span class="news-value-point">💡 IT之家 12 月 12 日消息，德国马克斯 · 普朗克多学科科学研究所与哥廷根大学的研究人员近日实现了一项量子物理领域的新突破：首次在实验中实…</span>
+          <span class="news-item-date">12-13 07:00</span>
+          <span class="news-item-title">极星旗下首款纯电动车型 Polestar 2 停产，CEO 预热新一代车型将于 2027 年推出</span>
+          <span class="news-value-point">💡 IT之家 12 月 13 日消息，据外媒 carbuzz 报道，电动汽车制造商极星（Polestar）现已正式结束旗下首款纯电动车型极星 2 的…</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/051.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 12 日消息，AYANEO Controller FLEX 拉伸手柄今晚正式发布，提供曜石黑、冰魄白两种配色，定价 599 元，首发价 399 元。据介绍，作为 AYANEO 首款专业级拉伸手柄，Controller FLEX 采用 140mm-220mm 超大伸缩空间设计，支持约 20mm 厚度设备安装，兼容主流 6 英寸至 9 英寸手机与小平板设备。Controller FLEX 搭载双 TMR 摇杆，支持 1000Hz 回报率，摇杆外圈配备 RGB 氛围灯可自由调节；同时配备双霍尔线性扳机，支持双切扳机锁，可在微动与线性模式间自由切换；手柄内置双磁悬浮马达。Controller FLEX 配备双背键 + 双肩键，支持自由设置快捷功能、组合键以及宏操作，同时集成导航键" data-title="AYANEO Controller FLEX 拉伸手柄发布：TMR 摇杆 + 霍尔扳机、双磁悬浮马达，首发 399 元" data-date="12-12 23:02" data-source="IT之家">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-dawah-center-grief.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="周六，伊斯兰宣教中心的成员聚集在一起祈祷，穆斯林领袖呼吁采取紧急行动来应对仇视伊斯兰教的行为。" data-title="Milwaukee Muslims Mourn After Shooting at Mosque" data-date="12-13 06:59" data-source="纽约时报">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-13 06:59</span>
+          <span class="news-item-title">密尔沃基穆斯林为清真寺枪击事件哀悼</span>
+          <span class="news-item-title-en">Milwaukee Muslims Mourn After Shooting at Mosque</span>
+          <span class="news-value-point">💡 周六，伊斯兰宣教中心的成员聚集在一起祈祷，穆斯林领袖呼吁采取紧急行动来应对仇视伊斯兰教的行为</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/041/059.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 13 日消息，天马微电子官方宣布，截至 2026 年 11 月底，天马天工屏的旗舰用户已突破 1500 万，OPPO、荣耀、vivo、小米等多款旗舰相继搭载。据介绍，2025 年 9 月，天马高端 OLED 技术品牌正式发布，核心落地真 1nit 极暗显示，兼顾暗光舒适与画面通透。2026 年 3 月，天工屏迭代推出 U9 Pro 护眼基材：高频 PWM 调光、千分级 Gamma 校准、AI Demura 像素补偿，优化暗光、低亮度场景的视觉舒适度。2026 年 6 月，天马联合中国标准化研究院启动《健康显示人因研究》；2026 年 8 月，天工屏 2.0 正式发布，首发 N1 原色光谱发光材料，硬件原生实现 95% BT.2020 广色域。IT之家注意到，OPPO Fi" data-title="天马天工屏用户突破 1500 万，覆盖 OPPO、荣耀、vivo、小米等旗舰机型" data-date="12-13 06:57" data-source="IT之家">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-12 23:02</span>
-          <span class="news-item-title">AYANEO Controller FLEX 拉伸手柄发布：TMR 摇杆 + 霍尔扳机、双磁悬浮马达，首发 399 元</span>
-          <span class="news-value-point">💡 IT之家 12 月 12 日消息，AYANEO Controller FLEX 拉伸手柄今晚正式发布，提供曜石黑、冰魄白两种配色，定价 599 …</span>
+          <span class="news-item-date">12-13 06:57</span>
+          <span class="news-item-title">天马天工屏用户突破 1500 万，覆盖 OPPO、荣耀、vivo、小米等旗舰机型</span>
+          <span class="news-value-point">💡 IT之家 12 月 13 日消息，天马微电子官方宣布，截至 2026 年 11 月底，天马天工屏的旗舰用户已突破 1500 万，OPPO、荣耀、…</span>
         </a>
-        <a class="news-item" href="https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart" target="_blank" rel="noopener" data-cat="zonghe" data-summary="今天，我将与前Verge明星记者Sean O’Kane进行对话，他刚刚加入《华尔街日报》，负责特斯拉的报道。他今天来这里是想谈谈埃隆·马斯克世界中近期最大的惊喜之一：SpaceX与……拟议的合并。" data-title="Why the SpaceX-Tesla merger fell apart" data-date="12-12 23:00" data-source="The Verge">
+        <a class="news-item" href="https://www.ithome.com/1/041/058.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 13 日消息，Rockstar 可能要到 2027 年夏季甚至更晚才会推出新一代《GTA Online》。这一消息令部分玩家感到失望，但也有不少玩家更希望 Rockstar 为《GTA 6》推出单人剧情 DLC。对此，在《GTA 6》中饰演毒品交易角色 Raymond 的 Jaime Lincoln Smith 在接受内容创作者 andersonburak 采访时，对此进行了讨论。Smith 透露，自己在大约 3 年时间里参与了 7 次配音录制。相比之下，饰演主角 Jason 和 Lucia 的演员在游戏正式推出前，参与项目的时间长达约 7 年。考虑到 Raymond 在游戏主线剧情中的戏份相对有限，这样的录制工作量仍有些出人意料。采访中，Smith 还被问及 San4S" data-title="《GTA6》演员：如果 Rockstar 延后新版《GTAOL》上线时间，开发团队有望获得更多精力投入单人 DLC" data-date="12-13 06:53" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-13 06:53</span>
+          <span class="news-item-title">《GTA6》演员：如果 Rockstar 延后新版《GTAOL》上线时间，开发团队有望获得更多精力投入单人 DLC</span>
+          <span class="news-value-point">💡 IT之家 12 月 13 日消息，Rockstar 可能要到 2027 年夏季甚至更晚才会推出新一代《GTA Online》</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/041/056.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 13 日消息，尽管微软 XBOX 近年来经历了多轮裁员和管理层调整，但直到今年 2 月，Asha Sharma 才正式接任 XBOX CEO，Matt Booty 则出任首席内容官（CCO）。上任后，两人迅速推出一系列重大举措，试图扭转 XBOX 主机业务及旗下庞大游戏工作室体系面临的困境。不过，根据外媒 Vertical Slice 透露，近期一份泄露的内部调查结果显示，XBOX 员工对品牌未来仍保持一定信心，但对管理层的信任度似乎正在持续下降。据报道，相应内部调查问卷提供了一系列问题，员工需要按照从“非常不同意”到“非常同意”的等级进行回答。微软会对这些回答进行量化处理，将最负面的评价设为 0 分，最积极的评价设为 100 分，以此衡量员工对公司的整体看法。从此次泄露" data-title="微软 XBOX 部门内部调查问卷泄露：员工对管理层信任度持续下降" data-date="12-13 06:45" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-13 06:45</span>
+          <span class="news-item-title">微软 XBOX 部门内部调查问卷泄露：员工对管理层信任度持续下降</span>
+          <span class="news-value-point">💡 IT之家 12 月 13 日消息，尽管微软 XBOX 近年来经历了多轮裁员和管理层调整，但直到今年 2 月，Asha Sharma 才正式接任 …</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps" target="_blank" rel="noopener" data-cat="zonghe" data-summary="随着越来越多的派送无人机投入使用，噪音投诉也越来越多，人们正在制作自己的无人机追踪器，以显示无人机飞过他们家上空的频率。" data-title="FAA drone noise complaints triple as residents build devices to track obnoxious &#39;flying leaf blower&#39; delivery drones" data-date="12-13 05:05" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-13 05:05</span>
+          <span class="news-item-title">随着居民制造设备来追踪令人厌恶的“飞行吹叶机”派送无人机，美国联邦航空管理局（FAA）收到的无人机噪音投诉增加了两倍。</span>
+          <span class="news-item-title-en">FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones</span>
+          <span class="news-value-point">💡 随着越来越多的派送无人机投入使用，噪音投诉也越来越多，人们正在制作自己的无人机追踪器，以显示无人机飞过他们家上空的频率</span>
+        </a>
+        <a class="news-item" href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/" target="_blank" rel="noopener" data-cat="zonghe" data-summary="该新闻表面上与对Mercor在中国业务的指控无关。" data-title="Google may have paused its work with data labeling startup Mercor" data-date="12-13 04:50" data-source="TechCrunch">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-13 04:50</span>
+          <span class="news-item-title">谷歌可能已暂停与数据标注初创公司Mercor的合作</span>
+          <span class="news-item-title-en">Google may have paused its work with data labeling startup Mercor</span>
+          <span class="news-value-point">💡 该新闻表面上与对Mercor在中国业务的指控无关</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="恐吓和袭击的鼓点与美国穆斯林生活的新时代不谋而合。" data-title="Fears Loom Among American Muslims After Mosque Shooting in Milwaukee" data-date="12-13 04:33" data-source="纽约时报">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-13 04:33</span>
+          <span class="news-item-title">密尔沃基清真寺枪击案后，美国穆斯林人心惶惶</span>
+          <span class="news-item-title-en">Fears Loom Among American Muslims After Mosque Shooting in Milwaukee</span>
+          <span class="news-value-point">💡 恐吓和袭击的鼓点与美国穆斯林生活的新时代不谋而合</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/monitors/gaming-monitors/grab-a-27-inch-280-hz-tandem-oled-gaming-monitor-for-usd250-off-asus-rog-strix-xg27aqwmg-gets-a-huge-discount" target="_blank" rel="noopener" data-cat="zonghe" data-summary="这款适用于华硕的 27 英寸 QHD OLED 显示器具有 280Hz 的刷新率、0.03 毫秒的响应时间和令人印象深刻的 HDR 性能。" data-title="Grab a 27-inch 280 Hz Tandem OLED gaming monitor for $250 off" data-date="12-13 03:40" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-13 03:40</span>
+          <span class="news-item-title">27英寸280Hz双OLED电竞显示器立减250美元</span>
+          <span class="news-item-title-en">Grab a 27-inch 280 Hz Tandem OLED gaming monitor for $250 off</span>
+          <span class="news-value-point">💡 这款适用于华硕的 27 英寸 QHD OLED 显示器具有 280Hz 的刷新率、0.03 毫秒的响应时间和令人印象深刻的 HDR 性能</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage" target="_blank" rel="noopener" data-cat="zonghe" data-summary="希捷已经承诺了其预计在未来四个季度将生产的硬盘容量，但它仍将以更高的价格提供额外的产量，以衡量客户需求。" data-title="Seagate has sold out all of next year&#39;s HDD supply, keeps raising prices to test demand and still hasn&#39;t hit a price ceiling" data-date="12-13 03:05" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-13 03:05</span>
+          <span class="news-item-title">希捷已售罄明年的所有硬盘供应，不断提价以测试需求，且仍未达到价格上限</span>
+          <span class="news-item-title-en">Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling</span>
+          <span class="news-value-point">💡 希捷已经承诺了其预计在未来四个季度将生产的硬盘容量，但它仍将以更高的价格提供额外的产量，以衡量客户需求</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte" target="_blank" rel="noopener" data-cat="zonghe" data-summary="钢化玻璃屏幕保护膜是我强烈推荐给每位任天堂Switch 2机主为数不多的必备品之一。事实上，应优先考虑尽快在游戏机的屏幕上贴上一块，以避免意外划伤。为了测试……" data-title="I tested a bunch of Switch 2 screen protectors, and these are the best" data-date="12-13 02:00" data-source="The Verge">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-12 23:00</span>
-          <span class="news-item-title">SpaceX与特斯拉合并为何告吹？</span>
-          <span class="news-item-title-en">Why the SpaceX-Tesla merger fell apart</span>
-          <span class="news-value-point">💡 今天，我将与前Verge明星记者Sean O’Kane进行对话，他刚刚加入《华尔街日报》，负责特斯拉的报道</span>
+          <span class="news-item-date">12-13 02:00</span>
+          <span class="news-item-title">我测试了一大堆 Switch 2 屏幕保护膜，这些是最好的</span>
+          <span class="news-item-title-en">I tested a bunch of Switch 2 screen protectors, and these are the best</span>
+          <span class="news-value-point">💡 钢化玻璃屏幕保护膜是我强烈推荐给每位任天堂Switch 2机主为数不多的必备品之一</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/f1/news/12040/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned" target="_blank" rel="noopener" data-cat="zonghe" data-summary="基米·安东内利正式加冕为2026年世界冠军，并在上海举行的年度FIA颁奖典礼上捧得了车手冠军奖杯。" data-title="Antonelli collects F1 championship trophy" data-date="12-12 23:00" data-source="天空体育">
+        <a class="news-item" href="https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds" target="_blank" rel="noopener" data-cat="zonghe" data-summary="加密钱包制造商Ledger已确认，其比特币应用旧版本存在一个漏洞，导致使用Taproot地址的用户面临安全风险。该公司在X上发帖称：如果您使用比特币Taproot（bc1p），并且曾使用" data-title="Ledger tells Taproot users to move funds" data-date="12-13 01:20" data-source="The Verge">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-12 23:00</span>
-          <span class="news-item-title">安东内利捧得 F1 冠军奖杯</span>
-          <span class="news-item-title-en">Antonelli collects F1 championship trophy</span>
-          <span class="news-value-point">💡 基米·安东内利正式加冕为2026年世界冠军，并在上海举行的年度FIA颁奖典礼上捧得了车手冠军奖杯</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-13 01:20</span>
+          <span class="news-item-title">Ledger建议Taproot用户转移资金</span>
+          <span class="news-item-title-en">Ledger tells Taproot users to move funds</span>
+          <span class="news-value-point">💡 加密钱包制造商Ledger已确认，其比特币应用旧版本存在一个漏洞，导致使用Taproot地址的用户面临安全风险</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/athletics/news/12040/13622952/josh-kerr-dubs-fierce-rivalry-with-jakob-ingebrigtsen-a-deep-rooted-annoyance-but-wants-to-race-more-vs-norwegian" target="_blank" rel="noopener" data-cat="zonghe" data-summary="英国奥运会选手乔希·克尔（Josh Kerr）在谈到与雅各布·英格布里格森（Jakob Ingebrigtsen）的口水战时，将他们之间“激烈的”竞争称为“根深蒂固的烦恼”。" data-title="Kerr: Rivalry with Ingebrigtsen a deep" data-date="12-12 23:00" data-source="天空体育">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-12 23:00</span>
-          <span class="news-item-title">克尔：与英格布里格森的竞争由来已久</span>
-          <span class="news-item-title-en">Kerr: Rivalry with Ingebrigtsen a deep</span>
-          <span class="news-value-point">💡 英国奥运会选手乔希·克尔（Josh Kerr）在谈到与雅各布·英格布里格森（Jakob Ingebrigtsen）的口水战时，将他们之间“激烈的…</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/049.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 12 日消息，GitHub 首席信息安全官（CISO）亚历克西斯 · 威尔士（Alexis Wales）于当地时间 12 月 10 日发布调查更新称，攻击者在 2026 年 5 月发生的一起安全事件中，窃取了约 4300 个 GitHub 内部代码仓库，而非此前公布的约 3800 个。GitHub 调查还发现，攻击者曾在 11 个内部仓库中运行未经授权的 GitHub Actions 工作流，以获取这些工作流能够访问的机密信息。GitHub 进一步取证调查后确认，攻击者于 2026 年 5 月 18 日通过一名员工的笔记本电脑获取 GitHub CLI OAuth 访问凭据。攻击者以此访问并复制了公司内部代码仓库。此次入侵与第三方 Visual Studio Code 扩" data-title="GitHub 公布 5 月安全事件调查结果：黑客通过恶意 VS Code 扩展窃取凭证，约 4300 个内部代码仓库遭窃" data-date="12-12 22:49" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-12 22:49</span>
-          <span class="news-item-title">GitHub 公布 5 月安全事件调查结果：黑客通过恶意 VS Code 扩展窃取凭证，约 4300 个内部代码仓库遭窃</span>
-          <span class="news-value-point">💡 IT之家 12 月 12 日消息，GitHub 首席信息安全官（CISO）亚历克西斯 · 威尔士（Alexis Wales）于当地时间 12 月…</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/racing/news/12040/13622988/cheltenham-madara-makes-most-of-december-gold-cup-chance-to-triumph-for-dan-and-harry-skelton" target="_blank" rel="noopener" data-cat="zonghe" data-summary="在切尔滕纳姆举行的Ceres Estates十二月金杯让赛障碍赛中，马达拉（Madara）一路领先，为丹和哈里·斯凯尔顿（Harry Skelton）再添一场大赛胜利。" data-title="Madara makes most of December Gold Cup chance" data-date="12-12 22:43" data-source="天空体育">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-12 22:43</span>
-          <span class="news-item-title">马达拉充分把握了12月金杯赛的机会</span>
-          <span class="news-item-title-en">Madara makes most of December Gold Cup chance</span>
-          <span class="news-value-point">💡 在切尔滕纳姆举行的Ceres Estates十二月金杯让赛障碍赛中，马达拉（Madara）一路领先，为丹和哈里·斯凯尔顿（Harry Skelt…</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/048.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 12 日消息，微软计划将部分运行 Windows 10、Windows Server 2019 和 Windows Server 2022 的设备上的 Microsoft 365 Apps 回滚至 2608 版。该版本是微软针对上述操作系统提供功能更新的最后一个版本，此后将不再获得新功能，但仍会继续接收安全更新。根据微软发布的 Microsoft 365 管理中心通知，部分设备上的 Microsoft 365 Apps 已经更新至高于 2608 的版本，可能因此出现性能和可靠性问题。为解决这一问题，微软将从 2026 年 12 月开始，将符合条件的设备回滚至包含最新安全更新的 2608 版。此次调整涉及 Microsoft 365 Apps 版本高于 2608，且通过云更" data-title="微软停止向 Win10 用户推送 Microsoft 365 新功能，并计划回滚至 2608 版" data-date="12-12 22:40" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-12 22:40</span>
-          <span class="news-item-title">微软停止向 Win10 用户推送 Microsoft 365 新功能，并计划回滚至 2608 版</span>
-          <span class="news-value-point">💡 IT之家 12 月 12 日消息，微软计划将部分运行 Windows 10、Windows Server 2019 和 Windows Serv…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-12/10747617.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网巴彦淖尔12月12日电 (记者 张林虎)冬日严寒挡不住乡土烟火气。12日，2026全国冬季“村晚”巴彦淖尔市示范展示活动在临河区启幕。杭锦后旗将本土百年与年猪有关的民俗搬入城区，以特色年猪宴、民俗展演、农产品展销为载体，让市民沉浸式体验河套传统年味，同时拓宽本地农特产品销售渠道，实现文旅热闹、民众增收。" data-title="巴彦淖尔百年乡土年俗进城 冬日年猪宴烹出浓浓河套年味" data-date="12-12 22:31" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 22:31</span>
-          <span class="news-item-title">巴彦淖尔百年乡土年俗进城 冬日年猪宴烹出浓浓河套年味</span>
-          <span class="news-value-point">💡 中新网巴彦淖尔12月12日电 (记者 张林虎)冬日严寒挡不住乡土烟火气</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/047.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 12 日消息，据博主 @数码闲聊站 今日爆料，荣耀 Power3 搭载 14000mAh 电池并非终点，2027 年 15000mAh± 已启动量产可行性评估。据其透露，春节前预计有四家推出 6 台万级大电池，其中性能最强是天玑 9500S 增强版，电池最大是 14000mAh±。IT之家注意到，此前爆料显示荣耀 Power3 手机疑似备案，新机代号 Krupp，搭载天玑 8500 系增强芯、拥有 14000mAh± 超大电池，暂定 1 月登场。博主 @数码闲聊站 还透露，荣耀正试产 13300mAh 新电池。他认为，这块电池有可能在接下来的 7 英寸大屏中端机采用。同时，2027 年还有更大的电池方案。目前，荣耀已推出多款万级容量电池手机，包括 WIN / WIN RT" data-title="消息称荣耀 2027 年 15000mAh± 电池已启动量产可行性评估" data-date="12-12 22:06" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-12 22:06</span>
-          <span class="news-item-title">消息称荣耀 2027 年 15000mAh± 电池已启动量产可行性评估</span>
-          <span class="news-value-point">💡 IT之家 12 月 12 日消息，据博主 @数码闲聊站 今日爆料，荣耀 Power3 搭载 14000mAh 电池并非终点，2027 年 150…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-12/10747610.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网西安12月12日电 (梅镱泷 刘星)12月12日正值西安事变90周年。当日，来自全国各地的民众走进西安事变纪念馆，瞻仰张学良、杨虎城两位爱国将军的事迹，共同缅怀这一历史“转折点”。" data-title="西安事变90周年：民众瞻仰旧址重温历史" data-date="12-12 22:05" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 22:05</span>
-          <span class="news-item-title">西安事变90周年：民众瞻仰旧址重温历史</span>
-          <span class="news-value-point">💡 中新网西安12月12日电 (梅镱泷 刘星)12月12日正值西安事变90周年</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/pc-components/ram/corsair-packs-usd1-000-64gb-memory-kit-in-crumpled-paper-and-leaves-it-in-mailbox-carrier-drops-ddr5-in-mailbox-despite-absolutely-required-mandatory-in-person-signature" target="_blank" rel="noopener" data-cat="zonghe" data-summary="一位Reddit用户表示，他直接订购的Corsair Vengeance DDR5-6000 64GB内存套装被放在他的邮箱里，装在一个纸板箱中，里面用皱巴巴的纸填充。" data-title="Corsair packs $1,000 64GB memory kit in crumpled paper and leaves it in mailbox" data-date="12-12 22:05" data-source="Tom's Hardware">
+        <a class="news-item" href="https://www.tomshardware.com/video-games/pc-gaming/free-game-claimer-browser-extension-claims-free-games-automatically-on-steam-epic-gog-and-more-runs-in-chrome-and-firefox-without-asking-for-credentials" target="_blank" rel="noopener" data-cat="zonghe" data-summary="GitHub用户spin311开发了这款工具，用于自动领取免费的Epic Games游戏，并决定与全世界分享。" data-title="Free Game Claimer browser extension claims free games automatically on Steam, Epic, GOG, and more" data-date="12-13 00:40" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-12 22:05</span>
-          <span class="news-item-title">海盗船将价值 1000 美元的 64GB 内存套件用皱巴巴的纸包起来，然后扔进邮箱</span>
-          <span class="news-item-title-en">Corsair packs $1,000 64GB memory kit in crumpled paper and leaves it in mailbox</span>
-          <span class="news-value-point">💡 一位Reddit用户表示，他直接订购的Corsair Vengeance DDR5-6000 64GB内存套装被放在他的邮箱里，装在一个纸板箱中…</span>
+          <span class="news-item-date">12-13 00:40</span>
+          <span class="news-item-title">Free Game Claimer 浏览器扩展程序可自动在 Steam、Epic、GOG 等平台上领取免费游戏</span>
+          <span class="news-item-title-en">Free Game Claimer browser extension claims free games automatically on Steam, Epic, GOG, and more</span>
+          <span class="news-value-point">💡 GitHub用户spin311开发了这款工具，用于自动领取免费的Epic Games游戏，并决定与全世界分享</span>
         </a>
   </div>
 </div>
 <script defer src="{{ "/assets/js/news-feed.js" | relative_url }}"></script>
 
 
-<p class="news-updated">🕐 抓取更新于 2026-12-13 00:10（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
+<p class="news-updated">🕐 抓取更新于 2026-12-13 07:17（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
