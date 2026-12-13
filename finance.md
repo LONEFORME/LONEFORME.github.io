@@ -437,8 +437,32 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">11 条精选资讯</span>
+      <span class="news-category-count">15 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/041/118.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 13 日消息，据 《EVE Online》官网于 12 月 11 日发布的安全公告，12 月 5 日有第三方从开发商的一个网站取得了登录服务的内部凭据，并用它批量拉取账号信息，开发商 12 月 9 日才发现，当天封堵漏洞并更换凭据。用户的密码和付款信息未涉及其中，官方也称没有发现账号被登录，也没看到角色、资产或 ISK （EVE Online 里的游戏货币，全称 InterStellar Kredits）被人动过，但大多数账户的电子邮件地址、账户用户名与角色名，以及 2019 年 6 月前创建的某些账户的全名与出生日期都被抓取。第三方拿到数据后，可以建立角色、角色所属的账户、电子邮件地址甚至是用户的真实姓名之间的关联，这些信息可能会被利用来进行网络钓鱼，以尝试进入用户的账" data-title="《EVE Online》游戏承认凭据外泄：账号没被盗，但玩家个人信息可能会被用于钓鱼" data-date="12-13 11:41" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-13 11:41</span>
+          <span class="news-item-title">《EVE Online》游戏承认凭据外泄：账号没被盗，但玩家个人信息可能会被用于钓鱼</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/041/117.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 13 日消息，嵌入式与边缘计算企业凌华科技 (ADLINK) 近日在其官网上线了工业级 Q970 商用主板 AmITX-NVL-WV 的早期页面。这一产品支持 &quot;Nova Lake S&quot; 处理器。▲ 原图即模糊AmITX-NVL-WV 采用标准 Mini-ITX 板型，提供 2 个 DDR5-8000 CSO-DIMM 内存插槽，具备 1 条 PCIe Gen5 ×16、1 个 M.2 2280 (PCIe Gen5 ×4)，另可通过 50-Pin FPC 排线扩展 2 个凌华弹性扩充模块 (AFM)。其配备 M.2 无线网卡和蜂窝模块位；设有 2 个 SATA III 接口；提供 1 个 USB-C 10Gbps（支持 DisplayPort 2.1 Alt）、HDMI" data-title="凌华上线 Q970 主板 AmITX-NVL-WV，支持 &quot;Nova Lake S&quot; 处理器" data-date="12-13 11:38" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-13 11:38</span>
+          <span class="news-item-title">凌华上线 Q970 主板 AmITX-NVL-WV，支持 "Nova Lake S" 处理器</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/041/115.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 13 日消息，根据经济合作与发展组织（OECD）当地时间周五发布的迄今为止地域覆盖最广泛的同类调查报告，目前全球仅有极少数人口每天在工作时使用生成式 AI，且主要集中在发达经济体。据IT之家了解，OECD 联合谷歌和民意调查公司 Ipsos，对 62 个国家的逾 7 万名受访者进行了调查。这些国家占全球总人口的四分之三，贡献了全球 90% 以上的经济产出。调查发现，仅有 6% 的成年人每天在工作中使用 AI，而在所有使用 AI 的人中，只有五分之一的人用它来完成自己认为最重要的工作任务。这些结果表明，尽管投入开发新 AI 模型的巨额资金已经改变了全球贸易和金融市场，但尚未对人们的工作方式产生同等程度的影响。OECD 估计，目前的普及率可能会使年度生产率增长提高 0.2 到" data-title="OECD 报告：全球仅 6% 成年人每天在工作中使用生成式 AI" data-date="12-13 11:33" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-13 11:33</span>
+          <span class="news-item-title">OECD 报告：全球仅 6% 成年人每天在工作中使用生成式 AI</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="中国国家主席习近平周日（12月13日）上午乘专机离开北京，赴美国迈阿密出席二十国集团（G20）领导人第二十一次峰会。这是习近平今年第二次访美，也是中美元首今年的第四次会晤。" data-title="习近平赴美出席G20峰会：接机规格、贸易、AI、能源等四大看点" data-date="12-13 11:08" data-source="BBC">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-13 11:08</span>
+          <span class="news-item-title">习近平赴美出席G20峰会：接机规格、贸易、AI、能源等四大看点</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/041/062.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 13 日消息，Rockstar Games 于 11 月 19 日正式推出《GTA 6》，游戏登陆 PS5 和 XBOX Series X｜S 平台，发售后迅速吸引数百万玩家，创下相当亮眼的首发成绩。考虑到该作的超高人气，以及其作为年度重磅游戏的市场地位，外界原本预计短期内很难看到相关折扣。不过，游戏发售仅数周后，便已开始降价促销。综合外媒 NotebookCheck 报道，美国电商平台 Woot 目前针对 PS5 版《GTA 6》标准版推出 13% 折扣活动，优惠后售价为 69.99 美元（IT之家注：现汇率约合 468.4 元人民币），作为参考，游戏原价为 79.99 美元（现汇率约合 535.3 元人民币），折后约省 10 美元（现汇率约合 66.9 元人民币）。需" data-title="部分经销商开始打折销售《GTA6》兑换码，游戏标准版价格从 79.99 美元降至 69.99 美元" data-date="12-13 07:05" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -518,4 +542,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-13 07:17（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-13 12:44（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>

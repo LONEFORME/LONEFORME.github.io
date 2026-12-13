@@ -11,7 +11,7 @@ title: 热点新闻
     </div>
     <div class="news-date-tag">
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-      <span>2026-12-13 07:17 抓取更新</span>
+      <span>2026-12-13 12:44 抓取更新</span>
     </div>
   </div>
   <div class="news-search-bar">
@@ -23,7 +23,7 @@ title: 热点新闻
     <div class="news-channel-bar">
       <button class="channel-btn active" onclick="filterNewsChannel('all', this)">
         <span>🌟 全部动态</span>
-        <span class="channel-count">59</span>
+        <span class="channel-count">57</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('shizheng', this)">
         <span>🏛️ 时政与国际</span>
@@ -31,7 +31,7 @@ title: 热点新闻
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('keji', this)">
         <span>🤖 AI模型 & 芯片算力</span>
-        <span class="channel-count">14</span>
+        <span class="channel-count">12</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('zuqiu', this)">
         <span>⚽ 英超与足球风云</span>
@@ -53,32 +53,32 @@ title: 热点新闻
   </div>
 </div>
 <div class="news-overview-bar">
-  <div class="ov-item"><span class="ov-num">59</span><span class="ov-label">今日动态</span></div>
-  <div class="ov-item"><span class="ov-num">9</span><span class="ov-label">独立信源</span></div>
+  <div class="ov-item"><span class="ov-num">57</span><span class="ov-label">今日动态</span></div>
+  <div class="ov-item"><span class="ov-num">8</span><span class="ov-label">独立信源</span></div>
   <div class="ov-item"><span class="ov-num">4</span><span class="ov-label">覆盖频道</span></div>
-  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×11 · Tom's Hardware×10</span><span class="ov-label">TOP 信源</span></div>
+  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×23 · 天空体育×8</span><span class="ov-label">TOP 信源</span></div>
   <div class="ov-note">按来源聚合 · 最近 24 小时精选</div>
 </div>
 <div class="news-hero">
   <div class="news-hero-badge">🔥 今日头条焦点</div>
-  <a class="hero-featured-card" href="https://www.chinanews.com.cn/gj/2026/12-13/10747650.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="当地时间12月12日，美国总统特朗普签署短期拨款法案，避免联邦政府停摆，并为大部分联邦政府机构提供资金至2027年3月19日。" data-title="特朗普签署短期拨款法案 避免美国政府停摆" data-date="12-13 06:07" data-source="中国新闻网">
+  <a class="hero-featured-card" href="https://www.chinanews.com.cn/gj/2026/12-13/10747750.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月13日电 据朝中社13日报道，朝鲜劳动党总书记、国务委员长金正恩12日视察食品设备综合厂。" data-title="金正恩视察食品设备综合厂" data-date="12-13 12:27" data-source="中国新闻网">
     <div class="hero-featured-body">
       <div class="hero-featured-meta">
         <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
         <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-        <span class="hero-featured-date">🕒 12-13 06:07</span>
+        <span class="hero-featured-date">🕒 12-13 12:27</span>
       </div>
-      <h2 class="hero-featured-title">特朗普签署短期拨款法案 避免美国政府停摆</h2>
+      <h2 class="hero-featured-title">金正恩视察食品设备综合厂</h2>
     </div>
     <span class="hero-featured-arrow">→</span>
   </a>
   <div class="hero-sub-grid">
-    <a class="hero-sub-card" href="https://www.ithome.com/1/041/063.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 13 日消息，当地时间周六，OpenAI 公布了对十多个长期悬而未决的数学问题的解决方案，进一步扩充了这家 AI 巨头宣称已攻克的重大数学谜题名单。OpenAI 表示，其模型在本次发布中解决的问题包括广义黎曼猜想（extended Riemann Hypothesis）和数论方程。尽管 Anthropic 公司的数学家莱文特 · 阿尔珀格（Levent Alpöge）曾在 11 月解决过黎曼猜想，但 OpenAI 称，他们现在用另一种方法解决了该问题。IT之家注意到，OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）在社交平台 X 上转发了研究负责人丹 · 罗伯茨（Dan Roberts）关于新解决方案的声明，并配文：“享受吧！”（enjoy!）OpenA" data-title="OpenAI 称用内部模型解决了多个数学难题，含广义黎曼猜想新证明" data-date="12-13 07:08" data-source="IT之家">
+    <a class="hero-sub-card" href="https://www.ithome.com/1/041/121.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 13 日消息，七彩虹 (Colorful) 今年 11 月推出了 AMD Socket AM5 平台超频旗舰主板 iGame X870E VULCAN X OC V14。这一型号是原版“火神”iGame X870E VULCAN OC V14 的改款，采用了与 iGame X870E VULCAN W OC V14“白火神”相同的新版 ID 设计。iGame X870E VULCAN X OC V14 的整体规格也与 iGame X870E VULCAN W OC V14 一致：支持双通道 DDR5-10600+MT/s(OC) 内存，5 个 M.2 SSD 插槽中 2 个支持 PCIe Gen5。这款主板具备 2 条 PCIe 插槽，分别支持 Gen5 ×16 和 Ge" data-title="七彩虹推出 iGame X870E VULCAN X OC V14 主板：黑火神改款，强化内存超频" data-date="12-13 12:03" data-source="IT之家">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
         <span class="source-badge source-cn">🇨🇳 IT之家</span>
       </div>
-      <p class="hero-sub-title">OpenAI 称用内部模型解决了多个数学难题，含广义黎曼猜想新证明</p>
+      <p class="hero-sub-title">七彩虹推出 iGame X870E VULCAN X OC V14 主板：黑火神改款，强化内存超频</p>
     </a>
     <a class="hero-sub-card" href="https://www.skysports.com/football/news/12040/13623224/arsenal-transfer-news-real-madrid-star-vinicius-jr-off-the-table-as-club-draw-up-eight-man-january-shortlist-of-forward-targets-paper-talk" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="周日报纸上的头条新闻和转会传闻……" data-title="Papers: Arsenal put eight forwards on shortlist but Vini Jr off the table" data-date="12-13 06:10" data-source="天空体育">
       <div class="hero-sub-meta">
@@ -87,12 +87,12 @@ title: 热点新闻
       </div>
       <p class="hero-sub-title">媒体报道：阿森纳将八名前锋列入候选名单，但维尼修斯不在其中</p>
     </a>
-    <a class="hero-sub-card" href="https://www.skysports.com/golf/news/12040/13623053/grant-thornton-invitational-lottie-woad-and-alex-fitzpatrick-tie-foursomes-record-to-take-three-shot-lead-in-mixed-team-event" target="_blank" rel="noopener" data-cat="zonghe" data-summary="英国组合亚历克斯·菲茨帕特里克（Alex Fitzpatrick）和洛蒂·沃德（Lottie Woad）在最后七个洞打出低于标准杆七杆的成绩，以低于标准杆八杆的64杆追平四人赛纪录，并在格兰特·桑顿邀请赛（Grant Thornton Invitational）上取得三杆领先。" data-title="Woad and Fitzpatrick tie foursomes record for three-shot lead in mixed team event" data-date="12-13 07:14" data-source="天空体育">
+    <a class="hero-sub-card" href="https://www.chinanews.com.cn/sh/2026/12-13/10747749.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="入冬以来，不少网友晒出自己打到“臭车”的经历：车门一开，迎面而来的往往不是暖风，而是一股说不清道不明的味道。为了躲开它，还有人总结出“自救指南”：上车前先看司机评价，上车后礼貌沟通开窗。" data-title="北京专项整治网约车“臭车” 从只罚到奖惩并举 能否破解老难题？" data-date="12-13 12:17" data-source="中国新闻网">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-        <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+        <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
       </div>
-      <p class="hero-sub-title">沃德和菲茨帕特里克在混合团体赛中以三杆领先的优势平了四人组的纪录</p>
+      <p class="hero-sub-title">北京专项整治网约车“臭车” 从只罚到奖惩并举 能否破解老难题？</p>
     </a>
   </div>
 </div>
@@ -103,122 +103,126 @@ title: 热点新闻
       <span class="news-category-title">时政要闻 & 国际动态</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-13/10747650.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="当地时间12月12日，美国总统特朗普签署短期拨款法案，避免联邦政府停摆，并为大部分联邦政府机构提供资金至2027年3月19日。" data-title="特朗普签署短期拨款法案 避免美国政府停摆" data-date="12-13 06:07" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-13/10747750.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月13日电 据朝中社13日报道，朝鲜劳动党总书记、国务委员长金正恩12日视察食品设备综合厂。" data-title="金正恩视察食品设备综合厂" data-date="12-13 12:27" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-13 06:07</span>
-          <span class="news-item-title">特朗普签署短期拨款法案 避免美国政府停摆</span>
-          <span class="news-value-point">💡 当地时间12月12日，美国总统特朗普签署短期拨款法案，避免联邦政府停摆，并为大部分联邦政府机构提供资金至2027年3月19日</span>
+          <span class="news-item-date">12-13 12:27</span>
+          <span class="news-item-title">金正恩视察食品设备综合厂</span>
+          <span class="news-value-point">💡 中新网12月13日电 据朝中社13日报道，朝鲜劳动党总书记、国务委员长金正恩12日视察食品设备综合厂</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-13/10747649.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="当地时间12月12日，据美国方面消息，以色列总理埃森科特当天任命现任以色列驻德国大使罗恩·普罗索尔为新任驻美国大使。以色列官员表示，这项任命由埃森科特和新任外交部长拉皮德共同决定。" data-title="以色列总理任命新任驻美大使" data-date="12-13 05:59" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-13/10747699.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="二十国集团领导人第二十一次峰会将在美国迈阿密举行。" data-title="美学者：大国良性互动将为世界注入稳定性和确定性" data-date="12-13 12:19" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-13 05:59</span>
-          <span class="news-item-title">以色列总理任命新任驻美大使</span>
-          <span class="news-value-point">💡 当地时间12月12日，据美国方面消息，以色列总理埃森科特当天任命现任以色列驻德国大使罗恩·普罗索尔为新任驻美国大使</span>
+          <span class="news-item-date">12-13 12:19</span>
+          <span class="news-item-title">美学者：大国良性互动将为世界注入稳定性和确定性</span>
+          <span class="news-value-point">💡 二十国集团领导人第二十一次峰会将在美国迈阿密举行</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-13/10747648.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社伦敦12月12日电 (记者 欧阳开宇)世界长寿纪录研究机构朗维奎斯特12日发布消息称，此前被认定为全球有记录在世最长寿者的英国女性埃塞尔·卡特哈姆，已于当地时间10日去世，享年117岁零111天。" data-title="全球有记录在世最长寿老人卡特哈姆离世 享年117岁" data-date="12-13 05:58" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-13/10747705.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="铁鉴丨南京大屠杀最新实证！多国史料紧密咬合 历史真相不容置疑" data-title="南京大屠杀最新实证！多国史料紧密咬合 历史真相不容置疑" data-date="12-13 12:19" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-13 05:58</span>
-          <span class="news-item-title">全球有记录在世最长寿老人卡特哈姆离世 享年117岁</span>
-          <span class="news-value-point">💡 中新社伦敦12月12日电 (记者 欧阳开宇)世界长寿纪录研究机构朗维奎斯特12日发布消息称，此前被认定为全球有记录在世最长寿者的英国女性埃塞尔·…</span>
+          <span class="news-item-date">12-13 12:19</span>
+          <span class="news-item-title">南京大屠杀最新实证！多国史料紧密咬合 历史真相不容置疑</span>
+          <span class="news-value-point">💡 铁鉴丨南京大屠杀最新实证</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="2024 年，特朗普总统在这两个选区均以超过 30 个百分点的优势获胜。如果民主党获胜，该党将在国会中赢得第 261 和 262 个席位。" data-title="The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday." data-date="12-13 05:23" data-source="纽约时报">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="两位州议员Gabe Firment和Blake Miguez在共和党占多数的选区击败了民主党的挑战者。" data-title="Midterms End With Republican Victories in Louisiana House Runoffs" data-date="12-13 12:07" data-source="纽约时报">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-13 05:23</span>
-          <span class="news-item-title">最后的中期选举：关于周六路易斯安那州众议院决胜选举的须知事项。</span>
-          <span class="news-item-title-en">The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.</span>
-          <span class="news-value-point">💡 2024 年，特朗普总统在这两个选区均以超过 30 个百分点的优势获胜</span>
+          <span class="news-item-date">12-13 12:07</span>
+          <span class="news-item-title">中期选举以共和党在路易斯安那州众议院决胜轮的胜利告终</span>
+          <span class="news-item-title-en">Midterms End With Republican Victories in Louisiana House Runoffs</span>
+          <span class="news-value-point">💡 两位州议员Gabe Firment和Blake Miguez在共和党占多数的选区击败了民主党的挑战者</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="国土安全部部长的备忘录是在司法部和联邦调查局对如何调查移民执法人员枪击事件感到沮丧之际发布的。" data-title="ICE Claims Authority to Investigate Its Own Shootings" data-date="12-13 02:21" data-source="纽约时报">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-13 02:21</span>
-          <span class="news-item-title">移民和海关执法局声称有权调查其自身的枪击事件</span>
-          <span class="news-item-title-en">ICE Claims Authority to Investigate Its Own Shootings</span>
-          <span class="news-value-point">💡 国土安全部部长的备忘录是在司法部和联邦调查局对如何调查移民执法人员枪击事件感到沮丧之际发布的</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="随着两党开始为后特朗普时代重新定位，华盛顿正进入一个以不确定性和代际更替为标志的两年过渡期。" data-title="‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations" data-date="12-13 01:59" data-source="纽约时报">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-13 01:59</span>
-          <span class="news-item-title">“谁将成为下一任总统？” 总统竞选是几代人以来最开放的一次</span>
-          <span class="news-item-title-en">‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations</span>
-          <span class="news-value-point">💡 随着两党开始为后特朗普时代重新定位，华盛顿正进入一个以不确定性和代际更替为标志的两年过渡期</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="塞尔维亚官员尚未缩小这起致命爆炸的可能原因范围。国防部长表示：“必须确定每个人的责任，无一例外。”" data-title="Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion" data-date="12-12 23:32" data-source="纽约时报">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-12 23:32</span>
-          <span class="news-item-title">塞尔维亚当局不排除爆炸可能是人为破坏所致</span>
-          <span class="news-item-title-en">Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion</span>
-          <span class="news-value-point">💡 塞尔维亚官员尚未缩小这起致命爆炸的可能原因范围</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-12/10747633.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社台北12月12日电 (记者 路梅)2026年“50年代白色恐怖政治受难者追思慰灵大会”(简称“秋祭”)12日在台北马场町纪念公园举行，近五百名受难人家属及各界代表共同缅怀20世纪50年代牺牲的进步人士。" data-title="台北秋祭白色恐怖受难者 冀国家统一、民族团结" data-date="12-12 23:25" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-13/10747721.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社北京12月13日电 12月13日上午，中国国家主席习近平乘专机离开北京，应美国总统特朗普邀请，赴迈阿密出席二十国集团领导人第二十一次峰会。" data-title="习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会" data-date="12-13 11:59" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 23:25</span>
-          <span class="news-item-title">台北秋祭白色恐怖受难者 冀国家统一、民族团结</span>
-          <span class="news-value-point">💡 中新社台北12月12日电 (记者 路梅)2026年“50年代白色恐怖政治受难者追思慰灵大会”(简称“秋祭”)12日在台北马场町纪念公园举行，近五…</span>
+          <span class="news-item-date">12-13 11:59</span>
+          <span class="news-item-title">习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会</span>
+          <span class="news-value-point">💡 中新社北京12月13日电 12月13日上午，中国国家主席习近平乘专机离开北京，应美国总统特朗普邀请，赴迈阿密出席二十国集团领导人第二十一次峰会</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-12/10747629.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="军事科学院国防科技创新研究院研究员常超—— 矢志国防科研，向“无人区”挺进（最美新时代革命军人）" data-title="军事科学院国防科技创新研究院研究员常超" data-date="12-12 23:05" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-13/10747734.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社迈阿密12月12日电 题：从深圳APEC到迈阿密G20：一朵三角梅的“双城记”" data-title="从深圳APEC到迈阿密G20：一朵三角梅的“双城记”" data-date="12-13 11:43" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 23:05</span>
-          <span class="news-item-title">军事科学院国防科技创新研究院研究员常超</span>
-          <span class="news-value-point">💡 军事科学院国防科技创新研究院研究员常超—— 矢志国防科研，向“无人区”挺进（最美新时代革命军人）</span>
+          <span class="news-item-date">12-13 11:43</span>
+          <span class="news-item-title">从深圳APEC到迈阿密G20：一朵三角梅的“双城记”</span>
+          <span class="news-value-point">💡 中新社迈阿密12月12日电 题：从深圳APEC到迈阿密G20：一朵三角梅的“双城记”</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-12/10747587.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="“习近平主席是一个坚定、冷静、务实和可靠的伙伴，只要我们达成一致意见，我们就能确保双方都遵守协议。”在普京、特朗普等外国元首的眼中，习近平主席不仅是一位大国领导人，更是一位值得信任、能够共同合作的朋友。" data-title="我眼中的习主席｜一位可靠的伙伴" data-date="12-12 21:47" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-13/10747728.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="来源：12月11日《新华每日电讯》" data-title="没有平原的贵州，为何遍地是“坝”" data-date="12-13 11:29" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 21:47</span>
-          <span class="news-item-title">我眼中的习主席｜一位可靠的伙伴</span>
-          <span class="news-value-point">💡 “习近平主席是一个坚定、冷静、务实和可靠的伙伴，只要我们达成一致意见，我们就能确保双方都遵守协议</span>
+          <span class="news-item-date">12-13 11:29</span>
+          <span class="news-item-title">没有平原的贵州，为何遍地是“坝”</span>
+          <span class="news-value-point">💡 来源：12月11日《新华每日电讯》</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-12/10747583.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="“二十国集团就宛若一座桥，让大家从四面八方走到了一起。”国家主席习近平曾在G20峰会上以桥为喻，话友谊、谈合作、谋未来。" data-title="大道行丨以桥为喻 读懂G20" data-date="12-12 21:40" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-13/10747725.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="央视网消息(新闻联播)：记者12月12日从国家医保局获悉，2026年全国基本医保基金运行平稳，多项医保惠民政策落地见效，切实减轻群众医药负担。" data-title="医保惠民举措叠加发力 持续减轻百姓医药负担" data-date="12-13 11:21" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 21:40</span>
-          <span class="news-item-title">大道行丨以桥为喻 读懂G20</span>
-          <span class="news-value-point">💡 “二十国集团就宛若一座桥，让大家从四面八方走到了一起</span>
+          <span class="news-item-date">12-13 11:21</span>
+          <span class="news-item-title">医保惠民举措叠加发力 持续减轻百姓医药负担</span>
+          <span class="news-value-point">💡 央视网消息(新闻联播)：记者12月12日从国家医保局获悉，2026年全国基本医保基金运行平稳，多项医保惠民政策落地见效，切实减轻群众医药负担</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-12/10747597.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网拉萨12月12日电 (记者 赵朗)西藏自治区人大工作与理论研究会2026年度研讨会12日在拉萨举行。" data-title="西藏区内外专家学者聚拉萨 共话人大工作与理论研究" data-date="12-12 21:38" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-13/10747671.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="微纪录片｜寻碑 守证" data-title="寻碑 守证" data-date="12-13 11:06" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 21:38</span>
-          <span class="news-item-title">西藏区内外专家学者聚拉萨 共话人大工作与理论研究</span>
-          <span class="news-value-point">💡 中新网拉萨12月12日电 (记者 赵朗)西藏自治区人大工作与理论研究会2026年度研讨会12日在拉萨举行</span>
+          <span class="news-item-date">12-13 11:06</span>
+          <span class="news-item-title">寻碑 守证</span>
+          <span class="news-value-point">💡 微纪录片｜寻碑 守证</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-12/10747596.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网北京12月12日电 (记者 孙自法)史前时期，有眼骨针及其缝纫技术如何在亚欧大陆传播扩散？" data-title="有眼骨针技术如何由亚传欧？研究首次揭示或由冰期人群迁徙推动" data-date="12-12 21:36" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-13/10747706.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="闪评丨军费五年大增54%还要减税？高市政权藏不住的功利算计" data-title="军费五年大增54%还要减税？高市政权藏不住的功利算计" data-date="12-13 10:45" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 21:36</span>
-          <span class="news-item-title">有眼骨针技术如何由亚传欧？研究首次揭示或由冰期人群迁徙推动</span>
-          <span class="news-value-point">💡 中新网北京12月12日电 (记者 孙自法)史前时期，有眼骨针及其缝纫技术如何在亚欧大陆传播扩散</span>
+          <span class="news-item-date">12-13 10:45</span>
+          <span class="news-item-title">军费五年大增54%还要减税？高市政权藏不住的功利算计</span>
+          <span class="news-value-point">💡 闪评丨军费五年大增54%还要减税</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-12/10747568.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社北京12月12日电 据中国国防部网站消息，12月7日至12日，第17期中德高级军官安全政策研讨班在德国举行，双方就国家安全与国防政策、军队建设发展、地区形势与热点问题、双边军事关系等研讨交流，表示将持续加强军事互信，推进防务领域务实合作。(完)" data-title="第17期中德高级军官安全政策研讨班在德国举行" data-date="12-12 21:03" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-13/10747691.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网马尼拉12月13日电 据菲律宾媒体报道，菲律宾大马尼拉地区马拉邦市一居民区12日下午发生大规模火灾，火势迅速蔓延，消防部门将应急响应级别提升至“阿尔法级”。目前暂无人员伤亡报告。" data-title="菲律宾一居民区发生大规模火灾" data-date="12-13 10:42" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 21:03</span>
-          <span class="news-item-title">第17期中德高级军官安全政策研讨班在德国举行</span>
-          <span class="news-value-point">💡 中新社北京12月12日电 据中国国防部网站消息，12月7日至12日，第17期中德高级军官安全政策研讨班在德国举行，双方就国家安全与国防政策、军队…</span>
+          <span class="news-item-date">12-13 10:42</span>
+          <span class="news-item-title">菲律宾一居民区发生大规模火灾</span>
+          <span class="news-value-point">💡 中新网马尼拉12月13日电 据菲律宾媒体报道，菲律宾大马尼拉地区马拉邦市一居民区12日下午发生大规模火灾，火势迅速蔓延，消防部门将应急响应级别提…</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-12/10747567.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月12日电 据法新社报道，据最新初步统计，当地时间12日凌晨在塞尔维亚首都贝尔格莱德郊区发生的军工厂爆炸事故已造成7人死亡，另有1300人受伤。" data-title="外媒：塞尔维亚爆炸事故已致7人死亡 1300人受伤" data-date="12-12 20:44" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-13/10747698.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月13日电 综合报道，美国总统特朗普当地时间12日在社交媒体上发文，再次就中国公民梁杰财遇袭身亡案表态。" data-title="特朗普再谈梁杰财案：必须尽快修改有关美国未成年人犯罪的法律" data-date="12-13 10:24" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 20:44</span>
-          <span class="news-item-title">外媒：塞尔维亚爆炸事故已致7人死亡 1300人受伤</span>
-          <span class="news-value-point">💡 中新网12月12日电 据法新社报道，据最新初步统计，当地时间12日凌晨在塞尔维亚首都贝尔格莱德郊区发生的军工厂爆炸事故已造成7人死亡，另有130…</span>
+          <span class="news-item-date">12-13 10:24</span>
+          <span class="news-item-title">特朗普再谈梁杰财案：必须尽快修改有关美国未成年人犯罪的法律</span>
+          <span class="news-value-point">💡 中新网12月13日电 综合报道，美国总统特朗普当地时间12日在社交媒体上发文，再次就中国公民梁杰财遇袭身亡案表态</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-13/10747686.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="特朗普：梁杰财家属已抵美，将于18日参加葬礼；涉案未成年嫌疑人可能面临的一年半拘禁期限过轻，必须尽快修改有关未成年人犯罪的法律规定" data-title="特朗普：梁杰财家属已抵美，将于18日参加葬礼" data-date="12-13 10:03" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-13 10:03</span>
+          <span class="news-item-title">特朗普：梁杰财家属已抵美，将于18日参加葬礼</span>
+          <span class="news-value-point">💡 特朗普：梁杰财家属已抵美，将于18日参加葬礼</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-13/10747683.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月13日电 综合外媒报道，塞尔维亚看守政府总理马楚特12日表示，当天凌晨在塞首都贝尔格莱德郊区发生的军工厂爆炸事故已造成11人死亡、1772人就医。" data-title="塞尔维亚全国哀悼三天 军工厂爆炸事故已致11死1772伤" data-date="12-13 09:59" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-13 09:59</span>
+          <span class="news-item-title">塞尔维亚全国哀悼三天 军工厂爆炸事故已致11死1772伤</span>
+          <span class="news-value-point">💡 中新网12月13日电 综合外媒报道，塞尔维亚看守政府总理马楚特12日表示，当天凌晨在塞首都贝尔格莱德郊区发生的军工厂爆炸事故已造成11人死亡、1…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-13/10747673.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月13日电 据朝中社12日报道，朝鲜劳动党中央军事委员会委员、党中央委员会第一副部长金正植当天严厉谴责日本危险的扩军增兵活动，并警告称，日本“新型军国主义势力”的先发制人打击能力扩张活动给地区安全形势带来严重冲击。" data-title="朝鲜官员严厉谴责日本扩军活动：冲击地区安全形势" data-date="12-13 09:23" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-13 09:23</span>
+          <span class="news-item-title">朝鲜官员严厉谴责日本扩军活动：冲击地区安全形势</span>
+          <span class="news-value-point">💡 中新网12月13日电 据朝中社12日报道，朝鲜劳动党中央军事委员会委员、党中央委员会第一副部长金正植当天严厉谴责日本危险的扩军增兵活动，并警告称…</span>
         </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
       <span class="category-flag">🤖</span>
       <span class="news-category-title">前沿 AI 模型 & 半导体芯片算力 (模型革新 · 芯片巨头动态)</span>
-      <span class="news-category-count">14 条</span>
+      <span class="news-category-count">12 条</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/041/121.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 13 日消息，七彩虹 (Colorful) 今年 11 月推出了 AMD Socket AM5 平台超频旗舰主板 iGame X870E VULCAN X OC V14。这一型号是原版“火神”iGame X870E VULCAN OC V14 的改款，采用了与 iGame X870E VULCAN W OC V14“白火神”相同的新版 ID 设计。iGame X870E VULCAN X OC V14 的整体规格也与 iGame X870E VULCAN W OC V14 一致：支持双通道 DDR5-10600+MT/s(OC) 内存，5 个 M.2 SSD 插槽中 2 个支持 PCIe Gen5。这款主板具备 2 条 PCIe 插槽，分别支持 Gen5 ×16 和 Ge" data-title="七彩虹推出 iGame X870E VULCAN X OC V14 主板：黑火神改款，强化内存超频" data-date="12-13 12:03" data-source="IT之家">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-13 12:03</span>
+          <span class="news-item-title">七彩虹推出 iGame X870E VULCAN X OC V14 主板：黑火神改款，强化内存超频</span>
+          <span class="news-value-point">💡 IT之家 12 月 13 日消息，七彩虹 (Colorful) 今年 11 月推出了 AMD Socket AM5 平台超频旗舰主板 iGame…</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/041/063.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 13 日消息，当地时间周六，OpenAI 公布了对十多个长期悬而未决的数学问题的解决方案，进一步扩充了这家 AI 巨头宣称已攻克的重大数学谜题名单。OpenAI 表示，其模型在本次发布中解决的问题包括广义黎曼猜想（extended Riemann Hypothesis）和数论方程。尽管 Anthropic 公司的数学家莱文特 · 阿尔珀格（Levent Alpöge）曾在 11 月解决过黎曼猜想，但 OpenAI 称，他们现在用另一种方法解决了该问题。IT之家注意到，OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）在社交平台 X 上转发了研究负责人丹 · 罗伯茨（Dan Roberts）关于新解决方案的声明，并配文：“享受吧！”（enjoy!）OpenA" data-title="OpenAI 称用内部模型解决了多个数学难题，含广义黎曼猜想新证明" data-date="12-13 07:08" data-source="IT之家">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -305,27 +309,6 @@ title: 热点新闻
           <span class="news-item-title">AI 代理使用从显示器固件中提取的私钥破解 HDMI 视频加密，截获并录制 4K Netflix 视频</span>
           <span class="news-item-title-en">AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video</span>
           <span class="news-value-point">💡 Xusheng Li 破解了 HDCP 2.x 拷贝保护，在 303 台显示器的公用固件中留下了 12 个私钥，其中包括三星和 LG 的显示器</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/516713.html" target="_blank" rel="noopener" data-cat="keji" data-summary="机器人必须及时应对变化" data-title="通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027" data-date="12-12 12:21" data-source="量子位">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-12 12:21</span>
-          <span class="news-item-title">通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027</span>
-          <span class="news-value-point">💡 机器人必须及时应对变化</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/516705.html" target="_blank" rel="noopener" data-cat="keji" data-summary="从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”" data-title="听懂，正在成为端侧智能的“第一瓶颈”" data-date="12-12 10:52" data-source="量子位">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-12 10:52</span>
-          <span class="news-item-title">听懂，正在成为端侧智能的“第一瓶颈”</span>
-          <span class="news-value-point">💡 从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/516677.html" target="_blank" rel="noopener" data-cat="keji" data-summary="把自家生态整闭环了…" data-title="京东这个Personal Agent，已经进化到替我尽孝了" data-date="12-12 10:40" data-source="量子位">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-12 10:40</span>
-          <span class="news-item-title">京东这个Personal Agent，已经进化到替我尽孝了</span>
-          <span class="news-value-point">💡 把自家生态整闭环了…</span>
         </a>
   </div>
   <div class="news-category">
@@ -459,124 +442,115 @@ title: 热点新闻
       <span class="news-category-title">综合要闻 & 社会动态 (文化社会 · 环保教育 · 历史人文)</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.skysports.com/golf/news/12040/13623053/grant-thornton-invitational-lottie-woad-and-alex-fitzpatrick-tie-foursomes-record-to-take-three-shot-lead-in-mixed-team-event" target="_blank" rel="noopener" data-cat="zonghe" data-summary="英国组合亚历克斯·菲茨帕特里克（Alex Fitzpatrick）和洛蒂·沃德（Lottie Woad）在最后七个洞打出低于标准杆七杆的成绩，以低于标准杆八杆的64杆追平四人赛纪录，并在格兰特·桑顿邀请赛（Grant Thornton Invitational）上取得三杆领先。" data-title="Woad and Fitzpatrick tie foursomes record for three-shot lead in mixed team event" data-date="12-13 07:14" data-source="天空体育">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-13/10747749.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="入冬以来，不少网友晒出自己打到“臭车”的经历：车门一开，迎面而来的往往不是暖风，而是一股说不清道不明的味道。为了躲开它，还有人总结出“自救指南”：上车前先看司机评价，上车后礼貌沟通开窗。" data-title="北京专项整治网约车“臭车” 从只罚到奖惩并举 能否破解老难题？" data-date="12-13 12:17" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-13 07:14</span>
-          <span class="news-item-title">沃德和菲茨帕特里克在混合团体赛中以三杆领先的优势平了四人组的纪录</span>
-          <span class="news-item-title-en">Woad and Fitzpatrick tie foursomes record for three-shot lead in mixed team event</span>
-          <span class="news-value-point">💡 英国组合亚历克斯·菲茨帕特里克（Alex Fitzpatrick）和洛蒂·沃德（Lottie Woad）在最后七个洞打出低于标准杆七杆的成绩，以…</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-13 12:17</span>
+          <span class="news-item-title">北京专项整治网约车“臭车” 从只罚到奖惩并举 能否破解老难题？</span>
+          <span class="news-value-point">💡 入冬以来，不少网友晒出自己打到“臭车”的经历：车门一开，迎面而来的往往不是暖风，而是一股说不清道不明的味道</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/061.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 13 日消息，亚马逊（Amazon）、Wing、Zipline 等公司在 2026 年将配送无人机业务扩展至全美各地，与此同时，美国联邦航空管理局（FAA）收到的噪音投诉量比去年增加了近 300 起。由社区主导的无人机追踪服务 DroneAware 的创始人丹尼尔 · 泰勒（Daniel Taylor）在接受 Ars Technica 采访时表示，正是配送无人机的出现，促使一些社区主动搭建接收器并将其加入 DroneAware 网络。泰勒还透露了该网络探测到的各大运营商无人机数量等内部信息。随着无人机配送业务的扩张，FAA 在 2026 年前九个月共收到 449 起无人机噪音投诉，而 2025 年全年仅为 165 起。尽管 FAA 并未区分无人机的具体类型，但从 FAA" data-title="美国配送无人机大规模扩张，居民噪音投诉量激增" data-date="12-13 07:01" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-13 07:01</span>
-          <span class="news-item-title">美国配送无人机大规模扩张，居民噪音投诉量激增</span>
-          <span class="news-value-point">💡 IT之家 12 月 13 日消息，亚马逊（Amazon）、Wing、Zipline 等公司在 2026 年将配送无人机业务扩展至全美各地，与此同…</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/060.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 13 日消息，据外媒 carbuzz 报道，电动汽车制造商极星（Polestar）现已正式结束旗下首款纯电动车型极星 2 的生产，官方计划于 2027 年正式发布新一代极星 2。极星 CEO 迈克尔 · 洛舍勒表示“极星 2 一直是我们业务的基石，帮助极星成长为今天的品牌”。不过他并未透露新车的具体信息，仅确认其计划于 2027 年推出。值得注意的是，新一代极星 2 尚未正式亮相，其车型规划此前就经历过一番调整。2024 年，极星曾宣布将由极星 7 接替极星 2。与采用五门掀背车设计的极星 2 不同，极星 7 定位为传统跨界 SUV，原计划在沃尔沃位于斯洛伐克的新工厂投产。直到 2025 年底，极星才确认这款继任车型最终仍将沿用极星 2 的名称。洛舍勒没有透露新车将采用何" data-title="极星旗下首款纯电动车型 Polestar 2 停产，CEO 预热新一代车型将于 2027 年推出" data-date="12-13 07:00" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/041/123.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 13 日消息，漫步者旗下 HECATE G2 MAX 无线版头戴式电竞耳机现已在京东发售，定价为 221 元，部分地区国补后低至 199 元。京东漫步者 HECATE G2 MAX 耳机 221 元直达链接该耳机提供三种配色可选，整体重量 260g，耳机采用铝合金头梁与耐水解蛋白皮耳罩，匹配 2.5D 转轴，支持 37.5° 夹角、20° 水平摆动及 9 档调节。该耳机搭载 60mm PEN 振膜单元，获 Hi-Res 认证。支持 THX 空间音效、7.1.4 声道定位、AI 降噪、EQ 调节。内置四款主流 FPS 游戏频响曲线。耳机内置 2000mAh 电池，在 50% 音量下蓝牙续航约 252 小时，2.4G 模式约 171 小时。IT之家附产品参数：" data-title="漫步者 HECATE G2 MAX 无线版头戴式电竞耳机发售：60mm 动圈、2000mAh 电池，221 元" data-date="12-13 12:13" data-source="IT之家">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-13 07:00</span>
-          <span class="news-item-title">极星旗下首款纯电动车型 Polestar 2 停产，CEO 预热新一代车型将于 2027 年推出</span>
-          <span class="news-value-point">💡 IT之家 12 月 13 日消息，据外媒 carbuzz 报道，电动汽车制造商极星（Polestar）现已正式结束旗下首款纯电动车型极星 2 的…</span>
+          <span class="news-item-date">12-13 12:13</span>
+          <span class="news-item-title">漫步者 HECATE G2 MAX 无线版头戴式电竞耳机发售：60mm 动圈、2000mAh 电池，221 元</span>
+          <span class="news-value-point">💡 IT之家 12 月 13 日消息，漫步者旗下 HECATE G2 MAX 无线版头戴式电竞耳机现已在京东发售，定价为 221 元，部分地区国补后…</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-dawah-center-grief.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="周六，伊斯兰宣教中心的成员聚集在一起祈祷，穆斯林领袖呼吁采取紧急行动来应对仇视伊斯兰教的行为。" data-title="Milwaukee Muslims Mourn After Shooting at Mosque" data-date="12-13 06:59" data-source="纽约时报">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-13/10747742.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="眼下正是冬小麦、冬油菜等作物越冬管护关键期。近期多地迎来降温雨雪天气，作物越冬有何影响？农户又该如何科学管护？" data-title="降温雨雪频繁 田间作物如何科学管护？" data-date="12-13 11:54" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-13 11:54</span>
+          <span class="news-item-title">降温雨雪频繁 田间作物如何科学管护？</span>
+          <span class="news-value-point">💡 眼下正是冬小麦、冬油菜等作物越冬管护关键期</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/041/120.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 13 日消息，据国家网络安全通报中心通报，近日，TeamViewer 披露了一项严重安全漏洞（CVE-2026-125690），攻击者无需身份认证即可通过网络在受影响的设备上执行任意代码。国家网络安全通报中心提到，TeamViewer 远程控制软件在全球部署广泛，常用于远程运维场景，极易成为网络攻击的重点目标。IT之家附漏洞安全风险分析、风险防范建议如下：一、漏洞安全风险分析（一）漏洞位于客户端，影响终端数量庞大。该漏洞影响 TeamViewer Remote、Tensor 和 ONE 三条客户端产品线，涵盖 Windows、macOS、Linux 桌面端（含完整客户端、Host、QuickSupport、便携版及 Windows ARM 版本）、Android 和 iO" data-title="国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警" data-date="12-13 11:54" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-13 11:54</span>
+          <span class="news-item-title">国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警</span>
+          <span class="news-value-point">💡 IT之家 12 月 13 日消息，据国家网络安全通报中心通报，近日，TeamViewer 披露了一项严重安全漏洞（CVE-2026-125690…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-13/10747741.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="近日，AI续写经典影视剧成为社交平台的热门话题。B站一位UP主以“如果《我爱我家》在2026年拍摄”为设定，用AI续写了原剧第121、122集，把新式养生骗局、网络直播等当下议题放进视频中，视频播放量突破百万；更早之前，另一位UP主用AI补拍了《爱情公寓》里“关谷悠悠婚礼”的剧情，播放量超过1500万。" data-title="AI续写经典剧集引发热议 是否涉及侵权 边界在哪里？" data-date="12-13 11:50" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-13 11:50</span>
+          <span class="news-item-title">AI续写经典剧集引发热议 是否涉及侵权 边界在哪里？</span>
+          <span class="news-value-point">💡 近日，AI续写经典影视剧成为社交平台的热门话题</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-13/10747740.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="12月14日至15日，二十国集团(G20)领导人第二十一次峰会将在美国迈阿密举行，主会场设在迈阿密西郊的特朗普多拉尔高尔夫俱乐部。这一无数高球名将挥杆竞技的场地，即将迎来一场关乎全球经济的重要对话。" data-title="从“蓝魔”到G20：多拉尔球场，将迎来“大场面”" data-date="12-13 11:46" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-13 11:46</span>
+          <span class="news-item-title">从“蓝魔”到G20：多拉尔球场，将迎来“大场面”</span>
+          <span class="news-value-point">💡 12月14日至15日，二十国集团(G20)领导人第二十一次峰会将在美国迈阿密举行，主会场设在迈阿密西郊的特朗普多拉尔高尔夫俱乐部</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/041/119.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 13 日消息，开发者“雪之下雪乃 official_”和“白洲アズサ_Trinity”在B站发布视频，称成功为小米 YU7 后排控制屏解锁 BL 锁，并获得了 Root 权限。开发者还利用 DevCheck Pro 应用展示了该设备硬件规格细节，该机配备一块 1584 × 712 分辨率 60Hz 面板，搭载联发科 MediaTek Helio G81-Ultra 处理器，提供 4GB RAM 和 64GB 存储空间。公开信息显示，小米 YU7 后排控制屏采用类似智能手机的可拆卸掌上形态设计，方便乘客随时取下顺手操作。主要集成了空调调节、座椅控制、音乐播放、导航设定等车控能力，让后排乘客无需依赖前排即可自主管理座舱环境与行程信息。" data-title="开发者成功为小米 YU7 汽车后排控制屏解锁 BL 锁，并获得 Root 权限" data-date="12-13 11:44" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-13 11:44</span>
+          <span class="news-item-title">开发者成功为小米 YU7 汽车后排控制屏解锁 BL 锁，并获得 Root 权限</span>
+          <span class="news-value-point">💡 IT之家 12 月 13 日消息，开发者“雪之下雪乃 official_”和“白洲アズサ_Trinity”在B站发布视频，称成功为小米 YU7 …</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c60md77jgkwlo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zonghe" data-summary="至少84个城市在周六（12月12日）举行了集会，共超过100场，示威者要求追究杀害梁杰财的责任，并改善公共安全。" data-title="美国多地举行悼念集会，遇害厨师梁杰财的家人呼吁团结" data-date="12-13 11:35" data-source="BBC">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-13 11:35</span>
+          <span class="news-item-title">美国多地举行悼念集会，遇害厨师梁杰财的家人呼吁团结</span>
+          <span class="news-value-point">💡 至少84个城市在周六（12月12日）举行了集会，共超过100场，示威者要求追究杀害梁杰财的责任，并改善公共安全</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/041/116.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 13 日消息，博主 @一线机哥 昨日在微博抛出疑问“魅族和 Flyme 分家了，魅族如果出手机要用 Flyme 系统是不是还要交钱？”业内人士 @甲叔是正经叔 发文透露：“一直是要交钱的。记得以前买魅族手机开票都是两个产品的事情吗？”值得一提的是，魅族科技在 12 月 8 日正式官宣了魅蓝 30 新机，搭载 Helio G99 处理器、配备 6.56 英寸高刷护眼屏，12 月 12 日开启全款预售，首发 899 元起。参考IT之家此前报道，该机宣传图中并未显示 Flyme 系统页面。目前，魅族京东自营旗舰店客服已确认，魅蓝 30 并未搭载 Flyme 系统。" data-title="业内人士称魅族手机用 Flyme 系统一直需要交钱" data-date="12-13 11:35" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-13 11:35</span>
+          <span class="news-item-title">业内人士称魅族手机用 Flyme 系统一直需要交钱</span>
+          <span class="news-value-point">💡 IT之家 12 月 13 日消息，博主 @一线机哥 昨日在微博抛出疑问“魅族和 Flyme 分家了，魅族如果出手机要用 Flyme 系统是不是还…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-13/10747720.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新社北京12月13日电 题：罗伟章谈《四千里》：记住，是为了不让悲剧重演" data-title="罗伟章谈《四千里》：记住，是为了不让悲剧重演" data-date="12-13 11:09" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-13 11:09</span>
+          <span class="news-item-title">罗伟章谈《四千里》：记住，是为了不让悲剧重演</span>
+          <span class="news-value-point">💡 中新社北京12月13日电 题：罗伟章谈《四千里》：记住，是为了不让悲剧重演</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-13/10747719.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新社北京12月13日电 (记者 李百加)2026“光影同舟”两岸电影共创汇12日在北京举行。近200位两岸影视业者齐聚一堂，盘点年度交流成果。" data-title="两岸电影交流“年终复盘”：台片引进大陆数量回升" data-date="12-13 11:07" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-13 11:07</span>
+          <span class="news-item-title">两岸电影交流“年终复盘”：台片引进大陆数量回升</span>
+          <span class="news-value-point">💡 中新社北京12月13日电 (记者 李百加)2026“光影同舟”两岸电影共创汇12日在北京举行</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="在今年发生的几起枪击事件中，介入并试图阻止暴力行为的不是专业的执法人员，而是手持武器的旁观者。" data-title="Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting" data-date="12-13 11:05" data-source="纽约时报">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-13 06:59</span>
-          <span class="news-item-title">密尔沃基穆斯林为清真寺枪击事件哀悼</span>
-          <span class="news-item-title-en">Milwaukee Muslims Mourn After Shooting at Mosque</span>
-          <span class="news-value-point">💡 周六，伊斯兰宣教中心的成员聚集在一起祈祷，穆斯林领袖呼吁采取紧急行动来应对仇视伊斯兰教的行为</span>
+          <span class="news-item-date">12-13 11:05</span>
+          <span class="news-item-title">清真寺的志愿保安是阻止枪击事件的最新路人</span>
+          <span class="news-item-title-en">Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting</span>
+          <span class="news-value-point">💡 在今年发生的几起枪击事件中，介入并试图阻止暴力行为的不是专业的执法人员，而是手持武器的旁观者</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/059.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 13 日消息，天马微电子官方宣布，截至 2026 年 11 月底，天马天工屏的旗舰用户已突破 1500 万，OPPO、荣耀、vivo、小米等多款旗舰相继搭载。据介绍，2025 年 9 月，天马高端 OLED 技术品牌正式发布，核心落地真 1nit 极暗显示，兼顾暗光舒适与画面通透。2026 年 3 月，天工屏迭代推出 U9 Pro 护眼基材：高频 PWM 调光、千分级 Gamma 校准、AI Demura 像素补偿，优化暗光、低亮度场景的视觉舒适度。2026 年 6 月，天马联合中国标准化研究院启动《健康显示人因研究》；2026 年 8 月，天工屏 2.0 正式发布，首发 N1 原色光谱发光材料，硬件原生实现 95% BT.2020 广色域。IT之家注意到，OPPO Fi" data-title="天马天工屏用户突破 1500 万，覆盖 OPPO、荣耀、vivo、小米等旗舰机型" data-date="12-13 06:57" data-source="IT之家">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-13/10747679.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="加号有“渠道”，考证有“套路”？" data-title="加号有“渠道”，考证有“套路”？陪诊市场乱象仍存" data-date="12-13 09:42" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-13 06:57</span>
-          <span class="news-item-title">天马天工屏用户突破 1500 万，覆盖 OPPO、荣耀、vivo、小米等旗舰机型</span>
-          <span class="news-value-point">💡 IT之家 12 月 13 日消息，天马微电子官方宣布，截至 2026 年 11 月底，天马天工屏的旗舰用户已突破 1500 万，OPPO、荣耀、…</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-13 09:42</span>
+          <span class="news-item-title">加号有“渠道”，考证有“套路”？陪诊市场乱象仍存</span>
+          <span class="news-value-point">💡 加号有“渠道”，考证有“套路”</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/058.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 13 日消息，Rockstar 可能要到 2027 年夏季甚至更晚才会推出新一代《GTA Online》。这一消息令部分玩家感到失望，但也有不少玩家更希望 Rockstar 为《GTA 6》推出单人剧情 DLC。对此，在《GTA 6》中饰演毒品交易角色 Raymond 的 Jaime Lincoln Smith 在接受内容创作者 andersonburak 采访时，对此进行了讨论。Smith 透露，自己在大约 3 年时间里参与了 7 次配音录制。相比之下，饰演主角 Jason 和 Lucia 的演员在游戏正式推出前，参与项目的时间长达约 7 年。考虑到 Raymond 在游戏主线剧情中的戏份相对有限，这样的录制工作量仍有些出人意料。采访中，Smith 还被问及 San4S" data-title="《GTA6》演员：如果 Rockstar 延后新版《GTAOL》上线时间，开发团队有望获得更多精力投入单人 DLC" data-date="12-13 06:53" data-source="IT之家">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-13/10747678.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="听到“冰淇淋小番茄”，您想尝一口吗？最近，这种口感软糯绵密、吃起来像冰激凌一样的小番茄在社交媒体上火了，光听名字就让人忍不住想试试。其实，如今市面上的小番茄早已琳琅满目，颜色五花八门，口感也越来越丰富。" data-title="“冰淇淋小番茄”走红网络 味道如何 育种家们都做了什么" data-date="12-13 09:34" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-13 06:53</span>
-          <span class="news-item-title">《GTA6》演员：如果 Rockstar 延后新版《GTAOL》上线时间，开发团队有望获得更多精力投入单人 DLC</span>
-          <span class="news-value-point">💡 IT之家 12 月 13 日消息，Rockstar 可能要到 2027 年夏季甚至更晚才会推出新一代《GTA Online》</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-13 09:34</span>
+          <span class="news-item-title">“冰淇淋小番茄”走红网络 味道如何 育种家们都做了什么</span>
+          <span class="news-value-point">💡 听到“冰淇淋小番茄”，您想尝一口吗</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/056.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 13 日消息，尽管微软 XBOX 近年来经历了多轮裁员和管理层调整，但直到今年 2 月，Asha Sharma 才正式接任 XBOX CEO，Matt Booty 则出任首席内容官（CCO）。上任后，两人迅速推出一系列重大举措，试图扭转 XBOX 主机业务及旗下庞大游戏工作室体系面临的困境。不过，根据外媒 Vertical Slice 透露，近期一份泄露的内部调查结果显示，XBOX 员工对品牌未来仍保持一定信心，但对管理层的信任度似乎正在持续下降。据报道，相应内部调查问卷提供了一系列问题，员工需要按照从“非常不同意”到“非常同意”的等级进行回答。微软会对这些回答进行量化处理，将最负面的评价设为 0 分，最积极的评价设为 100 分，以此衡量员工对公司的整体看法。从此次泄露" data-title="微软 XBOX 部门内部调查问卷泄露：员工对管理层信任度持续下降" data-date="12-13 06:45" data-source="IT之家">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-13/10747677.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中国天气网讯 未来三天(12月13日至15日)，中东部仍有大范围雨雪冰冻天气，雪线将继续南压，可至湖南中部至贵州东部，局地降雪量同期罕见，具有一定极端性，公众需关注预警预报，外出注意交通安全。同时，大部地区气温持续走低，南北方气温将大面积创新低，河南、湖北、陕西气温将接近或跌破历史极值，需加强保暖措施。" data-title="中东部雨雪冰冻天气持续影响 12月中旬大部气温将处于偏低状态" data-date="12-13 09:31" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-13 06:45</span>
-          <span class="news-item-title">微软 XBOX 部门内部调查问卷泄露：员工对管理层信任度持续下降</span>
-          <span class="news-value-point">💡 IT之家 12 月 13 日消息，尽管微软 XBOX 近年来经历了多轮裁员和管理层调整，但直到今年 2 月，Asha Sharma 才正式接任 …</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps" target="_blank" rel="noopener" data-cat="zonghe" data-summary="随着越来越多的派送无人机投入使用，噪音投诉也越来越多，人们正在制作自己的无人机追踪器，以显示无人机飞过他们家上空的频率。" data-title="FAA drone noise complaints triple as residents build devices to track obnoxious &#39;flying leaf blower&#39; delivery drones" data-date="12-13 05:05" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-13 05:05</span>
-          <span class="news-item-title">随着居民制造设备来追踪令人厌恶的“飞行吹叶机”派送无人机，美国联邦航空管理局（FAA）收到的无人机噪音投诉增加了两倍。</span>
-          <span class="news-item-title-en">FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones</span>
-          <span class="news-value-point">💡 随着越来越多的派送无人机投入使用，噪音投诉也越来越多，人们正在制作自己的无人机追踪器，以显示无人机飞过他们家上空的频率</span>
-        </a>
-        <a class="news-item" href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/" target="_blank" rel="noopener" data-cat="zonghe" data-summary="该新闻表面上与对Mercor在中国业务的指控无关。" data-title="Google may have paused its work with data labeling startup Mercor" data-date="12-13 04:50" data-source="TechCrunch">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">12-13 04:50</span>
-          <span class="news-item-title">谷歌可能已暂停与数据标注初创公司Mercor的合作</span>
-          <span class="news-item-title-en">Google may have paused its work with data labeling startup Mercor</span>
-          <span class="news-value-point">💡 该新闻表面上与对Mercor在中国业务的指控无关</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="恐吓和袭击的鼓点与美国穆斯林生活的新时代不谋而合。" data-title="Fears Loom Among American Muslims After Mosque Shooting in Milwaukee" data-date="12-13 04:33" data-source="纽约时报">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-13 04:33</span>
-          <span class="news-item-title">密尔沃基清真寺枪击案后，美国穆斯林人心惶惶</span>
-          <span class="news-item-title-en">Fears Loom Among American Muslims After Mosque Shooting in Milwaukee</span>
-          <span class="news-value-point">💡 恐吓和袭击的鼓点与美国穆斯林生活的新时代不谋而合</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/monitors/gaming-monitors/grab-a-27-inch-280-hz-tandem-oled-gaming-monitor-for-usd250-off-asus-rog-strix-xg27aqwmg-gets-a-huge-discount" target="_blank" rel="noopener" data-cat="zonghe" data-summary="这款适用于华硕的 27 英寸 QHD OLED 显示器具有 280Hz 的刷新率、0.03 毫秒的响应时间和令人印象深刻的 HDR 性能。" data-title="Grab a 27-inch 280 Hz Tandem OLED gaming monitor for $250 off" data-date="12-13 03:40" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-13 03:40</span>
-          <span class="news-item-title">27英寸280Hz双OLED电竞显示器立减250美元</span>
-          <span class="news-item-title-en">Grab a 27-inch 280 Hz Tandem OLED gaming monitor for $250 off</span>
-          <span class="news-value-point">💡 这款适用于华硕的 27 英寸 QHD OLED 显示器具有 280Hz 的刷新率、0.03 毫秒的响应时间和令人印象深刻的 HDR 性能</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage" target="_blank" rel="noopener" data-cat="zonghe" data-summary="希捷已经承诺了其预计在未来四个季度将生产的硬盘容量，但它仍将以更高的价格提供额外的产量，以衡量客户需求。" data-title="Seagate has sold out all of next year&#39;s HDD supply, keeps raising prices to test demand and still hasn&#39;t hit a price ceiling" data-date="12-13 03:05" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-13 03:05</span>
-          <span class="news-item-title">希捷已售罄明年的所有硬盘供应，不断提价以测试需求，且仍未达到价格上限</span>
-          <span class="news-item-title-en">Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling</span>
-          <span class="news-value-point">💡 希捷已经承诺了其预计在未来四个季度将生产的硬盘容量，但它仍将以更高的价格提供额外的产量，以衡量客户需求</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte" target="_blank" rel="noopener" data-cat="zonghe" data-summary="钢化玻璃屏幕保护膜是我强烈推荐给每位任天堂Switch 2机主为数不多的必备品之一。事实上，应优先考虑尽快在游戏机的屏幕上贴上一块，以避免意外划伤。为了测试……" data-title="I tested a bunch of Switch 2 screen protectors, and these are the best" data-date="12-13 02:00" data-source="The Verge">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-13 02:00</span>
-          <span class="news-item-title">我测试了一大堆 Switch 2 屏幕保护膜，这些是最好的</span>
-          <span class="news-item-title-en">I tested a bunch of Switch 2 screen protectors, and these are the best</span>
-          <span class="news-value-point">💡 钢化玻璃屏幕保护膜是我强烈推荐给每位任天堂Switch 2机主为数不多的必备品之一</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds" target="_blank" rel="noopener" data-cat="zonghe" data-summary="加密钱包制造商Ledger已确认，其比特币应用旧版本存在一个漏洞，导致使用Taproot地址的用户面临安全风险。该公司在X上发帖称：如果您使用比特币Taproot（bc1p），并且曾使用" data-title="Ledger tells Taproot users to move funds" data-date="12-13 01:20" data-source="The Verge">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-13 01:20</span>
-          <span class="news-item-title">Ledger建议Taproot用户转移资金</span>
-          <span class="news-item-title-en">Ledger tells Taproot users to move funds</span>
-          <span class="news-value-point">💡 加密钱包制造商Ledger已确认，其比特币应用旧版本存在一个漏洞，导致使用Taproot地址的用户面临安全风险</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/video-games/pc-gaming/free-game-claimer-browser-extension-claims-free-games-automatically-on-steam-epic-gog-and-more-runs-in-chrome-and-firefox-without-asking-for-credentials" target="_blank" rel="noopener" data-cat="zonghe" data-summary="GitHub用户spin311开发了这款工具，用于自动领取免费的Epic Games游戏，并决定与全世界分享。" data-title="Free Game Claimer browser extension claims free games automatically on Steam, Epic, GOG, and more" data-date="12-13 00:40" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-13 00:40</span>
-          <span class="news-item-title">Free Game Claimer 浏览器扩展程序可自动在 Steam、Epic、GOG 等平台上领取免费游戏</span>
-          <span class="news-item-title-en">Free Game Claimer browser extension claims free games automatically on Steam, Epic, GOG, and more</span>
-          <span class="news-value-point">💡 GitHub用户spin311开发了这款工具，用于自动领取免费的Epic Games游戏，并决定与全世界分享</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-13 09:31</span>
+          <span class="news-item-title">中东部雨雪冰冻天气持续影响 12月中旬大部气温将处于偏低状态</span>
+          <span class="news-value-point">💡 中国天气网讯 未来三天(12月13日至15日)，中东部仍有大范围雨雪冰冻天气，雪线将继续南压，可至湖南中部至贵州东部，局地降雪量同期罕见，具有一…</span>
         </a>
   </div>
 </div>
 <script defer src="{{ "/assets/js/news-feed.js" | relative_url }}"></script>
 
 
-<p class="news-updated">🕐 抓取更新于 2026-12-13 07:17（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
+<p class="news-updated">🕐 抓取更新于 2026-12-13 12:44（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
