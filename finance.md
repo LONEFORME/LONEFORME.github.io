@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6838</span>
+      <span class="ticker-price ticker-up">6.6863</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 05:17:57（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 07:01:45（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,729.70 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +47.00 (+1.28%)</span>
+      <span class="ticker-price ticker-up">$3,731.12 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change up">▲ +1.42 (+0.04%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 05:55:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 07:01:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$84.43 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -5.75 (-6.37%)</span>
+      <span class="ticker-price ticker-down">$84.74 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -0.03 (-0.03%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 06:59:49（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 07:01:41（非实时）</div>
   </div>
 </div>
 
@@ -437,97 +437,19 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">15 条精选资讯</span>
+      <span class="news-category-count">2 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.ithome.com/1/041/252.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 13 日消息，据央视新闻 12 月 12 日报道，记者从中国石油获悉，由我国牵头制定的全球首个煤层气行业评价国际标准《煤层气可采性评价方法》正式发布，填补了煤层气可采性评价标准的空白。报道称，此次发布的标准按“富集 — 高产 — 效益”三个层级，从煤储层禀赋、开发工程条件两大维度设置 9 项量化指标，明确各参数的取值界限与算法，实现储层、潜力、效益一体化评价。据介绍，煤层气俗称煤矿瓦斯，主要成分为甲烷。过去，它是煤矿井下的安全隐患；如今，提前抽采出来，就是优质的清洁能源。中国石油华北油田勘探开发研究院高级专家刘忠表示，标准依托国家重大专项与煤层气先导试验基地，通过华北油田技术攻关，形成了覆盖多种煤阶的煤层气评价技术，并建成国内最大中浅层煤层气田，为煤层气标准制定提供了实践" data-title="我国牵头制定煤层气可采性评价国际标准发布，填补全球空白" data-date="12-13 22:28" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-13 22:28</span>
-          <span class="news-item-title">我国牵头制定煤层气可采性评价国际标准发布，填补全球空白</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/248.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 13 日消息，12 月 9 日，成都九霄云行航空科技有限公司（以下简称“九霄云行”）在第十六届中国航展期间对外公布了其超音速及动力系统研制规划，明确“动力先行、先货后客”的发展路线，首架技术验证机计划 2027 年开展首飞。据介绍，今年 7 月，企业自主研制的九霄系列发动机完成 120 秒地面长时间点火试验，试验过程中发动机工作稳定，主要参数达到预期。地面长时点火是检验动力系统持续工作能力的基础环节，企业已经留存完整试验记录，相关性能指标仍有待后续飞行试验进一步验证。▲ 宣传视频截图，下同IT之家从官方介绍获悉，超音速动力研发技术壁垒较高，相比亚音速航空发动机，超音速动力需要覆盖起飞、加速、超音速巡航的宽速域工况，对运行稳定性提出更高要求。九霄云行公布的研制路线显示，企业" data-title="九霄云行公布超音速研制规划，首架技术验证机计划 2027 年首飞" data-date="12-13 21:39" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-13 21:39</span>
-          <span class="news-item-title">九霄云行公布超音速研制规划，首架技术验证机计划 2027 年首飞</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-13/10748008.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月13日电 (记者 周昕)由中国外交部主办的第三期经济、社会及文化权利人才研修班学员13日参访北京市双智城市创新示范区运营中心。受访外方学员表示，中国通过科技创新保障民众安全便捷出行，相关经验可为其他国家提供有益借鉴。" data-title="科技赋能出行权利 外方学员体验北京无人驾驶" data-date="12-13 21:15" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-13 21:15</span>
-          <span class="news-item-title">科技赋能出行权利 外方学员体验北京无人驾驶</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-13/10747997.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="【理响中国】推动经济持续向新向优向好发展" data-title="推动经济持续向新向优向好发展" data-date="12-13 21:14" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-13 21:14</span>
-          <span class="news-item-title">推动经济持续向新向优向好发展</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-13/10748009.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="近日，美国经济学家、马萨诸塞大学阿默斯特分校荣休教授理查德·沃尔夫在接受美国知名社交媒体博主、地缘政治分析师赛勒斯·詹森采访时表示，中国取得的成就前所未有。对于全球南方国家而言，中国的发展道路具有借鉴意义。" data-title="美国经济学家：中国取得的成就前所未有" data-date="12-13 21:10" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-13 21:10</span>
-          <span class="news-item-title">美国经济学家：中国取得的成就前所未有</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-13/10747948.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网兰州12月13日电 (记者 冯志军 高莹)黄河湿地成为候鸟栖息地，大天鹅、黑鹳等珍稀鸟类的监测频次逐年提升；发展软儿梨、白凤桃、核桃等特色林果和林下经济，带动生态旅游；推进林业碳票、国际核证碳汇项目，生态价值转化取得突破……地处黄土高原、黄河之滨的兰州，近年立足半干旱气候禀赋，深耕黄河上游生态保护修复。" data-title="干旱城市如何变绿？兰州探索从“增量”向“提质”转型" data-date="12-13 20:14" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-13 20:14</span>
-          <span class="news-item-title">干旱城市如何变绿？兰州探索从“增量”向“提质”转型</span>
-        </a>
         <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="随着中国经济增长放缓，对大学毕业生来说，学历能带来更好生活的信念正逐渐瓦解。" data-title="投了500份求职申请仍没回音：中国顶尖大学优异生的求职之战" data-date="12-13 18:23" data-source="BBC">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
           <span class="news-item-date">12-13 18:23</span>
           <span class="news-item-title">投了500份求职申请仍没回音：中国顶尖大学优异生的求职之战</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/118.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 13 日消息，据 《EVE Online》官网于 12 月 11 日发布的安全公告，12 月 5 日有第三方从开发商的一个网站取得了登录服务的内部凭据，并用它批量拉取账号信息，开发商 12 月 9 日才发现，当天封堵漏洞并更换凭据。用户的密码和付款信息未涉及其中，官方也称没有发现账号被登录，也没看到角色、资产或 ISK （EVE Online 里的游戏货币，全称 InterStellar Kredits）被人动过，但大多数账户的电子邮件地址、账户用户名与角色名，以及 2019 年 6 月前创建的某些账户的全名与出生日期都被抓取。第三方拿到数据后，可以建立角色、角色所属的账户、电子邮件地址甚至是用户的真实姓名之间的关联，这些信息可能会被利用来进行网络钓鱼，以尝试进入用户的账" data-title="《EVE Online》游戏承认凭据外泄：账号没被盗，但玩家个人信息可能会被用于钓鱼" data-date="12-13 11:41" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-13 11:41</span>
-          <span class="news-item-title">《EVE Online》游戏承认凭据外泄：账号没被盗，但玩家个人信息可能会被用于钓鱼</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/117.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 13 日消息，嵌入式与边缘计算企业凌华科技 (ADLINK) 近日在其官网上线了工业级 Q970 商用主板 AmITX-NVL-WV 的早期页面。这一产品支持 &quot;Nova Lake S&quot; 处理器。▲ 原图即模糊AmITX-NVL-WV 采用标准 Mini-ITX 板型，提供 2 个 DDR5-8000 CSO-DIMM 内存插槽，具备 1 条 PCIe Gen5 ×16、1 个 M.2 2280 (PCIe Gen5 ×4)，另可通过 50-Pin FPC 排线扩展 2 个凌华弹性扩充模块 (AFM)。其配备 M.2 无线网卡和蜂窝模块位；设有 2 个 SATA III 接口；提供 1 个 USB-C 10Gbps（支持 DisplayPort 2.1 Alt）、HDMI" data-title="凌华上线 Q970 主板 AmITX-NVL-WV，支持 &quot;Nova Lake S&quot; 处理器" data-date="12-13 11:38" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-13 11:38</span>
-          <span class="news-item-title">凌华上线 Q970 主板 AmITX-NVL-WV，支持 "Nova Lake S" 处理器</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/115.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 13 日消息，根据经济合作与发展组织（OECD）当地时间周五发布的迄今为止地域覆盖最广泛的同类调查报告，目前全球仅有极少数人口每天在工作时使用生成式 AI，且主要集中在发达经济体。据IT之家了解，OECD 联合谷歌和民意调查公司 Ipsos，对 62 个国家的逾 7 万名受访者进行了调查。这些国家占全球总人口的四分之三，贡献了全球 90% 以上的经济产出。调查发现，仅有 6% 的成年人每天在工作中使用 AI，而在所有使用 AI 的人中，只有五分之一的人用它来完成自己认为最重要的工作任务。这些结果表明，尽管投入开发新 AI 模型的巨额资金已经改变了全球贸易和金融市场，但尚未对人们的工作方式产生同等程度的影响。OECD 估计，目前的普及率可能会使年度生产率增长提高 0.2 到" data-title="OECD 报告：全球仅 6% 成年人每天在工作中使用生成式 AI" data-date="12-13 11:33" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-13 11:33</span>
-          <span class="news-item-title">OECD 报告：全球仅 6% 成年人每天在工作中使用生成式 AI</span>
-        </a>
         <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="中国国家主席习近平周日（12月13日）上午乘专机离开北京，赴美国迈阿密出席二十国集团（G20）领导人第二十一次峰会。这是习近平今年第二次访美，也是中美元首今年的第四次会晤。" data-title="习近平赴美出席G20峰会：接机规格、贸易、AI、能源等四大看点" data-date="12-13 11:08" data-source="BBC">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
           <span class="news-item-date">12-13 11:08</span>
           <span class="news-item-title">习近平赴美出席G20峰会：接机规格、贸易、AI、能源等四大看点</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/062.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 13 日消息，Rockstar Games 于 11 月 19 日正式推出《GTA 6》，游戏登陆 PS5 和 XBOX Series X｜S 平台，发售后迅速吸引数百万玩家，创下相当亮眼的首发成绩。考虑到该作的超高人气，以及其作为年度重磅游戏的市场地位，外界原本预计短期内很难看到相关折扣。不过，游戏发售仅数周后，便已开始降价促销。综合外媒 NotebookCheck 报道，美国电商平台 Woot 目前针对 PS5 版《GTA 6》标准版推出 13% 折扣活动，优惠后售价为 69.99 美元（IT之家注：现汇率约合 468.4 元人民币），作为参考，游戏原价为 79.99 美元（现汇率约合 535.3 元人民币），折后约省 10 美元（现汇率约合 66.9 元人民币）。需" data-title="部分经销商开始打折销售《GTA6》兑换码，游戏标准版价格从 79.99 美元降至 69.99 美元" data-date="12-13 07:05" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-13 07:05</span>
-          <span class="news-item-title">部分经销商开始打折销售《GTA6》兑换码，游戏标准版价格从 79.99 美元降至 69.99 美元</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/057.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 13 日消息，宝马 M4 CSL 已经不再保持纽博格林北环赛道（Nordschleife）的中型车圈速纪录了。梅赛德斯-AMG CLE 646 跑出了 7:14.616 的成绩，比 M4 CSL 此前保持了三年多的 7:18.137 基准成绩快了 3.521 秒。奔驰其实在 7 月 28 日就跑出了这个成绩，但直到本周才对外公布。虽然 M4 CSL 依然是纽北最快的量产宝马，但现在的级别纪录已经属于这款仅限量生产 30 台的车型。IT之家注意到，这两款车都是后驱轿跑，但除此之外，它们在工程思路上截然不同。CLE 646 搭载一台 4.0 升双涡轮增压 V8 发动机，额定功率 646 匹马力（PS），换算下来是 637 匹马力（hp，475 kW）。而 M4 CSL 的 3" data-title="超越宝马 M4 CSL，梅赛德斯‑AMG CLE 646 刷新纽北中型车圈速纪录" data-date="12-13 06:47" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-13 06:47</span>
-          <span class="news-item-title">超越宝马 M4 CSL，梅赛德斯‑AMG CLE 646 刷新纽北中型车圈速纪录</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-13/10747651.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="当地时间12月12日，中国驻塞尔维亚大使馆发布安全提醒。当天凌晨，贝尔格莱德郊区奥布雷诺瓦茨区一家军工厂发生爆炸，附近两家中资企业受到波及，20余名中方员工不同程度受伤，均无生命危险。塞消防、警察、医务人员赴现场救援，火势已得到控制，善后工作正平稳有序进行。塞内务部发布紧急安全警报，封锁附近道路交通，提醒居民采取相应防范措施。" data-title="我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险" data-date="12-13 06:08" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-13 06:08</span>
-          <span class="news-item-title">我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-12/10747645.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="11日，日本首相高市早苗针对“安保三文件”修订等事宜召开记者会。高市早苗表示，拟将2027财年起5年的防卫费总额定为约66.3万亿日元(约合2.75万亿元人民币)，这一数字较现行计划的43万亿日元大幅增加。" data-title="总台记者观察丨日本拟大幅增加防卫费遭舆论批评" data-date="12-12 23:44" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 23:44</span>
-          <span class="news-item-title">总台记者观察丨日本拟大幅增加防卫费遭舆论批评</span>
         </a>
   </div>
 </div>
@@ -542,4 +464,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-13 23:08（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-14 06:59（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
