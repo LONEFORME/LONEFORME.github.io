@@ -439,6 +439,48 @@ title: 股票财经
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
       <span class="news-category-count">15 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/041/252.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 13 日消息，据央视新闻 12 月 12 日报道，记者从中国石油获悉，由我国牵头制定的全球首个煤层气行业评价国际标准《煤层气可采性评价方法》正式发布，填补了煤层气可采性评价标准的空白。报道称，此次发布的标准按“富集 — 高产 — 效益”三个层级，从煤储层禀赋、开发工程条件两大维度设置 9 项量化指标，明确各参数的取值界限与算法，实现储层、潜力、效益一体化评价。据介绍，煤层气俗称煤矿瓦斯，主要成分为甲烷。过去，它是煤矿井下的安全隐患；如今，提前抽采出来，就是优质的清洁能源。中国石油华北油田勘探开发研究院高级专家刘忠表示，标准依托国家重大专项与煤层气先导试验基地，通过华北油田技术攻关，形成了覆盖多种煤阶的煤层气评价技术，并建成国内最大中浅层煤层气田，为煤层气标准制定提供了实践" data-title="我国牵头制定煤层气可采性评价国际标准发布，填补全球空白" data-date="12-13 22:28" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-13 22:28</span>
+          <span class="news-item-title">我国牵头制定煤层气可采性评价国际标准发布，填补全球空白</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/041/248.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 13 日消息，12 月 9 日，成都九霄云行航空科技有限公司（以下简称“九霄云行”）在第十六届中国航展期间对外公布了其超音速及动力系统研制规划，明确“动力先行、先货后客”的发展路线，首架技术验证机计划 2027 年开展首飞。据介绍，今年 7 月，企业自主研制的九霄系列发动机完成 120 秒地面长时间点火试验，试验过程中发动机工作稳定，主要参数达到预期。地面长时点火是检验动力系统持续工作能力的基础环节，企业已经留存完整试验记录，相关性能指标仍有待后续飞行试验进一步验证。▲ 宣传视频截图，下同IT之家从官方介绍获悉，超音速动力研发技术壁垒较高，相比亚音速航空发动机，超音速动力需要覆盖起飞、加速、超音速巡航的宽速域工况，对运行稳定性提出更高要求。九霄云行公布的研制路线显示，企业" data-title="九霄云行公布超音速研制规划，首架技术验证机计划 2027 年首飞" data-date="12-13 21:39" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-13 21:39</span>
+          <span class="news-item-title">九霄云行公布超音速研制规划，首架技术验证机计划 2027 年首飞</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-13/10748008.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月13日电 (记者 周昕)由中国外交部主办的第三期经济、社会及文化权利人才研修班学员13日参访北京市双智城市创新示范区运营中心。受访外方学员表示，中国通过科技创新保障民众安全便捷出行，相关经验可为其他国家提供有益借鉴。" data-title="科技赋能出行权利 外方学员体验北京无人驾驶" data-date="12-13 21:15" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-13 21:15</span>
+          <span class="news-item-title">科技赋能出行权利 外方学员体验北京无人驾驶</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-13/10747997.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="【理响中国】推动经济持续向新向优向好发展" data-title="推动经济持续向新向优向好发展" data-date="12-13 21:14" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-13 21:14</span>
+          <span class="news-item-title">推动经济持续向新向优向好发展</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-13/10748009.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="近日，美国经济学家、马萨诸塞大学阿默斯特分校荣休教授理查德·沃尔夫在接受美国知名社交媒体博主、地缘政治分析师赛勒斯·詹森采访时表示，中国取得的成就前所未有。对于全球南方国家而言，中国的发展道路具有借鉴意义。" data-title="美国经济学家：中国取得的成就前所未有" data-date="12-13 21:10" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-13 21:10</span>
+          <span class="news-item-title">美国经济学家：中国取得的成就前所未有</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-13/10747948.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网兰州12月13日电 (记者 冯志军 高莹)黄河湿地成为候鸟栖息地，大天鹅、黑鹳等珍稀鸟类的监测频次逐年提升；发展软儿梨、白凤桃、核桃等特色林果和林下经济，带动生态旅游；推进林业碳票、国际核证碳汇项目，生态价值转化取得突破……地处黄土高原、黄河之滨的兰州，近年立足半干旱气候禀赋，深耕黄河上游生态保护修复。" data-title="干旱城市如何变绿？兰州探索从“增量”向“提质”转型" data-date="12-13 20:14" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-13 20:14</span>
+          <span class="news-item-title">干旱城市如何变绿？兰州探索从“增量”向“提质”转型</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="随着中国经济增长放缓，对大学毕业生来说，学历能带来更好生活的信念正逐渐瓦解。" data-title="投了500份求职申请仍没回音：中国顶尖大学优异生的求职之战" data-date="12-13 18:23" data-source="BBC">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-13 18:23</span>
+          <span class="news-item-title">投了500份求职申请仍没回音：中国顶尖大学优异生的求职之战</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/041/118.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 13 日消息，据 《EVE Online》官网于 12 月 11 日发布的安全公告，12 月 5 日有第三方从开发商的一个网站取得了登录服务的内部凭据，并用它批量拉取账号信息，开发商 12 月 9 日才发现，当天封堵漏洞并更换凭据。用户的密码和付款信息未涉及其中，官方也称没有发现账号被登录，也没看到角色、资产或 ISK （EVE Online 里的游戏货币，全称 InterStellar Kredits）被人动过，但大多数账户的电子邮件地址、账户用户名与角色名，以及 2019 年 6 月前创建的某些账户的全名与出生日期都被抓取。第三方拿到数据后，可以建立角色、角色所属的账户、电子邮件地址甚至是用户的真实姓名之间的关联，这些信息可能会被利用来进行网络钓鱼，以尝试进入用户的账" data-title="《EVE Online》游戏承认凭据外泄：账号没被盗，但玩家个人信息可能会被用于钓鱼" data-date="12-13 11:41" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -487,48 +529,6 @@ title: 股票财经
           <span class="news-item-date">12-12 23:44</span>
           <span class="news-item-title">总台记者观察丨日本拟大幅增加防卫费遭舆论批评</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/053.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 12 日消息，12 月 12 日，2026 FIA 国际汽联年度颁奖盛典（FIA Awards）在上海西岸国际会展中心举行，这是该盛典首次落地中国。据比亚迪官方透露，活动现场，FIA 主席穆罕默德 · 本 · 苏拉耶姆（H.E. Mohammed Ben Sulayem）向比亚迪集团品牌及公关处总经理李云飞、仰望汽车总经理胡晓庆颁发仰望 U9X 极速纪录徽章和认证证书。11 月，仰望 U9X 以 503.17km/h 的极速成绩，刷新全球量产纯电汽车单向极速纪录，展现中国新能源汽车在极致性能领域的技术突破。▲ 穆罕默德 · 本 · 苏拉耶姆与比亚迪集团品牌及公关处总经理李云飞▲ 仰望汽车总经理胡晓庆与穆罕默德 · 本 · 苏拉耶姆活动现场，比亚迪集团携仰望 U9X、仰望" data-title="FIA 国际汽联主席为比亚迪仰望 U9X 颁发证书，503.17km/h 刷新全球量产纯电汽车单向极速纪录" data-date="12-12 23:06" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-12 23:06</span>
-          <span class="news-item-title">FIA 国际汽联主席为比亚迪仰望 U9X 颁发证书，503.17km/h 刷新全球量产纯电汽车单向极速纪录</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/050.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 12 日消息，埃隆 · 马斯克旗下隧道挖掘公司 The Boring Company 今日宣布，已完成拉斯维加斯 Vegas Loop 地下交通网络的一段新隧道施工。这条隧道未来投入使用后，将为 Vegas Loop 新增两个车站，其中包括内华达大学拉斯维加斯分校（UNLV）首个设在校园内的车站。The Boring Company 今日发文称，其 Prufrock-1 隧道掘进设备已在拉斯维加斯完成贯通，这是该设备在当地完成的第 8 条隧道。马斯克随后转发了这条消息，并表示公司将在拉斯维加斯新增两个车站。公开报道显示，这座校园车站的建设计划此前经历过波折。内华达大学拉斯维加斯分校曾拒绝 The Boring Company 早期提出的校园车站方案，该校临时校长克里斯 ·" data-title="马斯克 The Boring 无聊公司打通拉斯维加斯最新隧道，UNLV 首个校园车站将加入" data-date="12-12 22:58" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-12 22:58</span>
-          <span class="news-item-title">马斯克 The Boring 无聊公司打通拉斯维加斯最新隧道，UNLV 首个校园车站将加入</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-12/10747626.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="昨天(10日)闭幕的中央经济工作会议指出，要持续筑牢农业农村发展基础。专家表示，发展的形势越复杂，越要筑牢“三农”基本盘，增强发展底气和信心。" data-title="定调2027 中国经济这样干丨筑牢“三农”基本盘 增强发展底气和信心" data-date="12-12 22:37" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 22:37</span>
-          <span class="news-item-title">定调2027 中国经济这样干丨筑牢“三农”基本盘 增强发展底气和信心</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-12/10747607.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="｜联播+｜12月9日至10日，中央经济工作会议在北京举行，习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年任务。" data-title="联播+｜定调2027：新部署里的民生主线" data-date="12-12 21:49" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 21:49</span>
-          <span class="news-item-title">联播+｜定调2027：新部署里的民生主线</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-12/10747599.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中央经济工作会议12月9日至10日在北京举行，习近平总书记出席会议并发表重要讲话，为2027年中国经济领航定向、谋篇布局。" data-title="第一观察｜多个维度领会明年经济工作要把握的重大问题" data-date="12-12 21:43" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 21:43</span>
-          <span class="news-item-title">第一观察｜多个维度领会明年经济工作要把握的重大问题</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-12/10747584.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网十堰12月12日电 (李秀文 刘雪琴 张倩龙)新时代研学旅行大会暨2026研学产业发展会议12日在湖北武当山开幕。约300位来自政、产、学、研等领域的精英翘楚、专家学者等齐聚一堂，共同探讨研学旅行产业高质量发展新路径。" data-title="新时代研学旅行大会在湖北武当山举行" data-date="12-12 21:29" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 21:29</span>
-          <span class="news-item-title">新时代研学旅行大会在湖北武当山举行</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-12/10747559.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="今年是中国正式加入世界贸易组织(WTO)25周年。2001年12月11日，中国正式成为世贸组织第143个成员。" data-title="全球媒体聚焦 | 美媒：中国加入世贸组织 美国是受益方" data-date="12-12 20:10" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-12 20:10</span>
-          <span class="news-item-title">全球媒体聚焦 | 美媒：中国加入世贸组织 美国是受益方</span>
-        </a>
   </div>
 </div>
 
@@ -542,4 +542,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-13 12:44（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-13 23:08（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
