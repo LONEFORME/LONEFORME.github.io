@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,629.10</span>
-      <span class="ticker-change down">▼ -0.65%</span>
+      <span class="ticker-price ticker-up">3,630.10</span>
+      <span class="ticker-change up">▲ +0.03%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-11 15:43:57（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-14 11:35:57（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">10,684.36</span>
-      <span class="ticker-change down">▼ -1.03%</span>
+      <span class="ticker-price ticker-up">10,761.06</span>
+      <span class="ticker-change up">▲ +0.72%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-11 15:00:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-14 11:35:36（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">2,316.96</span>
-      <span class="ticker-change down">▼ -0.96%</span>
+      <span class="ticker-price ticker-up">2,324.44</span>
+      <span class="ticker-change up">▲ +0.32%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-11 15:00:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-14 11:35:51（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">1,347.97</span>
-      <span class="ticker-change down">▼ -2.82%</span>
+      <span class="ticker-price ticker-down">1,332.27</span>
+      <span class="ticker-change down">▼ -1.16%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-11 15:43:39（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-14 11:35:57（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">3,560.25</span>
-      <span class="ticker-change up">▲ +0.31%</span>
+      <span class="ticker-price ticker-up">3,621.03</span>
+      <span class="ticker-change up">▲ +1.71%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -105,7 +105,7 @@ title: 股票财经
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-12 06:30:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-12 09:16:51（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6863</span>
+      <span class="ticker-price ticker-up">6.6862</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 07:01:45（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 11:53:44（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,731.12 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +1.42 (+0.04%)</span>
+      <span class="ticker-price ticker-down">$3,703.82 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -25.88 (-0.69%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 07:01:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 11:53:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">¥799.60 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change up">▲ +10.10 (+1.28%)</span>
+      <span class="ticker-price ticker-up">¥796.60 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change up">▲ +7.10 (+0.90%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 02:28:48（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 11:53:31（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">22,227.41</span>
-      <span class="ticker-change down">▼ -0.88%</span>
+      <span class="ticker-price ticker-up">22,311.92</span>
+      <span class="ticker-change up">▲ +0.38%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$84.74 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -0.03 (-0.03%)</span>
+      <span class="ticker-price ticker-up">$85.72 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +0.95 (+1.11%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 07:01:41（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 11:53:35（非实时）</div>
   </div>
 </div>
 
@@ -437,19 +437,31 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">2 条精选资讯</span>
+      <span class="news-category-count">4 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748129.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="昨天(13日)，长三角首个“华龙一号”核电项目——中广核浙江三澳核电项目2号机组首次并网成功，标志着机组正式具备向电网输送电力的能力，向着正式投产目标迈出关键一步。" data-title="长三角首个“华龙一号”核电项目并网发电" data-date="12-14 11:29" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 11:29</span>
+          <span class="news-item-title">长三角首个“华龙一号”核电项目并网发电</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748162.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="国际人士表示，二十国集团是世界主要经济体平等对话、沟通协调的重要平台，期待习近平主席在此次峰会上就促进共同发展、完善全球治理提出重要主张，推动各方凝聚开放合作共识，为世界经济开辟更广阔的发展前景。" data-title="视频丨促进共同发展 完善全球治理——国际人士期待习近平主席出席二十国集团领导人第二十一次峰会" data-date="12-14 11:27" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 11:27</span>
+          <span class="news-item-title">视频丨促进共同发展 完善全球治理——国际人士期待习近平主席出席二十国集团领导人第二十一次峰会</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/041/395.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 14 日消息，港交所公告显示，自今日上午 9 时起，中国恒大新能源汽车集团有限公司（简称“恒大汽车”）的上市地位正式取消，这代表着该企业正式告别港股市场。公开信息显示，恒大汽车自 2025 年 4 月 1 日起正式停牌，在长达 18 个月的整改期内，始终未能消除核心经营与财务风险。由于未能在 2026 年 9 月 30 日的最后复牌期限前满足港交所设定的全部复牌指引，港交所上市委员会于 2026 年 11 月 27 日正式作出取消其上市地位的决定。最终，公司股份的最后上市日定格在 12 月 11 日，并于 12 月 14 日起正式除牌。回溯恒大汽车的发展轨迹，该公司前身为“恒大健康”，2017 年高调跨界切入新能源汽车赛道，并在 2020 年 7 月官宣更名为“恒大汽车”" data-title="恒大汽车正式从港股退市：超 99% 市值蒸发，公司负债约为资产 180 倍" data-date="12-14 11:12" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-14 11:12</span>
+          <span class="news-item-title">恒大汽车正式从港股退市：超 99% 市值蒸发，公司负债约为资产 180 倍</span>
+        </a>
         <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="随着中国经济增长放缓，对大学毕业生来说，学历能带来更好生活的信念正逐渐瓦解。" data-title="投了500份求职申请仍没回音：中国顶尖大学优异生的求职之战" data-date="12-13 18:23" data-source="BBC">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
           <span class="news-item-date">12-13 18:23</span>
           <span class="news-item-title">投了500份求职申请仍没回音：中国顶尖大学优异生的求职之战</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="中国国家主席习近平周日（12月13日）上午乘专机离开北京，赴美国迈阿密出席二十国集团（G20）领导人第二十一次峰会。这是习近平今年第二次访美，也是中美元首今年的第四次会晤。" data-title="习近平赴美出席G20峰会：接机规格、贸易、AI、能源等四大看点" data-date="12-13 11:08" data-source="BBC">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-13 11:08</span>
-          <span class="news-item-title">习近平赴美出席G20峰会：接机规格、贸易、AI、能源等四大看点</span>
         </a>
   </div>
 </div>
@@ -464,4 +476,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-14 06:59（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-14 11:53（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>

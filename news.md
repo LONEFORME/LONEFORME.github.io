@@ -11,7 +11,7 @@ title: 热点新闻
     </div>
     <div class="news-date-tag">
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-      <span>2026-12-14 06:59 抓取更新</span>
+      <span>2026-12-14 11:53 抓取更新</span>
     </div>
   </div>
   <div class="news-search-bar">
@@ -23,7 +23,7 @@ title: 热点新闻
     <div class="news-channel-bar">
       <button class="channel-btn active" onclick="filterNewsChannel('all', this)">
         <span>🌟 全部动态</span>
-        <span class="channel-count">59</span>
+        <span class="channel-count">60</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('shizheng', this)">
         <span>🏛️ 时政与国际</span>
@@ -31,7 +31,7 @@ title: 热点新闻
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('keji', this)">
         <span>🤖 AI模型 & 芯片算力</span>
-        <span class="channel-count">14</span>
+        <span class="channel-count">15</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('zuqiu', this)">
         <span>⚽ 英超与足球风云</span>
@@ -53,32 +53,32 @@ title: 热点新闻
   </div>
 </div>
 <div class="news-overview-bar">
-  <div class="ov-item"><span class="ov-num">59</span><span class="ov-label">今日动态</span></div>
-  <div class="ov-item"><span class="ov-num">9</span><span class="ov-label">独立信源</span></div>
+  <div class="ov-item"><span class="ov-num">60</span><span class="ov-label">今日动态</span></div>
+  <div class="ov-item"><span class="ov-num">8</span><span class="ov-label">独立信源</span></div>
   <div class="ov-item"><span class="ov-num">4</span><span class="ov-label">覆盖频道</span></div>
-  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×14 · 天空体育×11</span><span class="ov-label">TOP 信源</span></div>
+  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×23 · 天空体育×11</span><span class="ov-label">TOP 信源</span></div>
   <div class="ov-note">按来源聚合 · 最近 24 小时精选</div>
 </div>
 <div class="news-hero">
   <div class="news-hero-badge">🔥 今日头条焦点</div>
-  <a class="hero-featured-card" href="https://www.chinanews.com.cn/gj/2026/12-14/10748058.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月14日电 当地时间12月13日，联合国秘书长古特雷斯通过发言人就塞尔维亚军工厂爆炸事件发表声明。" data-title="塞军工厂爆炸事故遇难人数升至14人 古特雷斯发声" data-date="12-14 06:51" data-source="中国新闻网">
+  <a class="hero-featured-card" href="https://www.chinanews.com.cn/gj/2026/12-14/10748191.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网首尔12月14日电 (记者 金旭)中国驻首尔旅游办事处当地时间13日举办“中国味道”美食文化体验活动。韩国旅游美食达人、中韩媒体记者等嘉宾共40余人参加。" data-title="“中国味道”美食文化体验活动在韩国首尔举办" data-date="12-14 11:50" data-source="中国新闻网">
     <div class="hero-featured-body">
       <div class="hero-featured-meta">
         <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
         <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-        <span class="hero-featured-date">🕒 12-14 06:51</span>
+        <span class="hero-featured-date">🕒 12-14 11:50</span>
       </div>
-      <h2 class="hero-featured-title">塞军工厂爆炸事故遇难人数升至14人 古特雷斯发声</h2>
+      <h2 class="hero-featured-title">“中国味道”美食文化体验活动在韩国首尔举办</h2>
     </div>
     <span class="hero-featured-arrow">→</span>
   </a>
   <div class="hero-sub-grid">
-    <a class="hero-sub-card" href="https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html" target="_blank" rel="noopener" data-cat="keji" data-summary="一些金属的价格在中国飙升至其价格的100多倍，供应中断可能会威胁到Nvidia先进芯片的生产。" data-title="Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi" data-date="12-14 06:44" data-source="纽约时报">
+    <a class="hero-sub-card" href="https://www.ithome.com/1/041/397.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 14 日消息，诺贝尔奖得主杰弗里 · 辛顿（Geoffrey Hinton）警告称，先进的人工智能（AI）可能会策划出足以瘫痪大型银行的网络攻击。此前，外界对 AI 发现广泛使用的加密技术漏洞的能力产生担忧，导致加密货币市场震荡，同时推高了网络安全相关股票的股价。在当地时间上周五发布的“生命未来研究所”（Future of Life Institute）专访中，被誉为“AI 教父”的辛顿表示：“我认为大型银行遭到攻击的可能性很大。”辛顿指出，银行可以防御那些它们能理解的攻击，但更强大的 AI 系统可能会策划出安全团队难以预料的攻击手段。这位英裔加拿大计算机科学家、认知科学家和认知心理学家表示：“我只是认为银行系统并不安全。”他因在人工神经网络（当今大语言模型的基础）方面的" data-title="“AI 教父”辛顿：大型银行很有可能被 AI 攻陷" data-date="12-14 11:31" data-source="IT之家">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-        <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+        <span class="source-badge source-cn">🇨🇳 IT之家</span>
       </div>
-      <p class="hero-sub-title">稀土短缺加大了特朗普与习近平会晤的赌注</p>
+      <p class="hero-sub-title">“AI 教父”辛顿：大型银行很有可能被 AI 攻陷</p>
     </a>
     <a class="hero-sub-card" href="https://www.skysports.com/football/news/12040/13623511/manchester-united-mauricio-pochettino-says-squad-good-enough-to-avoid-premier-league-relegation-despite-crystal-palace-defeat" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="曼联主教练毛里西奥·波切蒂诺（Mauricio Pochettino）被迫坚持认为，尽管在对阵水晶宫的比赛中以 1:2 落败，跌至英超联赛的垫底位置，但他的球队“足够出色”，能够保级。" data-title="Poch: Man Utd &#39;good enough&#39; to stay up despite dropping joint" data-date="12-14 06:36" data-source="天空体育">
       <div class="hero-sub-meta">
@@ -87,12 +87,12 @@ title: 热点新闻
       </div>
       <p class="hero-sub-title">波切蒂诺：尽管跌出前四，但曼联“足够出色”以保住排名</p>
     </a>
-    <a class="hero-sub-card" href="https://www.chinanews.com.cn/sh/2026/12-14/10748055.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中国地震台网正式测定：12月14日05时13分，在甘肃白银市会宁县(北纬35.79度，东经105.38度)发生5.8级地震，震源深度10公里。" data-title="甘肃白银市会宁县发生5.8级地震 宁夏固原集结消防救援力量" data-date="12-14 06:48" data-source="中国新闻网">
+    <a class="hero-sub-card" href="https://www.chinanews.com.cn/sh/2026/12-14/10748211.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="别让流量幻象遮蔽未成年人求学本心" data-title="“读书不如当主播”？别让流量幻象遮蔽未成年人求学本心" data-date="12-14 11:47" data-source="中国新闻网">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
         <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
       </div>
-      <p class="hero-sub-title">甘肃白银市会宁县发生5.8级地震 宁夏固原集结消防救援力量</p>
+      <p class="hero-sub-title">“读书不如当主播”？别让流量幻象遮蔽未成年人求学本心</p>
     </a>
   </div>
 </div>
@@ -103,129 +103,169 @@ title: 热点新闻
       <span class="news-category-title">时政要闻 & 国际动态</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748058.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月14日电 当地时间12月13日，联合国秘书长古特雷斯通过发言人就塞尔维亚军工厂爆炸事件发表声明。" data-title="塞军工厂爆炸事故遇难人数升至14人 古特雷斯发声" data-date="12-14 06:51" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748191.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网首尔12月14日电 (记者 金旭)中国驻首尔旅游办事处当地时间13日举办“中国味道”美食文化体验活动。韩国旅游美食达人、中韩媒体记者等嘉宾共40余人参加。" data-title="“中国味道”美食文化体验活动在韩国首尔举办" data-date="12-14 11:50" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 06:51</span>
-          <span class="news-item-title">塞军工厂爆炸事故遇难人数升至14人 古特雷斯发声</span>
-          <span class="news-value-point">💡 中新网12月14日电 当地时间12月13日，联合国秘书长古特雷斯通过发言人就塞尔维亚军工厂爆炸事件发表声明</span>
+          <span class="news-item-date">12-14 11:50</span>
+          <span class="news-item-title">“中国味道”美食文化体验活动在韩国首尔举办</span>
+          <span class="news-value-point">💡 中新网首尔12月14日电 (记者 金旭)中国驻首尔旅游办事处当地时间13日举办“中国味道”美食文化体验活动</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748049.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="当地时间13日晚，据巴勒斯坦方面消息，以军战机当晚向加沙地带南部汗尤尼斯以北发射两枚导弹，造成1名巴勒斯坦人死亡、另有数人受伤。" data-title="以军空袭加沙地带多地造成3死多伤" data-date="12-14 06:07" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748192.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="新华社快讯：习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电。" data-title="习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电" data-date="12-14 11:41" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 06:07</span>
-          <span class="news-item-title">以军空袭加沙地带多地造成3死多伤</span>
-          <span class="news-value-point">💡 当地时间13日晚，据巴勒斯坦方面消息，以军战机当晚向加沙地带南部汗尤尼斯以北发射两枚导弹，造成1名巴勒斯坦人死亡、另有数人受伤</span>
+          <span class="news-item-date">12-14 11:41</span>
+          <span class="news-item-title">习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电</span>
+          <span class="news-value-point">💡 新华社快讯：习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="自2023年以来一直担任众议院议长的路易斯安那州共和党人迈克·约翰逊（Mike Johnson）周日对是否将第六个任期任满一事仍未表态。" data-title="Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress" data-date="12-14 06:02" data-source="纽约时报">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748182.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社美国迈阿密12月13日电 (记者 郭金超 黄钰钦 谢雁冰)当地时间12月13日晚，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。" data-title="习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩" data-date="12-14 11:39" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 11:39</span>
+          <span class="news-item-title">习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩</span>
+          <span class="news-value-point">💡 中新社美国迈阿密12月13日电 (记者 郭金超 黄钰钦 谢雁冰)当地时间12月13日晚，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见欧洲…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748120.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="二十国集团(G20)领导人第二十一次峰会即将在美国佛罗里达州迈阿密举行。连日来，迈阿密街头巷尾装点一新，静待峰会时刻到来。" data-title="迈阿密静待G20峰会时刻" data-date="12-14 11:30" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 11:30</span>
+          <span class="news-item-title">迈阿密静待G20峰会时刻</span>
+          <span class="news-value-point">💡 二十国集团(G20)领导人第二十一次峰会即将在美国佛罗里达州迈阿密举行</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748180.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社美国迈阿密12月13日电 (记者 郭金超 陈孟统 黄钰钦)当地时间12月13日晚，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见德国总理默茨。" data-title="习近平会见德国总理默茨" data-date="12-14 11:25" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 11:25</span>
+          <span class="news-item-title">习近平会见德国总理默茨</span>
+          <span class="news-value-point">💡 中新社美国迈阿密12月13日电 (记者 郭金超 陈孟统 黄钰钦)当地时间12月13日晚，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见德国…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748178.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月14日电 据俄罗斯塔斯社、《生意人报》等俄媒14日报道，俄罗斯外长拉夫罗夫已抵达美国迈阿密，准备出席G20峰会。" data-title="俄外长拉夫罗夫抵达迈阿密，专机绕飞“不友好国家”耗时21小时20分钟；普京将线上参加G20峰会" data-date="12-14 11:05" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 11:05</span>
+          <span class="news-item-title">俄外长拉夫罗夫抵达迈阿密，专机绕飞“不友好国家”耗时21小时20分钟；普京将线上参加G20峰会</span>
+          <span class="news-value-point">💡 中新网12月14日电 据俄罗斯塔斯社、《生意人报》等俄媒14日报道，俄罗斯外长拉夫罗夫已抵达美国迈阿密，准备出席G20峰会</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748171.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="特朗普计划与艾森科特会面，内塔尼亚胡号召游行示威，称“我们才刚刚开始” | 国际早察" data-title="特朗普计划与艾森科特会面，内塔尼亚胡号召游行示威，称“我们才刚刚开始”" data-date="12-14 11:02" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 11:02</span>
+          <span class="news-item-title">特朗普计划与艾森科特会面，内塔尼亚胡号召游行示威，称“我们才刚刚开始”</span>
+          <span class="news-value-point">💡 特朗普计划与艾森科特会面，内塔尼亚胡号召游行示威，称“我们才刚刚开始” | 国际早察</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748163.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月14日电 12月12日，由文化和旅游部主办的2026中国国际旅游交易会在海口海南国际会展中心开幕。" data-title="旅游列车“开”进旅交会，国铁集团集中展示铁旅融合成果" data-date="12-14 10:53" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 10:53</span>
+          <span class="news-item-title">旅游列车“开”进旅交会，国铁集团集中展示铁旅融合成果</span>
+          <span class="news-value-point">💡 中新网12月14日电 12月12日，由文化和旅游部主办的2026中国国际旅游交易会在海口海南国际会展中心开幕</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748160.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网北京12月14日电 13日，中国行政体制改革研究会主办的第十五届中国行政改革论坛在北京召开。本届论坛是国家社科基金学术社团资助项目。" data-title="第十五届中国行政改革论坛在北京举行" data-date="12-14 10:53" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 10:53</span>
+          <span class="news-item-title">第十五届中国行政改革论坛在北京举行</span>
+          <span class="news-value-point">💡 中新网北京12月14日电 13日，中国行政体制改革研究会主办的第十五届中国行政改革论坛在北京召开</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748118.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="闪评丨核动力潜艇 高超音速导弹：日本军事扩张野心昭然若揭" data-title="核动力潜艇 高超音速导弹：日本军事扩张野心昭然若揭" data-date="12-14 10:35" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 10:35</span>
+          <span class="news-item-title">核动力潜艇 高超音速导弹：日本军事扩张野心昭然若揭</span>
+          <span class="news-value-point">💡 闪评丨核动力潜艇 高超音速导弹：日本军事扩张野心昭然若揭</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748124.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网广东珠海12月14日电 题：一展三区，中国航展已远不止是航展" data-title="一展三区，中国航展已远不止是航展" data-date="12-14 10:33" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 10:33</span>
+          <span class="news-item-title">一展三区，中国航展已远不止是航展</span>
+          <span class="news-value-point">💡 中新网广东珠海12月14日电 题：一展三区，中国航展已远不止是航展</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748113.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="全球媒体聚焦 | 日媒：历史责任不容淡化 举债扩军不可取" data-title="日媒：历史责任不容淡化 举债扩军不可取" data-date="12-14 10:28" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 10:28</span>
+          <span class="news-item-title">日媒：历史责任不容淡化 举债扩军不可取</span>
+          <span class="news-value-point">💡 全球媒体聚焦 | 日媒：历史责任不容淡化 举债扩军不可取</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="总统候选人提名大会将于2028年8月7日至10日在关键的摇摆州宾夕法尼亚州举行。" data-title="Philadelphia to Host 2028 Democratic National Convention" data-date="12-14 10:28" data-source="纽约时报">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-14 06:02</span>
-          <span class="news-item-title">约翰逊即将卸任领导职务，暗示他也可能离开国会</span>
-          <span class="news-item-title-en">Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress</span>
-          <span class="news-value-point">💡 自2023年以来一直担任众议院议长的路易斯安那州共和党人迈克·约翰逊（Mike Johnson）周日对是否将第六个任期任满一事仍未表态</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="总统候选人提名大会将于2028年8月7日至10日在关键的摇摆州宾夕法尼亚州举行。" data-title="Philadelphia to Host 2028 Democratic National Convention" data-date="12-14 05:59" data-source="纽约时报">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-14 05:59</span>
+          <span class="news-item-date">12-14 10:28</span>
           <span class="news-item-title">费城将主办2028年民主党全国代表大会</span>
           <span class="news-item-title-en">Philadelphia to Host 2028 Democratic National Convention</span>
           <span class="news-value-point">💡 总统候选人提名大会将于2028年8月7日至10日在关键的摇摆州宾夕法尼亚州举行</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="Nithya Raman将于周日宣誓就任洛杉矶下一任市长，为该国第二大城市开启新一代领导层。" data-title="A New Mayor and New Promises for L.A., With the Same Thorny Challenges" data-date="12-14 05:58" data-source="纽约时报">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="值此特朗普总统再次与习近平会晤，以期遏制中国核武库增长之际，有新的证据表明，中国正在加速核武器的扩充。" data-title="Trump and China at Odds Over Nuclear Arms Control Ahead of G20" data-date="12-14 08:44" data-source="纽约时报">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-14 05:58</span>
-          <span class="news-item-title">洛杉矶迎来新市长和新承诺，棘手挑战依然存在</span>
-          <span class="news-item-title-en">A New Mayor and New Promises for L.A., With the Same Thorny Challenges</span>
-          <span class="news-value-point">💡 Nithya Raman将于周日宣誓就任洛杉矶下一任市长，为该国第二大城市开启新一代领导层</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748046.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月14日电 当地时间12月13日，中国国家主席习近平抵达美国迈阿密，将出席二十国集团领导人第二十一次峰会。" data-title="习近平抵达迈阿密，特朗普第一时间发文称“很荣幸有他到场”，随后更新帖文补充专机抵达画面" data-date="12-14 05:55" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 05:55</span>
-          <span class="news-item-title">习近平抵达迈阿密，特朗普第一时间发文称“很荣幸有他到场”，随后更新帖文补充专机抵达画面</span>
-          <span class="news-value-point">💡 中新网12月14日电 当地时间12月13日，中国国家主席习近平抵达美国迈阿密，将出席二十国集团领导人第二十一次峰会</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748044.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社巴黎12月13日电 (记者 李洋)法国戛纳市长戴维·利斯纳尔当地时间13日在里昂正式启动总统竞选活动，全面投入2027年总统选举。" data-title="法国戛纳市长利斯纳尔正式启动总统竞选活动" data-date="12-14 05:33" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 05:33</span>
-          <span class="news-item-title">法国戛纳市长利斯纳尔正式启动总统竞选活动</span>
-          <span class="news-value-point">💡 中新社巴黎12月13日电 (记者 李洋)法国戛纳市长戴维·利斯纳尔当地时间13日在里昂正式启动总统竞选活动，全面投入2027年总统选举</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748039.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="当地时间12月13日上午，国家主席习近平乘专机抵达迈阿密，应美国总统特朗普邀请，出席二十国集团领导人第二十一次峰会。" data-title="新华图讯｜习近平抵达迈阿密出席二十国集团领导人第二十一次峰会" data-date="12-14 03:22" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 03:22</span>
-          <span class="news-item-title">新华图讯｜习近平抵达迈阿密出席二十国集团领导人第二十一次峰会</span>
-          <span class="news-value-point">💡 当地时间12月13日上午，国家主席习近平乘专机抵达迈阿密，应美国总统特朗普邀请，出席二十国集团领导人第二十一次峰会</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748033.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社美国迈阿密12月13日电 当地时间12月13日上午，中国国家主席习近平乘专机抵达迈阿密，应美国总统特朗普邀请，出席二十国集团领导人第二十一次峰会。" data-title="习近平抵达迈阿密出席二十国集团领导人第二十一次峰会" data-date="12-14 01:41" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 01:41</span>
-          <span class="news-item-title">习近平抵达迈阿密出席二十国集团领导人第二十一次峰会</span>
-          <span class="news-value-point">💡 中新社美国迈阿密12月13日电 当地时间12月13日上午，中国国家主席习近平乘专机抵达迈阿密，应美国总统特朗普邀请，出席二十国集团领导人第二十一…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748030.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="当地时间12月13日，国家主席习近平抵达美国迈阿密，将出席二十国集团领导人第二十一次峰会。" data-title="新华图讯｜习近平抵达迈阿密" data-date="12-14 01:16" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 01:16</span>
-          <span class="news-item-title">新华图讯｜习近平抵达迈阿密</span>
-          <span class="news-value-point">💡 当地时间12月13日，国家主席习近平抵达美国迈阿密，将出席二十国集团领导人第二十一次峰会</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748029.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="新华社美国迈阿密12月13日电#8195;当地时间12月13日上午，国家主席习近平乘专机抵达迈阿密，应美国总统特朗普邀请，出席二十国集团领导人第二十一次峰会。" data-title="习近平抵达迈阿密出席二十国集团领导人第二十一次峰会" data-date="12-14 00:51" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 00:51</span>
-          <span class="news-item-title">习近平抵达迈阿密出席二十国集团领导人第二十一次峰会</span>
-          <span class="news-value-point">💡 新华社美国迈阿密12月13日电#8195;当地时间12月13日上午，国家主席习近平乘专机抵达迈阿密，应美国总统特朗普邀请，出席二十国集团领导人第…</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="值此特朗普总统再次与习近平会晤，以期遏制中国核武库增长之际，有新的证据表明，中国正在加速核武器的扩充。" data-title="Trump and China at Odds Over Nuclear Arms Control Ahead of G20" data-date="12-14 00:23" data-source="纽约时报">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-14 00:23</span>
+          <span class="news-item-date">12-14 08:44</span>
           <span class="news-item-title">G20峰会前夕，特朗普与中国在核武器管控问题上存在分歧</span>
           <span class="news-item-title-en">Trump and China at Odds Over Nuclear Arms Control Ahead of G20</span>
           <span class="news-value-point">💡 值此特朗普总统再次与习近平会晤，以期遏制中国核武库增长之际，有新的证据表明，中国正在加速核武器的扩充</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748028.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="新华社快讯：当地时间13日，国家主席习近平抵达美国迈阿密，将出席二十国集团领导人第二十一次峰会。" data-title="习近平抵达迈阿密，将出席二十国集团领导人第二十一次峰会" data-date="12-14 00:18" data-source="中国新闻网">
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cvde10d11lppo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="shizheng" data-summary="英国首相贝安德告诉记者，他不会离场抗议，而是继续与会，并谴责俄罗斯入侵乌克兰。" data-title="贝安德称若普京透过影片参加G20峰会 他将提出公开谴责" data-date="12-14 08:28" data-source="BBC">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 00:18</span>
-          <span class="news-item-title">习近平抵达迈阿密，将出席二十国集团领导人第二十一次峰会</span>
-          <span class="news-value-point">💡 新华社快讯：当地时间13日，国家主席习近平抵达美国迈阿密，将出席二十国集团领导人第二十一次峰会</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-13/10748024.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网马尼拉12月13日电 菲律宾媒体13日报道，一架直升机当天在菲律宾首都地区蒙廷卢帕市起飞后不久坠毁，机上5人受伤并被送医治疗。" data-title="菲律宾马尼拉一直升机坠毁 5人受伤" data-date="12-13 22:40" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-13 22:40</span>
-          <span class="news-item-title">菲律宾马尼拉一直升机坠毁 5人受伤</span>
-          <span class="news-value-point">💡 中新网马尼拉12月13日电 菲律宾媒体13日报道，一架直升机当天在菲律宾首都地区蒙廷卢帕市起飞后不久坠毁，机上5人受伤并被送医治疗</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-13/10748014.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社北京12月13日电 题：第十六届中国航展参展装备透露出三重信号" data-title="第十六届中国航展参展装备透露出三重信号" data-date="12-13 21:56" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-13 21:56</span>
-          <span class="news-item-title">第十六届中国航展参展装备透露出三重信号</span>
-          <span class="news-value-point">💡 中新社北京12月13日电 题：第十六届中国航展参展装备透露出三重信号</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-14 08:28</span>
+          <span class="news-item-title">贝安德称若普京透过影片参加G20峰会 他将提出公开谴责</span>
+          <span class="news-value-point">💡 英国首相贝安德告诉记者，他不会离场抗议，而是继续与会，并谴责俄罗斯入侵乌克兰</span>
         </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
       <span class="category-flag">🤖</span>
       <span class="news-category-title">前沿 AI 模型 & 半导体芯片算力 (模型革新 · 芯片巨头动态)</span>
-      <span class="news-category-count">14 条</span>
+      <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html" target="_blank" rel="noopener" data-cat="keji" data-summary="一些金属的价格在中国飙升至其价格的100多倍，供应中断可能会威胁到Nvidia先进芯片的生产。" data-title="Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi" data-date="12-14 06:44" data-source="纽约时报">
+        <a class="news-item" href="https://www.ithome.com/1/041/397.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 14 日消息，诺贝尔奖得主杰弗里 · 辛顿（Geoffrey Hinton）警告称，先进的人工智能（AI）可能会策划出足以瘫痪大型银行的网络攻击。此前，外界对 AI 发现广泛使用的加密技术漏洞的能力产生担忧，导致加密货币市场震荡，同时推高了网络安全相关股票的股价。在当地时间上周五发布的“生命未来研究所”（Future of Life Institute）专访中，被誉为“AI 教父”的辛顿表示：“我认为大型银行遭到攻击的可能性很大。”辛顿指出，银行可以防御那些它们能理解的攻击，但更强大的 AI 系统可能会策划出安全团队难以预料的攻击手段。这位英裔加拿大计算机科学家、认知科学家和认知心理学家表示：“我只是认为银行系统并不安全。”他因在人工神经网络（当今大语言模型的基础）方面的" data-title="“AI 教父”辛顿：大型银行很有可能被 AI 攻陷" data-date="12-14 11:31" data-source="IT之家">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-14 11:31</span>
+          <span class="news-item-title">“AI 教父”辛顿：大型银行很有可能被 AI 攻陷</span>
+          <span class="news-value-point">💡 IT之家 12 月 14 日消息，诺贝尔奖得主杰弗里 · 辛顿（Geoffrey Hinton）警告称，先进的人工智能（AI）可能会策划出足以瘫…</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/041/394.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 14 日消息，芯片设计企业恒一纪元 (Hengyi Era) 近日在 2026 RISC-V 产业发展大会上发布了其 CPU 内核“长风 1 号”。这一 IP 在 SPECint_base2006 整数性能基准测试中以 3GHz 的频率达成 77 分的成绩，微架构 IPC ＞ 25/GHz，优于阿里巴巴达摩院玄铁 C950，为 RISC-V 指令集内核在该测试上的迄今为止全球最好表现。而在更为现代的 SPEC CPU 2017 基准测试中，“长风 1 号”以 3GHz 在整数基频 (int_base) 项目中得到了 ＞8.4 的成绩，同样优于玄铁 C950。IT之家了解到，“长风 1 号”符合 RVA 23.1 配置文件，拥有 4 组 256bit 的 RVV 1.0 合" data-title="RISC-V 最好表现：恒一纪元发布 SPECint 2006 超 25/GHz CPU 长风 1 号" data-date="12-14 11:06" data-source="IT之家">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-14 11:06</span>
+          <span class="news-item-title">RISC-V 最好表现：恒一纪元发布 SPECint 2006 超 25/GHz CPU 长风 1 号</span>
+          <span class="news-value-point">💡 IT之家 12 月 14 日消息，芯片设计企业恒一纪元 (Hengyi Era) 近日在 2026 RISC-V 产业发展大会上发布了其 CPU…</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html" target="_blank" rel="noopener" data-cat="keji" data-summary="一些金属的价格在中国飙升至其价格的100多倍，供应中断可能会威胁到Nvidia先进芯片的生产。" data-title="Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi" data-date="12-14 11:06" data-source="纽约时报">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-14 06:44</span>
+          <span class="news-item-date">12-14 11:06</span>
           <span class="news-item-title">稀土短缺加大了特朗普与习近平会晤的赌注</span>
           <span class="news-item-title-en">Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi</span>
           <span class="news-value-point">💡 一些金属的价格在中国飙升至其价格的100多倍，供应中断可能会威胁到Nvidia先进芯片的生产</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/041/392.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 14 日消息，近期层出不穷的“硬盘杀手”软件 Bug 已经够糟了，谷歌的 Antigravity AI 编程工具似乎也成了其中一员。多位开发者报告称，该公司的这款智能体编程平台存在磁盘过度写入的问题。其中一位用户声称，在仅仅使用几个月后，他的固态硬盘（SSD）额定寿命就已经损耗了 20%。谷歌 AI 开发者论坛上的一份报告指出，问题似乎出在 Antigravity 记录后台任务输出的机制效率低下上。据称，该应用并没有简单地将新生成的信息追加到现有的日志文件中，而是只要内容发生变化，就会重写整个文件。当这些文件体积变得相当庞大时，这个问题就会变得尤为严重。在上述用户的案例中，一个运行了 46 个多小时的后台任务生成了一个 1.71 GB 的日志文件，这意味着哪怕只增加几个字" data-title="谷歌 Antigravity AI 编程工具被曝成“硬盘杀手”：10 分钟狂写 1TB" data-date="12-14 11:05" data-source="IT之家">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-14 11:05</span>
+          <span class="news-item-title">谷歌 Antigravity AI 编程工具被曝成“硬盘杀手”：10 分钟狂写 1TB</span>
+          <span class="news-value-point">💡 IT之家 12 月 14 日消息，近期层出不穷的“硬盘杀手”软件 Bug 已经够糟了，谷歌的 Antigravity AI 编程工具似乎也成了其…</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/041/391.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 14 日消息，Valve 今天（12 月 14 日）宣布将于北京时间 12 月 18 日凌晨 2 点启动 Steam 2026 冬季特卖，活动将持续至 2027 年 1 月 5 日凌晨 2 点，为期 18 天。与此同时，第 10 届 Steam 大奖（Steam Awards）也将开启最终投票阶段。值得注意的是，包括万代南梦宫、世嘉、卡普空在内的多家发行商已经提前推出促销活动，玩家可以借助 SteamDB 等平台查询游戏历史价格，提前入手处于历史最低价的作品。IT之家注意到，2026 年 Steam Awards 大奖恰逢举办 10 周年，本届共设有 14 个奖项类别，其中新增的“名人堂奖”是十周年特别奖项，将历届年度游戏奖得主重新汇集，由玩家选出过去十年间最优秀的游戏作" data-title="Steam 2026 冬季特卖 12 月 18 日开启，第十届 Steam Awards 大奖最终投票阶段同步开启" data-date="12-14 11:04" data-source="IT之家">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-14 11:04</span>
+          <span class="news-item-title">Steam 2026 冬季特卖 12 月 18 日开启，第十届 Steam Awards 大奖最终投票阶段同步开启</span>
+          <span class="news-value-point">💡 IT之家 12 月 14 日消息，Valve 今天（12 月 14 日）宣布将于北京时间 12 月 18 日凌晨 2 点启动 Steam 202…</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/041/390.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 14 日消息，荣耀官方今日宣布，Magic9 Pro Max 手机全新配色“幸运红”将于 12 月 16 日在深圳登场。据IT之家此前报道，2026 荣耀全球创作者盛典暨腰果派对定档 12 月 16 日 ~17 日，落地深圳大鹏金沙湾。盛典现场还将启动荣耀与阿莱的战略合作全面升级，共同构建系统化的移动影像合作体系。据IT之家此前报道，荣耀 Magic9 Pro Max 手机于 9 月 28 日发布，搭载高通第六代骁龙 8 超级至尊版芯片，售价 6499 元起。该机配备 6.8 英寸新一代至臻黑钻屏，后置 2 亿阿莱云台级主摄、2 亿阿莱超夜神长焦，内置 8800mAh 新一代青海湖刀片电池，支持 100W 有线快充、80W 无线快充、50W 无线车充。此外，该机还配备行业" data-title="荣耀 Magic9 Pro Max 手机全新配色“幸运红”官宣 12 月 16 日登场" data-date="12-14 11:02" data-source="IT之家">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-14 11:02</span>
+          <span class="news-item-title">荣耀 Magic9 Pro Max 手机全新配色“幸运红”官宣 12 月 16 日登场</span>
+          <span class="news-value-point">💡 IT之家 12 月 14 日消息，荣耀官方今日宣布，Magic9 Pro Max 手机全新配色“幸运红”将于 12 月 16 日在深圳登场</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/041/389.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 14 日消息，豆包手机助手团队今天（12 月 14 日）在社区发布公告，称因功能调整，将于今晚 22 点下线系统级智能体服务，涉及努比亚 M153 和努比亚 NaviX Ultra 两款机型，相应机型的豆包 App 及语音助手等功能仍能正常使用。据官方介绍，此次下线范围包括图形界面智能体等功能，也就是让 AI 识别手机界面、代替用户点击和滑动执行任务的能力。已购用户如需咨询，可拨打努比亚官方客服电话，通过字节商城购买的用户也可联系字节商城客服。▲ 努比亚 M153参考IT之家此前报道，努比亚 M153 是豆包手机助手技术预览版首款体验机型，于 2025 年 12 月登场，其主打“AI 操作手机”功能，相应功能可根据用户指令在多款应用间自动跳转，帮助用户完成类似查票订票、商" data-title="豆包手机系统级智能体服务官宣今晚下线，努比亚 M153 及 NaviX Ultra 两款机型受影响" data-date="12-14 10:47" data-source="IT之家">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-14 10:47</span>
+          <span class="news-item-title">豆包手机系统级智能体服务官宣今晚下线，努比亚 M153 及 NaviX Ultra 两款机型受影响</span>
+          <span class="news-value-point">💡 IT之家 12 月 14 日消息，豆包手机助手团队今天（12 月 14 日）在社区发布公告，称因功能调整，将于今晚 22 点下线系统级智能体服务…</span>
         </a>
         <a class="news-item" href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/" target="_blank" rel="noopener" data-cat="keji" data-summary="Anthropic 向 490,074 名 Claude 和 Claude Code 用户询问了人工智能如何影响他们的生活，以及他们对该公司的期望。" data-title="Claude users’ biggest request is AI safety" data-date="12-14 03:33" data-source="TechCrunch">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
@@ -287,41 +327,6 @@ title: 热点新闻
           <span class="news-item-title">华为将在展会上详细介绍全新的64通道、4096位定制HBM</span>
           <span class="news-item-title-en">Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show</span>
           <span class="news-value-point">💡 华为计划在ISSCC 2027上详细介绍其具有4,096接口的定制高带宽内存</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/516849.html" target="_blank" rel="noopener" data-cat="keji" data-summary="大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。" data-title="采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027" data-date="12-13 14:52" data-source="量子位">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-13 14:52</span>
-          <span class="news-item-title">采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027</span>
-          <span class="news-value-point">💡 大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/516837.html" target="_blank" rel="noopener" data-cat="keji" data-summary="人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。" data-title="OpenAI证明π与e代数独立，只用21页" data-date="12-13 14:30" data-source="量子位">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-13 14:30</span>
-          <span class="news-item-title">OpenAI证明π与e代数独立，只用21页</span>
-          <span class="news-value-point">💡 人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/516815.html" target="_blank" rel="noopener" data-cat="keji" data-summary="“AI时代的奈飞正在冉冉升起”" data-title="昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027" data-date="12-13 12:00" data-source="量子位">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-13 12:00</span>
-          <span class="news-item-title">昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027</span>
-          <span class="news-value-point">💡 “AI时代的奈飞正在冉冉升起”</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/516751.html" target="_blank" rel="noopener" data-cat="keji" data-summary="数学家已验证" data-title="仅145页论文！黎曼猜想被OpenAI用全新方法证明" data-date="12-13 11:54" data-source="量子位">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-13 11:54</span>
-          <span class="news-item-title">仅145页论文！黎曼猜想被OpenAI用全新方法证明</span>
-          <span class="news-value-point">💡 数学家已验证</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/516739.html" target="_blank" rel="noopener" data-cat="keji" data-summary="奥特曼：OpenAI彻底回来了" data-title="GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2" data-date="12-13 11:52" data-source="量子位">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-13 11:52</span>
-          <span class="news-item-title">GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2</span>
-          <span class="news-value-point">💡 奥特曼：OpenAI彻底回来了</span>
         </a>
   </div>
   <div class="news-category">
@@ -455,6 +460,90 @@ title: 热点新闻
       <span class="news-category-title">综合要闻 & 社会动态 (文化社会 · 环保教育 · 历史人文)</span>
       <span class="news-category-count">15 条</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748211.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="别让流量幻象遮蔽未成年人求学本心" data-title="“读书不如当主播”？别让流量幻象遮蔽未成年人求学本心" data-date="12-14 11:47" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 11:47</span>
+          <span class="news-item-title">“读书不如当主播”？别让流量幻象遮蔽未成年人求学本心</span>
+          <span class="news-value-point">💡 别让流量幻象遮蔽未成年人求学本心</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748209.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里。据会宁县公安局消息，通往震区的道路通行条件有限，当前正值严冬，道路积雪结冰、团雾多发，极易造成道路堵塞，阻断救援力量、装备投送及伤病员转运。为保障抗震救灾生命通道安全畅通，保护人民群众生命财产安全，依据《中华人民共和国道路交通安全法》第三十九条、第四十条和《中华人民共和国突发事件应对法》相关规定，决定对通往震中区域道路实施交通管制。现通告如下：" data-title="甘肃会宁对通往震中区域道路实施交通管制" data-date="12-14 11:40" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 11:40</span>
+          <span class="news-item-title">甘肃会宁对通往震中区域道路实施交通管制</span>
+          <span class="news-value-point">💡 12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748208.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里。据会宁县公安局消息，通往震区的道路通行条件有限，当前正值严冬，道路积雪结冰、团雾多发，极易造成道路堵塞，阻断救援力量、装备投送及伤病员转运。为保障抗震救灾生命通道安全畅通，保护人民群众生命财产安全，依据《中华人民共和国道路交通安全法》第三十九条、第四十条和《中华人民共和国突发事件应对法》相关规定，决定对通往震中区域道路实施交通管制。现通告如下：" data-title="甘肃会宁对通往震中区域道路实施交通管制" data-date="12-14 11:39" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 11:39</span>
+          <span class="news-item-title">甘肃会宁对通往震中区域道路实施交通管制</span>
+          <span class="news-value-point">💡 12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748205.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="记者从交通运输部路网中心了解到，截至今早7时，因降雪及路面结冰，山西、陕西、甘肃、河南、青海、河北、安徽、西藏、新疆、贵州、山东、四川等12省(区)国省干线共有203个路段采取主动封闭管控措施。" data-title="12省区国省干线的203个路段因降雪采取封闭管控措施" data-date="12-14 11:34" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 11:34</span>
+          <span class="news-item-title">12省区国省干线的203个路段因降雪采取封闭管控措施</span>
+          <span class="news-value-point">💡 记者从交通运输部路网中心了解到，截至今早7时，因降雪及路面结冰，山西、陕西、甘肃、河南、青海、河北、安徽、西藏、新疆、贵州、山东、四川等12省(…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748202.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="12月14日5时13分，甘肃白银市会宁县发生5.8级地震，震中距宁夏西吉县约37公里。宁夏西吉、隆德等县震感明显。" data-title="甘肃、宁夏各预拨2000万元应对抗震应急救灾" data-date="12-14 11:30" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 11:30</span>
+          <span class="news-item-title">甘肃、宁夏各预拨2000万元应对抗震应急救灾</span>
+          <span class="news-value-point">💡 12月14日5时13分，甘肃白银市会宁县发生5.8级地震，震中距宁夏西吉县约37公里</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/041/396.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 14 日消息，美团官方账号 @小团有话说 今日上午发布辟谣，指出网上流传的“骑手生日当天账号被暂停接单”图片为 P 图生成的虚假页面。美团正在追溯谣言源头，将追究法律责任。相关阅读：《美团：“扣总收入 0.25%”在美团并不存在，也不存在因配送超时扣减骑手收入的情况》《网传“美团上线酷跑”？美团官方发文辟谣，造谣者已被公安机关行政处罚》" data-title="美团辟谣：“骑手生日当天账号被暂停接单”为 P 图的虚假页面" data-date="12-14 11:21" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-14 11:21</span>
+          <span class="news-item-title">美团辟谣：“骑手生日当天账号被暂停接单”为 P 图的虚假页面</span>
+          <span class="news-value-point">💡 IT之家 12 月 14 日消息，美团官方账号 @小团有话说 今日上午发布辟谣，指出网上流传的“骑手生日当天账号被暂停接单”图片为 P 图生成的…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748189.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网惠州12月14日电 (记者 郭军)惠州市第十二届“听到的美好”公益慈善活动启动仪式暨主题文艺展演近日在惠州市文化艺术中心歌剧院举行。活动立足惠州“惠民之州”城市底色，紧扣惠州建设国家儿童友好城市、残疾人友好型城市建设目标，开启新一轮听障群体帮扶公益接力。" data-title="惠州市第十二届“听到的美好”公益慈善活动启动" data-date="12-14 11:19" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 11:19</span>
+          <span class="news-item-title">惠州市第十二届“听到的美好”公益慈善活动启动</span>
+          <span class="news-value-point">💡 中新网惠州12月14日电 (记者 郭军)惠州市第十二届“听到的美好”公益慈善活动启动仪式暨主题文艺展演近日在惠州市文化艺术中心歌剧院举行</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748186.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网银川12月14日电 (记者 杨迪)12日11时至14日8时，宁夏银川市区、灵武市、吴忠市大部、中卫市、固原市出现降雪，最大积雪深度出现在原州区和泾源县，均为8厘米；最大累计降雪量出现在泾源气象站，为8.4毫米。" data-title="宁夏多地出现降雪 最大积雪深度8厘米" data-date="12-14 11:18" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 11:18</span>
+          <span class="news-item-title">宁夏多地出现降雪 最大积雪深度8厘米</span>
+          <span class="news-value-point">💡 中新网银川12月14日电 (记者 杨迪)12日11时至14日8时，宁夏银川市区、灵武市、吴忠市大部、中卫市、固原市出现降雪，最大积雪深度出现在原…</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中国西北部甘肃省发生5.8级地震，另有数十人受伤。" data-title="中国官方媒体：甘肃发生地震 39人死亡" data-date="12-14 10:49" data-source="BBC">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-14 10:49</span>
+          <span class="news-item-title">中国官方媒体：甘肃发生地震 39人死亡</span>
+          <span class="news-value-point">💡 中国西北部甘肃省发生5.8级地震，另有数十人受伤</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cjvg2770xrxro/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zonghe" data-summary="马航的客机于2014年失踪，12月6日重启搜寻行动。即便今天能够找到残骸，它能告诉我们当时究竟发生了什么事吗？" data-title="失踪马航MH370搜寻重启，但找到它就能解开谜团吗？" data-date="12-14 10:46" data-source="BBC">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-14 10:46</span>
+          <span class="news-item-title">失踪马航MH370搜寻重启，但找到它就能解开谜团吗？</span>
+          <span class="news-value-point">💡 马航的客机于2014年失踪，12月6日重启搜寻行动</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748149.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新社北京12月14日电 (记者 郭超凯)记者14日从中国应急管理部获悉，甘肃白银市会宁县发生5.8级地震后，国务院抗震救灾指挥部、应急管理部启动国家地震灾害三级应急响应，派出工作组赶赴震区指导抗震救灾工作。" data-title="甘肃会宁发生5.8级地震 两部门启动国家地震灾害三级应急响应" data-date="12-14 10:43" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 10:43</span>
+          <span class="news-item-title">甘肃会宁发生5.8级地震 两部门启动国家地震灾害三级应急响应</span>
+          <span class="news-value-point">💡 中新社北京12月14日电 (记者 郭超凯)记者14日从中国应急管理部获悉，甘肃白银市会宁县发生5.8级地震后，国务院抗震救灾指挥部、应急管理部启…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748122.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="通讯丨从百克到百公斤——法国民众与大熊猫双胞胎的五年情缘" data-title="从百克到百公斤" data-date="12-14 10:36" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 10:36</span>
+          <span class="news-item-title">从百克到百公斤</span>
+          <span class="news-value-point">💡 通讯丨从百克到百公斤——法国民众与大熊猫双胞胎的五年情缘</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748055.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中国地震台网正式测定：12月14日05时13分，在甘肃白银市会宁县(北纬35.79度，东经105.38度)发生5.8级地震，震源深度10公里。" data-title="甘肃白银市会宁县发生5.8级地震 宁夏固原集结消防救援力量" data-date="12-14 06:48" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -477,100 +566,9 @@ title: 热点新闻
           <span class="news-item-title-en">Van Veen and Anderson breeze through with dominant wins at Ally Pally</span>
           <span class="news-value-point">💡 吉安·范·文一路过关斩将，晋级世界飞镖锦标赛第二轮，加里·安德森也在亚历山德拉宫取得了令人瞩目的胜利</span>
         </a>
-        <a class="news-item" href="https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/" target="_blank" rel="noopener" data-cat="zonghe" data-summary="苹果将以一系列新产品来庆祝iPhone问世20周年。" data-title="In 2027, Apple could launch smart glasses and so many iPhones" data-date="12-14 05:51" data-source="TechCrunch">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">12-14 05:51</span>
-          <span class="news-item-title">2027年，苹果可能会推出智能眼镜和多款iPhone</span>
-          <span class="news-item-title-en">In 2027, Apple could launch smart glasses and so many iPhones</span>
-          <span class="news-value-point">💡 苹果将以一系列新产品来庆祝iPhone问世20周年</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748045.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网12月14日电 据中国地震台网微博消息，中国地震台网正式测定：12月14日5时13分在甘肃白银市会宁县(北纬35.79度，东经105.38度)发生5.8级地震，震源深度10千米。" data-title="甘肃白银市会宁县发生5.8级地震 震源深度10千米" data-date="12-14 05:36" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 05:36</span>
-          <span class="news-item-title">甘肃白银市会宁县发生5.8级地震 震源深度10千米</span>
-          <span class="news-value-point">💡 中新网12月14日电 据中国地震台网微博消息，中国地震台网正式测定：12月14日5时13分在甘肃白银市会宁县(北纬35.79度，东经105.38…</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Justice已经拥有了传奇般的职业生涯，但现在，这对法国电子音乐二人组可以在他们的简历中加上为有史以来最成功的视频游戏作曲的经历。Xavier de Rosnay和Gaspard Augé为《侠盗猎车手6》创作了配乐，这是他们职业生涯中最大的成功。" data-title="Justice made more music for GTA VI than the rest of their albums combined" data-date="12-14 03:43" data-source="The Verge">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-14 03:43</span>
-          <span class="news-item-title">Justice为《GTA VI》创作的音乐比他们所有其他专辑加起来的还要多</span>
-          <span class="news-item-title-en">Justice made more music for GTA VI than the rest of their albums combined</span>
-          <span class="news-value-point">💡 Justice已经拥有了传奇般的职业生涯，但现在，这对法国电子音乐二人组可以在他们的简历中加上为有史以来最成功的视频游戏作曲的经历</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition" target="_blank" rel="noopener" data-cat="zonghe" data-summary="2028 年，F1 车队终于可以使用 GPU 和机器学习来加速空气动力学模拟。" data-title="F1 racing ends its CPU-only era with the introduction of GPUs and machine learning in 2028" data-date="12-14 03:22" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-14 03:22</span>
-          <span class="news-item-title">随着2028年引入GPU和机器学习，F1赛车将结束其仅使用CPU的时代</span>
-          <span class="news-item-title-en">F1 racing ends its CPU-only era with the introduction of GPUs and machine learning in 2028</span>
-          <span class="news-value-point">💡 2028 年，F1 车队终于可以使用 GPU 和机器学习来加速空气动力学模拟</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/13/nyregion/schumer-gillibrand-children-jobs-nepotism.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="民主党人查克·舒默（Chuck Schumer）和柯尔斯滕·吉利布兰德（Kirsten Gillibrand）在他们的子女进入与政府有业务往来的行业工作后，遭到了本党一些人士的批评。" data-title="Schumer and Gillibrand Face Scrutiny Over Family Ties to Tech and A.I." data-date="12-14 02:15" data-source="纽约时报">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-14 02:15</span>
-          <span class="news-item-title">舒默和吉利布兰德因与科技和人工智能领域的家族关系而受到严密审查</span>
-          <span class="news-item-title-en">Schumer and Gillibrand Face Scrutiny Over Family Ties to Tech and A.I.</span>
-          <span class="news-value-point">💡 民主党人查克·舒默（Chuck Schumer）和柯尔斯滕·吉利布兰德（Kirsten Gillibrand）在他们的子女进入与政府有业务往来的…</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/3d-printing/uniformation-s10-resin-3d-printer-review-less-mess-with-automated-washing-and-drying" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Uniformation的S10是一款树脂3D打印机，配备内置清洗站和加热干燥功能。但是，您仍需自行去除支撑结构并对打印件进行固化。S10还配备了加热槽、空气过滤系统和摄像头。" data-title="Uniformation S10 resin 3D printer review: Less mess with automated washing and drying" data-date="12-14 00:30" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-14 00:30</span>
-          <span class="news-item-title">Uniformation S10树脂3D打印机评测：自动化清洗和干燥功能减少了繁琐工作</span>
-          <span class="news-item-title-en">Uniformation S10 resin 3D printer review: Less mess with automated washing and drying</span>
-          <span class="news-value-point">💡 Uniformation的S10是一款树脂3D打印机，配备内置清洗站和加热干燥功能</span>
-        </a>
-        <a class="news-item" href="https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/" target="_blank" rel="noopener" data-cat="zonghe" data-summary="这些视频呼应了极右翼政治运动中常见的维京主题意象。" data-title="There’s more to the AI viking slop that’s circulating the internet" data-date="12-14 00:00" data-source="TechCrunch">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">12-14 00:00</span>
-          <span class="news-item-title">在互联网上流传的AI维京人滑雪视频还有更多内容</span>
-          <span class="news-item-title-en">There’s more to the AI viking slop that’s circulating the internet</span>
-          <span class="news-value-point">💡 这些视频呼应了极右翼政治运动中常见的维京主题意象</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/263.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 14 日消息，乐元素旗下基于虚幻引擎 5 打造的二次元大世界动作 RPG《白银之城》今日正式开启全球公测，登陆 PC、PlayStation 5、安卓和 iOS 平台。配置需求方面，iOS 版推荐使用 iPhone 15 Pro 或搭载 A17 同等级芯片及以上的 iPad，内存要求 8GB 及以上；最低要求为 iOS 16，设备为 iPhone 13 Pro 或搭载 A15 同等级芯片及以上的 iPad，内存要求 6GB 及以上。安卓方面，推荐使用 Android 15 系统，搭载骁龙 8 Gen 3、天玑 9300 同等级及以上处理器，内存 8GB 及以上；最低要求为 Android 12 系统，搭载骁龙 8 Gen 1、天玑 9000 同等级及以上处理器，内存 8G" data-title="乐元素 UE5 侦探开放世界《白银之城》今日公测，登陆 PC、PS5 与移动平台" data-date="12-14 00:00" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-14 00:00</span>
-          <span class="news-item-title">乐元素 UE5 侦探开放世界《白银之城》今日公测，登陆 PC、PS5 与移动平台</span>
-          <span class="news-value-point">💡 IT之家 12 月 14 日消息，乐元素旗下基于虚幻引擎 5 打造的二次元大世界动作 RPG《白银之城》今日正式开启全球公测，登陆 PC、Pla…</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/262.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，再次提到了苹果 2027 年 AI 产品阵容。他表示，今年，这场推广始于 HomeView 中枢，这是即将成为一系列 AI 设备中的第一个。明年将带来一些更具雄心的产品：苹果首款智能眼镜将与 Meta、谷歌等品牌的设备竞争。HomeView 的机器人版本，可以旋转屏幕漂浮在太空中，作为全天的家庭和工作伴侣。带摄像头传感器的 AirPods—— 就像眼镜一样，能让 Siri 对周围世界拥有双眼。一款用于与 HomeView 及全新 Apple Home Collection 紧密配合的家庭安防和传感器中继器。他认为这些是苹果近年来最令人兴奋的产品之一，也代表着其发布进度的快速加快。在一年内推出四款全" data-title="苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等" data-date="12-13 23:54" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-13 23:54</span>
-          <span class="news-item-title">苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等</span>
-          <span class="news-value-point">💡 IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，再次提到了苹果 2027 年 AI 产品阵容</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff" target="_blank" rel="noopener" data-cat="zonghe" data-summary="一段视频片段中，一位被困在自动驾驶出租车里的乘客喊道：“天哪，我被一只猫劫持了！”这段视频戳中了埃隆·马斯克的笑点。" data-title="Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch" data-date="12-13 23:53" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-13 23:53</span>
-          <span class="news-item-title">在迈阿密5美元一次的试乘活动中，特斯拉Cybercab乘客“被一只猫劫持”</span>
-          <span class="news-item-title-en">Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch</span>
-          <span class="news-value-point">💡 一段视频片段中，一位被困在自动驾驶出租车里的乘客喊道：“天哪，我被一只猫劫持了</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/261.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼在新一期《Power On》通讯中透露，苹果正着力改善 iPhone 的多任务处理功能。古尔曼透露，苹果正在重新构思 iOS 28 及其他系统的多任务处理机制。苹果内部针对明年新系统的研发工作正逐步升温。多任务处理和多应用切换功能，预计将成为明年 WWDC 27 的几大重头戏之一。IT之家注意到，该篇报道并未提到 iOS 28 在多任务层面的具体调整方向。古尔曼指出，iPhone Duo 和下一代 iPhone Pro 机型都将在更强大的多任务体验中受益。" data-title="古尔曼：苹果将在 iOS 28 系统重塑 iPhone 多任务体验" data-date="12-13 23:43" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-13 23:43</span>
-          <span class="news-item-title">古尔曼：苹果将在 iOS 28 系统重塑 iPhone 多任务体验</span>
-          <span class="news-value-point">💡 IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼在新一期《Power On》通讯中透露，苹果正着力改善 iPhone 的多任务处理功…</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/260.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，称苹果计划在 iPhone 诞生 20 周年之际掀起有史以来最大规模的产品热潮。报道首先提到，预计苹果将在明年 3 月推出以下产品，开启新年：标准版 iPhone 18。iPhone 18e。两年来的首次入门级 iPad 更新一款升级版 MacBook Neo，配备更快的芯片和全新的颜色选项。13 英寸和 15 英寸 MacBook Air 采用当前设计进行升级。明年苹果芯片的最大变化将是 M7 系列，这一代将包括基础级、Pro、Max 和 Ultra 配置。M7 系列将重点启用新的设备端 AI 功能，并提升现有功能的性能。不过，他预计 Ultra 版本要到 2028 年才会作为更新版 Mac S" data-title="史上最大规模阵容：古尔曼曝光苹果 iPhone 20 周年新品" data-date="12-13 23:41" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-13 23:41</span>
-          <span class="news-item-title">史上最大规模阵容：古尔曼曝光苹果 iPhone 20 周年新品</span>
-          <span class="news-value-point">💡 IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，称苹果计划在 iPhone 诞生 20 周年之际…</span>
-        </a>
   </div>
 </div>
 <script defer src="{{ "/assets/js/news-feed.js" | relative_url }}"></script>
 
 
-<p class="news-updated">🕐 抓取更新于 2026-12-14 06:59（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
+<p class="news-updated">🕐 抓取更新于 2026-12-14 11:53（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
