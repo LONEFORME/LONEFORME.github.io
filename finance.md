@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">26,312.85</span>
-      <span class="ticker-change up">▲ +1.28%</span>
+      <span class="ticker-price ticker-up">26,467.71</span>
+      <span class="ticker-change up">▲ +0.59%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-12 09:16:51（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-15 00:29:58（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6943</span>
+      <span class="ticker-price ticker-up">6.6979</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 21:50:47（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 00:29:41（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,707.33 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -22.37 (-0.60%)</span>
+      <span class="ticker-price ticker-down">$3,668.63 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -61.07 (-1.64%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 21:50:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 00:29:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">¥797.81 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change up">▲ +1.28 (+0.16%)</span>
+      <span class="ticker-price ticker-down">¥790.30 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -6.23 (-0.78%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 21:50:34（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 00:29:31（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$85.56 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +0.79 (+0.93%)</span>
+      <span class="ticker-price ticker-up">$85.12 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +0.35 (+0.42%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 21:50:58（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 00:30:04（非实时）</div>
   </div>
 </div>
 
@@ -437,31 +437,37 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">4 条精选资讯</span>
+      <span class="news-category-count">5 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748129.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="昨天(13日)，长三角首个“华龙一号”核电项目——中广核浙江三澳核电项目2号机组首次并网成功，标志着机组正式具备向电网输送电力的能力，向着正式投产目标迈出关键一步。" data-title="长三角首个“华龙一号”核电项目并网发电" data-date="12-14 11:29" data-source="中国新闻网">
+        <a class="news-item" href="https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026" target="_blank" rel="noopener" data-cat="caijing" data-summary="Editor’s note: Both consoles have sold out at Amazon, so we’re hanging the sign. We’ll keep our eyes out for any other restocks ahead of the holidays. Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases, or […]" data-title="The PlayStation 5 and PS5 Pro are back in stock (update: sold out)" data-date="12-14 23:59" data-source="The Verge">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 11:29</span>
-          <span class="news-item-title">长三角首个“华龙一号”核电项目并网发电</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-14 23:59</span>
+          <span class="news-item-title">The PlayStation 5 and PS5 Pro are back in stock (update: sold out)</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748162.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="国际人士表示，二十国集团是世界主要经济体平等对话、沟通协调的重要平台，期待习近平主席在此次峰会上就促进共同发展、完善全球治理提出重要主张，推动各方凝聚开放合作共识，为世界经济开辟更广阔的发展前景。" data-title="视频丨促进共同发展 完善全球治理——国际人士期待习近平主席出席二十国集团领导人第二十一次峰会" data-date="12-14 11:27" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 11:27</span>
-          <span class="news-item-title">视频丨促进共同发展 完善全球治理——国际人士期待习近平主席出席二十国集团领导人第二十一次峰会</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/395.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 14 日消息，港交所公告显示，自今日上午 9 时起，中国恒大新能源汽车集团有限公司（简称“恒大汽车”）的上市地位正式取消，这代表着该企业正式告别港股市场。公开信息显示，恒大汽车自 2025 年 4 月 1 日起正式停牌，在长达 18 个月的整改期内，始终未能消除核心经营与财务风险。由于未能在 2026 年 9 月 30 日的最后复牌期限前满足港交所设定的全部复牌指引，港交所上市委员会于 2026 年 11 月 27 日正式作出取消其上市地位的决定。最终，公司股份的最后上市日定格在 12 月 11 日，并于 12 月 14 日起正式除牌。回溯恒大汽车的发展轨迹，该公司前身为“恒大健康”，2017 年高调跨界切入新能源汽车赛道，并在 2020 年 7 月官宣更名为“恒大汽车”" data-title="恒大汽车正式从港股退市：超 99% 市值蒸发，公司负债约为资产 180 倍" data-date="12-14 11:12" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/041/807.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 14 日消息，神牛今天宣布联合 vivo 开发 A3 氙气闪柔小方灯。该产品专为 vivo S70 系列手机设计，可通过原生相机便捷操控。IT之家了解到，A3 氙气闪柔小方灯支持 TTL 自动闪光，并配备 3W 双色温 LED 柔光灯，兼顾照片和视频补光功能。同时，该产品结合 vivo 独家影像算法，可根据拍摄环境智能调节闪光输出，让用户轻松上手。其闪光指数 GN≈15，可为人物提供充足的光线补充。最高支持 1/12000s 高速同步，可平衡人物与环境的明暗反差。" data-title="神牛 × vivo 联合研发：vivo S70 系列手机配套氙气闪柔小方灯 A3 亮相" data-date="12-14 23:09" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-14 11:12</span>
-          <span class="news-item-title">恒大汽车正式从港股退市：超 99% 市值蒸发，公司负债约为资产 180 倍</span>
+          <span class="news-item-date">12-14 23:09</span>
+          <span class="news-item-title">神牛 × vivo 联合研发：vivo S70 系列手机配套氙气闪柔小方灯 A3 亮相</span>
         </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="随着中国经济增长放缓，对大学毕业生来说，学历能带来更好生活的信念正逐渐瓦解。" data-title="投了500份求职申请仍没回音：中国顶尖大学优异生的求职之战" data-date="12-13 18:23" data-source="BBC">
+        <a class="news-item" href="https://www.ithome.com/1/041/805.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 14 日消息，“数字人民币运营管理中心”微信公众号今日宣布，数字人民币身份（Digital Currency Identity，简称 DCID）功能已在数字人民币 App 上线，即将分批向用户开放。据介绍，数字人民币运营管理中心联合业务运营机构推出基于数字人民币的身份服务 DCID，用户可在数字人民币 App 开通自己的 DCID 用于身份核验。DCID 基于分布式数字身份技术打造，IT 之家附主要特点如下：分布式颁发：各家发证机构按职责签发不同类型的数字凭证，签发记录写入区块链，既可查证，也不能被篡改；分布式存储：身份信息和凭证加密后只保存在用户自己的手机里，商业银行和人民银行均不存储，机构使用 DCID 核验身份须先获得用户授权；分布式管理：各参与方按统一规则分工维护" data-title="数字人民币身份 DCID 上线，即将分批向用户开放" data-date="12-14 22:58" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-13 18:23</span>
-          <span class="news-item-title">投了500份求职申请仍没回音：中国顶尖大学优异生的求职之战</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-14 22:58</span>
+          <span class="news-item-title">数字人民币身份 DCID 上线，即将分批向用户开放</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748599.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="聚焦中央经济工作会议·反响｜以实干实效扎实推进中国式现代化——中央经济工作会议激励广大干部群众砥砺奋进启新程" data-title="以实干实效扎实推进中国式现代化——中央经济工作会议激励广大干部群众砥砺奋进启新程" data-date="12-14 22:31" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 22:31</span>
+          <span class="news-item-title">以实干实效扎实推进中国式现代化——中央经济工作会议激励广大干部群众砥砺奋进启新程</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union." data-title="Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20" data-date="12-14 18:03" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-14 18:03</span>
+          <span class="news-item-title">Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20</span>
         </a>
   </div>
 </div>
@@ -476,4 +482,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-14 11:53（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-15 00:28（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>

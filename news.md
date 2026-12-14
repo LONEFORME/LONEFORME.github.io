@@ -11,7 +11,7 @@ title: 热点新闻
     </div>
     <div class="news-date-tag">
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-      <span>2026-12-14 11:53 抓取更新</span>
+      <span>2026-12-15 00:28 抓取更新</span>
     </div>
   </div>
   <div class="news-search-bar">
@@ -56,43 +56,43 @@ title: 热点新闻
   <div class="ov-item"><span class="ov-num">60</span><span class="ov-label">今日动态</span></div>
   <div class="ov-item"><span class="ov-num">8</span><span class="ov-label">独立信源</span></div>
   <div class="ov-item"><span class="ov-num">4</span><span class="ov-label">覆盖频道</span></div>
-  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×23 · 天空体育×11</span><span class="ov-label">TOP 信源</span></div>
+  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×20 · 天空体育×13</span><span class="ov-label">TOP 信源</span></div>
   <div class="ov-note">按来源聚合 · 最近 24 小时精选</div>
 </div>
 <div class="news-hero">
   <div class="news-hero-badge">🔥 今日头条焦点</div>
-  <a class="hero-featured-card" href="https://www.chinanews.com.cn/gj/2026/12-14/10748191.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网首尔12月14日电 (记者 金旭)中国驻首尔旅游办事处当地时间13日举办“中国味道”美食文化体验活动。韩国旅游美食达人、中韩媒体记者等嘉宾共40余人参加。" data-title="“中国味道”美食文化体验活动在韩国首尔举办" data-date="12-14 11:50" data-source="中国新闻网">
+  <a class="hero-featured-card" href="https://www.chinanews.com.cn/gn/2026/12-14/10748681.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="新华社美国迈阿密12月14日电 当地时间12月14日上午，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。" data-title="习近平出席二十国集团领导人第二十一次峰会" data-date="12-14 23:58" data-source="中国新闻网">
     <div class="hero-featured-body">
       <div class="hero-featured-meta">
         <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
         <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-        <span class="hero-featured-date">🕒 12-14 11:50</span>
+        <span class="hero-featured-date">🕒 12-14 23:58</span>
       </div>
-      <h2 class="hero-featured-title">“中国味道”美食文化体验活动在韩国首尔举办</h2>
+      <h2 class="hero-featured-title">习近平出席二十国集团领导人第二十一次峰会</h2>
     </div>
     <span class="hero-featured-arrow">→</span>
   </a>
   <div class="hero-sub-grid">
-    <a class="hero-sub-card" href="https://www.ithome.com/1/041/397.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 14 日消息，诺贝尔奖得主杰弗里 · 辛顿（Geoffrey Hinton）警告称，先进的人工智能（AI）可能会策划出足以瘫痪大型银行的网络攻击。此前，外界对 AI 发现广泛使用的加密技术漏洞的能力产生担忧，导致加密货币市场震荡，同时推高了网络安全相关股票的股价。在当地时间上周五发布的“生命未来研究所”（Future of Life Institute）专访中，被誉为“AI 教父”的辛顿表示：“我认为大型银行遭到攻击的可能性很大。”辛顿指出，银行可以防御那些它们能理解的攻击，但更强大的 AI 系统可能会策划出安全团队难以预料的攻击手段。这位英裔加拿大计算机科学家、认知科学家和认知心理学家表示：“我只是认为银行系统并不安全。”他因在人工神经网络（当今大语言模型的基础）方面的" data-title="“AI 教父”辛顿：大型银行很有可能被 AI 攻陷" data-date="12-14 11:31" data-source="IT之家">
+    <a class="hero-sub-card" href="https://www.ithome.com/1/041/811.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 14 日消息，程序员问答平台 Stack Overflow CEO Prashanth Chandrasekar 今日接受 The Verge 采访，他认为有关 Stack Overflow 正在走向消亡的观点被严重夸大。这名 CEO 表示，Stack Overflow 正在从传统编程问答网站，转型为面向开发者、企业和 AI 系统的知识基础设施。同时，Stack Overflow 已面向 AI 智能体打造 Stack Overflow for Agents 平台，上线仅数周便吸引约 2 万个智能体参与。在该平台上，基于 OpenAI、Anthropic 等公司模型构建的智能体可以相互交流、分享解决问题的经验并验证答案，从而减少重复劳动及 Token 消耗。IT之家注意到，" data-title="程序员问答平台 Stack Overflow CEO 否认自家平台正在消亡，称已为 AI 打造专属编程社区" data-date="12-14 23:43" data-source="IT之家">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
         <span class="source-badge source-cn">🇨🇳 IT之家</span>
       </div>
-      <p class="hero-sub-title">“AI 教父”辛顿：大型银行很有可能被 AI 攻陷</p>
+      <p class="hero-sub-title">程序员问答平台 Stack Overflow CEO 否认自家平台正在消亡，称已为 AI 打造专属编程社区</p>
     </a>
-    <a class="hero-sub-card" href="https://www.skysports.com/football/news/12040/13623511/manchester-united-mauricio-pochettino-says-squad-good-enough-to-avoid-premier-league-relegation-despite-crystal-palace-defeat" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="曼联主教练毛里西奥·波切蒂诺（Mauricio Pochettino）被迫坚持认为，尽管在对阵水晶宫的比赛中以 1:2 落败，跌至英超联赛的垫底位置，但他的球队“足够出色”，能够保级。" data-title="Poch: Man Utd &#39;good enough&#39; to stay up despite dropping joint" data-date="12-14 06:36" data-source="天空体育">
+    <a class="hero-sub-card" href="https://www.skysports.com/football/news/12040/13623742/gary-neville-man-citys-guilty-verdict-and-uncertainty-over-potential-sanctions-has-to-be-affecting-enzo-marescas-squad" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Sky Sports&#39; Gary Neville insists Man City players will have been impacted by the current uncertainty surrounding the club." data-title="Gary Neville: Man City players must be affected by guilty verdict" data-date="12-14 23:05" data-source="天空体育">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
         <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
       </div>
-      <p class="hero-sub-title">波切蒂诺：尽管跌出前四，但曼联“足够出色”以保住排名</p>
+      <p class="hero-sub-title">Gary Neville: Man City players must be affected by guilty verdict</p>
     </a>
-    <a class="hero-sub-card" href="https://www.chinanews.com.cn/sh/2026/12-14/10748211.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="别让流量幻象遮蔽未成年人求学本心" data-title="“读书不如当主播”？别让流量幻象遮蔽未成年人求学本心" data-date="12-14 11:47" data-source="中国新闻网">
+    <a class="hero-sub-card" href="https://www.chinanews.com.cn/sh/2026/12-15/10748683.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="记者从国网甘肃省电力公司获悉，截至14日22时15分，经全力抢修，会宁5.8级地震震区全面恢复供电，安置点等重点区域电力供应保障全部到位。" data-title="甘肃会宁地震震区全面恢复供电" data-date="12-15 00:22" data-source="中国新闻网">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
         <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
       </div>
-      <p class="hero-sub-title">“读书不如当主播”？别让流量幻象遮蔽未成年人求学本心</p>
+      <p class="hero-sub-title">甘肃会宁地震震区全面恢复供电</p>
     </a>
   </div>
 </div>
@@ -103,112 +103,110 @@ title: 热点新闻
       <span class="news-category-title">时政要闻 & 国际动态</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748191.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网首尔12月14日电 (记者 金旭)中国驻首尔旅游办事处当地时间13日举办“中国味道”美食文化体验活动。韩国旅游美食达人、中韩媒体记者等嘉宾共40余人参加。" data-title="“中国味道”美食文化体验活动在韩国首尔举办" data-date="12-14 11:50" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748681.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="新华社美国迈阿密12月14日电 当地时间12月14日上午，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。" data-title="习近平出席二十国集团领导人第二十一次峰会" data-date="12-14 23:58" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 11:50</span>
-          <span class="news-item-title">“中国味道”美食文化体验活动在韩国首尔举办</span>
-          <span class="news-value-point">💡 中新网首尔12月14日电 (记者 金旭)中国驻首尔旅游办事处当地时间13日举办“中国味道”美食文化体验活动</span>
+          <span class="news-item-date">12-14 23:58</span>
+          <span class="news-item-title">习近平出席二十国集团领导人第二十一次峰会</span>
+          <span class="news-value-point">💡 新华社美国迈阿密12月14日电 当地时间12月14日上午，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748192.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="新华社快讯：习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电。" data-title="习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电" data-date="12-14 11:41" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748680.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="新华社快讯：习近平出席二十国集团领导人第二十一次峰会。" data-title="习近平出席二十国集团领导人第二十一次峰会" data-date="12-14 23:35" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 11:41</span>
-          <span class="news-item-title">习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电</span>
-          <span class="news-value-point">💡 新华社快讯：习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电</span>
+          <span class="news-item-date">12-14 23:35</span>
+          <span class="news-item-title">习近平出席二十国集团领导人第二十一次峰会</span>
+          <span class="news-value-point">💡 新华社快讯：习近平出席二十国集团领导人第二十一次峰会</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748182.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社美国迈阿密12月13日电 (记者 郭金超 黄钰钦 谢雁冰)当地时间12月13日晚，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。" data-title="习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩" data-date="12-14 11:39" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748665.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社北京12月14日电 题：抵达迈阿密首日，习近平这两场会见意涵深远" data-title="抵达迈阿密首日，习近平这两场会见意涵深远" data-date="12-14 22:35" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 11:39</span>
-          <span class="news-item-title">习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩</span>
-          <span class="news-value-point">💡 中新社美国迈阿密12月13日电 (记者 郭金超 黄钰钦 谢雁冰)当地时间12月13日晚，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见欧洲…</span>
+          <span class="news-item-date">12-14 22:35</span>
+          <span class="news-item-title">抵达迈阿密首日，习近平这两场会见意涵深远</span>
+          <span class="news-value-point">💡 中新社北京12月14日电 题：抵达迈阿密首日，习近平这两场会见意涵深远</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748120.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="二十国集团(G20)领导人第二十一次峰会即将在美国佛罗里达州迈阿密举行。连日来，迈阿密街头巷尾装点一新，静待峰会时刻到来。" data-title="迈阿密静待G20峰会时刻" data-date="12-14 11:30" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748593.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="以中国之稳 应世界之变(和音)" data-title="以中国之稳 应世界之变" data-date="12-14 22:32" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 11:30</span>
-          <span class="news-item-title">迈阿密静待G20峰会时刻</span>
-          <span class="news-value-point">💡 二十国集团(G20)领导人第二十一次峰会即将在美国佛罗里达州迈阿密举行</span>
+          <span class="news-item-date">12-14 22:32</span>
+          <span class="news-item-title">以中国之稳 应世界之变</span>
+          <span class="news-value-point">💡 以中国之稳 应世界之变(和音)</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748180.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社美国迈阿密12月13日电 (记者 郭金超 陈孟统 黄钰钦)当地时间12月13日晚，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见德国总理默茨。" data-title="习近平会见德国总理默茨" data-date="12-14 11:25" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748601.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="新华时评丨推动共同发展、完善全球治理的中国担当" data-title="推动共同发展、完善全球治理的中国担当" data-date="12-14 22:30" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 11:25</span>
-          <span class="news-item-title">习近平会见德国总理默茨</span>
-          <span class="news-value-point">💡 中新社美国迈阿密12月13日电 (记者 郭金超 陈孟统 黄钰钦)当地时间12月13日晚，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见德国…</span>
+          <span class="news-item-date">12-14 22:30</span>
+          <span class="news-item-title">推动共同发展、完善全球治理的中国担当</span>
+          <span class="news-value-point">💡 新华时评丨推动共同发展、完善全球治理的中国担当</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748178.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月14日电 据俄罗斯塔斯社、《生意人报》等俄媒14日报道，俄罗斯外长拉夫罗夫已抵达美国迈阿密，准备出席G20峰会。" data-title="俄外长拉夫罗夫抵达迈阿密，专机绕飞“不友好国家”耗时21小时20分钟；普京将线上参加G20峰会" data-date="12-14 11:05" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748629.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="当地时间12月13日，国家主席习近平乘专机抵达迈阿密，应美国总统特朗普邀请，出席二十国集团(G20)领导人第二十一次峰会。" data-title="全球洞察｜美国学者：元首外交作用无可替代 期待美中合作惠及世界" data-date="12-14 22:28" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 11:05</span>
-          <span class="news-item-title">俄外长拉夫罗夫抵达迈阿密，专机绕飞“不友好国家”耗时21小时20分钟；普京将线上参加G20峰会</span>
-          <span class="news-value-point">💡 中新网12月14日电 据俄罗斯塔斯社、《生意人报》等俄媒14日报道，俄罗斯外长拉夫罗夫已抵达美国迈阿密，准备出席G20峰会</span>
+          <span class="news-item-date">12-14 22:28</span>
+          <span class="news-item-title">全球洞察｜美国学者：元首外交作用无可替代 期待美中合作惠及世界</span>
+          <span class="news-value-point">💡 当地时间12月13日，国家主席习近平乘专机抵达迈阿密，应美国总统特朗普邀请，出席二十国集团(G20)领导人第二十一次峰会</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748171.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="特朗普计划与艾森科特会面，内塔尼亚胡号召游行示威，称“我们才刚刚开始” | 国际早察" data-title="特朗普计划与艾森科特会面，内塔尼亚胡号召游行示威，称“我们才刚刚开始”" data-date="12-14 11:02" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748657.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网马尼拉12月14日电 菲律宾海关局14日表示，执法部门近日在马尼拉国际集装箱港查获约1.12吨被当地人称作“沙雾”的冰毒，估值约76亿比索(约合1.2亿美元)，创该局历史上毒品查获数量新高。" data-title="菲律宾海关查获该局史上最大毒品案 缴获1.12吨冰毒" data-date="12-14 21:59" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 11:02</span>
-          <span class="news-item-title">特朗普计划与艾森科特会面，内塔尼亚胡号召游行示威，称“我们才刚刚开始”</span>
-          <span class="news-value-point">💡 特朗普计划与艾森科特会面，内塔尼亚胡号召游行示威，称“我们才刚刚开始” | 国际早察</span>
+          <span class="news-item-date">12-14 21:59</span>
+          <span class="news-item-title">菲律宾海关查获该局史上最大毒品案 缴获1.12吨冰毒</span>
+          <span class="news-value-point">💡 中新网马尼拉12月14日电 菲律宾海关局14日表示，执法部门近日在马尼拉国际集装箱港查获约1.12吨被当地人称作“沙雾”的冰毒，估值约76亿比索…</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748163.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月14日电 12月12日，由文化和旅游部主办的2026中国国际旅游交易会在海口海南国际会展中心开幕。" data-title="旅游列车“开”进旅交会，国铁集团集中展示铁旅融合成果" data-date="12-14 10:53" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748654.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月14日电 当地时间14日，俄罗斯国防部在社交媒体上发布消息称，自2026年12月24日至2027年1月8日期间，将在特别军事行动交火线上停火3次，每次持续2天。" data-title="节日期间实施3次停火 俄罗斯国防部公布停火安排" data-date="12-14 21:50" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 10:53</span>
-          <span class="news-item-title">旅游列车“开”进旅交会，国铁集团集中展示铁旅融合成果</span>
-          <span class="news-value-point">💡 中新网12月14日电 12月12日，由文化和旅游部主办的2026中国国际旅游交易会在海口海南国际会展中心开幕</span>
+          <span class="news-item-date">12-14 21:50</span>
+          <span class="news-item-title">节日期间实施3次停火 俄罗斯国防部公布停火安排</span>
+          <span class="news-value-point">💡 中新网12月14日电 当地时间14日，俄罗斯国防部在社交媒体上发布消息称，自2026年12月24日至2027年1月8日期间，将在特别军事行动交火…</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748160.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网北京12月14日电 13日，中国行政体制改革研究会主办的第十五届中国行政改革论坛在北京召开。本届论坛是国家社科基金学术社团资助项目。" data-title="第十五届中国行政改革论坛在北京举行" data-date="12-14 10:53" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748649.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月14日电 据俄罗斯卫星通讯社及俄新社报道，当地时间14日，俄罗斯总统新闻秘书佩斯科夫表示，俄罗斯总统普京将以视频连线方式参加G20峰会。" data-title="克宫证实普京将线上参加G20峰会：“莫斯科时间18时后发表讲话”" data-date="12-14 21:35" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 10:53</span>
-          <span class="news-item-title">第十五届中国行政改革论坛在北京举行</span>
-          <span class="news-value-point">💡 中新网北京12月14日电 13日，中国行政体制改革研究会主办的第十五届中国行政改革论坛在北京召开</span>
+          <span class="news-item-date">12-14 21:35</span>
+          <span class="news-item-title">克宫证实普京将线上参加G20峰会：“莫斯科时间18时后发表讲话”</span>
+          <span class="news-value-point">💡 中新网12月14日电 据俄罗斯卫星通讯社及俄新社报道，当地时间14日，俄罗斯总统新闻秘书佩斯科夫表示，俄罗斯总统普京将以视频连线方式参加G20峰…</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748118.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="闪评丨核动力潜艇 高超音速导弹：日本军事扩张野心昭然若揭" data-title="核动力潜艇 高超音速导弹：日本军事扩张野心昭然若揭" data-date="12-14 10:35" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748648.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="总台记者观察丨日拟修订“安保三文件”草案内容曝光 引发日本各界反对" data-title="日拟修订“安保三文件”草案内容曝光 引发日本各界反对" data-date="12-14 21:35" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 10:35</span>
-          <span class="news-item-title">核动力潜艇 高超音速导弹：日本军事扩张野心昭然若揭</span>
-          <span class="news-value-point">💡 闪评丨核动力潜艇 高超音速导弹：日本军事扩张野心昭然若揭</span>
+          <span class="news-item-date">12-14 21:35</span>
+          <span class="news-item-title">日拟修订“安保三文件”草案内容曝光 引发日本各界反对</span>
+          <span class="news-value-point">💡 总台记者观察丨日拟修订“安保三文件”草案内容曝光 引发日本各界反对</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748124.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网广东珠海12月14日电 题：一展三区，中国航展已远不止是航展" data-title="一展三区，中国航展已远不止是航展" data-date="12-14 10:33" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748568.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月14日电 据日本广播协会(NHK)报道，当地时间14日，日本东京江户川区一住宅发生火灾，造成1人死亡。" data-title="日本东京发生火灾致1人死亡 30多辆消防车等赶赴现场" data-date="12-14 20:19" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 10:33</span>
-          <span class="news-item-title">一展三区，中国航展已远不止是航展</span>
-          <span class="news-value-point">💡 中新网广东珠海12月14日电 题：一展三区，中国航展已远不止是航展</span>
+          <span class="news-item-date">12-14 20:19</span>
+          <span class="news-item-title">日本东京发生火灾致1人死亡 30多辆消防车等赶赴现场</span>
+          <span class="news-value-point">💡 中新网12月14日电 据日本广播协会(NHK)报道，当地时间14日，日本东京江户川区一住宅发生火灾，造成1人死亡</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748113.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="全球媒体聚焦 | 日媒：历史责任不容淡化 举债扩军不可取" data-title="日媒：历史责任不容淡化 举债扩军不可取" data-date="12-14 10:28" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748533.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社北京12月14日电 综合消息：伊朗伊斯兰革命卫队14日对位于科威特阿里·萨利姆美军基地的无人机通信中心发动导弹和无人机打击，并强调，伊朗保持对霍尔木兹海峡的管控。" data-title="伊朗打击科威特美军基地   强调保持对霍尔木兹海峡管控" data-date="12-14 19:39" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 10:28</span>
-          <span class="news-item-title">日媒：历史责任不容淡化 举债扩军不可取</span>
-          <span class="news-value-point">💡 全球媒体聚焦 | 日媒：历史责任不容淡化 举债扩军不可取</span>
+          <span class="news-item-date">12-14 19:39</span>
+          <span class="news-item-title">伊朗打击科威特美军基地   强调保持对霍尔木兹海峡管控</span>
+          <span class="news-value-point">💡 中新社北京12月14日电 综合消息：伊朗伊斯兰革命卫队14日对位于科威特阿里·萨利姆美军基地的无人机通信中心发动导弹和无人机打击，并强调，伊朗保…</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="总统候选人提名大会将于2028年8月7日至10日在关键的摇摆州宾夕法尼亚州举行。" data-title="Philadelphia to Host 2028 Democratic National Convention" data-date="12-14 10:28" data-source="纽约时报">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748482.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="新华社布宜诺斯艾利斯12月13日电(记者王钟毅)多名阿根廷学者日前就4个中国乡村入选联合国旅游组织“最佳旅游乡村”接受新华社记者采访时表示，发展乡村旅游不仅能促进当地就业和居民增收，也为外国游客深入了解中国文化、自然风貌和社会发展打开了新窗口。" data-title="阿根廷学者：乡村旅游为外国游客了解中国打开新窗口" data-date="12-14 18:30" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-14 10:28</span>
-          <span class="news-item-title">费城将主办2028年民主党全国代表大会</span>
-          <span class="news-item-title-en">Philadelphia to Host 2028 Democratic National Convention</span>
-          <span class="news-value-point">💡 总统候选人提名大会将于2028年8月7日至10日在关键的摇摆州宾夕法尼亚州举行</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 18:30</span>
+          <span class="news-item-title">阿根廷学者：乡村旅游为外国游客了解中国打开新窗口</span>
+          <span class="news-value-point">💡 新华社布宜诺斯艾利斯12月13日电(记者王钟毅)多名阿根廷学者日前就4个中国乡村入选联合国旅游组织“最佳旅游乡村”接受新华社记者采访时表示，发展…</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="值此特朗普总统再次与习近平会晤，以期遏制中国核武库增长之际，有新的证据表明，中国正在加速核武器的扩充。" data-title="Trump and China at Odds Over Nuclear Arms Control Ahead of G20" data-date="12-14 08:44" data-source="纽约时报">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-14 08:44</span>
-          <span class="news-item-title">G20峰会前夕，特朗普与中国在核武器管控问题上存在分歧</span>
-          <span class="news-item-title-en">Trump and China at Odds Over Nuclear Arms Control Ahead of G20</span>
-          <span class="news-value-point">💡 值此特朗普总统再次与习近平会晤，以期遏制中国核武库增长之际，有新的证据表明，中国正在加速核武器的扩充</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cvde10d11lppo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="shizheng" data-summary="英国首相贝安德告诉记者，他不会离场抗议，而是继续与会，并谴责俄罗斯入侵乌克兰。" data-title="贝安德称若普京透过影片参加G20峰会 他将提出公开谴责" data-date="12-14 08:28" data-source="BBC">
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cqp830jvvnzeo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="shizheng" data-summary="台北上海城市论坛（双城论坛）将于本周三举行。上海代表团此次共有100人来台，包括上海市副市长卢山，但上海市台办正、副主任均未获准入境，为历年首次没有台办的领导层参与论坛。" data-title="“双城论坛”：蒋万安连任后首次在台北举行  有哪些看点？" data-date="12-14 17:13" data-source="BBC">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-14 08:28</span>
-          <span class="news-item-title">贝安德称若普京透过影片参加G20峰会 他将提出公开谴责</span>
-          <span class="news-value-point">💡 英国首相贝安德告诉记者，他不会离场抗议，而是继续与会，并谴责俄罗斯入侵乌克兰</span>
+          <span class="news-item-date">12-14 17:13</span>
+          <span class="news-item-title">“双城论坛”：蒋万安连任后首次在台北举行  有哪些看点？</span>
+          <span class="news-value-point">💡 台北上海城市论坛（双城论坛）将于本周三举行</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cjy5xzqy2039o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="shizheng" data-summary="习近平抵美出席G20，特朗普未亲自接机。白宫提前降低会晤期待，专家分析接待规格及中美关系难有突破的原因。" data-title="习近平抵美出席G20：特朗普未亲自接机，白宫为何降低“习特会”期待？" data-date="12-14 15:16" data-source="BBC">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-14 15:16</span>
+          <span class="news-item-title">习近平抵美出席G20：特朗普未亲自接机，白宫为何降低“习特会”期待？</span>
+          <span class="news-value-point">💡 习近平抵美出席G20，特朗普未亲自接机</span>
         </a>
   </div>
   <div class="news-category">
@@ -217,116 +215,110 @@ title: 热点新闻
       <span class="news-category-title">前沿 AI 模型 & 半导体芯片算力 (模型革新 · 芯片巨头动态)</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.ithome.com/1/041/397.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 14 日消息，诺贝尔奖得主杰弗里 · 辛顿（Geoffrey Hinton）警告称，先进的人工智能（AI）可能会策划出足以瘫痪大型银行的网络攻击。此前，外界对 AI 发现广泛使用的加密技术漏洞的能力产生担忧，导致加密货币市场震荡，同时推高了网络安全相关股票的股价。在当地时间上周五发布的“生命未来研究所”（Future of Life Institute）专访中，被誉为“AI 教父”的辛顿表示：“我认为大型银行遭到攻击的可能性很大。”辛顿指出，银行可以防御那些它们能理解的攻击，但更强大的 AI 系统可能会策划出安全团队难以预料的攻击手段。这位英裔加拿大计算机科学家、认知科学家和认知心理学家表示：“我只是认为银行系统并不安全。”他因在人工神经网络（当今大语言模型的基础）方面的" data-title="“AI 教父”辛顿：大型银行很有可能被 AI 攻陷" data-date="12-14 11:31" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/041/811.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 14 日消息，程序员问答平台 Stack Overflow CEO Prashanth Chandrasekar 今日接受 The Verge 采访，他认为有关 Stack Overflow 正在走向消亡的观点被严重夸大。这名 CEO 表示，Stack Overflow 正在从传统编程问答网站，转型为面向开发者、企业和 AI 系统的知识基础设施。同时，Stack Overflow 已面向 AI 智能体打造 Stack Overflow for Agents 平台，上线仅数周便吸引约 2 万个智能体参与。在该平台上，基于 OpenAI、Anthropic 等公司模型构建的智能体可以相互交流、分享解决问题的经验并验证答案，从而减少重复劳动及 Token 消耗。IT之家注意到，" data-title="程序员问答平台 Stack Overflow CEO 否认自家平台正在消亡，称已为 AI 打造专属编程社区" data-date="12-14 23:43" data-source="IT之家">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-14 11:31</span>
-          <span class="news-item-title">“AI 教父”辛顿：大型银行很有可能被 AI 攻陷</span>
-          <span class="news-value-point">💡 IT之家 12 月 14 日消息，诺贝尔奖得主杰弗里 · 辛顿（Geoffrey Hinton）警告称，先进的人工智能（AI）可能会策划出足以瘫…</span>
+          <span class="news-item-date">12-14 23:43</span>
+          <span class="news-item-title">程序员问答平台 Stack Overflow CEO 否认自家平台正在消亡，称已为 AI 打造专属编程社区</span>
+          <span class="news-value-point">💡 IT之家 12 月 14 日消息，程序员问答平台 Stack Overflow CEO Prashanth Chandrasekar 今日接受 …</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/394.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 14 日消息，芯片设计企业恒一纪元 (Hengyi Era) 近日在 2026 RISC-V 产业发展大会上发布了其 CPU 内核“长风 1 号”。这一 IP 在 SPECint_base2006 整数性能基准测试中以 3GHz 的频率达成 77 分的成绩，微架构 IPC ＞ 25/GHz，优于阿里巴巴达摩院玄铁 C950，为 RISC-V 指令集内核在该测试上的迄今为止全球最好表现。而在更为现代的 SPEC CPU 2017 基准测试中，“长风 1 号”以 3GHz 在整数基频 (int_base) 项目中得到了 ＞8.4 的成绩，同样优于玄铁 C950。IT之家了解到，“长风 1 号”符合 RVA 23.1 配置文件，拥有 4 组 256bit 的 RVV 1.0 合" data-title="RISC-V 最好表现：恒一纪元发布 SPECint 2006 超 25/GHz CPU 长风 1 号" data-date="12-14 11:06" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/041/810.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 14 日消息，据科技媒体 TechPower Up 今天报道，英特尔“Arrow Lake”和“Arrow Lake Refresh”处理器在美国亚马逊销量环比大幅增长，从 10 月的 950 颗跃升至 11 月的 6450 颗。据悉，此次增长主要得益于 Arrow Lake Refresh，其中酷睿 Ultra 7 270K Plus 售出 4000 颗，酷睿 Ultra 5 250K Plus 售出 1000 颗。初代 Arrow Lake 的酷睿 Ultra 9 285K 销量则从 10 月的 500 颗增至 1000 颗。另一方面，AMD 处理器的销量仍领先于英特尔，其中表现最突出的是锐龙 7 9800X3D，销量达到 8000 颗，超过了上述三款英特尔处理器的销" data-title="美亚数据：英特尔“Arrow Lake”处理器 11 月销量环比大涨 578.9%" data-date="12-14 23:39" data-source="IT之家">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-14 11:06</span>
-          <span class="news-item-title">RISC-V 最好表现：恒一纪元发布 SPECint 2006 超 25/GHz CPU 长风 1 号</span>
-          <span class="news-value-point">💡 IT之家 12 月 14 日消息，芯片设计企业恒一纪元 (Hengyi Era) 近日在 2026 RISC-V 产业发展大会上发布了其 CPU…</span>
+          <span class="news-item-date">12-14 23:39</span>
+          <span class="news-item-title">美亚数据：英特尔“Arrow Lake”处理器 11 月销量环比大涨 578.9%</span>
+          <span class="news-value-point">💡 IT之家 12 月 14 日消息，据科技媒体 TechPower Up 今天报道，英特尔“Arrow Lake”和“Arrow Lake Ref…</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html" target="_blank" rel="noopener" data-cat="keji" data-summary="一些金属的价格在中国飙升至其价格的100多倍，供应中断可能会威胁到Nvidia先进芯片的生产。" data-title="Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi" data-date="12-14 11:06" data-source="纽约时报">
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2" target="_blank" rel="noopener" data-cat="keji" data-summary="Larger CoWoS packages, advanced HBM base dies, and vertically integrated memory enable unprecedented bandwidth for future AI accelerators." data-title="TSMC targets 830x AI memory bandwidth leap by 2029 with 3D" data-date="12-14 23:37" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-14 23:37</span>
+          <span class="news-item-title">TSMC targets 830x AI memory bandwidth leap by 2029 with 3D</span>
+          <span class="news-value-point">💡 Larger CoWoS packages, advanced HBM base dies, and vertically integrated…</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning" target="_blank" rel="noopener" data-cat="keji" data-summary="Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out &quot;Project Vellum,&quot; an operation t" data-title="Publishers say Meta planned book-scanning operation to train AI on millions of titles" data-date="12-14 23:27" data-source="The Verge">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-14 23:27</span>
+          <span class="news-item-title">Publishers say Meta planned book-scanning operation to train AI on millions of titles</span>
+          <span class="news-value-point">💡 Meta aimed to avoid book piracy concerns when training its AI models by …</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/041/809.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 14 日消息，同德（Palit）今日发布旗下首款迷你主机。该产品采用英伟达 RTX Spark 芯片，预装 Windows 11 操作系统，面向开发者、内容创作者、游戏玩家及 AI 爱好者。据IT之家了解，这款迷你主机搭载英伟达 RTX Spark N1X 超级芯片，集成 20 核英伟达 Grace CPU 和 Blackwell 架构的 RTX GPU。FP4 AI 算力最高可达 1 PFLOPS（每秒 1000 万亿次浮点运算），拥有最高 128GB LPDDR5X 统一内存。同时，该产品可通过 LM Studio 或 Ollama 等应用本地部署大模型。得益于对英伟达 CUDA 的原生支持，开发者还可以使用 GPU 加速工具评估受支持的英伟达 Nemotron 模型" data-title="同德推出旗下首款迷你主机：RTX Spark N1X 芯片" data-date="12-14 23:18" data-source="IT之家">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-14 23:18</span>
+          <span class="news-item-title">同德推出旗下首款迷你主机：RTX Spark N1X 芯片</span>
+          <span class="news-value-point">💡 IT之家 12 月 14 日消息，同德（Palit）今日发布旗下首款迷你主机</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/041/808.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 14 日消息，快手可灵 AI 今晚宣布，可灵视频模型 Kling 4.5 Preview 面向会员开放体验，并向部分企业客户与开发者开放 API 接入，同时支持 MCP 和 CLI 调用。 据介绍，Kling 4.5 Preview 的核心亮点如下：45 秒直出，理解与叙事能力进阶：一次最长生成 45 秒，铺垫、推进、转折都放得下。理解力也更强：16,000 token 的提示词同时安排镜头顺序、画面特征、人物动作和叙事节奏，也能照着执行；没写到的部分，模型会在不跑偏的前提下自己补。有脚本或分镜的企业用户，可用 API 的“精准模式”把自己的提示词能力用满。大场面稳得住，细微情绪演得出：高速运动与大幅动作连贯展开，跟拍、环绕、穿行等复杂运镜保持稳定，让大场面既有冲击力，关" data-title="快手可灵视频模型 Kling 4.5 Preview 发布：45 秒直出、新增样片模式，会员抢先体验" data-date="12-14 23:11" data-source="IT之家">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-14 23:11</span>
+          <span class="news-item-title">快手可灵视频模型 Kling 4.5 Preview 发布：45 秒直出、新增样片模式，会员抢先体验</span>
+          <span class="news-value-point">💡 IT之家 12 月 14 日消息，快手可灵 AI 今晚宣布，可灵视频模型 Kling 4.5 Preview 面向会员开放体验，并向部分企业客户…</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex" target="_blank" rel="noopener" data-cat="keji" data-summary="Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack […]" data-title="Stack Overflow’s boss insists it isn’t dying" data-date="12-14 23:00" data-source="The Verge">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-14 23:00</span>
+          <span class="news-item-title">Stack Overflow’s boss insists it isn’t dying</span>
+          <span class="news-value-point">💡 Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s …</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers" target="_blank" rel="noopener" data-cat="keji" data-summary="Wikimedia estimates a tripling in hardware costs due to the AI data center craze." data-title="Wikipedia owner says hardware costs have tripled in one year, pushing $13 million" data-date="12-14 22:47" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-14 22:47</span>
+          <span class="news-item-title">Wikipedia owner says hardware costs have tripled in one year, pushing $13 million</span>
+          <span class="news-value-point">💡 Wikimedia estimates a tripling in hardware costs due to the AI data cent…</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team" target="_blank" rel="noopener" data-cat="keji" data-summary="Sapphire Japan has dropped a heavy hint to suggest that its Radeon graphics card prices are set to rise again soon." data-title="Sapphire Japan warns that AMD Radeon graphics card prices will get another hike soon" data-date="12-14 20:26" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-14 20:26</span>
+          <span class="news-item-title">Sapphire Japan warns that AMD Radeon graphics card prices will get another hike soon</span>
+          <span class="news-value-point">💡 Sapphire Japan has dropped a heavy hint to suggest that its Radeon graph…</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-ceo-dario-amodei-says-the-risk-of-human-extinction-from-ai-is-actually-much-lower-than-10-percent-but-warns-ai-is-still-unpredictable-claims-rival-tech-leaders-treat-safety-like-a-simple-bug-to-fix-and-calls-for-regulatory-speed-limit" target="_blank" rel="noopener" data-cat="keji" data-summary="In an interview with CBS&#39; 60 Minutes program, Anthropic CEO Dario Amodei shared his belief that AI has a &quot;much lower&quot; than 10% chance of eliminating the human race, but that government regulation needs to be better." data-title="Anthropic CEO Dario Amodei says the risk of human extinction from AI is actually ‘much lower’ than 10%, but warns AI is still unpredictable" data-date="12-14 20:18" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-14 20:18</span>
+          <span class="news-item-title">Anthropic CEO Dario Amodei says the risk of human extinction from AI is actually ‘much lower’ than 10%, but warns AI is still unpredictable</span>
+          <span class="news-value-point">💡 In an interview with CBS' 60 Minutes program, Anthropic CEO Dario Amodei…</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare" target="_blank" rel="noopener" data-cat="keji" data-summary="Kamil Skowron’s open-source VRAMShare lets Nvidia and AMD Radeon GPUs in one Linux PC share VRAM directly, skipping system RAM." data-title="Dev&#39;s open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC" data-date="12-14 19:05" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-14 19:05</span>
+          <span class="news-item-title">Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC</span>
+          <span class="news-value-point">💡 Kamil Skowron’s open-source VRAMShare lets Nvidia and AMD Radeon GPUs in…</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html" target="_blank" rel="noopener" data-cat="keji" data-summary="Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them." data-title="Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate." data-date="12-14 18:01" data-source="纽约时报">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-14 11:06</span>
-          <span class="news-item-title">稀土短缺加大了特朗普与习近平会晤的赌注</span>
-          <span class="news-item-title-en">Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi</span>
-          <span class="news-value-point">💡 一些金属的价格在中国飙升至其价格的100多倍，供应中断可能会威胁到Nvidia先进芯片的生产</span>
+          <span class="news-item-date">12-14 18:01</span>
+          <span class="news-item-title">Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.</span>
+          <span class="news-value-point">💡 Privately held start-ups have matured into a major investment arena with…</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/392.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 14 日消息，近期层出不穷的“硬盘杀手”软件 Bug 已经够糟了，谷歌的 Antigravity AI 编程工具似乎也成了其中一员。多位开发者报告称，该公司的这款智能体编程平台存在磁盘过度写入的问题。其中一位用户声称，在仅仅使用几个月后，他的固态硬盘（SSD）额定寿命就已经损耗了 20%。谷歌 AI 开发者论坛上的一份报告指出，问题似乎出在 Antigravity 记录后台任务输出的机制效率低下上。据称，该应用并没有简单地将新生成的信息追加到现有的日志文件中，而是只要内容发生变化，就会重写整个文件。当这些文件体积变得相当庞大时，这个问题就会变得尤为严重。在上述用户的案例中，一个运行了 46 个多小时的后台任务生成了一个 1.71 GB 的日志文件，这意味着哪怕只增加几个字" data-title="谷歌 Antigravity AI 编程工具被曝成“硬盘杀手”：10 分钟狂写 1TB" data-date="12-14 11:05" data-source="IT之家">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-14 11:05</span>
-          <span class="news-item-title">谷歌 Antigravity AI 编程工具被曝成“硬盘杀手”：10 分钟狂写 1TB</span>
-          <span class="news-value-point">💡 IT之家 12 月 14 日消息，近期层出不穷的“硬盘杀手”软件 Bug 已经够糟了，谷歌的 Antigravity AI 编程工具似乎也成了其…</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/391.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 14 日消息，Valve 今天（12 月 14 日）宣布将于北京时间 12 月 18 日凌晨 2 点启动 Steam 2026 冬季特卖，活动将持续至 2027 年 1 月 5 日凌晨 2 点，为期 18 天。与此同时，第 10 届 Steam 大奖（Steam Awards）也将开启最终投票阶段。值得注意的是，包括万代南梦宫、世嘉、卡普空在内的多家发行商已经提前推出促销活动，玩家可以借助 SteamDB 等平台查询游戏历史价格，提前入手处于历史最低价的作品。IT之家注意到，2026 年 Steam Awards 大奖恰逢举办 10 周年，本届共设有 14 个奖项类别，其中新增的“名人堂奖”是十周年特别奖项，将历届年度游戏奖得主重新汇集，由玩家选出过去十年间最优秀的游戏作" data-title="Steam 2026 冬季特卖 12 月 18 日开启，第十届 Steam Awards 大奖最终投票阶段同步开启" data-date="12-14 11:04" data-source="IT之家">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-14 11:04</span>
-          <span class="news-item-title">Steam 2026 冬季特卖 12 月 18 日开启，第十届 Steam Awards 大奖最终投票阶段同步开启</span>
-          <span class="news-value-point">💡 IT之家 12 月 14 日消息，Valve 今天（12 月 14 日）宣布将于北京时间 12 月 18 日凌晨 2 点启动 Steam 202…</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/390.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 14 日消息，荣耀官方今日宣布，Magic9 Pro Max 手机全新配色“幸运红”将于 12 月 16 日在深圳登场。据IT之家此前报道，2026 荣耀全球创作者盛典暨腰果派对定档 12 月 16 日 ~17 日，落地深圳大鹏金沙湾。盛典现场还将启动荣耀与阿莱的战略合作全面升级，共同构建系统化的移动影像合作体系。据IT之家此前报道，荣耀 Magic9 Pro Max 手机于 9 月 28 日发布，搭载高通第六代骁龙 8 超级至尊版芯片，售价 6499 元起。该机配备 6.8 英寸新一代至臻黑钻屏，后置 2 亿阿莱云台级主摄、2 亿阿莱超夜神长焦，内置 8800mAh 新一代青海湖刀片电池，支持 100W 有线快充、80W 无线快充、50W 无线车充。此外，该机还配备行业" data-title="荣耀 Magic9 Pro Max 手机全新配色“幸运红”官宣 12 月 16 日登场" data-date="12-14 11:02" data-source="IT之家">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-14 11:02</span>
-          <span class="news-item-title">荣耀 Magic9 Pro Max 手机全新配色“幸运红”官宣 12 月 16 日登场</span>
-          <span class="news-value-point">💡 IT之家 12 月 14 日消息，荣耀官方今日宣布，Magic9 Pro Max 手机全新配色“幸运红”将于 12 月 16 日在深圳登场</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/389.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 14 日消息，豆包手机助手团队今天（12 月 14 日）在社区发布公告，称因功能调整，将于今晚 22 点下线系统级智能体服务，涉及努比亚 M153 和努比亚 NaviX Ultra 两款机型，相应机型的豆包 App 及语音助手等功能仍能正常使用。据官方介绍，此次下线范围包括图形界面智能体等功能，也就是让 AI 识别手机界面、代替用户点击和滑动执行任务的能力。已购用户如需咨询，可拨打努比亚官方客服电话，通过字节商城购买的用户也可联系字节商城客服。▲ 努比亚 M153参考IT之家此前报道，努比亚 M153 是豆包手机助手技术预览版首款体验机型，于 2025 年 12 月登场，其主打“AI 操作手机”功能，相应功能可根据用户指令在多款应用间自动跳转，帮助用户完成类似查票订票、商" data-title="豆包手机系统级智能体服务官宣今晚下线，努比亚 M153 及 NaviX Ultra 两款机型受影响" data-date="12-14 10:47" data-source="IT之家">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-14 10:47</span>
-          <span class="news-item-title">豆包手机系统级智能体服务官宣今晚下线，努比亚 M153 及 NaviX Ultra 两款机型受影响</span>
-          <span class="news-value-point">💡 IT之家 12 月 14 日消息，豆包手机助手团队今天（12 月 14 日）在社区发布公告，称因功能调整，将于今晚 22 点下线系统级智能体服务…</span>
-        </a>
-        <a class="news-item" href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/" target="_blank" rel="noopener" data-cat="keji" data-summary="Anthropic 向 490,074 名 Claude 和 Claude Code 用户询问了人工智能如何影响他们的生活，以及他们对该公司的期望。" data-title="Claude users’ biggest request is AI safety" data-date="12-14 03:33" data-source="TechCrunch">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">12-14 03:33</span>
-          <span class="news-item-title">Claude用户最迫切的需求是人工智能安全性</span>
-          <span class="news-item-title-en">Claude users’ biggest request is AI safety</span>
-          <span class="news-value-point">💡 Anthropic 向 490,074 名 Claude 和 Claude Code 用户询问了人工智能如何影响他们的生活，以及他们对该公司的期…</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/258.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 13 日消息，发行商 2K 近日将《生化奇兵：典藏版》Steam 捆绑包升级为《生化奇兵：传承合集》，已拥有原版的玩家可以免费升级。与此同时，该捆绑包已在 Steam 开启限时特惠，国区价格降至 24.12 元，创历史新低，活动将持续至北京时间 12 月 18 日凌晨 2 点。（商店页：https://store.steampowered.com/bundle/1417/%E7%94%9F%E5%8C%96%E5%A5%87%E5%85%B5%E4%BC%A0%E6%89%BF%E5%90%88%E9%9B%86/）据 SteamDB 数据，《生化奇兵：典藏版》此前在 Steam 国区的历史最低价为 30 元。IT之家了解到，《生化奇兵：传承合集》包含《生化奇兵：传承版》" data-title="《生化奇兵：典藏版》游戏 Steam 新史低，Steam 国区 24.12 元" data-date="12-13 23:25" data-source="IT之家">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-13 23:25</span>
-          <span class="news-item-title">《生化奇兵：典藏版》游戏 Steam 新史低，Steam 国区 24.12 元</span>
-          <span class="news-value-point">💡 IT之家 12 月 13 日消息，发行商 2K 近日将《生化奇兵：典藏版》Steam 捆绑包升级为《生化奇兵：传承合集》，已拥有原版的玩家可以免…</span>
-        </a>
-        <a class="news-item" href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/" target="_blank" rel="noopener" data-cat="keji" data-summary="研究人员发现了一种不寻常的工具，该工具可以帮助应对由人工智能驱动的网络攻击日益加剧的威胁。" data-title="Researchers found that video games like Tetris can hinder AI cyberattacks" data-date="12-13 23:00" data-source="TechCrunch">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">12-13 23:00</span>
-          <span class="news-item-title">研究人员发现，像俄罗斯方块这样的视频游戏可以阻碍人工智能网络攻击</span>
-          <span class="news-item-title-en">Researchers found that video games like Tetris can hinder AI cyberattacks</span>
-          <span class="news-value-point">💡 研究人员发现了一种不寻常的工具，该工具可以帮助应对由人工智能驱动的网络攻击日益加剧的威胁</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/516918.html" target="_blank" rel="noopener" data-cat="keji" data-summary="如何组织智能成为关键命题" data-title="2026年度AI十大趋势发布｜量子位智库" data-date="12-13 22:40" data-source="量子位">
+        <a class="news-item" href="https://www.qbitai.com/2026/12/517230.html" target="_blank" rel="noopener" data-cat="keji" data-summary="调库侠的尽头是手搓算子" data-title="2万+大学生涌入CANN开源社区搞开发" data-date="12-14 16:29" data-source="量子位">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-13 22:40</span>
-          <span class="news-item-title">2026年度AI十大趋势发布｜量子位智库</span>
-          <span class="news-value-point">💡 如何组织智能成为关键命题</span>
+          <span class="news-item-date">12-14 16:29</span>
+          <span class="news-item-title">2万+大学生涌入CANN开源社区搞开发</span>
+          <span class="news-value-point">💡 调库侠的尽头是手搓算子</span>
         </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/516805.html" target="_blank" rel="noopener" data-cat="keji" data-summary="量子计算将以“双指数规律”增长" data-title="经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027" data-date="12-13 22:35" data-source="量子位">
+        <a class="news-item" href="https://www.qbitai.com/2026/12/517194.html" target="_blank" rel="noopener" data-cat="keji" data-summary="“智效比”是模型落地的关键" data-title="蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027" data-date="12-14 15:28" data-source="量子位">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-13 22:35</span>
-          <span class="news-item-title">经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027</span>
-          <span class="news-value-point">💡 量子计算将以“双指数规律”增长</span>
+          <span class="news-item-date">12-14 15:28</span>
+          <span class="news-item-title">蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027</span>
+          <span class="news-value-point">💡 “智效比”是模型落地的关键</span>
         </a>
-        <a class="news-item" href="https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually" target="_blank" rel="noopener" data-cat="keji" data-summary="城市防御游戏《基辅2027》计划于2027年底上线。" data-title="Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code" data-date="12-13 22:25" data-source="Tom's Hardware">
+        <a class="news-item" href="https://www.qbitai.com/2026/12/517193.html" target="_blank" rel="noopener" data-cat="keji" data-summary="2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资" data-title="百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山" data-date="12-14 15:27" data-source="量子位">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-13 22:25</span>
-          <span class="news-item-title">乌克兰开发者使用 Claude Code 在不到 25 天的时间内开发出 1:1 基辅防空游戏</span>
-          <span class="news-item-title-en">Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code</span>
-          <span class="news-value-point">💡 城市防御游戏《基辅2027》计划于2027年底上线</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment" target="_blank" rel="noopener" data-cat="keji" data-summary="中芯国际联合创始人谢志峰表示，中国在芯片制造方面落后于台积电五到六年，而最好的时候也只落后一年。" data-title="Co-founder of China&#39;s leading chipmaker says the country is now five or six years behind TSMC" data-date="12-13 21:30" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-13 21:30</span>
-          <span class="news-item-title">中国领先芯片制造商的联合创始人表示，中国目前落后于台积电五到六年</span>
-          <span class="news-item-title-en">Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC</span>
-          <span class="news-value-point">💡 中芯国际联合创始人谢志峰表示，中国在芯片制造方面落后于台积电五到六年，而最好的时候也只落后一年</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits" target="_blank" rel="noopener" data-cat="keji" data-summary="华为计划在ISSCC 2027上详细介绍其具有4,096接口的定制高带宽内存。" data-title="Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show" data-date="12-13 21:05" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-13 21:05</span>
-          <span class="news-item-title">华为将在展会上详细介绍全新的64通道、4096位定制HBM</span>
-          <span class="news-item-title-en">Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show</span>
-          <span class="news-value-point">💡 华为计划在ISSCC 2027上详细介绍其具有4,096接口的定制高带宽内存</span>
+          <span class="source-badge source-techcrunch">🧠 量子位</span>
+          <span class="news-item-date">12-14 15:27</span>
+          <span class="news-item-title">百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山</span>
+          <span class="news-value-point">💡 2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资</span>
         </a>
   </div>
   <div class="news-category">
@@ -335,28 +327,85 @@ title: 热点新闻
       <span class="news-category-title">英超与足球风云 (赛况战术 · 转会焦点)</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.skysports.com/football/news/12040/13623511/manchester-united-mauricio-pochettino-says-squad-good-enough-to-avoid-premier-league-relegation-despite-crystal-palace-defeat" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="曼联主教练毛里西奥·波切蒂诺（Mauricio Pochettino）被迫坚持认为，尽管在对阵水晶宫的比赛中以 1:2 落败，跌至英超联赛的垫底位置，但他的球队“足够出色”，能够保级。" data-title="Poch: Man Utd &#39;good enough&#39; to stay up despite dropping joint" data-date="12-14 06:36" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/football/news/12040/13623742/gary-neville-man-citys-guilty-verdict-and-uncertainty-over-potential-sanctions-has-to-be-affecting-enzo-marescas-squad" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Sky Sports&#39; Gary Neville insists Man City players will have been impacted by the current uncertainty surrounding the club." data-title="Gary Neville: Man City players must be affected by guilty verdict" data-date="12-14 23:05" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-14 06:36</span>
-          <span class="news-item-title">波切蒂诺：尽管跌出前四，但曼联“足够出色”以保住排名</span>
-          <span class="news-item-title-en">Poch: Man Utd 'good enough' to stay up despite dropping joint</span>
-          <span class="news-value-point">💡 曼联主教练毛里西奥·波切蒂诺（Mauricio Pochettino）被迫坚持认为，尽管在对阵水晶宫的比赛中以 1:2 落败，跌至英超联赛的垫底…</span>
+          <span class="news-item-date">12-14 23:05</span>
+          <span class="news-item-title">Gary Neville: Man City players must be affected by guilty verdict</span>
+          <span class="news-value-point">💡 Sky Sports' Gary Neville insists Man City players will have been impacte…</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/football/news/11661/13623511/manchester-united-mauricio-pochettino-says-squad-good-enough-to-avoid-premier-league-relegation-despite-crystal-palace-defeat" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="曼联主教练毛里西奥·波切蒂诺（Mauricio Pochettino）被迫坚持认为，尽管在对阵水晶宫的比赛中以 1:2 落败，跌至英超联赛的垫底位置，但他的球队“足够出色”，能够保级。" data-title="Poch: Man Utd &#39;good enough&#39; to stay up despite dropping joint" data-date="12-14 06:36" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/football/news/11661/13623742/gary-neville-man-citys-guilty-verdict-and-uncertainty-over-potential-sanctions-has-to-be-affecting-enzo-marescas-squad" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Sky Sports&#39; Gary Neville insists Man City players will have been impacted by the current uncertainty surrounding the club." data-title="Gary Neville: Man City players must be affected by guilty verdict" data-date="12-14 23:05" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-14 06:36</span>
-          <span class="news-item-title">波切蒂诺：尽管跌出前四，但曼联“足够出色”以保住排名</span>
-          <span class="news-item-title-en">Poch: Man Utd 'good enough' to stay up despite dropping joint</span>
-          <span class="news-value-point">💡 曼联主教练毛里西奥·波切蒂诺（Mauricio Pochettino）被迫坚持认为，尽管在对阵水晶宫的比赛中以 1:2 落败，跌至英超联赛的垫底…</span>
+          <span class="news-item-date">12-14 23:05</span>
+          <span class="news-item-title">Gary Neville: Man City players must be affected by guilty verdict</span>
+          <span class="news-value-point">💡 Sky Sports' Gary Neville insists Man City players will have been impacte…</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/football/live-blog/12040/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="&#39;Nobody puts ideas in my head&#39; - Burnham met City ahead of Premier League open letter" data-title="&#39;Nobody puts ideas in my head&#39; - Burnham met City ahead of Premier League open letter" data-date="12-14 06:03" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/football/live-blog/12040/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="&#39;I’m always confident&#39; - Lord Pannick KC leads Man City appeal" data-title="&#39;I’m always confident&#39; - Lord Pannick KC leads Man City appeal" data-date="12-14 22:27" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-14 06:03</span>
-          <span class="news-item-title">“没人能左右我的想法”——伯纳姆在英超公开信发布前与曼城会面</span>
-          <span class="news-item-title-en">'Nobody puts ideas in my head' - Burnham met City ahead of Premier League open letter</span>
+          <span class="news-item-date">12-14 22:27</span>
+          <span class="news-item-title">'I’m always confident' - Lord Pannick KC leads Man City appeal</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/12040/13623781/all-108-efl-matches-from-three-festive-rounds-exclusively-live-on-sky-sports" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="For the first time, Sky Sports will show all 108 EFL matches from the Sky Bet Championship, League One, and League Two exclusively live across three complete rounds of fixtures, running from Boxing Day to Saturday, January 2 2027." data-title="All 108 EFL matches over festive period on Sky" data-date="12-14 22:11" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-14 22:11</span>
+          <span class="news-item-title">All 108 EFL matches over festive period on Sky</span>
+          <span class="news-value-point">💡 For the first time, Sky Sports will show all 108 EFL matches from the Sk…</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/12040/13623728/man-city-must-avoid-cupset-against-bradford-and-an-opportunity-everton-cannot-miss-carabao-cup-talking-points" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Carabao Cup talking points: Man City must be aware of Bradford cupset" data-title="Carabao Cup talking points: Man City must be aware of Bradford cupset" data-date="12-14 22:00" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-14 22:00</span>
+          <span class="news-item-title">Carabao Cup talking points: Man City must be aware of Bradford cupset</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/12040/13622408/russell-martin-interview-the-two-years-that-aged-the-leicester-manager-and-the-young-stars-guiding-the-promotion-push" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="&quot;I&#39;m still a reasonably young coach, I think, at 40!&quot;" data-title="Martin on Leicester&#39;s young stars" data-date="12-14 22:00" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-14 22:00</span>
+          <span class="news-item-title">Martin on Leicester's young stars</span>
+          <span class="news-value-point">💡 "I'm still a reasonably young coach, I think, at 40!"</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/watch/video/13623738/analysis-are-manchester-utd-going-backwards-under-mauricio-pochettino" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Sky Sports&#39; senior football journalist Peter Smith take a closer look at the statistics that suggest Mauricio Pochettino still has much to do to turn around the fortunes of Manchester United." data-title="Are Man Utd going backwards under Pochettino?" data-date="12-14 20:20" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-14 20:20</span>
+          <span class="news-item-title">Are Man Utd going backwards under Pochettino?</span>
+          <span class="news-value-point">💡 Sky Sports' senior football journalist Peter Smith take a closer look at…</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/live-blog/11661/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Ref Watch: Should Colwill&#39;s OG vs Man City have been disallowed?" data-title="Ref Watch: Should Colwill&#39;s OG vs Man City have been disallowed?" data-date="12-14 20:16" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-14 20:16</span>
+          <span class="news-item-title">Ref Watch: Should Colwill's OG vs Man City have been disallowed?</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/11661/13623707/keeping-man-utd-in-premier-league-isnt-as-hard-as-mauricio-pochettino-claims-says-paul-merson" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="In his latest column, Sky Sports&#39; Paul Merson believes keeping Manchester United in the Premier League is not difficult and that he could guide them to safety." data-title="Merson: Keeping Man Utd up isn&#39;t hard - I could do it for free!" data-date="12-14 20:15" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-14 20:15</span>
+          <span class="news-item-title">Merson: Keeping Man Utd up isn't hard - I could do it for free!</span>
+          <span class="news-value-point">💡 In his latest column, Sky Sports' Paul Merson believes keeping Mancheste…</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/live-blog/11661/13615719/premier-league-qa-sky-sports-news-kaveh-solhekol-answers-your-questions-on-man-utd-liverpool-arsenal-and-more" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="#AskKaveh: Man City? Man Utd? Get YOUR questions in!" data-title="#AskKaveh: Man City? Man Utd? Get YOUR questions in!" data-date="12-14 20:00" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-14 20:00</span>
+          <span class="news-item-title">#AskKaveh: Man City? Man Utd? Get YOUR questions in!</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/11661/13623661/manchester-united-worse-under-mauricio-pochettino-key-stats-declining-as-problems-ramp-up-after-crystal-palace-defeat" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="New manager bounce? Man Utd have slumped to joint-bottom of the Premier League and have regressed in key stats at both ends of the pitch since Mauricio Pochettino&#39;s arrival." data-title="Worse under Poch? Man Utd&#39;s stats are declining as problems ramp up" data-date="12-14 17:46" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-14 17:46</span>
+          <span class="news-item-title">Worse under Poch? Man Utd's stats are declining as problems ramp up</span>
+          <span class="news-value-point">💡 New manager bounce? Man Utd have slumped to joint-bottom of the Premier …</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/11661/13623511/manchester-united-mauricio-pochettino-says-squad-good-enough-to-avoid-premier-league-relegation-despite-crystal-palace-defeat" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Manchester United head coach Mauricio Pochettino insisted his squad are &quot;good enough&quot; to avoid relegation despite now being level on points with bottom-of-the-table Crystal Palace after their 2-1 defeat at Selhurst Park." data-title="Poch insists Man Utd are &#39;good enough&#39; to stay up despite Palace defeat" data-date="12-14 14:34" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-14 14:34</span>
+          <span class="news-item-title">Poch insists Man Utd are 'good enough' to stay up despite Palace defeat</span>
+          <span class="news-value-point">💡 Manchester United head coach Mauricio Pochettino insisted his squad are …</span>
         </a>
         <a class="news-item" href="https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="在让-菲利普·马泰塔梅开二度为垫底球队水晶宫赢得宝贵胜利后，曼联仍处于英超联赛的降级区。" data-title="Man Utd stay in relegation zone after defeat by bottom side Palace" data-date="12-14 05:37" data-source="BBC">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
@@ -382,77 +431,6 @@ title: 热点新闻
           <span class="news-item-title-en">Jackson hits hat-trick as Aston Villa demolish Coventry</span>
           <span class="news-value-point">💡 在两家俱乐部25年来首次的英超联赛中，尼古拉斯·杰克逊上演帽子戏法，阿斯顿维拉大胜考文垂城</span>
         </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="帕斯卡尔·格罗斯和查拉兰波斯·科斯图拉斯均有进球，布莱顿在英超联赛中以一场实至名归的胜利击败表现平平的埃弗顿，结束了四场不胜的颓势。" data-title="Brighton end winless run with victory against Everton" data-date="12-14 05:28" data-source="BBC">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-14 05:28</span>
-          <span class="news-item-title">布莱顿在对阵埃弗顿的比赛中获胜，结束了不胜的势头</span>
-          <span class="news-item-title-en">Brighton end winless run with victory against Everton</span>
-          <span class="news-value-point">💡 帕斯卡尔·格罗斯和查拉兰波斯·科斯图拉斯均有进球，布莱顿在英超联赛中以一场实至名归的胜利击败表现平平的埃弗顿，结束了四场不胜的颓势</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/videos/ck053dd930rpo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="中后卫卢克·奥尼恩破门得分，在与同样处于保级苦战的诺丁汉森林队精彩的四球对攻中，帮助桑德兰队扳平比分。" data-title="O&#39;Nien gets first Premier League goal as Sunderland draw with Forest" data-date="12-14 05:27" data-source="BBC">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-14 05:27</span>
-          <span class="news-item-title">桑德兰与诺丁汉森林战平，奥尼恩攻入英超首球</span>
-          <span class="news-item-title-en">O'Nien gets first Premier League goal as Sunderland draw with Forest</span>
-          <span class="news-value-point">💡 中后卫卢克·奥尼恩破门得分，在与同样处于保级苦战的诺丁汉森林队精彩的四球对攻中，帮助桑德兰队扳平比分</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/news/12040/13623414/arsenal-lift-the-mood-at-the-emirates-as-aston-villa-finally-flex-their-muscles-premier-league-hits-and-misses" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="天空体育的足球撰稿人分析了周日的所有英超赛事。阿森纳在酋酋球场击败伯恩茅斯，提振了士气，而曼联则陷入了更深的降级绝望深渊。" data-title="Arsenal lift the mood at the Emirates as Villa finally flex their muscles" data-date="12-14 05:14" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-14 05:14</span>
-          <span class="news-item-title">阿森纳在酋长球场振奋士气，阿斯顿维拉终于展现实力</span>
-          <span class="news-item-title-en">Arsenal lift the mood at the Emirates as Villa finally flex their muscles</span>
-          <span class="news-value-point">💡 天空体育的足球撰稿人分析了周日的所有英超赛事</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/news/11661/13623414/arsenal-lift-the-mood-at-the-emirates-as-aston-villa-finally-flex-their-muscles-premier-league-hits-and-misses" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="天空体育的足球撰稿人分析了周日的所有英超赛事。阿森纳在酋酋球场击败伯恩茅斯，提振了士气，而曼联则陷入了更深的降级绝望深渊。" data-title="Arsenal lift the mood at the Emirates as Villa finally flex their muscles" data-date="12-14 05:14" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-14 05:14</span>
-          <span class="news-item-title">阿森纳在酋长球场振奋士气，阿斯顿维拉终于展现实力</span>
-          <span class="news-item-title-en">Arsenal lift the mood at the Emirates as Villa finally flex their muscles</span>
-          <span class="news-value-point">💡 天空体育的足球撰稿人分析了周日的所有英超赛事</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/crystal-palace-vs-manchester-united/report/559587" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="曼联再创新低，被垫底球队水晶宫以 2-1 击败，双方积分相同，同列英超积分榜垫底。" data-title="Man Utd sink deeper into trouble after defeat at bottom club Palace" data-date="12-14 05:00" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-14 05:00</span>
-          <span class="news-item-title">曼联在对阵垫底球队水晶宫的比赛中失利，陷入更深的困境</span>
-          <span class="news-item-title-en">Man Utd sink deeper into trouble after defeat at bottom club Palace</span>
-          <span class="news-value-point">💡 曼联再创新低，被垫底球队水晶宫以 2-1 击败，双方积分相同，同列英超积分榜垫底</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Euro latest: Bayern beaten again as Real Madrid hit five" data-title="Euro latest: Bayern beaten again as Real Madrid hit five" data-date="12-14 03:25" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-14 03:25</span>
-          <span class="news-item-title">欧冠最新消息：拜仁再次落败，皇家马德里攻入五球</span>
-          <span class="news-item-title-en">Euro latest: Bayern beaten again as Real Madrid hit five</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/news/11661/13623466/man-city-charges-appeal-to-start-on-monday-over-guilty-verdict-relating-to-breaches-of-premier-league-financial-rules" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="曼城俱乐部的上诉将于周一在伦敦市中心开始。" data-title="Man City appeal to start on Monday" data-date="12-14 03:00" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-14 03:00</span>
-          <span class="news-item-title">曼城上诉将于周一开始</span>
-          <span class="news-item-title-en">Man City appeal to start on Monday</span>
-          <span class="news-value-point">💡 曼城俱乐部的上诉将于周一在伦敦市中心开始</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/coventry-city-vs-aston-villa/report/559586" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="上演帽子戏法的英雄尼古拉斯·杰克逊带领阿斯顿维拉在客场以 6-0 大胜考文垂城，将他们在英超联赛的不败纪录延长至 11 场。" data-title="Jackson scores hat-trick as Villa hit Coventry for six" data-date="12-14 02:30" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-14 02:30</span>
-          <span class="news-item-title">杰克逊上演帽子戏法，阿斯顿维拉6-1大胜考文垂</span>
-          <span class="news-item-title-en">Jackson scores hat-trick as Villa hit Coventry for six</span>
-          <span class="news-value-point">💡 上演帽子戏法的英雄尼古拉斯·杰克逊带领阿斯顿维拉在客场以 6-0 大胜考文垂城，将他们在英超联赛的不败纪录延长至 11 场</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/arsenal-vs-bournemouth/report/559584" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="阿森纳在以 4-1 战胜伯恩茅斯的比赛中，凭借马丁·厄德高梅开二度，在英超积分榜上领先六分。" data-title="Arsenal thrash Bournemouth to go six points clear" data-date="12-14 00:00" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-14 00:00</span>
-          <span class="news-item-title">阿森纳大胜伯恩茅斯，领先优势扩大至6分</span>
-          <span class="news-item-title-en">Arsenal thrash Bournemouth to go six points clear</span>
-          <span class="news-value-point">💡 阿森纳在以 4-1 战胜伯恩茅斯的比赛中，凭借马丁·厄德高梅开二度，在英超积分榜上领先六分</span>
-        </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
@@ -460,115 +438,114 @@ title: 热点新闻
       <span class="news-category-title">综合要闻 & 社会动态 (文化社会 · 环保教育 · 历史人文)</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748211.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="别让流量幻象遮蔽未成年人求学本心" data-title="“读书不如当主播”？别让流量幻象遮蔽未成年人求学本心" data-date="12-14 11:47" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-15/10748683.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="记者从国网甘肃省电力公司获悉，截至14日22时15分，经全力抢修，会宁5.8级地震震区全面恢复供电，安置点等重点区域电力供应保障全部到位。" data-title="甘肃会宁地震震区全面恢复供电" data-date="12-15 00:22" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 11:47</span>
-          <span class="news-item-title">“读书不如当主播”？别让流量幻象遮蔽未成年人求学本心</span>
-          <span class="news-value-point">💡 别让流量幻象遮蔽未成年人求学本心</span>
+          <span class="news-item-date">12-15 00:22</span>
+          <span class="news-item-title">甘肃会宁地震震区全面恢复供电</span>
+          <span class="news-value-point">💡 记者从国网甘肃省电力公司获悉，截至14日22时15分，经全力抢修，会宁5.8级地震震区全面恢复供电，安置点等重点区域电力供应保障全部到位</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748209.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里。据会宁县公安局消息，通往震区的道路通行条件有限，当前正值严冬，道路积雪结冰、团雾多发，极易造成道路堵塞，阻断救援力量、装备投送及伤病员转运。为保障抗震救灾生命通道安全畅通，保护人民群众生命财产安全，依据《中华人民共和国道路交通安全法》第三十九条、第四十条和《中华人民共和国突发事件应对法》相关规定，决定对通往震中区域道路实施交通管制。现通告如下：" data-title="甘肃会宁对通往震中区域道路实施交通管制" data-date="12-14 11:40" data-source="中国新闻网">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing." data-title="The Deepening Challenges Facing A.I. Data Center Companies" data-date="12-15 00:04" data-source="纽约时报">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 11:40</span>
-          <span class="news-item-title">甘肃会宁对通往震中区域道路实施交通管制</span>
-          <span class="news-value-point">💡 12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-15 00:04</span>
+          <span class="news-item-title">The Deepening Challenges Facing A.I. Data Center Companies</span>
+          <span class="news-value-point">💡 Known as “neoclouds,” young A.I. infrastructure companies appear increas…</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748208.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里。据会宁县公安局消息，通往震区的道路通行条件有限，当前正值严冬，道路积雪结冰、团雾多发，极易造成道路堵塞，阻断救援力量、装备投送及伤病员转运。为保障抗震救灾生命通道安全畅通，保护人民群众生命财产安全，依据《中华人民共和国道路交通安全法》第三十九条、第四十条和《中华人民共和国突发事件应对法》相关规定，决定对通往震中区域道路实施交通管制。现通告如下：" data-title="甘肃会宁对通往震中区域道路实施交通管制" data-date="12-14 11:39" data-source="中国新闻网">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them." data-title="Why Did We Evolve to Dream? Scientists Want to Know." data-date="12-14 23:53" data-source="纽约时报">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 11:39</span>
-          <span class="news-item-title">甘肃会宁对通往震中区域道路实施交通管制</span>
-          <span class="news-value-point">💡 12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-14 23:53</span>
+          <span class="news-item-title">Why Did We Evolve to Dream? Scientists Want to Know.</span>
+          <span class="news-value-point">💡 You might wonder what your nocturnal reveries mean. Scientists also want…</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748205.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="记者从交通运输部路网中心了解到，截至今早7时，因降雪及路面结冰，山西、陕西、甘肃、河南、青海、河北、安徽、西藏、新疆、贵州、山东、四川等12省(区)国省干线共有203个路段采取主动封闭管控措施。" data-title="12省区国省干线的203个路段因降雪采取封闭管控措施" data-date="12-14 11:34" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 11:34</span>
-          <span class="news-item-title">12省区国省干线的203个路段因降雪采取封闭管控措施</span>
-          <span class="news-value-point">💡 记者从交通运输部路网中心了解到，截至今早7时，因降雪及路面结冰，山西、陕西、甘肃、河南、青海、河北、安徽、西藏、新疆、贵州、山东、四川等12省(…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748202.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="12月14日5时13分，甘肃白银市会宁县发生5.8级地震，震中距宁夏西吉县约37公里。宁夏西吉、隆德等县震感明显。" data-title="甘肃、宁夏各预拨2000万元应对抗震应急救灾" data-date="12-14 11:30" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 11:30</span>
-          <span class="news-item-title">甘肃、宁夏各预拨2000万元应对抗震应急救灾</span>
-          <span class="news-value-point">💡 12月14日5时13分，甘肃白银市会宁县发生5.8级地震，震中距宁夏西吉县约37公里</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/396.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 14 日消息，美团官方账号 @小团有话说 今日上午发布辟谣，指出网上流传的“骑手生日当天账号被暂停接单”图片为 P 图生成的虚假页面。美团正在追溯谣言源头，将追究法律责任。相关阅读：《美团：“扣总收入 0.25%”在美团并不存在，也不存在因配送超时扣减骑手收入的情况》《网传“美团上线酷跑”？美团官方发文辟谣，造谣者已被公安机关行政处罚》" data-title="美团辟谣：“骑手生日当天账号被暂停接单”为 P 图的虚假页面" data-date="12-14 11:21" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-14 11:21</span>
-          <span class="news-item-title">美团辟谣：“骑手生日当天账号被暂停接单”为 P 图的虚假页面</span>
-          <span class="news-value-point">💡 IT之家 12 月 14 日消息，美团官方账号 @小团有话说 今日上午发布辟谣，指出网上流传的“骑手生日当天账号被暂停接单”图片为 P 图生成的…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748189.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网惠州12月14日电 (记者 郭军)惠州市第十二届“听到的美好”公益慈善活动启动仪式暨主题文艺展演近日在惠州市文化艺术中心歌剧院举行。活动立足惠州“惠民之州”城市底色，紧扣惠州建设国家儿童友好城市、残疾人友好型城市建设目标，开启新一轮听障群体帮扶公益接力。" data-title="惠州市第十二届“听到的美好”公益慈善活动启动" data-date="12-14 11:19" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 11:19</span>
-          <span class="news-item-title">惠州市第十二届“听到的美好”公益慈善活动启动</span>
-          <span class="news-value-point">💡 中新网惠州12月14日电 (记者 郭军)惠州市第十二届“听到的美好”公益慈善活动启动仪式暨主题文艺展演近日在惠州市文化艺术中心歌剧院举行</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748186.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网银川12月14日电 (记者 杨迪)12日11时至14日8时，宁夏银川市区、灵武市、吴忠市大部、中卫市、固原市出现降雪，最大积雪深度出现在原州区和泾源县，均为8厘米；最大累计降雪量出现在泾源气象站，为8.4毫米。" data-title="宁夏多地出现降雪 最大积雪深度8厘米" data-date="12-14 11:18" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 11:18</span>
-          <span class="news-item-title">宁夏多地出现降雪 最大积雪深度8厘米</span>
-          <span class="news-value-point">💡 中新网银川12月14日电 (记者 杨迪)12日11时至14日8时，宁夏银川市区、灵武市、吴忠市大部、中卫市、固原市出现降雪，最大积雪深度出现在原…</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中国西北部甘肃省发生5.8级地震，另有数十人受伤。" data-title="中国官方媒体：甘肃发生地震 39人死亡" data-date="12-14 10:49" data-source="BBC">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-14 10:49</span>
-          <span class="news-item-title">中国官方媒体：甘肃发生地震 39人死亡</span>
-          <span class="news-value-point">💡 中国西北部甘肃省发生5.8级地震，另有数十人受伤</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cjvg2770xrxro/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zonghe" data-summary="马航的客机于2014年失踪，12月6日重启搜寻行动。即便今天能够找到残骸，它能告诉我们当时究竟发生了什么事吗？" data-title="失踪马航MH370搜寻重启，但找到它就能解开谜团吗？" data-date="12-14 10:46" data-source="BBC">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-14 10:46</span>
-          <span class="news-item-title">失踪马航MH370搜寻重启，但找到它就能解开谜团吗？</span>
-          <span class="news-value-point">💡 马航的客机于2014年失踪，12月6日重启搜寻行动</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748149.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新社北京12月14日电 (记者 郭超凯)记者14日从中国应急管理部获悉，甘肃白银市会宁县发生5.8级地震后，国务院抗震救灾指挥部、应急管理部启动国家地震灾害三级应急响应，派出工作组赶赴震区指导抗震救灾工作。" data-title="甘肃会宁发生5.8级地震 两部门启动国家地震灾害三级应急响应" data-date="12-14 10:43" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 10:43</span>
-          <span class="news-item-title">甘肃会宁发生5.8级地震 两部门启动国家地震灾害三级应急响应</span>
-          <span class="news-value-point">💡 中新社北京12月14日电 (记者 郭超凯)记者14日从中国应急管理部获悉，甘肃白银市会宁县发生5.8级地震后，国务院抗震救灾指挥部、应急管理部启…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748122.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="通讯丨从百克到百公斤——法国民众与大熊猫双胞胎的五年情缘" data-title="从百克到百公斤" data-date="12-14 10:36" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 10:36</span>
-          <span class="news-item-title">从百克到百公斤</span>
-          <span class="news-value-point">💡 通讯丨从百克到百公斤——法国民众与大熊猫双胞胎的五年情缘</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748055.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中国地震台网正式测定：12月14日05时13分，在甘肃白银市会宁县(北纬35.79度，东经105.38度)发生5.8级地震，震源深度10公里。" data-title="甘肃白银市会宁县发生5.8级地震 宁夏固原集结消防救援力量" data-date="12-14 06:48" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 06:48</span>
-          <span class="news-item-title">甘肃白银市会宁县发生5.8级地震 宁夏固原集结消防救援力量</span>
-          <span class="news-value-point">💡 中国地震台网正式测定：12月14日05时13分，在甘肃白银市会宁县(北纬35.79度，东经105.38度)发生5.8级地震，震源深度10公里</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748052.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="日前，国家广播电视总局《有线广播电视运营服务管理规定》《交互式网络电视运营服务管理暂行规定》正式施行。" data-title="新规实施后开机广告并未消失，“一键看电视”还有哪些门槛？" data-date="12-14 06:41" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 06:41</span>
-          <span class="news-item-title">新规实施后开机广告并未消失，“一键看电视”还有哪些门槛？</span>
-          <span class="news-value-point">💡 日前，国家广播电视总局《有线广播电视运营服务管理规定》《交互式网络电视运营服务管理暂行规定》正式施行</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/darts/news/12040/13623473/world-darts-championship-gian-van-veen-and-gary-anderson-breeze-through-with-statement-wins-at-alexandra-palace" target="_blank" rel="noopener" data-cat="zonghe" data-summary="吉安·范·文一路过关斩将，晋级世界飞镖锦标赛第二轮，加里·安德森也在亚历山德拉宫取得了令人瞩目的胜利。" data-title="Van Veen and Anderson breeze through with dominant wins at Ally Pally" data-date="12-14 06:34" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/f1/news/12040/13623791/fred-vasseur-the-potential-candidates-for-ferraris-next-team-principal-including-christian-horner-andrea-stella-massimo-rivola" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Ferrari are searching for their sixth team principal in 13 years after Fred Vasseur&#39;s exit from Formula 1&#39;s most-scrutinised job was confirmed." data-title="Who could replace Vasseur at Ferrari?" data-date="12-14 23:53" data-source="天空体育">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-14 06:34</span>
-          <span class="news-item-title">范·维恩和安德森在艾莉·帕莉轻松取得压倒性胜利</span>
-          <span class="news-item-title-en">Van Veen and Anderson breeze through with dominant wins at Ally Pally</span>
-          <span class="news-value-point">💡 吉安·范·文一路过关斩将，晋级世界飞镖锦标赛第二轮，加里·安德森也在亚历山德拉宫取得了令人瞩目的胜利</span>
+          <span class="news-item-date">12-14 23:53</span>
+          <span class="news-item-title">Who could replace Vasseur at Ferrari?</span>
+          <span class="news-value-point">💡 Ferrari are searching for their sixth team principal in 13 years after F…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748679.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网北京12月14日电 (记者 孙自法)中国地震局12月14日晚间向媒体通报说，针对甘肃白银市会宁县当天清晨发生的5.8级地震，该局启动一级地震应急响应，快速启动地震系统联防联建机制，全力做好地震应急处置工作。" data-title="中国地震局全力应急处置甘肃会宁5.8级地震 快速启动联防联建机制" data-date="12-14 23:24" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 23:24</span>
+          <span class="news-item-title">中国地震局全力应急处置甘肃会宁5.8级地震 快速启动联防联建机制</span>
+          <span class="news-value-point">💡 中新网北京12月14日电 (记者 孙自法)中国地震局12月14日晚间向媒体通报说，针对甘肃白银市会宁县当天清晨发生的5.8级地震，该局启动一级地…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748678.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网甘肃会宁12月14日电 (记者 闫姣 高莹)甘肃省政府新闻办12月14日20时许在会宁县老君坡镇召开会宁5.8级地震抗震救灾工作新闻发布会。雪夜中，多方力量挺进震区，救援车辆车灯耀眼，排成长队一眼望不到头。" data-title="甘肃会宁5.8级地震：雪夜救援进行时" data-date="12-14 23:22" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 23:22</span>
+          <span class="news-item-title">甘肃会宁5.8级地震：雪夜救援进行时</span>
+          <span class="news-value-point">💡 中新网甘肃会宁12月14日电 (记者 闫姣 高莹)甘肃省政府新闻办12月14日20时许在会宁县老君坡镇召开会宁5.8级地震抗震救灾工作新闻发布会</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="The justices declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms." data-title="Ten Commandments Can Be Required in Some Classrooms After Supreme Court Acts" data-date="12-14 23:19" data-source="纽约时报">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-14 23:19</span>
+          <span class="news-item-title">Ten Commandments Can Be Required in Some Classrooms After Supreme Court Acts</span>
+          <span class="news-value-point">💡 The justices declined to intervene and review lower-court rulings uphold…</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/14/us/bar-exam-tampering-lawyers-arkansas.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Samantha Stephenson was told her law license will no longer be valid after a court employee was accused of tampering with tests. Now she’s trying to salvage her career." data-title="Rigged Bar Exam Scores Mean These Lawyers May Lose Their Licenses" data-date="12-14 23:18" data-source="纽约时报">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-14 23:18</span>
+          <span class="news-item-title">Rigged Bar Exam Scores Mean These Lawyers May Lose Their Licenses</span>
+          <span class="news-value-point">💡 Samantha Stephenson was told her law license will no longer be valid aft…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-14/10748676.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网12月14日电 据美国有线电视新闻网(CNN)及美联社报道，当地时间14日，多国领导人陆续抵达位于美国佛罗里达州迈阿密的特朗普多拉尔高尔夫俱乐部，参加G20峰会。" data-title="美媒：多国领导人陆续抵达G20峰会主会场" data-date="12-14 23:08" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 23:08</span>
+          <span class="news-item-title">美媒：多国领导人陆续抵达G20峰会主会场</span>
+          <span class="news-value-point">💡 中新网12月14日电 据美国有线电视新闻网(CNN)及美联社报道，当地时间14日，多国领导人陆续抵达位于美国佛罗里达州迈阿密的特朗普多拉尔高尔夫…</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/041/806.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 14 日消息，拉瑞安工作室今日宣布，《神界》游戏将在明年的 PAX East 游戏展首次公布实机演示，该展会将在 2027 年 4 月 22 日进行。IT之家注意到，《神界》最初亮相于 TGA 2025，后续拉瑞安承认本作概念设计阶段使用了生成式 AI，引发玩家争议。拉瑞安工作室随后表示，本作的概念图、对话文本创作将完全不使用 AI。今年 12 月初，拉瑞安首席执行官斯温 · 文克在一部最新的迷你纪录片中透露，工作室正在进一步提升游戏的叙事自由度。他暗示道，《神界》将为玩家提供非常丰富的选择。" data-title="拉瑞安工作室新作：《神界》实机演示将于 2027 年 4 月公布" data-date="12-14 23:03" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-14 23:03</span>
+          <span class="news-item-title">拉瑞安工作室新作：《神界》实机演示将于 2027 年 4 月公布</span>
+          <span class="news-value-point">💡 IT之家 12 月 14 日消息，拉瑞安工作室今日宣布，《神界》游戏将在明年的 PAX East 游戏展首次公布实机演示，该展会将在 2027 …</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on" target="_blank" rel="noopener" data-cat="zonghe" data-summary="The first instrument from Reykjavik-based Love Synthesizers is a bit strange-looking. There&#39;s no keyboard, just a large touchscreen with a handful of knobs and oddly shaped buttons scattered almost haphazardly across the front. It seems almost friendly, which is kind of the point. The appropriately named First Love is pitched as a decent option for" data-title="First Love is the most charming synth I’ve played in a long time" data-date="12-14 23:00" data-source="The Verge">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-14 23:00</span>
+          <span class="news-item-title">First Love is the most charming synth I’ve played in a long time</span>
+          <span class="news-value-point">💡 The first instrument from Reykjavik-based Love Synthesizers is a bit str…</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/041/804.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 14 日消息，领英（LinkedIn）最新研究显示，近三分之一（29%）美国人曾是网络招聘诈骗的受害者。尽管人们普遍认为年轻人的受骗概率更低，但实际上 Z 世代受骗的比例为 39%。57% 受访者表示，AI 让招聘骗局变得更加难识别。52% 美国人担心，承认自己上当受骗会让雇主觉得他们不够专业。IT之家注意到，近一半受访者表示，他们承认受骗会让自己感到难堪，另有 46% 受访者索性选择闭口不谈。相比之下，73% 招聘人员更青睐主动核实招聘信息。半数招聘人员曾被诈骗分子冒用身份，但仅有 38% 的人就此发布过公开警告或声明。领英指出，许多诈骗分子会诱导求职者转移至平台外沟通，以绕过安全检测机制。该公司建议求职者尽量在平台内交流，核实对方身份，警惕条件过于优厚的工作机会，并注" data-title="领英调查：近三分之一美国人遇到过求职诈骗，近半数受害者选择沉默" data-date="12-14 22:53" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-14 22:53</span>
+          <span class="news-item-title">领英调查：近三分之一美国人遇到过求职诈骗，近半数受害者选择沉默</span>
+          <span class="news-value-point">💡 IT之家 12 月 14 日消息，领英（LinkedIn）最新研究显示，近三分之一（29%）美国人曾是网络招聘诈骗的受害者</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748670.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网12月14日电 据应急管理部网站消息，12月14日5时13分许，甘肃白银市会宁县发生5.8级地震，造成重大人员伤亡。截至14日21时30分，国家防减救灾委办公室、应急管理部会同国家粮食和储备局调拨的棉帐篷、火炉、防寒服等1.3万件中央救灾物资已运抵甘肃、宁夏地震灾区，并陆续发放到受灾群众手中，确保受灾群众吃上热饭、喝上热水，有棉衣被、有温暖临时住所。其余中央救灾物资已全部发车正在运输途中。根据受灾群众实际需要，应急管理部通过政社协同保障机制协调20家基金会援助取暖器、温暖包、应急热餐等各类物资13万件，全力支持甘肃、宁夏做好受灾群众生活救助等工作。" data-title="1.3万件中央救灾物资运抵甘肃、宁夏地震灾区" data-date="12-14 22:25" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 22:25</span>
+          <span class="news-item-title">1.3万件中央救灾物资运抵甘肃、宁夏地震灾区</span>
+          <span class="news-value-point">💡 中新网12月14日电 据应急管理部网站消息，12月14日5时13分许，甘肃白银市会宁县发生5.8级地震，造成重大人员伤亡</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748644.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网天津12月14日电 (记者 江莹)14日，记者从天津市和平区退役军人事务局了解到，抗美援朝老战士、电影《上甘岭》女卫生员“王兰”原型之一、天津市和平区志愿者标兵、全国模范退役军人吴炯，于2026年12月10日0时12分在天津安详离世，享年94岁。遵照她生前遗愿，遗体捐献给医学院，丧事从简，不设灵堂，不举行追悼仪式。一位从枪林弹雨中走来、把一生都交给“为人民服务”的老兵，用最朴素也最壮阔的方式，完成了人生最后一次“冲锋”。" data-title="94岁，她完成人生最后一次“冲锋”" data-date="12-14 21:55" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 21:55</span>
+          <span class="news-item-title">94岁，她完成人生最后一次“冲锋”</span>
+          <span class="news-value-point">💡 中新网天津12月14日电 (记者 江莹)14日，记者从天津市和平区退役军人事务局了解到，抗美援朝老战士、电影《上甘岭》女卫生员“王兰”原型之一、…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-14/10748646.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网甘肃会宁12月14日电 (记者 闫姣 高莹)甘肃省政府新闻办12月14日20时许在甘肃白银市会宁县老君坡镇召开会宁5.8级地震新闻发布会介绍，截至14日18时，地震共造成甘肃60人遇难，共救治伤员142人。" data-title="会宁5.8级地震致甘肃60人遇难  共救治伤员142人" data-date="12-14 21:52" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-14 21:52</span>
+          <span class="news-item-title">会宁5.8级地震致甘肃60人遇难  共救治伤员142人</span>
+          <span class="news-value-point">💡 中新网甘肃会宁12月14日电 (记者 闫姣 高莹)甘肃省政府新闻办12月14日20时许在甘肃白银市会宁县老君坡镇召开会宁5.8级地震新闻发布会介…</span>
         </a>
   </div>
 </div>
 <script defer src="{{ "/assets/js/news-feed.js" | relative_url }}"></script>
 
 
-<p class="news-updated">🕐 抓取更新于 2026-12-14 11:53（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
+<p class="news-updated">🕐 抓取更新于 2026-12-15 00:28（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
