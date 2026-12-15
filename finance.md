@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">3,632.59</span>
-      <span class="ticker-change up">▲ +0.10%</span>
+      <span class="ticker-price ticker-down">3,626.56</span>
+      <span class="ticker-change down">▼ -0.17%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-14 15:35:57（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-15 11:35:57（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">10,748.88</span>
-      <span class="ticker-change up">▲ +0.60%</span>
+      <span class="ticker-price ticker-down">10,704.92</span>
+      <span class="ticker-change down">▼ -0.41%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-14 15:00:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-15 11:35:12（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">2,322.64</span>
-      <span class="ticker-change up">▲ +0.25%</span>
+      <span class="ticker-price ticker-down">2,309.35</span>
+      <span class="ticker-change down">▼ -0.57%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-14 15:00:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-15 11:35:27（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">1,333.12</span>
-      <span class="ticker-change down">▼ -1.10%</span>
+      <span class="ticker-price ticker-up">1,341.51</span>
+      <span class="ticker-change up">▲ +0.63%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-14 15:35:39（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-15 11:36:00（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">3,632.82</span>
-      <span class="ticker-change up">▲ +2.04%</span>
+      <span class="ticker-price ticker-down">3,582.44</span>
+      <span class="ticker-change down">▼ -1.39%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">26,467.71</span>
-      <span class="ticker-change up">▲ +0.59%</span>
+      <span class="ticker-price ticker-down">25,951.63</span>
+      <span class="ticker-change down">▼ -1.37%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-15 00:29:58（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-15 09:19:53（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6979</span>
+      <span class="ticker-price ticker-up">6.7024</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 00:29:41（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 12:00:27（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,668.63 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -61.07 (-1.64%)</span>
+      <span class="ticker-price ticker-up">$3,694.49 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change up">▲ +28.82 (+0.79%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 00:29:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 12:00:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥790.30 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -6.23 (-0.78%)</span>
+      <span class="ticker-price ticker-down">¥795.75 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -0.78 (-0.10%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 00:29:31（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 12:00:06（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">22,332.37</span>
-      <span class="ticker-change up">▲ +0.47%</span>
+      <span class="ticker-price ticker-down">22,076.10</span>
+      <span class="ticker-change down">▼ -1.15%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$85.12 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +0.35 (+0.42%)</span>
+      <span class="ticker-price ticker-down">$84.67 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -0.11 (-0.13%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 00:30:04（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 12:00:31（非实时）</div>
   </div>
 </div>
 
@@ -437,9 +437,51 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">5 条精选资讯</span>
+      <span class="news-category-count">12 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026" target="_blank" rel="noopener" data-cat="caijing" data-summary="Editor’s note: Both consoles have sold out at Amazon, so we’re hanging the sign. We’ll keep our eyes out for any other restocks ahead of the holidays. Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases, or […]" data-title="The PlayStation 5 and PS5 Pro are back in stock (update: sold out)" data-date="12-14 23:59" data-source="The Verge">
+        <a class="news-item" href="https://www.ithome.com/1/041/969.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 15 日消息，据外媒 New Atlas 当地时间 13 日报道，《超音速航空现代化法案》获得美国参议院全票通过，商业超音速航空业的复兴由此取得重要进展，美国实施了 53 年的陆上超音速飞行禁令有望得以废除。1973 年，美国禁止民用飞机在其领土上空以超过 1 马赫（IT之家注：约 1224~1225km/h）的速度飞行，给刚刚起步的民用超音速航空产业造成重大打击。当时，FAA 通过《联邦法规》第 14 编第 91.817 条实施禁令，字面上是出于环境保护和飞行安全考虑，主要目的是避免公众受到音爆影响。然而早在 1971 年 3 月，美国国会就撤回了对本土超音速运输机项目的资金支持，从而退出商业超音速客机研发竞赛。随着研发费用不断上涨、航空公司的运营经济性不佳，加上环保界" data-title="53 年禁令有望终结，美参议院全票通过《超音速航空现代化法案》" data-date="12-15 11:50" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-15 11:50</span>
+          <span class="news-item-title">53 年禁令有望终结，美参议院全票通过《超音速航空现代化法案》</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-15/10748862.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月15日电 据黔东南州纪委监委消息：经黔东南州委批准，黔东南州纪委监委对贵州黔东经济开发区党工委原委员、管委会原副主任姚元祥严重违纪违法问题进行了立案审查调查。" data-title="贵州黔东经济开发区党工委原委员、管委会原副主任姚元祥被开除党籍" data-date="12-15 11:34" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-15 11:34</span>
+          <span class="news-item-title">贵州黔东经济开发区党工委原委员、管委会原副主任姚元祥被开除党籍</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-15/10748809.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="尼日利亚主流媒体《蓝图报》(Blueprint)网站12月13日刊发印度学者维贾伊·普拉沙德(Vijay Prashad)的文章《G20会议对全球南方意味着什么？》。文章认为，当前世界面临战争、贸易紧张和发展压力，G20迈阿密峰会将检验世界主要经济体能否将彼此依存转化为共同责任，国际合作能否真正改善民众生活。" data-title="全球媒体聚焦丨全球治理倡议为G20建立公平秩序提供基础框架" data-date="12-15 11:06" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-15 11:06</span>
+          <span class="news-item-title">全球媒体聚焦丨全球治理倡议为G20建立公平秩序提供基础框架</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-15/10748801.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="世界经济向何处去，多边贸易体制朝何方发展，成为当前各国的共同关切。作为国际经济合作主要论坛，二十国集团领导人第二十一次峰会被国际社会寄予引领世界经济沿着正确轨道前行的厚望。" data-title="于逆风中坚守 在开放中共赢——中国为维护多边贸易体制、推动构建开放型世界经济发挥引领作用" data-date="12-15 10:57" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-15 10:57</span>
+          <span class="news-item-title">于逆风中坚守 在开放中共赢——中国为维护多边贸易体制、推动构建开放型世界经济发挥引领作用</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-15/10748824.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="“在国际形势变乱交织、世界经济增长动能不足的当下，多边主义与国际合作的重要性更为凸显。”沙特利雅得政治和战略研究中心研究员阿卜杜勒·阿齐兹·沙巴尼在接受本报记者专访时表示，中国一直是支持经济全球化与国际发展合作的重要力量，通过持续扩大高水平对外开放、分享可持续发展经验并积极推动新兴领域合作。他高度关注二十国集团领导人第二十一次峰会，“期待中方相关主张和行动为世界经济稳定与全球治理改革注入强劲动力”。" data-title="“推动构建开放型世界经济的重要力量”——访沙特利雅得政治和战略研究中心研究员沙巴尼" data-date="12-15 10:52" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-15 10:52</span>
+          <span class="news-item-title">“推动构建开放型世界经济的重要力量”——访沙特利雅得政治和战略研究中心研究员沙巴尼</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-15/10748798.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社美国迈阿密12月14日电 (记者 沙晗汀)中国商务部同联合国贸易和发展会议当地时间14日在美国迈阿密举办专场发布活动，发布《2016年〈G20全球投资指导原则〉：十年投资政策制定回顾》和《2016年以来G20贸易投资成果：核心趋势分析》两份报告。" data-title="中国同联合国贸发会议联合发布报告回顾展望G20贸易投资" data-date="12-15 10:41" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-15 10:41</span>
+          <span class="news-item-title">中国同联合国贸发会议联合发布报告回顾展望G20贸易投资</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule" target="_blank" rel="noopener" data-cat="caijing" data-summary="正如路透社早些时候报道的那样，24名州总检察长提起诉讼，以阻止一项联邦法规，该法规将允许Kalshi和Polymarket等预测市场提供体育博彩。在周一提起的一起诉讼中，来自纽约的检察长们" data-title="State AGs sue to block federal rule governing sports betting on prediction markets" data-date="12-15 07:29" data-source="The Verge">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-15 07:29</span>
+          <span class="news-item-title">State AGs sue to block federal rule governing sports betting on prediction markets</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026" target="_blank" rel="noopener" data-cat="caijing" data-summary="编者注：两款游戏机在亚马逊均已售罄，因此我们挂出了此标志。我们将密切关注节前是否有其他补货。本季索尼的PlayStation 5非常难找到有现货。您可以把原因归咎于“内存大灾难”。" data-title="The PlayStation 5 and PS5 Pro are back in stock (update: sold out)" data-date="12-14 23:59" data-source="The Verge">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-theverge">🌐 The Verge</span>
           <span class="news-item-date">12-14 23:59</span>
@@ -463,7 +505,7 @@ title: 股票财经
           <span class="news-item-date">12-14 22:31</span>
           <span class="news-item-title">以实干实效扎实推进中国式现代化——中央经济工作会议激励广大干部群众砥砺奋进启新程</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union." data-title="Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20" data-date="12-14 18:03" data-source="纽约时报">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="预计在迈阿密举行的为期两天的全球领导人峰会将主要围绕对特朗普总统将对中国、加拿大和欧盟征收更多关税的担忧。" data-title="Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20" data-date="12-14 18:03" data-source="纽约时报">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
           <span class="news-item-date">12-14 18:03</span>
@@ -482,4 +524,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-15 00:28（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-15 11:57（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
