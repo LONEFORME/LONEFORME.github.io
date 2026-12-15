@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,626.56</span>
-      <span class="ticker-change down">▼ -0.17%</span>
+      <span class="ticker-price ticker-down">3,627.56</span>
+      <span class="ticker-change down">▼ -0.14%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-15 11:35:57（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-15 15:35:57（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">10,704.92</span>
-      <span class="ticker-change down">▼ -0.41%</span>
+      <span class="ticker-price ticker-up">10,771.87</span>
+      <span class="ticker-change up">▲ +0.21%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-15 11:35:12（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-15 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">2,309.35</span>
-      <span class="ticker-change down">▼ -0.57%</span>
+      <span class="ticker-price ticker-up">2,329.16</span>
+      <span class="ticker-change up">▲ +0.28%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-15 11:35:27（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-15 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">1,341.51</span>
-      <span class="ticker-change up">▲ +0.63%</span>
+      <span class="ticker-price ticker-up">1,343.80</span>
+      <span class="ticker-change up">▲ +0.80%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-15 11:36:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-15 15:35:39（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,582.44</span>
-      <span class="ticker-change down">▼ -1.39%</span>
+      <span class="ticker-price ticker-down">3,596.52</span>
+      <span class="ticker-change down">▼ -1.00%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.7024</span>
+      <span class="ticker-price ticker-up">6.7020</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 12:00:27（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 18:12:07（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,694.49 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +28.82 (+0.79%)</span>
+      <span class="ticker-price ticker-up">$3,705.19 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change up">▲ +39.52 (+1.08%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 12:00:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 18:12:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥795.75 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -0.78 (-0.10%)</span>
+      <span class="ticker-price ticker-up">¥799.00 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change up">▲ +2.47 (+0.31%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 12:00:06（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 15:30:00（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">22,076.10</span>
-      <span class="ticker-change down">▼ -1.15%</span>
+      <span class="ticker-price ticker-down">22,126.36</span>
+      <span class="ticker-change down">▼ -0.92%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$84.67 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -0.11 (-0.13%)</span>
+      <span class="ticker-price ticker-down">$83.80 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -0.98 (-1.16%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 12:00:31（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 18:12:22（非实时）</div>
   </div>
 </div>
 
@@ -437,8 +437,44 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">12 条精选资讯</span>
+      <span class="news-category-count">15 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-15/10749154.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网厦门12月15日电 (记者 林永传)厦门市公安局15日举行新闻发布会通报，全国首部专门规范涉案财物集中管理的地方性法规——《厦门经济特区涉案财物集中管理规定》(以下简称《管理规定》)，将于2027年1月1日正式施行。这标志着厦门市全面推进涉案财物集中管理迈向法治化轨道。" data-title="全国首部涉案财物集中管理法规将在厦门施行" data-date="12-15 17:55" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-15 17:55</span>
+          <span class="news-item-title">全国首部涉案财物集中管理法规将在厦门施行</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-15/10749149.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网汕头12月15日电 (记者 李怡青)记者15日从新闻发布会上获悉，汕头市潮菜高质量发展推进会暨2026年潮菜美食文化周将于12月18日在汕头市举行，届时将邀请港澳台侨界代表人士、潮籍社团负责人，以及中国餐饮行业组织负责人、知名餐饮企业代表、烹饪大师等莅汕参加，并邀请港台和本地演艺界代表担任潮菜推广大使。汕头市潮菜发展联合会成立大会将于同日召开，并选举产生首届领导班子。" data-title="广东汕头将推动潮菜从“地方菜系”迈向“世界美食”" data-date="12-15 17:48" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-15 17:48</span>
+          <span class="news-item-title">广东汕头将推动潮菜从“地方菜系”迈向“世界美食”</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="这些初步协议巩固了美国与中国两个邻国的经济关系，但仍保留了重大的贸易壁垒。" data-title="Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats" data-date="12-15 16:45" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-15 16:45</span>
+          <span class="news-item-title">Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-15/10749000.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="人民网北京12月15日电 (记者邓洁)12月14日至15日，二十国集团(G20)领导人第二十一次峰会在美国迈阿密举行。莫斯科国立国际关系学院国际问题研究所首席研究员丹尼斯·库兹涅佐夫接受人民网记者采访表示，俄罗斯和中国在G20、金砖国家等多边平台密切协调立场，有助于加强多边主义，推动“全球南方”国家更深入参与全球决策。" data-title="俄罗斯学者：让“全球南方”成为全球经济治理的重要力量" data-date="12-15 15:57" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-15 15:57</span>
+          <span class="news-item-title">俄罗斯学者：让“全球南方”成为全球经济治理的重要力量</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-15/10748990.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="联合国粮农组织前总干事若泽#8226;格拉济阿诺#8226;达席尔瓦12月14日在《中国日报》撰文称，粮食安全不仅是“产得够”，更是“买得起、吃得好”。巴西和中国的经验表明，国内生产与开放贸易相结合、并让每个家庭负担得起健康饮食，才是真正有韧性的粮食体系。" data-title="如何“产得够、吃得好”？粮农组织前总干事：中国巴西经验很“香”" data-date="12-15 15:51" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-15 15:51</span>
+          <span class="news-item-title">如何“产得够、吃得好”？粮农组织前总干事：中国巴西经验很“香”</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-15/10748984.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="全球洞察│世行前副行长：中国为全球能源安全作出切实贡献" data-title="世行前副行长：中国为全球能源安全作出切实贡献" data-date="12-15 15:43" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-15 15:43</span>
+          <span class="news-item-title">世行前副行长：中国为全球能源安全作出切实贡献</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/041/969.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 15 日消息，据外媒 New Atlas 当地时间 13 日报道，《超音速航空现代化法案》获得美国参议院全票通过，商业超音速航空业的复兴由此取得重要进展，美国实施了 53 年的陆上超音速飞行禁令有望得以废除。1973 年，美国禁止民用飞机在其领土上空以超过 1 马赫（IT之家注：约 1224~1225km/h）的速度飞行，给刚刚起步的民用超音速航空产业造成重大打击。当时，FAA 通过《联邦法规》第 14 编第 91.817 条实施禁令，字面上是出于环境保护和飞行安全考虑，主要目的是避免公众受到音爆影响。然而早在 1971 年 3 月，美国国会就撤回了对本土超音速运输机项目的资金支持，从而退出商业超音速客机研发竞赛。随着研发费用不断上涨、航空公司的运营经济性不佳，加上环保界" data-title="53 年禁令有望终结，美参议院全票通过《超音速航空现代化法案》" data-date="12-15 11:50" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -493,24 +529,6 @@ title: 股票财经
           <span class="news-item-date">12-14 23:09</span>
           <span class="news-item-title">神牛 × vivo 联合研发：vivo S70 系列手机配套氙气闪柔小方灯 A3 亮相</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/041/805.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 14 日消息，“数字人民币运营管理中心”微信公众号今日宣布，数字人民币身份（Digital Currency Identity，简称 DCID）功能已在数字人民币 App 上线，即将分批向用户开放。据介绍，数字人民币运营管理中心联合业务运营机构推出基于数字人民币的身份服务 DCID，用户可在数字人民币 App 开通自己的 DCID 用于身份核验。DCID 基于分布式数字身份技术打造，IT 之家附主要特点如下：分布式颁发：各家发证机构按职责签发不同类型的数字凭证，签发记录写入区块链，既可查证，也不能被篡改；分布式存储：身份信息和凭证加密后只保存在用户自己的手机里，商业银行和人民银行均不存储，机构使用 DCID 核验身份须先获得用户授权；分布式管理：各参与方按统一规则分工维护" data-title="数字人民币身份 DCID 上线，即将分批向用户开放" data-date="12-14 22:58" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-14 22:58</span>
-          <span class="news-item-title">数字人民币身份 DCID 上线，即将分批向用户开放</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-14/10748599.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="聚焦中央经济工作会议·反响｜以实干实效扎实推进中国式现代化——中央经济工作会议激励广大干部群众砥砺奋进启新程" data-title="以实干实效扎实推进中国式现代化——中央经济工作会议激励广大干部群众砥砺奋进启新程" data-date="12-14 22:31" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-14 22:31</span>
-          <span class="news-item-title">以实干实效扎实推进中国式现代化——中央经济工作会议激励广大干部群众砥砺奋进启新程</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="预计在迈阿密举行的为期两天的全球领导人峰会将主要围绕对特朗普总统将对中国、加拿大和欧盟征收更多关税的担忧。" data-title="Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20" data-date="12-14 18:03" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-14 18:03</span>
-          <span class="news-item-title">Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20</span>
-        </a>
   </div>
 </div>
 
@@ -524,4 +542,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-15 11:57（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-15 18:11（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
