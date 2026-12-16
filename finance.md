@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">26,006.83</span>
-      <span class="ticker-change up">▲ +1.08%</span>
+      <span class="ticker-price ticker-up">26,026.74</span>
+      <span class="ticker-change up">▲ +1.16%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-17 01:01:26（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-17 02:14:45（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.7176</span>
+      <span class="ticker-price ticker-up">6.7197</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 01:01:17（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:14:34（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,625.09 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -78.23 (-2.11%)</span>
+      <span class="ticker-price ticker-down">$3,619.41 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -83.91 (-2.27%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 01:01:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:14:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥783.85 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -11.62 (-1.46%)</span>
+      <span class="ticker-price ticker-down">¥782.30 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -13.17 (-1.66%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 01:01:24（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:14:25（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$85.84 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +2.67 (+3.21%)</span>
+      <span class="ticker-price ticker-up">$86.27 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +3.10 (+3.73%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 01:01:34（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:14:43（非实时）</div>
   </div>
 </div>
 
@@ -437,97 +437,37 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">15 条精选资讯</span>
+      <span class="news-category-count">5 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.ithome.com/1/043/135.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 16 日消息，当地时间 12 月 16 日，奥迪宣布，大众汽车集团监事会已一致批准在美国佐治亚州建设一座奥迪制造工厂。据介绍，奥迪的主要竞争对手在美国销售的车辆中，约有 50% 是在当地生产的；而奥迪目前在美国市场销售的所有车辆均依赖进口。这使得奥迪每年面临约 10 亿欧元（IT之家注：现汇率约合 72.1 亿元人民币）的关税负担。通过本土化生产，奥迪旨在降低贸易壁垒和汇率波动带来的风险。奥迪计划向佐治亚州的新工厂投资约 40 亿美元（现汇率约合 268.29 亿元人民币），并创造约 4500 个就业岗位。该工厂预计年产能约为 20 万辆汽车。筹备工作预计将于近期启动，计划在 2030 年代初投入生产。官方表示，在美国建立制造业务是奥迪转型战略的重要一环。公司目前正在调整" data-title="大众批准奥迪投资 40 亿美元在美国建厂，年产能预计约 20 万辆" data-date="12-16 20:31" data-source="IT之家">
+        <a class="news-item" href="https://www.tomshardware.com/pc-components/start-an-am5-rig-with-32gb-of-ddr5-for-usd205-less-with-this-premium-gaming-combo-from-newegg-3-item-combo-includes-the-venerable-9800x3d-32gb-teamgroup-ddr5-6400-ram-and-a-solid-asus-tuf-gaming-x870e-plus-wi-fi-7-motherboard-for-only-usd1-078" target="_blank" rel="noopener" data-cat="caijing" data-summary="Newegg 的最新捆绑优惠缓解了组装一台电脑的经济压力。这款包含 9800X3D、32GB 高速 DDR5-6400 内存和华硕 X870E 主板的 3 件套组合仅售 1078 美元，可以说是市面上最超值的组合之一。" data-title="Start an AM5 rig with 32GB of DDR5 for $205 less with this premium gaming combo from Newegg" data-date="12-17 01:22" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-17 01:22</span>
+          <span class="news-item-title">Start an AM5 rig with 32GB of DDR5 for $205 less with this premium gaming combo from Newegg</span>
+        </a>
+        <a class="news-item" href="https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/" target="_blank" rel="noopener" data-cat="caijing" data-summary="Ramp正在以780亿美元的估值筹集30亿美元，这是该公司今年的第三次融资，旨在扩展其金融运营平台和不断增长的AI工具套件。" data-title="Ramp’s valuation nearly doubles in 6 months with $3B raise" data-date="12-16 23:54" data-source="TechCrunch">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-16 23:54</span>
+          <span class="news-item-title">Ramp’s valuation nearly doubles in 6 months with $3B raise</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai" target="_blank" rel="noopener" data-cat="caijing" data-summary="After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off &quot;all generative AI features in Creative Cloud&quot; starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transpare" data-title="Photoshop and Lightroom will let you disable generative AI" data-date="12-16 23:45" data-source="The Verge">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-16 23:45</span>
+          <span class="news-item-title">Photoshop and Lightroom will let you disable generative AI</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/043/181.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 16 日消息，一款名为 Pironman 5 Ultra 的树莓派 5 专用机箱最近在海外发布，该产品可将树莓派 5 化身成迷你 NAS 或入门级 AI 工作站。据介绍，这款机型正面配备两颗 RGB 风扇，可配合铝制散热器让树莓派 5 工作得更加稳定。内置两个 M.2 SSD 插槽，可以扩展树莓派 5 的存储空间。同时，该设备还带有 2000mAh 备用电池，可作为 UPS（不间断电源）使用。其正面还带有 0.96 英寸 OLED 小屏，用于显示树莓派 5 的 CPU 温度、内存占用率。机箱内附带立体声扬声器、两个 HDMI 接口，机箱背面还带有原主板的 I/O 开孔。此外，该机箱最少需要搭配 25W 的 USB-C 适配器使用，售价 122 欧元（IT之家注：现汇率约合" data-title="将树莓派 5 变身迷你 NAS：Pironman 5 Ultra 机箱发布" data-date="12-16 23:40" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-16 20:31</span>
-          <span class="news-item-title">大众批准奥迪投资 40 亿美元在美国建厂，年产能预计约 20 万辆</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/043/134.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 16 日消息，工信部今日公布了第三十八批减免车辆购置税的新能源汽车车型目录，涵盖纯电动汽车和插电式混合动力汽车，涉及乘用车及商用车等车型。根据目录附件，涉及小米、比亚迪、奇瑞、吉利、零跑、长城、东风、上汽、广汽埃安等车企，涵盖小米 SU7 Ultra、智界 RX、智界 R7、MG 07T、长城 V8X、比亚迪秦 MAX、比亚迪大汉、广汽丰田 bZ3X、宝马 iX5 等车型。其中，比亚迪大汉纯电车型最高标注续航为 850/1001 公里（CLTC）；宝马 iX5 为 921 公里；MG 07T 标注续航为 825 公里；小米 SU7 Ultra 为 630/555/616/530/506/475km。" data-title="工信部第三十八批车购税减免目录公布：小米 SU7 Ultra 等车型在列" data-date="12-16 20:30" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-16 20:30</span>
-          <span class="news-item-title">工信部第三十八批车购税减免目录公布：小米 SU7 Ultra 等车型在列</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/043/129.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 16 日消息，据每日经济新闻消息，吉利控股集团及旗下吉利汽车正在与沃尔沃汽车谈判，双方计划就沃尔沃汽车比利时根特工厂、中国成都工厂的生产业务展开协同。针对比利时根特工厂，双方有望成立合资公司进行产能协同，该工厂继续生产沃尔沃品牌汽车的同时，将导入吉利控股旗下全新高端车型，以此推进吉利在欧洲市场的本地化生产。IT之家注意到，当地时间 12 月 15 日，沃尔沃汽车发布公告确认，正就涉及其根特和成都业务的潜在交易进行商讨。沃尔沃汽车称相关商讨仍在进行中，但尚未达成或批准任何最终协议。后续信息将根据相关法律法规予以披露。公开信息显示，沃尔沃汽车成都工厂总占地 50 万平方米，2013 年正式投产，一期规划年产能 12 万辆，可柔性生产 SPA 平台车型，主力生产 XC60，产品" data-title="消息称吉利与沃尔沃洽谈工厂产能协同，根特工厂拟导入吉利高端车型" data-date="12-16 20:20" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-16 20:20</span>
-          <span class="news-item-title">消息称吉利与沃尔沃洽谈工厂产能协同，根特工厂拟导入吉利高端车型</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/043/128.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 16 日消息，惠科股份今日发布公告，宣布其计划投资约 30 亿元人民币的氧化物 (Oxide) 显示技术研发及产业化项目由原定的长沙迁至绵阳，该项目内部投资结构也进行了调整。IT之家注意到，该项目实施方式从自建厂房调整为租赁厂房，建筑工程费从约 6 亿元下调至约 1.5 亿元，设备购置及安装费从约 20.7 亿元增长至约 23.7 亿元，新增约 1.5 亿元开发升级费。惠科表示，本次募投项目变更及调整将依托公司在绵阳的现有产业基础、供应链及人才资源，降低项目建设成本、提高项目实施效率。投资结构的调整是为了适应氧化物显示技术向更高迁移率、更高分辨率方向演进的趋势。参考https://www.cninfo.com.cn/new/disclosure/detail?plate=" data-title="惠科 30 亿元氧化物显示技术研发及产业化项目由长沙迁至绵阳" data-date="12-16 20:19" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-16 20:19</span>
-          <span class="news-item-title">惠科 30 亿元氧化物显示技术研发及产业化项目由长沙迁至绵阳</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749960.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="新华社澳门12月16日电(记者宋晨、齐菲、何宇喆)12月15日至16日，学习贯彻党的二十届五中全会精神中央宣讲团在澳门特区为中央驻澳机构和中资企业代表、澳门特区管治团队和社会各界代表进行两场宣讲，并赴政府综合服务中心调研交流。" data-title="学习贯彻党的二十届五中全会精神中央宣讲团在澳门宣讲" data-date="12-16 20:06" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 20:06</span>
-          <span class="news-item-title">学习贯彻党的二十届五中全会精神中央宣讲团在澳门宣讲</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution." data-title="The U.S. Takeover of Cuba’s Economy Has Already Begun" data-date="12-16 18:07" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-16 18:07</span>
-          <span class="news-item-title">The U.S. Takeover of Cuba’s Economy Has Already Begun</span>
+          <span class="news-item-date">12-16 23:40</span>
+          <span class="news-item-title">将树莓派 5 变身迷你 NAS：Pironman 5 Ultra 机箱发布</span>
         </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749817.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="全球洞察｜全面零关税带来新机遇 中国经验助力非洲现代化" data-title="全面零关税带来新机遇 中国经验助力非洲现代化" data-date="12-16 17:13" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
           <span class="news-item-date">12-16 17:13</span>
           <span class="news-item-title">全面零关税带来新机遇 中国经验助力非洲现代化</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749795.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社北京12月16日电 二十国集团(G20)领导人第二十一次峰会12月14日至15日在美国迈阿密举行。多国媒体关注中国为应对全球性挑战提出的主张和方案，并聚焦G20在推动全球经济增长、完善全球治理、促进国际合作方面的作用。" data-title="外媒关注G20峰会：中国主张完善全球治理  多边合作承载各方期待" data-date="12-16 16:50" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 16:50</span>
-          <span class="news-item-title">外媒关注G20峰会：中国主张完善全球治理  多边合作承载各方期待</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/042/683.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 16 日消息，据极目新闻报道，12 月 14 日，位于湖北大冶的劲牌公司有员工在社交平台称，公司刚开会让大家善用 AI，在不减员不降薪原则下，缩短员工工作时长，鼓励大家用多余的时间去享受生活。该员工介绍，这是在 14 日公司全员早会上传达的内容。会上，劲牌公司表态：不会因为 AI 的应用而减员，要通过 AI 的应用，进一步降低员工工作时长，让包括车间工人在内的所有员工都有获得感，鼓励员工用空出来的时间去消费、去旅游、去看世界，接下来将出台具体的落实措施。报道称，劲牌公司首席数字官兼总裁助理范勇在早会上与员工共读《AI 未来已来》，向全员介绍了企业如何深化 AI 转型、与员工共创美好未来。范勇介绍，公司也希望此举能带动更多的上下游合作商，践行员工友好的初衷以及对社会的责任。" data-title="曝劲酒公司拟用 AI 降低员工工作时长：鼓励大家少工作多旅游，不降薪不减员" data-date="12-16 13:46" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-16 13:46</span>
-          <span class="news-item-title">曝劲酒公司拟用 AI 降低员工工作时长：鼓励大家少工作多旅游，不降薪不减员</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749477.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="国际人士高度评价习近平主席在二十国集团领导人第二十一次峰会第一阶段会议上发表的重要讲话。他们表示，习主席的重要讲话既提出理念指引，又指明务实路径，为促进世界经济增长指引方向，注入信心。" data-title="视频丨推动互利合作 促进全球增长——国际人士高度评价习近平主席在二十国集团领导人第二十一次峰会上的重要讲话" data-date="12-16 11:28" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 11:28</span>
-          <span class="news-item-title">视频丨推动互利合作 促进全球增长——国际人士高度评价习近平主席在二十国集团领导人第二十一次峰会上的重要讲话</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749534.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="“二十国集团是国际经济合作主要平台，对全球经济发展具有重要影响。各成员需秉持初心，超越政治制度和经济模式差异，推动二十国集团加强协商对话、寻求共同解决方案。”日前，法国丝路商学院院长埃尔韦·阿祖莱在接受本报记者专访时表示，当前地缘政治形势紧张复杂、经济不确定性上升，二十国集团成员增强凝聚力比以往任何时候都更加重要。" data-title="“未来建立在信任、互补与共同利益之上”" data-date="12-16 10:54" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 10:54</span>
-          <span class="news-item-title">“未来建立在信任、互补与共同利益之上”</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749468.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="新华社北京12月15日电#8195;题：高举开放合作旗帜，扩大高水平自主开放——论学习贯彻中央经济工作会议精神" data-title="新华社评论员：高举开放合作旗帜，扩大高水平自主开放" data-date="12-16 10:47" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 10:47</span>
-          <span class="news-item-title">新华社评论员：高举开放合作旗帜，扩大高水平自主开放</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749524.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。有记者问，近日，台防务部门称，将后备军人教育召集制度由过去的“2年1召”改为“1年1召”，每次14天，每人最多可被召4次，累计天数从28天翻倍至56天。岛内民众纷纷质疑，中小企业本就缺工，同时多人被召做后备军人将直接冲击产业发展，民众也无法承受高昂的时间和生活成本。请问对此有何评论？" data-title="台湾民众质疑教召加码冲击产业发展 国台办回应" data-date="12-16 10:47" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 10:47</span>
-          <span class="news-item-title">台湾民众质疑教召加码冲击产业发展 国台办回应</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/042/602.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 16 日消息，盖世小鸡 (GameSir) 昨日确认，该企业将在 CES 2027 展出风行者 (Cyclone) 3 手柄控制器。这意味着风行者产品线将迎来久违的更新。可以看到，风行者 3 延续了前代的 XBOX 式非对称布局，本体肋部和五点支撑底座中心装饰以 RGB 灯带。而从特写可以发现，风行者 3 的摇杆配套阻力调节环。相关阅读：《盖世小鸡官宣参展 CES 2027，新一代 ULTRA 手柄即将亮相》" data-title="盖世小鸡预告风行者 3 手柄控制器：配备阻力可调摇杆，集成 RGB 灯带" data-date="12-16 10:22" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-16 10:22</span>
-          <span class="news-item-title">盖世小鸡预告风行者 3 手柄控制器：配备阻力可调摇杆，集成 RGB 灯带</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/042/576.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 16 日消息，据 GameQuest 昨日报道，深圳某知名网赚游戏业务公司向全体员工发布内部公开信，宣布国内业务全面转型 AI，原有产品、研发体系及团队组织方式都将迎来重大调整。根据内部信，公司计划将现有全部产品，包括历史产品、开发中产品及正在运营的产品，统一纳入新的业务体系。与此同时，原有开发计划和排期将暂缓，所有业务将由重新组建的 AI 团队接手。人员调整方面，此次重组面向全体员工。公司拟依法与现有全体员工协商解除劳动关系，随后根据 AI 团队的岗位需求重新面试、择优聘用。原有岗位和职级不自动对应新团队岗位，公司也明确表示，无法承诺所有员工都能重新入选。同时，公司表示将依法落实员工工资、社保及经济补偿等责任。对于新团队，公司要求成员能够借助 AI 独立完成产品设计、开" data-title="曝深圳某网赚游戏业务公司宣布全面转型 AI：全员协商解除劳动关系，重新面试、择优聘用" data-date="12-16 10:12" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-16 10:12</span>
-          <span class="news-item-title">曝深圳某网赚游戏业务公司宣布全面转型 AI：全员协商解除劳动关系，重新面试、择优聘用</span>
         </a>
   </div>
 </div>
@@ -542,4 +482,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-16 20:56（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-17 02:12（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>

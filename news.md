@@ -11,7 +11,7 @@ title: 热点新闻
     </div>
     <div class="news-date-tag">
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-      <span>2026-12-16 20:56 抓取更新</span>
+      <span>2026-12-17 02:12 抓取更新</span>
     </div>
   </div>
   <div class="news-search-bar">
@@ -23,7 +23,7 @@ title: 热点新闻
     <div class="news-channel-bar">
       <button class="channel-btn active" onclick="filterNewsChannel('all', this)">
         <span>🌟 全部动态</span>
-        <span class="channel-count">60</span>
+        <span class="channel-count">54</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('shizheng', this)">
         <span>🏛️ 时政与国际</span>
@@ -35,7 +35,7 @@ title: 热点新闻
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('zuqiu', this)">
         <span>⚽ 英超与足球风云</span>
-        <span class="channel-count">15</span>
+        <span class="channel-count">9</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('zonghe', this)">
         <span>📰 综合与社会</span>
@@ -53,46 +53,46 @@ title: 热点新闻
   </div>
 </div>
 <div class="news-overview-bar">
-  <div class="ov-item"><span class="ov-num">60</span><span class="ov-label">今日动态</span></div>
-  <div class="ov-item"><span class="ov-num">7</span><span class="ov-label">独立信源</span></div>
+  <div class="ov-item"><span class="ov-num">54</span><span class="ov-label">今日动态</span></div>
+  <div class="ov-item"><span class="ov-num">8</span><span class="ov-label">独立信源</span></div>
   <div class="ov-item"><span class="ov-num">4</span><span class="ov-label">覆盖频道</span></div>
-  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×20 · 天空体育×16</span><span class="ov-label">TOP 信源</span></div>
+  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×14 · 天空体育×14</span><span class="ov-label">TOP 信源</span></div>
   <div class="ov-note">按来源聚合 · 最近 24 小时精选</div>
 </div>
 <div class="news-hero">
   <div class="news-hero-badge">🔥 今日头条焦点</div>
-  <a class="hero-featured-card" href="https://www.chinanews.com.cn/gn/2026/12-16/10749918.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社美国迈阿密12月15日电 题：中美元首交往的相册，又添一张新照片" data-title="（近观中国）中美元首交往的相册，又添一张新照片" data-date="12-16 20:03" data-source="中国新闻网">
+  <a class="hero-featured-card" href="https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="The case could serve as a major test of whether the president can be shielded from liability for actions taken in office." data-title="Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll" data-date="12-17 01:32" data-source="纽约时报">
     <div class="hero-featured-body">
       <div class="hero-featured-meta">
         <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-        <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-        <span class="hero-featured-date">🕒 12-16 20:03</span>
+        <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+        <span class="hero-featured-date">🕒 12-17 01:32</span>
       </div>
-      <h2 class="hero-featured-title">（近观中国）中美元首交往的相册，又添一张新照片</h2>
+      <h2 class="hero-featured-title">Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll</h2>
     </div>
     <span class="hero-featured-arrow">→</span>
   </a>
   <div class="hero-sub-grid">
-    <a class="hero-sub-card" href="https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says" target="_blank" rel="noopener" data-cat="keji" data-summary="These relationships highlighted the risks that Jensen Huang put on his security clearances." data-title="Jensen Huang admits to more affairs with foreign during Intelligence Committee hearing" data-date="12-16 20:47" data-source="Tom's Hardware">
+    <a class="hero-sub-card" href="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/" target="_blank" rel="noopener" data-cat="keji" data-summary="谷歌此前曾表示，人工智能与搜索的整合过于紧密，以至于学校无法在不失去搜索访问权限的情况下禁用人工智能功能。" data-title="Google will let schools switch off AI in Search after $1B FTC settlement" data-date="12-17 01:39" data-source="TechCrunch">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-        <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+        <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
       </div>
-      <p class="hero-sub-title">Jensen Huang admits to more affairs with foreign during Intelligence Committee hearing</p>
+      <p class="hero-sub-title">在与联邦贸易委员会达成10亿美元和解后，谷歌将允许学校在搜索中关闭人工智能功能</p>
     </a>
-    <a class="hero-sub-card" href="https://www.skysports.com/football/news/12040/13624403/newcastle-united-have-revealed-plans-to-explore-building-a-new-world-class-stadium-to-replace-st-james-park" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Newcastle have announced plans to build a new stadium to replace St James&#39; Park." data-title="Newcastle to explore development of new &#39;world" data-date="12-16 20:00" data-source="天空体育">
+    <a class="hero-sub-card" href="https://www.skysports.com/football/live-blog/11661/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Burnham speaks to Man City chairman at G20 Summit" data-title="Burnham speaks to Man City chairman at G20 Summit" data-date="12-17 02:03" data-source="天空体育">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
         <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
       </div>
-      <p class="hero-sub-title">Newcastle to explore development of new 'world</p>
+      <p class="hero-sub-title">Burnham speaks to Man City chairman at G20 Summit</p>
     </a>
-    <a class="hero-sub-card" href="https://www.chinanews.com.cn/sh/2026/12-16/10749972.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新社四川乐山12月16日电 (袁牟知博)12月16日11时许，四川航空3U6237航班从浙江杭州飞抵四川乐山机场，乐山机场正式通航。对希望游览峨眉山—乐山大佛这一世界文化与自然双重遗产的旅客而言，多了一条直接的空中通道。" data-title="四川乐山机场通航 游客可直抵世界文化与自然双重遗产地" data-date="12-16 20:50" data-source="中国新闻网">
+    <a class="hero-sub-card" href="https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/" target="_blank" rel="noopener" data-cat="zonghe" data-summary="AI编码代理Devin的制造商收购了另一家初创公司，以拓展其网络安全产品。" data-title="Cognition acquires Zellic, its second cyber acquisition in as many months" data-date="12-17 02:00" data-source="TechCrunch">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-        <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+        <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
       </div>
-      <p class="hero-sub-title">四川乐山机场通航 游客可直抵世界文化与自然双重遗产地</p>
+      <p class="hero-sub-title">Cognition 收购 Zellic，这是其在短短几个月内的第二次网络安全收购</p>
     </a>
   </div>
 </div>
@@ -103,40 +103,96 @@ title: 热点新闻
       <span class="news-category-title">时政要闻 & 国际动态</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749918.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社美国迈阿密12月15日电 题：中美元首交往的相册，又添一张新照片" data-title="（近观中国）中美元首交往的相册，又添一张新照片" data-date="12-16 20:03" data-source="中国新闻网">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="The case could serve as a major test of whether the president can be shielded from liability for actions taken in office." data-title="Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll" data-date="12-17 01:32" data-source="纽约时报">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 20:03</span>
-          <span class="news-item-title">（近观中国）中美元首交往的相册，又添一张新照片</span>
-          <span class="news-value-point">💡 中新社美国迈阿密12月15日电 题：中美元首交往的相册，又添一张新照片</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-17 01:32</span>
+          <span class="news-item-title">Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll</span>
+          <span class="news-value-point">💡 The case could serve as a major test of whether the president can be shi…</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749951.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网海南文昌12月16日电 (记者 王晓斌)海南文昌是全国唯一兼具“低纬度+滨海发射”双重优势的航天之城，也是中国首个商业航天发射场所在地。记者16日跟随“寻美中国海南行”考察交流活动走进当地发现，文昌航天发射带来的红利早已溢出了发射塔架，在当地形成了两个代表性延伸业态：一是“屋里超算”，一是“露台观看”。" data-title="文昌航天发射的两个延伸业态：屋里超算、露台观看" data-date="12-16 19:46" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-17/10750065.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="新华社曼谷12月16日电(记者常天童 刘杨)12月16日，习近平主席特使、国务委员谌贻琴在曼谷出席泰国诗丽吉王太后葬礼仪式。" data-title="习近平主席特使、国务委员谌贻琴出席泰国诗丽吉王太后葬礼仪式" data-date="12-17 00:30" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 19:46</span>
-          <span class="news-item-title">文昌航天发射的两个延伸业态：屋里超算、露台观看</span>
-          <span class="news-value-point">💡 中新网海南文昌12月16日电 (记者 王晓斌)海南文昌是全国唯一兼具“低纬度+滨海发射”双重优势的航天之城，也是中国首个商业航天发射场所在地</span>
+          <span class="news-item-date">12-17 00:30</span>
+          <span class="news-item-title">习近平主席特使、国务委员谌贻琴出席泰国诗丽吉王太后葬礼仪式</span>
+          <span class="news-value-point">💡 新华社曼谷12月16日电(记者常天童 刘杨)12月16日，习近平主席特使、国务委员谌贻琴在曼谷出席泰国诗丽吉王太后葬礼仪式</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749945.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网宜昌12月16日电 (郭晓莹 俞星亮)据长江三峡通航管理局消息，葛洲坝一号船闸于16日启动危险品船舶过闸试运行。" data-title="葛洲坝一号船闸启动危险品船舶过闸试运行" data-date="12-16 19:43" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-17/10750062.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。" data-title="新华图讯丨习近平圆满结束出席二十国集团领导人第二十一次峰会" data-date="12-17 00:29" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 19:43</span>
-          <span class="news-item-title">葛洲坝一号船闸启动危险品船舶过闸试运行</span>
-          <span class="news-value-point">💡 中新网宜昌12月16日电 (郭晓莹 俞星亮)据长江三峡通航管理局消息，葛洲坝一号船闸于16日启动危险品船舶过闸试运行</span>
+          <span class="news-item-date">12-17 00:29</span>
+          <span class="news-item-title">新华图讯丨习近平圆满结束出席二十国集团领导人第二十一次峰会</span>
+          <span class="news-value-point">💡 当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749937.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="九十年前" data-title="社科青年重走长征路 | 跨越时空的会师" data-date="12-16 19:41" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-17/10750061.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="新华社美国迈阿密12月16日电 运筹帷幄谋大势 自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会" data-title="运筹帷幄谋大势 自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会" data-date="12-17 00:27" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 19:41</span>
-          <span class="news-item-title">社科青年重走长征路 | 跨越时空的会师</span>
-          <span class="news-value-point">💡 九十年前</span>
+          <span class="news-item-date">12-17 00:27</span>
+          <span class="news-item-title">运筹帷幄谋大势 自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会</span>
+          <span class="news-value-point">💡 新华社美国迈阿密12月16日电 运筹帷幄谋大势 自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一…</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749917.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社北京12月16日电 (记者 张杨彬 黄欣欣)国务院台办例行新闻发布会16日在北京举行，发言人陈斌华就同一天在台举办的“2026上海台北城市论坛”(以下称“双城论坛”)、台陆委会扬言处罚参加中国文联十二大与中国作协十一大的台湾文艺界人士等热点回答记者提问。" data-title="国台办发布会聚焦“双城论坛”、台艺文人士大陆参会受威胁等热点" data-date="12-16 19:39" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-17/10750064.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社美国迈阿密12月16日电 (记者 郭金超 黄钰钦 谢雁冰)当地时间12月16日上午，中国国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。" data-title="习近平圆满结束出席二十国集团领导人第二十一次峰会" data-date="12-17 00:22" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 19:39</span>
-          <span class="news-item-title">国台办发布会聚焦“双城论坛”、台艺文人士大陆参会受威胁等热点</span>
-          <span class="news-value-point">💡 中新社北京12月16日电 (记者 张杨彬 黄欣欣)国务院台办例行新闻发布会16日在北京举行，发言人陈斌华就同一天在台举办的“2026上海台北城市…</span>
+          <span class="news-item-date">12-17 00:22</span>
+          <span class="news-item-title">习近平圆满结束出席二十国集团领导人第二十一次峰会</span>
+          <span class="news-value-point">💡 中新社美国迈阿密12月16日电 (记者 郭金超 黄钰钦 谢雁冰)当地时间12月16日上午，中国国家主席习近平结束出席二十国集团领导人第二十一次峰…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-17/10750063.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网北京12月17日电 (记者 孙自法)为适应复杂多变的光照环境，光合生物进化出“能量溢出”这一重要的光适应机制，但其背后的科学原理长期悬而未决，一直以来备受学界关注。" data-title="光合生物如何“随机应变”复杂光环境？光系统精细结构解析揭示机制" data-date="12-17 00:03" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-17 00:03</span>
+          <span class="news-item-title">光合生物如何“随机应变”复杂光环境？光系统精细结构解析揭示机制</span>
+          <span class="news-value-point">💡 中新网北京12月17日电 (记者 孙自法)为适应复杂多变的光照环境，光合生物进化出“能量溢出”这一重要的光适应机制，但其背后的科学原理长期悬而未…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10750059.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社北京12月16日电 (朱贺 徐雪莹 金志成)多位大陆学者16日接受中新社采访时表示，今年以来，在中方申明“台湾问题是中美关系中最重要的问题”基础上，美国总统特朗普不支持民进党当局及其“台独”想法和举动的信号更加明确。" data-title="学者：特朗普不支持民进党当局及其“台独”冒险 信号更加明确" data-date="12-16 23:09" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 23:09</span>
+          <span class="news-item-title">学者：特朗普不支持民进党当局及其“台独”冒险 信号更加明确</span>
+          <span class="news-value-point">💡 中新社北京12月16日电 (朱贺 徐雪莹 金志成)多位大陆学者16日接受中新社采访时表示，今年以来，在中方申明“台湾问题是中美关系中最重要的问题…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10750060.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="新华社美国迈阿密12月16日电(记者宿亮)当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。" data-title="习近平圆满结束出席二十国集团领导人第二十一次峰会" data-date="12-16 23:06" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 23:06</span>
+          <span class="news-item-title">习近平圆满结束出席二十国集团领导人第二十一次峰会</span>
+          <span class="news-value-point">💡 新华社美国迈阿密12月16日电(记者宿亮)当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10750055.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月16日电 题：中美元首一年四会，一条主线贯穿始终" data-title="习言道｜中美元首一年四会，一条主线贯穿始终" data-date="12-16 22:17" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 22:17</span>
+          <span class="news-item-title">习言道｜中美元首一年四会，一条主线贯穿始终</span>
+          <span class="news-value-point">💡 中新网12月16日电 题：中美元首一年四会，一条主线贯穿始终</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10750026.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="近日，比利时根特大学东方语言与文化系终身教授巴得胜在接受新华社记者采访时表示，中国传统哲学思想在当代中国话语中的体现日益突出。“和而不同”“互利共赢”等传统智慧，不仅有助于理解当今中国的发展理念，也为各国在尊重差异基础上开展国际协作提供了启示。" data-title="根特大学汉学家：中国传统智慧为国际协作提供启示" data-date="12-16 22:05" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 22:05</span>
+          <span class="news-item-title">根特大学汉学家：中国传统智慧为国际协作提供启示</span>
+          <span class="news-value-point">💡 近日，比利时根特大学东方语言与文化系终身教授巴得胜在接受新华社记者采访时表示，中国传统哲学思想在当代中国话语中的体现日益突出</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10750048.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社北京12月16日电 萨那消息：当地时间16日，也门胡塞武装控制的马西拉电视台报道说，胡塞武装卫生部门表示，也门中部安置贝都因部落居民的帐篷区遭袭，造成13人死亡。" data-title="胡塞武装称也门一营地遭袭致13人死亡" data-date="12-16 21:54" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 21:54</span>
+          <span class="news-item-title">胡塞武装称也门一营地遭袭致13人死亡</span>
+          <span class="news-value-point">💡 中新社北京12月16日电 萨那消息：当地时间16日，也门胡塞武装控制的马西拉电视台报道说，胡塞武装卫生部门表示，也门中部安置贝都因部落居民的帐篷…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10750024.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="日本政府计划于本月完成修订“安保三文件”，受到日本国内以及国际社会的关注。其中，是否坚持“无核三原则”更成为关注的焦点。" data-title="日本推进修订“安保三文件” 多方反对松动“无核三原则”" data-date="12-16 21:26" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 21:26</span>
+          <span class="news-item-title">日本推进修订“安保三文件” 多方反对松动“无核三原则”</span>
+          <span class="news-value-point">💡 日本政府计划于本月完成修订“安保三文件”，受到日本国内以及国际社会的关注</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10750007.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="当地时间15日，二十国集团(G20)领导人峰会在美国佛罗里达州迈阿密闭幕，但日本首相高市早苗在会议期间的一些举动，却在日本舆论场引发对其“低存在感”和外交能力的担忧。" data-title="高市早苗G20峰会争议不断：6个鞠躬被批作秀，仪态失当遭日本网友吐槽" data-date="12-16 21:14" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 21:14</span>
+          <span class="news-item-title">高市早苗G20峰会争议不断：6个鞠躬被批作秀，仪态失当遭日本网友吐槽</span>
+          <span class="news-value-point">💡 当地时间15日，二十国集团(G20)领导人峰会在美国佛罗里达州迈阿密闭幕，但日本首相高市早苗在会议期间的一些举动，却在日本舆论场引发对其“低存在…</span>
         </a>
         <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cr4gn1ye1y85o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="shizheng" data-summary="美中元首在G20峰会期间展现友好姿态，但并未实现重大突破。分析指出，双方结构性分歧难解，关系前景仍充满不确定性。" data-title="G20峰会后美中关系走向何方？学者：不要抱有过多幻想" data-date="12-16 19:36" data-source="BBC">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
@@ -145,68 +201,12 @@ title: 热点新闻
           <span class="news-item-title">G20峰会后美中关系走向何方？学者：不要抱有过多幻想</span>
           <span class="news-value-point">💡 美中元首在G20峰会期间展现友好姿态，但并未实现重大突破</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749910.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="当地时间12月15日晚，国家主席习近平在迈阿密同美国总统特朗普举行会晤。" data-title="时政微纪录丨2026年中美元首四次会晤的精彩瞬间" data-date="12-16 19:29" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 19:29</span>
-          <span class="news-item-title">时政微纪录丨2026年中美元首四次会晤的精彩瞬间</span>
-          <span class="news-value-point">💡 当地时间12月15日晚，国家主席习近平在迈阿密同美国总统特朗普举行会晤</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism." data-title="On Trump’s G20 Stage, Europe Remained in the Wings" data-date="12-16 18:11" data-source="纽约时报">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-16 18:11</span>
-          <span class="news-item-title">On Trump’s G20 Stage, Europe Remained in the Wings</span>
-          <span class="news-value-point">💡 The summit in Florida showcased President Trump’s ties with strongmen an…</span>
-        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749856.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社首尔12月16日电 (记者 金旭)韩国国家数据处16日发布相关数据显示，韩国11月就业人数为2913.9万人，同比增加9.4万人，就业人数同比增幅收窄至9万人区间，创下5个月来最低水平。" data-title="韩国11月就业人数增幅创5个月来新低" data-date="12-16 18:05" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
           <span class="news-item-date">12-16 18:05</span>
           <span class="news-item-title">韩国11月就业人数增幅创5个月来新低</span>
           <span class="news-value-point">💡 中新社首尔12月16日电 (记者 金旭)韩国国家数据处16日发布相关数据显示，韩国11月就业人数为2913.9万人，同比增加9.4万人，就业人数…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749732.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="12月14日至15日，国家主席习近平在美国迈阿密出席二十国集团(G20)领导人第二十一次峰会并发表重要讲话。" data-title="全球洞察│美学者：期待美中携手合作，带动各方渡难关谋发展" data-date="12-16 17:09" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 17:09</span>
-          <span class="news-item-title">全球洞察│美学者：期待美中携手合作，带动各方渡难关谋发展</span>
-          <span class="news-value-point">💡 12月14日至15日，国家主席习近平在美国迈阿密出席二十国集团(G20)领导人第二十一次峰会并发表重要讲话</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749775.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社北京12月16日电 新德里消息：印度媒体16日报道称，印度东部西孟加拉邦煤矿爆炸事故已造成至少18人遇难，约40名矿工仍被困井下。" data-title="印度矿难已致18人遇难  约40人仍被困井下" data-date="12-16 16:30" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 16:30</span>
-          <span class="news-item-title">印度矿难已致18人遇难  约40人仍被困井下</span>
-          <span class="news-value-point">💡 中新社北京12月16日电 新德里消息：印度媒体16日报道称，印度东部西孟加拉邦煤矿爆炸事故已造成至少18人遇难，约40名矿工仍被困井下</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749761.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月16日电 12月16日，中国外交部发言人毛宁在社交媒体平台上发布国家主席习近平同美国总统特朗普的合照。" data-title="毛宁发布中美元首合照：今年内中美元首第四次会晤 ，“创造了历史”" data-date="12-16 16:08" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 16:08</span>
-          <span class="news-item-title">毛宁发布中美元首合照：今年内中美元首第四次会晤 ，“创造了历史”</span>
-          <span class="news-value-point">💡 中新网12月16日电 12月16日，中国外交部发言人毛宁在社交媒体平台上发布国家主席习近平同美国总统特朗普的合照</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749665.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社雅加达12月16日电 (李志全 魏之强)天贝(Tempe)是印度尼西亚的“平民美食”，也是印尼人餐桌上的常客。但最近，随着价格上涨，很多人表示吃不起了。" data-title="印尼“平民美食”天贝涨价背后" data-date="12-16 16:00" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 16:00</span>
-          <span class="news-item-title">印尼“平民美食”天贝涨价背后</span>
-          <span class="news-value-point">💡 中新社雅加达12月16日电 (李志全 魏之强)天贝(Tempe)是印度尼西亚的“平民美食”，也是印尼人餐桌上的常客</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749696.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月16日电 据印度媒体16日报道，印度东部西孟加拉邦13日晚发生的煤矿爆炸事故已造成18人死亡，另有约40名矿工仍被困井下。" data-title="印度东部矿难已造成18人死亡 约40人仍被困" data-date="12-16 15:23" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 15:23</span>
-          <span class="news-item-title">印度东部矿难已造成18人死亡 约40人仍被困</span>
-          <span class="news-value-point">💡 中新网12月16日电 据印度媒体16日报道，印度东部西孟加拉邦13日晚发生的煤矿爆炸事故已造成18人死亡，另有约40名矿工仍被困井下</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="shizheng" data-summary="美国总统特朗普宣布，古巴政权“即将”倒台。专家接受BBC国际部访问时表示，未来三周对哈瓦那来说将是“一个特别危险的时刻”。" data-title="特朗普警告古巴“可能有事发生”，美国会发动入侵吗？" data-date="12-16 14:00" data-source="BBC">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-16 14:00</span>
-          <span class="news-item-title">特朗普警告古巴“可能有事发生”，美国会发动入侵吗？</span>
-          <span class="news-value-point">💡 美国总统特朗普宣布，古巴政权“即将”倒台</span>
         </a>
   </div>
   <div class="news-category">
@@ -215,124 +215,166 @@ title: 热点新闻
       <span class="news-category-title">前沿 AI 模型 & 半导体芯片算力 (模型革新 · 芯片巨头动态)</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says" target="_blank" rel="noopener" data-cat="keji" data-summary="These relationships highlighted the risks that Jensen Huang put on his security clearances." data-title="Jensen Huang admits to more affairs with foreign during Intelligence Committee hearing" data-date="12-16 20:47" data-source="Tom's Hardware">
+        <a class="news-item" href="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/" target="_blank" rel="noopener" data-cat="keji" data-summary="谷歌此前曾表示，人工智能与搜索的整合过于紧密，以至于学校无法在不失去搜索访问权限的情况下禁用人工智能功能。" data-title="Google will let schools switch off AI in Search after $1B FTC settlement" data-date="12-17 01:39" data-source="TechCrunch">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-17 01:39</span>
+          <span class="news-item-title">在与联邦贸易委员会达成10亿美元和解后，谷歌将允许学校在搜索中关闭人工智能功能</span>
+          <span class="news-item-title-en">Google will let schools switch off AI in Search after $1B FTC settlement</span>
+          <span class="news-value-point">💡 谷歌此前曾表示，人工智能与搜索的整合过于紧密，以至于学校无法在不失去搜索访问权限的情况下禁用人工智能功能</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations" target="_blank" rel="noopener" data-cat="keji" data-summary="海光宣称，其最新的DCU-4G AI加速器可达到Nvidia GB300 60% - 70%的性能，但功耗仅为3,000W。" data-title="Hygon unveils 290-billion-transistor AI accelerator, claims up to 70% of the performance of GB300 at the cost of efficiency" data-date="12-17 01:37" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-16 20:47</span>
-          <span class="news-item-title">Jensen Huang admits to more affairs with foreign during Intelligence Committee hearing</span>
-          <span class="news-value-point">💡 These relationships highlighted the risks that Jensen Huang put on his s…</span>
+          <span class="news-item-date">12-17 01:37</span>
+          <span class="news-item-title">海光发布 2900 亿晶体管 AI 加速器，声称以效率为代价，性能可达 GB300 的 70%</span>
+          <span class="news-item-title-en">Hygon unveils 290-billion-transistor AI accelerator, claims up to 70% of the performance of GB300 at the cost of efficiency</span>
+          <span class="news-value-point">💡 海光宣称，其最新的DCU-4G AI加速器可达到Nvidia GB300 60% - 70%的性能，但功耗仅为3,000W</span>
         </a>
-        <a class="news-item" href="https://www.tomshardware.com/pc-components/gpus/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-new-gpus-reportedly-use-2022-silicon-from-a-stalled-chip-order" target="_blank" rel="noopener" data-cat="keji" data-summary="RTX 3070 Ti factory restart rumors may be false: a reputable Chinese hardware modder says incoming GPUs use silicon from a stalled order." data-title="Nvidia may not be restarting RTX 3070 Ti production after all" data-date="12-16 20:45" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-16 20:45</span>
-          <span class="news-item-title">Nvidia may not be restarting RTX 3070 Ti production after all</span>
-          <span class="news-value-point">💡 RTX 3070 Ti factory restart rumors may be false: a reputable Chinese har…</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/043/131.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 16 日消息，JetBrains 于当地时间 12 月 15 日发布博客，宣布将重新定义传统集成开发环境（IDE），逐步转向以 AI 编程智能体为核心的软件开发模式，并推出全新开发环境 JetBrains Focus。JetBrains 表示，未来 IDE 不再只是集成代码编辑器、编译器和调试器的桌面软件，而是将开发者、AI 智能体和代码智能能力整合在一起，让开发者能够在不同环境中管理和审查智能体的工作。JetBrains 指出，随着 AI 承担越来越多过去由 IDE 完成的开发任务，开发者正在减少直接使用 IDE 的时间，更多时候是向 AI 智能体分配任务，再检查和修改智能体生成的代码。JetBrains 认为，传统 IDE 以代码编辑器为中心的模式正在发生变化，但 I" data-title="JetBrains 宣布转向 AI 智能体开发模式，推出全新开发环境 Focus 及 IDE CLI 计划" data-date="12-16 20:27" data-source="IT之家">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-16 20:27</span>
-          <span class="news-item-title">JetBrains 宣布转向 AI 智能体开发模式，推出全新开发环境 Focus 及 IDE CLI 计划</span>
-          <span class="news-value-point">💡 IT之家 12 月 16 日消息，JetBrains 于当地时间 12 月 15 日发布博客，宣布将重新定义传统集成开发环境（IDE），逐步转向…</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/043/130.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 16 日消息，华为升腾官方今日宣布，清程极智联合升腾发布基于升腾 950DT 的 DeepSeek 超高速推理方案。该方案在一台搭载 8 张升腾 950DT 加速卡的服务器上部署 DeepSeek-V4.1-Flash 大模型，面向单用户单请求提供推理服务。清程极智称，在文本生成场景下输出速度最高可达 1321 Token/s，在面向智能体任务的 AgentX 测试中平均输出速度为 843 Token/s，刷新国内算力运行数千亿参数旗舰大模型的单请求生成速度记录。国内算力优化多聚焦 Prefill 预填充阶段，Decode 解码阶段成为瓶颈。随着 Token 需求增长，使用国内算力提供高性能 Decode 服务成为待解决问题。清程极智介绍，超高速推理场景生成一个 Toke" data-title="单请求 1321 Token/s，清程极智首发华为升腾 950DT + DeepSeek" data-date="12-16 20:22" data-source="IT之家">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-16 20:22</span>
-          <span class="news-item-title">单请求 1321 Token/s，清程极智首发华为升腾 950DT + DeepSeek</span>
-          <span class="news-value-point">💡 IT之家 12 月 16 日消息，华为升腾官方今日宣布，清程极智联合升腾发布基于升腾 950DT 的 DeepSeek 超高速推理方案</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/tech-engineer-used-an-ai-agent-to-complete-an-entire-associates-degree-without-learning-a-single-thing-riley-walz-even-used-ai-assistance-to-dodge-one-on-one-instructor-meetings-meant-to-combat-cheating" target="_blank" rel="noopener" data-cat="keji" data-summary="Tech provocateur Riley Walz set out to find out how little work he could actually do in the pursuit of an online associate&#39;s degree and discovered that an AI agent could do virtually all of his assignments — including navigating him through one-on-one meetings with instructors meant to catch cheating." data-title="Tech engineer used an AI agent to complete an entire associate&#39;s degree &#39;without learning a single thing&#39;" data-date="12-16 20:20" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-16 20:20</span>
-          <span class="news-item-title">Tech engineer used an AI agent to complete an entire associate's degree 'without learning a single thing'</span>
-          <span class="news-value-point">💡 Tech provocateur Riley Walz set out to find out how little work he could…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749948.shtml" target="_blank" rel="noopener" data-cat="keji" data-summary="中新网北京12月16日电 (记者 刘文文)近日，北京科技大学召开具身智能研究院成立大会。当日，学校师生代表以及行业各界来宾等百余人参加活动，来自启元新创、宇树科技、北京人形机器人创新中心等45家企业代表参会。" data-title="北京科技大学成立具身智能研究院" data-date="12-16 19:45" data-source="中国新闻网">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 19:45</span>
-          <span class="news-item-title">北京科技大学成立具身智能研究院</span>
-          <span class="news-value-point">💡 中新网北京12月16日电 (记者 刘文文)近日，北京科技大学召开具身智能研究院成立大会</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749935.shtml" target="_blank" rel="noopener" data-cat="keji" data-summary="中新网北京12月16日电 (记者 徐雪莹)和五子棋机器人对垒、用人工智能(AI)生成音乐、借助虚拟现实(VR)探索太空……12月初，来自新疆和北京的数百名青少年走进中国宋庆龄青少年科技文化交流中心，共同体验科技的魅力。" data-title="凝聚力量 启航未来" data-date="12-16 19:38" data-source="中国新闻网">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 19:38</span>
-          <span class="news-item-title">凝聚力量 启航未来</span>
-          <span class="news-value-point">💡 中新网北京12月16日电 (记者 徐雪莹)和五子棋机器人对垒、用人工智能(AI)生成音乐、借助虚拟现实(VR)探索太空……12月初，来自新疆和北…</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/desktops/gaming-pcs/unbelievable-asus-gaming-pc-deal-ships-9950x3d-with-64gb-of-ddr5-for-usd2-799-get-usd300-off-9070xt-rig-with-2tb-ssd" target="_blank" rel="noopener" data-cat="keji" data-summary="You can currently save $300 on this powerful AMD-based Asus Republic of Gamers desktop gaming PC at B&amp;H Photo. Packed inside are the 9950X3D and RX 9070 XT, alongside 64GB of DDR5 RAM." data-title="Unbelievable Asus gaming PC deal ships 9950X3D with 64GB of DDR5 for $2,799" data-date="12-16 19:30" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-16 19:30</span>
-          <span class="news-item-title">Unbelievable Asus gaming PC deal ships 9950X3D with 64GB of DDR5 for $2,799</span>
-          <span class="news-value-point">💡 You can currently save $300 on this powerful AMD-based Asus Republic of …</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources" target="_blank" rel="noopener" data-cat="keji" data-summary="Several Micron 5X00 family SSDs are heading towards serious performance degradation if users don&#39;t upgrade the firmware, says Dell." data-title="Micron 5X00 SSDs throttle to 1 MB/s after 65,535 hours due to a 16" data-date="12-16 19:05" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-16 19:05</span>
-          <span class="news-item-title">Micron 5X00 SSDs throttle to 1 MB/s after 65,535 hours due to a 16</span>
-          <span class="news-value-point">💡 Several Micron 5X00 family SSDs are heading towards serious performance …</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html" target="_blank" rel="noopener" data-cat="keji" data-summary="They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers." data-title="How Hackers Are Stealing Your Deepest Secrets" data-date="12-16 18:02" data-source="纽约时报">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html" target="_blank" rel="noopener" data-cat="keji" data-summary="With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips." data-title="Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’" data-date="12-17 00:54" data-source="纽约时报">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-16 18:02</span>
-          <span class="news-item-title">How Hackers Are Stealing Your Deepest Secrets</span>
-          <span class="news-value-point">💡 They are using artificial intelligence to find easy targets, extract com…</span>
+          <span class="news-item-date">12-17 00:54</span>
+          <span class="news-item-title">Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’</span>
+          <span class="news-value-point">💡 With domestic chip design and manufacture falling short, businesspeople …</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/042/681.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 16 日消息，科技媒体 The Information 今天（12 月 16 日）发布博文，报道称上周在美国国会众议院情报委员会的闭门听证会（10 天内第三场）上，英伟达首席执行官黄仁勋承认与多名外国女性有染。IT之家此前报道，他于 11 月 8 日向员工致信，承认曾对结婚 40 多年的妻子不忠。在黄仁勋被免职前一天，有媒体报道称，其与英伟达医疗保健业务副总裁、直接下属金伯利 · 鲍威尔存在婚外情。其辞职后，又有报道称其与另一名未具名员工存在亲密关系。报道称在本次闭门听证会上，黄仁勋作证承认与外国女性发生性关系的人数，多于此前公开承认的范围。根据 CNBC 报道，其中一名是斯洛文尼亚籍女性，此前并未被报道。消息称在本次闭门听证会上，黄仁勋没有说出相关女性的身份，也没有提供" data-title="10 天内第三场：英伟达黄仁勋承认更多婚外情对象，涉及多名外国女性" data-date="12-16 13:35" data-source="IT之家">
+        <a class="news-item" href="https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview" target="_blank" rel="noopener" data-cat="keji" data-summary="自人工智能代理的炒作升温以来，业界已为该技术的发展确定了一个宽松的年度主题：有构思之年、试验之年、部署之年，以及最近的实际应用之年。" data-title="OpenAI thinks AI agents need to get simpler" data-date="12-17 00:33" data-source="The Verge">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-17 00:33</span>
+          <span class="news-item-title">OpenAI 认为，人工智能代理需要变得更简单</span>
+          <span class="news-item-title-en">OpenAI thinks AI agents need to get simpler</span>
+          <span class="news-value-point">💡 自人工智能代理的炒作升温以来，业界已为该技术的发展确定了一个宽松的年度主题：有构思之年、试验之年、部署之年，以及最近的实际应用之年</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/043/183.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型 Gemini Titanium，该模型专为网络防御打造，在多项安全基准测试中达到业界领先水平。随着 AI 辅助网络攻击激增，传统防御手段已难以应对自动化攻击代理，Titanium 旨在提供超越通用模型的端到端安全性能。模型定价：输入：每百万 Tokens 6 美元（IT之家注：现汇率约合 40.3 元人民币）输出：每百万 Tokens 30 美元（现汇率约合 201.3 元人民币）Titanium 将通过全新的 Fairwind Beacon 层级提供给获批合作伙伴，该层级是 Fairwind 网络防御项目中治理最严格、安全管控最强的层级，需经过额外审查。核心 Fairwind 层级继续服务于通过审核的企业、应用安全与安全运营中" data-title="谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入" data-date="12-17 00:16" data-source="IT之家">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-16 13:35</span>
-          <span class="news-item-title">10 天内第三场：英伟达黄仁勋承认更多婚外情对象，涉及多名外国女性</span>
-          <span class="news-value-point">💡 IT之家 12 月 16 日消息，科技媒体 The Information 今天（12 月 16 日）发布博文，报道称上周在美国国会众议院情报委…</span>
+          <span class="news-item-date">12-17 00:16</span>
+          <span class="news-item-title">谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入</span>
+          <span class="news-value-point">💡 IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型 Gemini Titanium，该模型专为网络防御打造，在多项安全基准测试中达到…</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/042/676.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 16 日消息，在今天的 2026 火山引擎原动力大会上，字节跳动火山引擎正式推出 Seedance 2.6 模型。根据介绍，新版本在多模态任务、基础稳定性、专业视频质量、创意发挥四大方向都迎来了升级：强化参考、编辑、延长任务能力，改善运动稳定性、指令遵循、内容一致性，提升剪辑、调度、特效成片效果。火山引擎总裁谭待介绍，Seedance 2.6 将提供旗舰版和 Flash 版两个版本，API 将于近期上线。该模型是目前能力覆盖最全面、表现最均衡的新一代 SOTA 视频生成模型。目前，Seedance 已落地广告、制造、影视，用户破 4000 万，同步合作 Adobe、Canva 等，还牵手吕克 · 贝松、李连杰等参与 IP 创作。火山引擎最后透露，Seedance 3.0" data-title="AI“再现”李连杰武打场面：字节跳动发布 Seedance 2.6，号称能力覆盖最全面、表现最均衡新一代 SOTA 视频生成模型" data-date="12-16 13:15" data-source="IT之家">
+        <a class="news-item" href="https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over" target="_blank" rel="noopener" data-cat="keji" data-summary="警方在追踪从安大略省出发的第一辆装满英伟达产品的拖车后，成功将其截获。第二辆同样装满英伟达硬件的拖车后来也被发现。在此次调查中，已有两名男子被捕，警方表示还有更多人" data-title="Two stolen trailers containing $200 million in Nvidia chips recovered in California; police say investigation is ongoing" data-date="12-17 00:03" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-17 00:03</span>
+          <span class="news-item-title">加州追回两辆被盗拖车，车内装有价值2亿美元的Nvidia芯片；警方表示正在进行调查</span>
+          <span class="news-item-title-en">Two stolen trailers containing $200 million in Nvidia chips recovered in California; police say investigation is ongoing</span>
+          <span class="news-value-point">💡 警方在追踪从安大略省出发的第一辆装满英伟达产品的拖车后，成功将其截获</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal" target="_blank" rel="noopener" data-cat="keji" data-summary="美光销售价值数十亿美元的 LPDDR5X 内存，这些内存采用过时的工艺技术制造，用于苹果的调制解调器和其他设备。" data-title="Apple to procure American-made memory from Micron starting in 2028 and beyond 2030" data-date="12-16 23:50" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-16 23:50</span>
+          <span class="news-item-title">苹果公司将于2028年起采购美光生产的美国制造内存，并延续至2030年以后</span>
+          <span class="news-item-title-en">Apple to procure American-made memory from Micron starting in 2028 and beyond 2030</span>
+          <span class="news-value-point">💡 美光销售价值数十亿美元的 LPDDR5X 内存，这些内存采用过时的工艺技术制造，用于苹果的调制解调器和其他设备</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/manufacturing/mexico-exports-feed-us-ai-data-center-boom-27-percent-of-the-companys-exports-are-now-electronics-including-servers-country-just-behind-taiwan-for-us-server-exports" target="_blank" rel="noopener" data-cat="keji" data-summary="目前，墨西哥对美国的出口中，27.5%是“自动数据处理机”——主要包括服务器和其他可用于人工智能数据中心的电子产品。" data-title="Mexico exports feed US AI data center boom" data-date="12-16 23:38" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-16 23:38</span>
+          <span class="news-item-title">墨西哥出口为美国人工智能数据中心蓬勃发展提供助力</span>
+          <span class="news-item-title-en">Mexico exports feed US AI data center boom</span>
+          <span class="news-value-point">💡 目前，墨西哥对美国的出口中，27.5%是“自动数据处理机”——主要包括服务器和其他可用于人工智能数据中心的电子产品</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/043/180.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 16 日消息，据路透社今日援引知情人士消息，OpenAI 寻求在 IPO（首次公开募股）前获得更多信贷支持，但遭到部分银行抵制。两名知情人士透露，OpenAI 近几周已接洽多家银行，希望扩大循环信贷额度。该公司曾在今年 3 月表示，该笔信贷额度已增至 52 亿美元（IT之家注：现汇率约合 348.78 亿元人民币）左右，提供银行包括摩根大通、花旗集团、高盛和摩根士丹利等。部分银行对该计划表达担忧，随着投资者对长距离盈利企业愈发谨慎，这些银行也不愿进一步增加对 OpenAI 的风险敞口。据悉，投资者们一直担心 OpenAI、甲骨文和软银等企业的盈利能力、现金流和债务可持续性。整个秋季，这些担忧重挫了 AI 概念股的价格，抹去了纳指 2026 年以来的全部涨幅。OpenAI、" data-title="消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制" data-date="12-16 23:32" data-source="IT之家">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-16 13:15</span>
-          <span class="news-item-title">AI“再现”李连杰武打场面：字节跳动发布 Seedance 2.6，号称能力覆盖最全面、表现最均衡新一代 SOTA 视频生成模型</span>
-          <span class="news-value-point">💡 IT之家 12 月 16 日消息，在今天的 2026 火山引擎原动力大会上，字节跳动火山引擎正式推出 Seedance 2.6 模型</span>
+          <span class="news-item-date">12-16 23:32</span>
+          <span class="news-item-title">消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制</span>
+          <span class="news-value-point">💡 IT之家 12 月 16 日消息，据路透社今日援引知情人士消息，OpenAI 寻求在 IPO（首次公开募股）前获得更多信贷支持，但遭到部分银行抵…</span>
         </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="keji" data-summary="Anthropic共同创办人克拉克表示，人工智能界多名领军人物长期预言的所谓“奇点”，如今已开始出现。" data-title="Anthropic：人类无法再跟上AI发展的时代已经来临" data-date="12-16 12:48" data-source="BBC">
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/nvidia-shield-2-running-android-16-with-4gb-of-ram-leaked-in-open-source-youtube-code-github-commit-suggests-developers-are-already-testing-the-product" target="_blank" rel="noopener" data-cat="keji" data-summary="官方 YouTube Cobalt 项目的一个 GitHub 拉取请求明确提到了 Nvidia Shield 2，其中包括一个新的代号 darcy_nova。" data-title="Nvidia Shield 2 running Android 16 with 4GB of RAM leaked in open" data-date="12-16 23:26" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-16 12:48</span>
-          <span class="news-item-title">Anthropic：人类无法再跟上AI发展的时代已经来临</span>
-          <span class="news-value-point">💡 Anthropic共同创办人克拉克表示，人工智能界多名领军人物长期预言的所谓“奇点”，如今已开始出现</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-16 23:26</span>
+          <span class="news-item-title">搭载Android 16、配备4GB RAM的Nvidia Shield 2信息被泄露</span>
+          <span class="news-item-title-en">Nvidia Shield 2 running Android 16 with 4GB of RAM leaked in open</span>
+          <span class="news-value-point">💡 官方 YouTube Cobalt 项目的一个 GitHub 拉取请求明确提到了 Nvidia Shield 2，其中包括一个新的代号 darc…</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html" target="_blank" rel="noopener" data-cat="keji" data-summary="For President Trump, the goal of his four meetings with Xi Jinping was to make China a partner. But export controls on chips and differences on A.I. are fueling anxieties." data-title="The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China" data-date="12-16 11:09" data-source="纽约时报">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html" target="_blank" rel="noopener" data-cat="keji" data-summary="The office of Letitia James is examining what the company’s board knew of its chief executive’s relationship with a businesswoman connected to the Chinese government." data-title="New York’s Attorney General Opens Investigation Into Nvidia" data-date="12-16 23:20" data-source="纽约时报">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-16 11:09</span>
-          <span class="news-item-title">The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China</span>
-          <span class="news-value-point">💡 For President Trump, the goal of his four meetings with Xi Jinping was t…</span>
+          <span class="news-item-date">12-16 23:20</span>
+          <span class="news-item-title">New York’s Attorney General Opens Investigation Into Nvidia</span>
+          <span class="news-value-point">💡 The office of Letitia James is examining what the company’s board knew o…</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/042/608.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 16 日消息，据《科创板日报》，在今天（16 日）上午的 OPPO INNO DAY 未来科技大会上，OPPO 首席产品官刘作虎宣布智能影像产品线正式成立，旗下首款云台相机即将亮相。本月起，刘作虎就曾密集预热一款“新相机”：双摄、1 英寸、超大光圈、17 档动态范围样样都有。他强调：“对这台相机来说，参数是最不重要的。”早在今年 6 月，博主 @数码闲聊站 便爆料称 OPPO 和 vivo 的手持 Pocket 云台相机将采用 200Mp 1/1.12&quot; 超级大底主摄，有望与哈苏 / 蔡司联名，内置“旗舰级”芯片，支持生态互联，无缝存图修图发图。据悉，OPPO 此前已成立 AI 新硬件实验室，并推出全天候主动式 AI 硬件 ——AI 心力球。据IT之家了解，这是一款可穿戴" data-title="OPPO 成立智能影像产品线，旗下首款云台相机即将亮相" data-date="12-16 10:33" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/043/166.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 16 日消息，据科技媒体 Android Authority 报道，谷歌有望在 Android 18 系统中，向第三方 AI 助手开放更多系统级权限，让 OpenAI、Anthropic 等竞争对手也能用上 Gemini 目前独享的一些特性。该媒体在分析 Android 18 Beta 1 系统代码时，发现了两个尚未启用的系统角色：“默认屏幕捕获应用”“AI 助手”。前者工作方式类似谷歌的“圈选搜索”，允许用户选中屏幕上的部分内容并发送至指定应用。后者允许多个应用同时获得多个权限，包含在其他应用上层显示内容、读取助手搜索数据等。同时，谷歌或将为“默认数字助理”新增两项权限，未来第三方 AI 助手有望支持自定义语音唤醒词，并通过 Computer Control 功能代替用" data-title="谷歌 Android 18 系统有望向第三方 AI 助手开放“圈选搜索”、应用控制等功能" data-date="12-16 23:16" data-source="IT之家">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-16 10:33</span>
-          <span class="news-item-title">OPPO 成立智能影像产品线，旗下首款云台相机即将亮相</span>
-          <span class="news-value-point">💡 IT之家 12 月 16 日消息，据《科创板日报》，在今天（16 日）上午的 OPPO INNO DAY 未来科技大会上，OPPO 首席产品官刘…</span>
+          <span class="news-item-date">12-16 23:16</span>
+          <span class="news-item-title">谷歌 Android 18 系统有望向第三方 AI 助手开放“圈选搜索”、应用控制等功能</span>
+          <span class="news-value-point">💡 IT之家 12 月 16 日消息，据科技媒体 Android Authority 报道，谷歌有望在 Android 18 系统中，向第三方 AI…</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/043/164.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 16 日消息，据科技媒体 TechSpot 今天报道，之前做比特币矿机的 Superheat 公司，现在拿出了最新产品 Superheat I2C，宣传标语为“和你的数据中心一起洗澡”（Shower with Your Data Center）。据介绍，这款产品内置 16 核 32 线程的 AMD 锐龙 9 9950X3D 处理器、128GB DDR5-6000 内存和两张 RTX 4090 显卡，并配备 6.5TB PCIe 4.0 NVMe SSD，额定功率 4200W。用户可以在这台设备端侧运行 AI 模型，也可以使用 Superheat 的平台出租算力。这款设备会将两张 RTX 4090 产生的热量，通过液冷输送至热交换器，加热 50 加仑（约合 189 升）水箱" data-title="Superheat 推出月租 799 美元的“热水器”：内置两块 RTX 4090" data-date="12-16 23:01" data-source="IT之家">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-16 23:01</span>
+          <span class="news-item-title">Superheat 推出月租 799 美元的“热水器”：内置两块 RTX 4090</span>
+          <span class="news-value-point">💡 IT之家 12 月 16 日消息，据科技媒体 TechSpot 今天报道，之前做比特币矿机的 Superheat 公司，现在拿出了最新产品 Su…</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu" target="_blank" rel="noopener" data-cat="keji" data-summary="Generated Computers 的开源 GCPU 在 Nvidia GPU 中（而非 CPU 中）运行 AI 代理、其工具及其文件。" data-title="Developers build an open-source OS that runs AI agents inside an Nvidia GPU" data-date="12-16 23:00" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-16 23:00</span>
+          <span class="news-item-title">开发人员构建了一个开源操作系统，在Nvidia GPU中运行AI代理</span>
+          <span class="news-item-title-en">Developers build an open-source OS that runs AI agents inside an Nvidia GPU</span>
+          <span class="news-value-point">💡 Generated Computers 的开源 GCPU 在 Nvidia GPU 中（而非 CPU 中）运行 AI 代理、其工具及其文件</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/tech/1057430/nvidia-chip-theft-california" target="_blank" rel="noopener" data-cat="keji" data-summary="The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it&#39;s now located a second stolen truckload of chips in Palmdale, California. Altogether they&#39;re said to be worth over $200 million at retail. However, the reports didn&#39;t specify what […]" data-title="Over $200 million of stolen Nvidia chips recovered from cargo heist" data-date="12-16 22:59" data-source="The Verge">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-16 22:59</span>
+          <span class="news-item-title">Over $200 million of stolen Nvidia chips recovered from cargo heist</span>
+          <span class="news-value-point">💡 The Fontana, California police department says that after tracking down …</span>
         </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
       <span class="category-flag">⚽</span>
       <span class="news-category-title">英超与足球风云 (赛况战术 · 转会焦点)</span>
-      <span class="news-category-count">15 条</span>
+      <span class="news-category-count">9 条</span>
     </div>
-        <a class="news-item" href="https://www.skysports.com/football/news/12040/13624403/newcastle-united-have-revealed-plans-to-explore-building-a-new-world-class-stadium-to-replace-st-james-park" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Newcastle have announced plans to build a new stadium to replace St James&#39; Park." data-title="Newcastle to explore development of new &#39;world" data-date="12-16 20:00" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/football/live-blog/11661/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Burnham speaks to Man City chairman at G20 Summit" data-title="Burnham speaks to Man City chairman at G20 Summit" data-date="12-17 02:03" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-16 20:00</span>
-          <span class="news-item-title">Newcastle to explore development of new 'world</span>
-          <span class="news-value-point">💡 Newcastle have announced plans to build a new stadium to replace St Jame…</span>
+          <span class="news-item-date">12-17 02:03</span>
+          <span class="news-item-title">Burnham speaks to Man City chairman at G20 Summit</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/12040/13624523/matheus-cunha-confidence-issues-behind-man-utds-nightmare-season-but-we-can-win-at-arsenal" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Manchester United forward Matheus Cunha believes self-doubt is behind the club&#39;s nightmare season but insists they are &quot;completely capable&quot; of upsetting Premier League leaders Arsenal at the Emirates on Sunday." data-title="Cunha: Mindset is holding Man Utd back - but we can beat Arsenal" data-date="12-17 00:20" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-17 00:20</span>
+          <span class="news-item-title">Cunha: Mindset is holding Man Utd back - but we can beat Arsenal</span>
+          <span class="news-value-point">💡 Manchester United forward Matheus Cunha believes self-doubt is behind th…</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/11661/13624523/matheus-cunha-confidence-issues-behind-man-utds-nightmare-season-but-we-can-win-at-arsenal" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Manchester United forward Matheus Cunha believes self-doubt is behind the club&#39;s nightmare season but insists they are &quot;completely capable&quot; of upsetting Premier League leaders Arsenal at the Emirates on Sunday." data-title="Cunha: Mindset is holding Man Utd back - but we can beat Arsenal" data-date="12-17 00:20" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-17 00:20</span>
+          <span class="news-item-title">Cunha: Mindset is holding Man Utd back - but we can beat Arsenal</span>
+          <span class="news-value-point">💡 Manchester United forward Matheus Cunha believes self-doubt is behind th…</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/11661/13624476/man-utd-transfer-news-lewis-hall-and-antonee-robinson-among-january-targets-but-not-florin-balogun" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Manchester United are targeting either Lewis Hall or Antonee Robinson in January as they look to address their left-back problems, but face a battle to land either player, with Newcastle United and Fulham reluctant to sell, Sky Sports News has been told." data-title="Hall and Robinson among Man Utd January targets but not Balogun" data-date="12-16 22:45" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-16 22:45</span>
+          <span class="news-item-title">Hall and Robinson among Man Utd January targets but not Balogun</span>
+          <span class="news-value-point">💡 Manchester United are targeting either Lewis Hall or Antonee Robinson in…</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/11661/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Liverpool are interested in Monaco midfielder Lamine Camara and will consider making a move in January." data-title="Liverpool eye Monaco midfielder previously targeted by Chelsea" data-date="12-16 22:00" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-16 22:00</span>
+          <span class="news-item-title">Liverpool eye Monaco midfielder previously targeted by Chelsea</span>
+          <span class="news-value-point">💡 Liverpool are interested in Monaco midfielder Lamine Camara and will con…</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/11661/13624035/how-the-premier-league-became-more-competitive-and-less-predictable-as-upsets-reign-and-underdogs-flourish" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="One of the lessons of this Premier League season is to expect the unexpected. The top two positions may be occupied by Arsenal and Manchester City. But that&#39;s where the predictability ends." data-title="Expect the unexpected: Why the Premier League has become so unpredictable" data-date="12-16 21:30" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-16 21:30</span>
+          <span class="news-item-title">Expect the unexpected: Why the Premier League has become so unpredictable</span>
+          <span class="news-value-point">💡 One of the lessons of this Premier League season is to expect the unexpe…</span>
         </a>
         <a class="news-item" href="https://www.skysports.com/football/news/11661/13624403/newcastle-united-have-revealed-plans-to-explore-building-a-new-world-class-stadium-to-replace-st-james-park" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Newcastle have announced plans to build a new stadium to replace St James&#39; Park." data-title="Newcastle to explore development of new &#39;world" data-date="12-16 20:00" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
@@ -347,91 +389,12 @@ title: 热点新闻
           <span class="news-item-date">12-16 20:00</span>
           <span class="news-item-title">Newcastle latest: Have your say as reasons behind new stadium revealed</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/football/news/12040/13624377/arsenals-jurrien-timber-signs-new-contract-as-defender-commits-to-deal-until-2031-with-gunners" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Jurrien Timber has committed to a new Arsenal contract until 2031." data-title="&#39;We&#39;re not at our top yet&#39; - Timber signs new Arsenal contract" data-date="12-16 18:00" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-16 18:00</span>
-          <span class="news-item-title">'We're not at our top yet' - Timber signs new Arsenal contract</span>
-          <span class="news-value-point">💡 Jurrien Timber has committed to a new Arsenal contract until 2031.</span>
-        </a>
         <a class="news-item" href="https://www.skysports.com/football/news/11661/13624377/arsenals-jurrien-timber-signs-new-contract-as-defender-commits-to-deal-until-2031-with-gunners" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Jurrien Timber has committed to a new Arsenal contract until 2031." data-title="&#39;We&#39;re not at our top yet&#39; - Timber signs new Arsenal contract" data-date="12-16 18:00" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
           <span class="news-item-date">12-16 18:00</span>
           <span class="news-item-title">'We're not at our top yet' - Timber signs new Arsenal contract</span>
           <span class="news-value-point">💡 Jurrien Timber has committed to a new Arsenal contract until 2031.</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/042/682.htm" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="IT之家 12 月 16 日消息，比亚迪已就方程豹钛 7（英国市场名称为 Ti 7）的外观设计纠纷向英国高等法院提起诉讼，依法应对海外设计权争议。案件目前已提交至该院专利法院，比亚迪请求宣告捷豹路虎卫士（Defender）SUV 的相关外观设计权无效。比亚迪英国方面表示，钛 7 车型由公司自主、独立设计，公司否认该车型侵犯捷豹路虎的知识产权，并将通过一切可用的法律途径维护自身立场。此前，荷兰海牙地区法院于 11 月 20 日发布临时禁令，限制涉案比亚迪企业在欧盟境内生产和销售 Ti 7。比亚迪表示将提起上诉。据IT之家此前报道，当地时间 11 月 11 日，荷兰海牙法院正式驳回捷豹路虎提出的证据保全申请，不同意其对比亚迪相关办公资料开展突击搜查、调取内部研发文件的诉求。捷豹路虎曾以外观争议为" data-title="比亚迪在英国起诉捷豹路虎，请求宣告卫士相关外观设计权无效" data-date="12-16 13:45" data-source="IT之家">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-16 13:45</span>
-          <span class="news-item-title">比亚迪在英国起诉捷豹路虎，请求宣告卫士相关外观设计权无效</span>
-          <span class="news-value-point">💡 IT之家 12 月 16 日消息，比亚迪已就方程豹钛 7（英国市场名称为 Ti 7）的外观设计纠纷向英国高等法院提起诉讼，依法应对海外设计权争议</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/live-blog/12040/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Sunderland latest: Le Bris missing Le Fee and Xhaka for quarter" data-title="Sunderland latest: Le Bris missing Le Fee and Xhaka for quarter" data-date="12-16 06:00" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-16 06:00</span>
-          <span class="news-item-title">桑德兰最新消息：勒·布里斯将缺席四分之一决赛，勒·费和扎卡也将缺席</span>
-          <span class="news-item-title-en">Sunderland latest: Le Bris missing Le Fee and Xhaka for quarter</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/manchester-city-vs-bradford-city/report/579051" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="曼城以 5-0 大胜 10 人应战的布拉德福德城，轻松晋级卡拉宝杯半决赛。" data-title="Man City hammer 10-man Bradford to reach Carabao Cup semis" data-date="12-16 05:30" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-16 05:30</span>
-          <span class="news-item-title">曼城大胜10人布拉德福德，晋级卡拉宝杯半决赛</span>
-          <span class="news-item-title-en">Man City hammer 10-man Bradford to reach Carabao Cup semis</span>
-          <span class="news-value-point">💡 曼城以 5-0 大胜 10 人应战的布拉德福德城，轻松晋级卡拉宝杯半决赛</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/news/11661/13624231/jarell-quansah-chelsea-and-man-utd-monitor-bayer-leverkusen-centreback" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="切尔西和曼联是有意将贾雷尔·夸萨带回英超的几家俱乐部之一。" data-title="Chelsea and Man Utd monitor Quansah" data-date="12-16 05:16" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-16 05:16</span>
-          <span class="news-item-title">切尔西和曼联关注夸萨</span>
-          <span class="news-item-title-en">Chelsea and Man Utd monitor Quansah</span>
-          <span class="news-value-point">💡 切尔西和曼联是有意将贾雷尔·夸萨带回英超的几家俱乐部之一</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Chelsea latest: Blues unlikely to sign midfielder in January" data-title="Chelsea latest: Blues unlikely to sign midfielder in January" data-date="12-16 05:00" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-16 05:00</span>
-          <span class="news-item-title">切尔西最新消息：蓝军不太可能在 1 月签下中场球员</span>
-          <span class="news-item-title-en">Chelsea latest: Blues unlikely to sign midfielder in January</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Chelsea latest: Blues unlikely to sign midfielder in January" data-title="Chelsea latest: Blues unlikely to sign midfielder in January" data-date="12-16 05:00" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-16 05:00</span>
-          <span class="news-item-title">切尔西最新消息：蓝军不太可能在 1 月签下中场球员</span>
-          <span class="news-item-title-en">Chelsea latest: Blues unlikely to sign midfielder in January</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/live-blog/12040/12507208/football-latest-news-gossip" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Football latest: Toney breaks Ronaldo&#39;s SPL season" data-title="Football latest: Toney breaks Ronaldo&#39;s SPL season" data-date="12-16 04:00" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-16 04:00</span>
-          <span class="news-item-title">足球最新消息：托尼打破C罗的英超赛季纪录</span>
-          <span class="news-item-title-en">Football latest: Toney breaks Ronaldo's SPL season</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/manchester-city-vs-bradford-city/live/579051" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Lewis fires in Man City second vs 10" data-title="Lewis fires in Man City second vs 10" data-date="12-16 02:32" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-16 02:32</span>
-          <span class="news-item-title">曼城对阵10人利物浦，刘易斯破门</span>
-          <span class="news-item-title-en">Lewis fires in Man City second vs 10</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/live-blog/12040/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Carpenter ready for Chelsea&#39;s ‘must-win’ match in Champions League" data-title="Carpenter ready for Chelsea&#39;s ‘must-win’ match in Champions League" data-date="12-16 02:00" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-16 02:00</span>
-          <span class="news-item-title">卡彭特已准备好迎接切尔西在欧冠的“必胜”之战</span>
-          <span class="news-item-title-en">Carpenter ready for Chelsea's ‘must-win’ match in Champions League</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/live-blog/11661/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Aston Villa latest: Emery&#39;s new deal discussed - Transfer Talk Podcast" data-title="Aston Villa latest: Emery&#39;s new deal discussed - Transfer Talk Podcast" data-date="12-16 01:30" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-16 01:30</span>
-          <span class="news-item-title">阿斯顿维拉最新消息：讨论埃梅里新合同——转会谈话播客</span>
-          <span class="news-item-title-en">Aston Villa latest: Emery's new deal discussed - Transfer Talk Podcast</span>
         </a>
   </div>
   <div class="news-category">
@@ -440,113 +403,118 @@ title: 热点新闻
       <span class="news-category-title">综合要闻 & 社会动态 (文化社会 · 环保教育 · 历史人文)</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749972.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新社四川乐山12月16日电 (袁牟知博)12月16日11时许，四川航空3U6237航班从浙江杭州飞抵四川乐山机场，乐山机场正式通航。对希望游览峨眉山—乐山大佛这一世界文化与自然双重遗产的旅客而言，多了一条直接的空中通道。" data-title="四川乐山机场通航 游客可直抵世界文化与自然双重遗产地" data-date="12-16 20:50" data-source="中国新闻网">
+        <a class="news-item" href="https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/" target="_blank" rel="noopener" data-cat="zonghe" data-summary="AI编码代理Devin的制造商收购了另一家初创公司，以拓展其网络安全产品。" data-title="Cognition acquires Zellic, its second cyber acquisition in as many months" data-date="12-17 02:00" data-source="TechCrunch">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 20:50</span>
-          <span class="news-item-title">四川乐山机场通航 游客可直抵世界文化与自然双重遗产地</span>
-          <span class="news-value-point">💡 中新社四川乐山12月16日电 (袁牟知博)12月16日11时许，四川航空3U6237航班从浙江杭州飞抵四川乐山机场，乐山机场正式通航</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-17 02:00</span>
+          <span class="news-item-title">Cognition 收购 Zellic，这是其在短短几个月内的第二次网络安全收购</span>
+          <span class="news-item-title-en">Cognition acquires Zellic, its second cyber acquisition in as many months</span>
+          <span class="news-value-point">💡 AI编码代理Devin的制造商收购了另一家初创公司，以拓展其网络安全产品</span>
         </a>
-        <a class="news-item" href="https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Post-credits scenes and stingers are an integral part of the Marvel cinematic experience, but that&#39;s about to change with Avengers: Doomsday. Citing confirmation from a Disney representative, IGN reports that Avengers: Doomsday&#39;s post-credits scene will only be shown in Infinity Vision screenings of the film - a format limited to around 5,500 scree" data-title="Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’" data-date="12-16 20:50" data-source="The Verge">
+        <a class="news-item" href="https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app" target="_blank" rel="noopener" data-cat="zonghe" data-summary="本期是《Optimizer》，这是由The Verge高级评论员Victoria Song撰写的周报，旨在剖析和讨论那些宣称将改变您生活的最新小玩意和灵丹妙药。这是2026年的最后一期Optimizer。我们将带着特别版回归。" data-title="Even Apple can’t make ‘health age’ a good idea" data-date="12-17 02:00" data-source="The Verge">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-16 20:50</span>
-          <span class="news-item-title">Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’</span>
-          <span class="news-value-point">💡 Post-credits scenes and stingers are an integral part of the Marvel cine…</span>
+          <span class="news-item-date">12-17 02:00</span>
+          <span class="news-item-title">即使是苹果也无法让“健康年龄”成为一个好主意</span>
+          <span class="news-item-title-en">Even Apple can’t make ‘health age’ a good idea</span>
+          <span class="news-value-point">💡 本期是《Optimizer》，这是由The Verge高级评论员Victoria Song撰写的周报，旨在剖析和讨论那些宣称将改变您生活的最新小…</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/043/136.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 16 日消息，一款名为 LIT Tiny Retro Camera 的复古迷你相机近日现身 Kickstarter 众筹平台，该产品仅重 80g，提供 800 万像素镜头、翻转屏幕，支持外接 6 种附加镜。据介绍，这款相机采用 800 万像素 CMOS 传感器，外观小巧，可以安装钥匙扣。其具备 1080P 视频拍摄能力，并带有内置闪光灯、microSD 卡槽。同时，该相机配备支持向上翻转 180° 的显示屏，方便用户自拍。内置 500mAh 电池，还可加装一块 1000mAh 的卡扣式外接电池。用户可通过配套应用将照片传输至手机，也支持远程遥控。该机还支持 6 种附加镜，分别为鱼眼镜头、超广角镜头、偏振镜、可将曝光时间延长至原来 32 倍的 ND 减光镜、微距镜及星光镜。" data-title="LIT 复古迷你相机现身众筹：支持 6 种附加镜、800 万像素" data-date="12-16 20:33" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-16 20:33</span>
-          <span class="news-item-title">LIT 复古迷你相机现身众筹：支持 6 种附加镜、800 万像素</span>
-          <span class="news-value-point">💡 IT之家 12 月 16 日消息，一款名为 LIT Tiny Retro Camera 的复古迷你相机近日现身 Kickstarter 众筹平台…</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/golf/news/12040/13624444/rory-mcilroy-to-design-2031-ryder-cup-venue-at-camiral-in-spain-alongside-golf-course-architect-gil-hanse" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Rory McIlroy will work alongside esteemed golf course architect Gil Hanse to design the venue for the 2031 Ryder Cup at Camiral on the Costa Brava in Spain." data-title="McIlroy to design 2031 Ryder Cup course in Spain" data-date="12-16 20:30" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/f1/live-blog/12040/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Ferrari announce 2027 car launch date and name" data-title="Ferrari announce 2027 car launch date and name" data-date="12-17 01:41" data-source="天空体育">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-16 20:30</span>
-          <span class="news-item-title">McIlroy to design 2031 Ryder Cup course in Spain</span>
-          <span class="news-value-point">💡 Rory McIlroy will work alongside esteemed golf course architect Gil Hans…</span>
+          <span class="news-item-date">12-17 01:41</span>
+          <span class="news-item-title">Ferrari announce 2027 car launch date and name</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/043/132.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 16 日消息，一汽红旗官方今日发文宣布，红旗天工全系在售车型：天工 05（不含青春版）、天工 07、全新一代天工 08 组合辅助驾驶系统终身免费。IT之家查询获悉，红旗司南智驾是红旗品牌开发的智能驾驶辅助系统，支持全景环视、泊车领航辅助、遥控泊车辅助、记忆泊车辅助、循迹倒车辅助等泊车辅助功能；支持高快领航辅助，智能调车速、转弯、绕行障碍物、会车、停车避让行人等行车辅助功能。延伸阅读红旗 G919、红旗天工 07 率先搭载由中国一汽联合卓驭打造的红旗司南组合辅助驾驶 5.0 系统，采用“激光 + 视觉前融合”方案，配备 384 线动态可变焦激光雷达，城区 120° 广角模式缩小视野盲区，高速 30° 长焦模式可在 220 米外精准识别 50 厘米见方障碍物。天工 07 于" data-title="一汽红旗官宣：天工全系在售车型组合辅助驾驶系统终身免费" data-date="12-16 20:27" data-source="IT之家">
+        <a class="news-item" href="https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026" target="_blank" rel="noopener" data-cat="zonghe" data-summary="圣诞节即将到来，黑色星期五已经过去，您可能认为自己错过了以优惠价格购买节日礼物的机会。幸运的是，事实并非如此。我们许多最喜爱的礼物现在正在享受大幅折扣，而且" data-title="Here are our favorite on-sale gifts that will arrive in time for Christmas" data-date="12-17 01:26" data-source="The Verge">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-16 20:27</span>
-          <span class="news-item-title">一汽红旗官宣：天工全系在售车型组合辅助驾驶系统终身免费</span>
-          <span class="news-value-point">💡 IT之家 12 月 16 日消息，一汽红旗官方今日发文宣布，红旗天工全系在售车型：天工 05（不含青春版）、天工 07、全新一代天工 08 组合…</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-17 01:26</span>
+          <span class="news-item-title">以下是我们最喜爱的特价礼品，它们将及时送达，赶上圣诞节。</span>
+          <span class="news-item-title-en">Here are our favorite on-sale gifts that will arrive in time for Christmas</span>
+          <span class="news-value-point">💡 圣诞节即将到来，黑色星期五已经过去，您可能认为自己错过了以优惠价格购买节日礼物的机会</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749969.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网西宁12月16日电(祁增蓓)“我们坚持试点先行、示范引领，构建‘国家级示范+省级示范’两级联动的更新示范体系，以示范探索路径、检验机制、积累经验，带动全省城市更新工作整体提升。”16日，青海省住房和城乡建设厅厅长吴志城说。" data-title="青海构建两级联动示范体系 探索高原城市更新路径" data-date="12-16 20:22" data-source="中国新闻网">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="The justices are separately considering whether state and local bans on AR-15-style rifles conflict with the Second Amendment." data-title="Supreme Court Will Review Bans on High-Capacity Gun Magazines" data-date="12-17 01:13" data-source="纽约时报">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 20:22</span>
-          <span class="news-item-title">青海构建两级联动示范体系 探索高原城市更新路径</span>
-          <span class="news-value-point">💡 中新网西宁12月16日电(祁增蓓)“我们坚持试点先行、示范引领，构建‘国家级示范+省级示范’两级联动的更新示范体系，以示范探索路径、检验机制、积…</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-17 01:13</span>
+          <span class="news-item-title">Supreme Court Will Review Bans on High-Capacity Gun Magazines</span>
+          <span class="news-value-point">💡 The justices are separately considering whether state and local bans on …</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749967.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网西宁12月16日电 (祁增蓓)16日，记者从青海省“开局起步‘十五五’”主题系列新闻发布会城市更新专场获悉，“十五五”时期，该省将全面铺开城市更新行动，走内涵式城市发展道路，着力建设具有青海高原特色的创新、宜居、美丽、韧性、文明、智慧的现代化人民城市。" data-title="青海“十五五”全面推进城市更新 打造高原宜居韧性城市" data-date="12-16 20:21" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 20:21</span>
-          <span class="news-item-title">青海“十五五”全面推进城市更新 打造高原宜居韧性城市</span>
-          <span class="news-value-point">💡 中新网西宁12月16日电 (祁增蓓)16日，记者从青海省“开局起步‘十五五’”主题系列新闻发布会城市更新专场获悉，“十五五”时期，该省将全面铺开…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749966.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网天津12月16日电 (孙翼飞)记者16日从天津市蓟州区获悉，目前正值候鸟越冬重要窗口期，作为京津冀重要生态涵养区和东亚—澳大利西亚候鸟迁徙通道上的关键停歇地，该区河湖湿地迎来大批越冬水鸟，绿头鸭、斑嘴鸭、骨顶鸡等鸟类成群栖息，黑鹳、东方白鹳、大鸨等国家一级保护野生动物稳定现身。" data-title="天津蓟州：全链条守护越冬候鸟家园" data-date="12-16 20:18" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 20:18</span>
-          <span class="news-item-title">天津蓟州：全链条守护越冬候鸟家园</span>
-          <span class="news-value-point">💡 中新网天津12月16日电 (孙翼飞)记者16日从天津市蓟州区获悉，目前正值候鸟越冬重要窗口期，作为京津冀重要生态涵养区和东亚—澳大利西亚候鸟迁徙…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749961.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网南宁12月16日电 (韦璐璐)12月16日，受冷空气影响，广西桂林市资源县隘门界路段银装素裹、雾凇挂满枝头，独特冬日美景吸引约8000名游客前来观赏。面对冰雪路面带来的通行压力，资源县交警周密部署、24小时值守，在重点路段设置警示标志、开启警灯、喊话提醒车辆减速慢行，并手把手帮助游客安装防滑链；巡逻途中还紧急护送一名因路面结冰摔倒骨折的70多岁老人就医。寒冬冰雪中，交警的暖心守护成为当地旅游安全保障的一道风景。" data-title="桂林资源雾凇引客约8000人 柳州受结冰影响多路段交通管制" data-date="12-16 20:14" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 20:14</span>
-          <span class="news-item-title">桂林资源雾凇引客约8000人 柳州受结冰影响多路段交通管制</span>
-          <span class="news-value-point">💡 中新网南宁12月16日电 (韦璐璐)12月16日，受冷空气影响，广西桂林市资源县隘门界路段银装素裹、雾凇挂满枝头，独特冬日美景吸引约8000名游…</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/darts/live-blog/12040/13623759/world-darts-championship-kevin-doets-josh-rock-raymond-van-barneveld-luke-humphries-all-in-first-round-action-at-alexandra-palace" target="_blank" rel="noopener" data-cat="zonghe" data-summary="World Darts Championship LIVE! Doets and Rock headline afternoon session" data-title="World Darts Championship LIVE! Doets and Rock headline afternoon session" data-date="12-16 20:10" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/darts/live-blog/12040/13623759/world-darts-championship-kevin-doets-josh-rock-raymond-van-barneveld-luke-humphries-all-in-first-round-action-at-alexandra-palace" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Gawlas celebrates Rock scalp: &#39;We have had a lot of upsets here!&#39;" data-title="Gawlas celebrates Rock scalp: &#39;We have had a lot of upsets here!&#39;" data-date="12-17 01:00" data-source="天空体育">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-16 20:10</span>
-          <span class="news-item-title">World Darts Championship LIVE! Doets and Rock headline afternoon session</span>
+          <span class="news-item-date">12-17 01:00</span>
+          <span class="news-item-title">Gawlas celebrates Rock scalp: 'We have had a lot of upsets here!'</span>
         </a>
-        <a class="news-item" href="https://www.tomshardware.com/video-games/retro-gaming/modder-gets-doom-running-on-a-2014-android-touchscreen-light-switch-surprisingly-fun-project-turns-discontinued-wink-relay-into-a-wall-mounted-retro-game-machine-for-classic-shooter" target="_blank" rel="noopener" data-cat="zonghe" data-summary="A developer has ported Doom to a 2014 Android-powered touchscreen light switch, sharing the process on Reddit." data-title="Modder gets Doom running on a 2014 Android touchscreen light switch" data-date="12-16 20:05" data-source="Tom's Hardware">
+        <a class="news-item" href="https://www.skysports.com/darts/news/12040/13624526/world-darts-championship-josh-rock-suffers-shock-early-exit-to-adam-gawlas-at-alexandra-palace-after-kevin-doets-wins" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Josh Rock&#39;s torrid second half of the year continued after a shock 3-1 defeat to Adam Gawlas and first-round exit at the World Darts Championship." data-title="Rock stunned by Gawlas in shock Ally Pally exit" data-date="12-17 00:30" data-source="天空体育">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-17 00:30</span>
+          <span class="news-item-title">Rock stunned by Gawlas in shock Ally Pally exit</span>
+          <span class="news-value-point">💡 Josh Rock's torrid second half of the year continued after a shock 3-1 d…</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/watch/video/13624524/world-darts-championship-josh-rock-lands-no-look-180-before-sinking-140-checkout" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Josh Rock lands a NO-LOOK 180 before sinking a 140 checkout!" data-title="Rock lands NO-LOOK 180 before sinking 140 checkout!" data-date="12-17 00:21" data-source="天空体育">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-17 00:21</span>
+          <span class="news-item-title">Rock lands NO-LOOK 180 before sinking 140 checkout!</span>
+          <span class="news-value-point">💡 Josh Rock lands a NO-LOOK 180 before sinking a 140 checkout!</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace on Sky Sports Darts." data-title="World Darts Championship schedule: Humphries, RvB in action on Wednesday" data-date="12-17 00:20" data-source="天空体育">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-17 00:20</span>
+          <span class="news-item-title">World Darts Championship schedule: Humphries, RvB in action on Wednesday</span>
+          <span class="news-value-point">💡 Latest fixtures, results and day-by-day schedule at the 2026/27 World Da…</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="You can’t prevent data breaches, but you can try to limit your exposure." data-title="How to Protect Your Private Information From Hackers" data-date="12-17 00:11" data-source="纽约时报">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-17 00:11</span>
+          <span class="news-item-title">How to Protect Your Private Information From Hackers</span>
+          <span class="news-value-point">💡 You can’t prevent data breaches, but you can try to limit your exposure.</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/monitors/gaming-monitors/viewsonic-vx2726-27-inch-240-hz-gaming-monitor-review" target="_blank" rel="noopener" data-cat="zonghe" data-summary="ViewSonic 的 VX2726 以游戏鼠标的价格提供了令人印象深刻的性能。这是一款 27 英寸 IPS 面板，具有 FHD 分辨率、240 Hz 刷新率、Adaptive-Sync 和 HDR10。" data-title="ViewSonic VX2726 27-inch 240 Hz gaming monitor review: Tremendous bang for your buck" data-date="12-17 00:00" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-16 20:05</span>
-          <span class="news-item-title">Modder gets Doom running on a 2014 Android touchscreen light switch</span>
-          <span class="news-value-point">💡 A developer has ported Doom to a 2014 Android-powered touchscreen light …</span>
+          <span class="news-item-date">12-17 00:00</span>
+          <span class="news-item-title">ViewSonic VX2726 27英寸240 Hz电竞显示器评测：物超所值</span>
+          <span class="news-item-title-en">ViewSonic VX2726 27-inch 240 Hz gaming monitor review: Tremendous bang for your buck</span>
+          <span class="news-value-point">💡 ViewSonic 的 VX2726 以游戏鼠标的价格提供了令人印象深刻的性能</span>
         </a>
-        <a class="news-item" href="https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism" target="_blank" rel="noopener" data-cat="zonghe" data-summary="The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store&#39;s offerings, and selected and grabbed their own groceries. Until then, grocery shopping as […]" data-title="AI shopping is glitchy, messy, and maybe great for business" data-date="12-16 20:00" data-source="The Verge">
+        <a class="news-item" href="https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Following Tuesday&#39;s debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws its inspiration from retro hardware that&#39;s not quite as old. The Retro 68HE Gaming Keyboard features a CNC-machined aluminum alloy case and dye-sublimated PBT keycaps with a shiny metallic finish. A" data-title="8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube" data-date="12-17 00:00" data-source="The Verge">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-16 20:00</span>
-          <span class="news-item-title">AI shopping is glitchy, messy, and maybe great for business</span>
-          <span class="news-value-point">💡 The spirit of enterprise was alive and well in September 1916 at a new g…</span>
+          <span class="news-item-date">12-17 00:00</span>
+          <span class="news-item-title">8BitDo的新款铝合金键盘是对任天堂GameCube的致敬之作</span>
+          <span class="news-item-title-en">8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube</span>
+          <span class="news-value-point">💡 Following Tuesday's debut of its Riviera keyboard and mouse inspired by …</span>
         </a>
-        <a class="news-item" href="https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy" target="_blank" rel="noopener" data-cat="zonghe" data-summary="This month, the House of Representatives unanimously passed the Connected Vehicle Security Act of 2026, a bipartisan bill backed by General Motors, Ford, and Stellantis (Detroit&#39;s so-called &quot;Big Three&quot; automakers) that bans the import and sale of Chinese cars in the US through at least 2042. While the bill faces friction in the Senate - […]" data-title="Detroit can’t hide from Chinese cars forever" data-date="12-16 20:00" data-source="The Verge">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-16 20:00</span>
-          <span class="news-item-title">Detroit can’t hide from Chinese cars forever</span>
-          <span class="news-value-point">💡 This month, the House of Representatives unanimously passed the Connecte…</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/pc-components/dram/smartphone-makers-are-melting-used-ram-off-discarded-devices-to-build-over-50-million-new-phones-in-2027-reballed-memory-surges-150-percent-to-cover-4-9-percent-of-global-shipments" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Some OEM manufacturers are putting used memory chips on new phones to save on costs, with more considering engaging in the practice for the first time." data-title="Smartphone makers are melting used RAM off discarded devices to build over 50 million new phones in 2027" data-date="12-16 19:55" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-16 19:55</span>
-          <span class="news-item-title">Smartphone makers are melting used RAM off discarded devices to build over 50 million new phones in 2027</span>
-          <span class="news-value-point">💡 Some OEM manufacturers are putting used memory chips on new phones to sa…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749953.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网乌鲁木齐12月16日电 (杨阳 江珊)立足新疆生产建设兵团区域医疗中心的功能定位，第一师医院依托中组部浙江省医疗人才“组团式”援疆资源，聚焦疑难危重症救治、学科内涵建设、人才梯队培养等高质量发展核心领域，持续突破医疗技术瓶颈，不断拓展疑难危重症诊疗的深度和广度，推动医院综合实力和医疗服务能力迈上新台阶。" data-title="浙江省医疗人才“组团式”援疆助力受援地医院高质量发展" data-date="12-16 19:48" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10750058.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网杭州12月16日电(记者 上官云)15日下午，2026中国新媒体大会“智媒·未来”技术应用论坛在杭州举行。该论坛聚焦流程重塑、创意激活、能力拓展三大核心维度，探讨AI如何成为媒体进化的动能。" data-title="AI如何成为媒体进化动能？这场论坛输出可复制实践路径" data-date="12-16 23:53" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 19:48</span>
-          <span class="news-item-title">浙江省医疗人才“组团式”援疆助力受援地医院高质量发展</span>
-          <span class="news-value-point">💡 中新网乌鲁木齐12月16日电 (杨阳 江珊)立足新疆生产建设兵团区域医疗中心的功能定位，第一师医院依托中组部浙江省医疗人才“组团式”援疆资源，聚…</span>
+          <span class="news-item-date">12-16 23:53</span>
+          <span class="news-item-title">AI如何成为媒体进化动能？这场论坛输出可复制实践路径</span>
+          <span class="news-value-point">💡 中新网杭州12月16日电(记者 上官云)15日下午，2026中国新媒体大会“智媒·未来”技术应用论坛在杭州举行</span>
+        </a>
+        <a class="news-item" href="https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/" target="_blank" rel="noopener" data-cat="zonghe" data-summary="从明年开始，Meta还将限制青少年在Instagram和Facebook上的使用时间为两小时。" data-title="Meta adds teen safety features, including 15-minute break reminders, after $18B settlement" data-date="12-16 23:34" data-source="TechCrunch">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-16 23:34</span>
+          <span class="news-item-title">在支付180亿美元和解金后，Meta增加了青少年安全功能，包括15分钟休息提醒。</span>
+          <span class="news-item-title-en">Meta adds teen safety features, including 15-minute break reminders, after $18B settlement</span>
+          <span class="news-value-point">💡 从明年开始，Meta还将限制青少年在Instagram和Facebook上的使用时间为两小时</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/043/167.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 16 日消息，飞牛宣布推出全新六盘位 NAS 新品 EVO6 PRO，具体价格将于 12 月 18 日 16:00 开售时公布。该产品提供 AMD 与 Intel 两种计算平台版本，分别搭载 R7 H255 和 i5-13500H 处理器。AMD 版本配备 Radeon 780M 核显，Intel 版本还支持 Quick Sync 媒体加速。IT之家注意到，其整机采用 285W 内置电源和双风扇散热设计，用于为多块硬盘供电并维持长时间运行时的散热。商品页面显示，除了 AMD 与 Intel 两种平台版本外，该机还提供 16GB 内存和 32GB 内存两种配置，默认搭载 128GB 系统盘，提供 6 个机械硬盘位和 4 个固态硬盘位，配备万兆网口。京东飞牛 nas 主机六盘" data-title="飞牛推出 EVO6 PRO 六盘位 NAS：AMD R7 H255、英特尔 i5-13500H 双平台可选，285W 内置电源 + 万兆网口" data-date="12-16 23:16" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-16 23:16</span>
+          <span class="news-item-title">飞牛推出 EVO6 PRO 六盘位 NAS：AMD R7 H255、英特尔 i5-13500H 双平台可选，285W 内置电源 + 万兆网口</span>
+          <span class="news-value-point">💡 IT之家 12 月 16 日消息，飞牛宣布推出全新六盘位 NAS 新品 EVO6 PRO，具体价格将于 12 月 18 日 16:00 开售时公…</span>
         </a>
   </div>
 </div>
 <script defer src="{{ "/assets/js/news-feed.js" | relative_url }}"></script>
 
 
-<p class="news-updated">🕐 抓取更新于 2026-12-16 20:56（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
+<p class="news-updated">🕐 抓取更新于 2026-12-17 02:12（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
