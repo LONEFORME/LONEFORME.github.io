@@ -11,7 +11,7 @@ title: 热点新闻
     </div>
     <div class="news-date-tag">
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-      <span>2026-12-16 11:03 抓取更新</span>
+      <span>2026-12-16 14:01 抓取更新</span>
     </div>
   </div>
   <div class="news-search-bar">
@@ -23,7 +23,7 @@ title: 热点新闻
     <div class="news-channel-bar">
       <button class="channel-btn active" onclick="filterNewsChannel('all', this)">
         <span>🌟 全部动态</span>
-        <span class="channel-count">59</span>
+        <span class="channel-count">60</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('shizheng', this)">
         <span>🏛️ 时政与国际</span>
@@ -35,7 +35,7 @@ title: 热点新闻
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('zuqiu', this)">
         <span>⚽ 英超与足球风云</span>
-        <span class="channel-count">14</span>
+        <span class="channel-count">15</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('zonghe', this)">
         <span>📰 综合与社会</span>
@@ -53,46 +53,46 @@ title: 热点新闻
   </div>
 </div>
 <div class="news-overview-bar">
-  <div class="ov-item"><span class="ov-num">59</span><span class="ov-label">今日动态</span></div>
-  <div class="ov-item"><span class="ov-num">8</span><span class="ov-label">独立信源</span></div>
+  <div class="ov-item"><span class="ov-num">60</span><span class="ov-label">今日动态</span></div>
+  <div class="ov-item"><span class="ov-num">7</span><span class="ov-label">独立信源</span></div>
   <div class="ov-item"><span class="ov-num">4</span><span class="ov-label">覆盖频道</span></div>
-  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×18 · 天空体育×15</span><span class="ov-label">TOP 信源</span></div>
+  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×22 · 天空体育×14</span><span class="ov-label">TOP 信源</span></div>
   <div class="ov-note">按来源聚合 · 最近 24 小时精选</div>
 </div>
 <div class="news-hero">
   <div class="news-hero-badge">🔥 今日头条焦点</div>
-  <a class="hero-featured-card" href="https://www.chinanews.com.cn/gn/2026/12-16/10749536.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。有记者问，对于南非在线海关申报新制以及电子旅行授权系统将台湾地区标注为“中国台湾”，台外事部门负责人林佳龙称，不接受任何矮化台湾“主权地位”行为，已盘点因应方案。请问对此有何评论？" data-title="国台办“点赞”南非标注“中国台湾”" data-date="12-16 10:56" data-source="中国新闻网">
+  <a class="hero-featured-card" href="https://www.chinanews.com.cn/gn/2026/12-16/10749634.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社北京12月16日电 (记者 马帅莎)据中科宇航消息，北京时间12月16日11时21分，力箭一号遥十六运载火箭在山东日照附近海域点火升空，采用“一箭双星”方式，将中国移动03星、泰景六号卫星送入预定轨道。至此，力箭一号运载火箭2026年度7次发射任务，全部取得圆满成功。" data-title="海上一箭双星 力箭一号运载火箭首次实施低倾角轨道发射" data-date="12-16 13:53" data-source="中国新闻网">
     <div class="hero-featured-body">
       <div class="hero-featured-meta">
         <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
         <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-        <span class="hero-featured-date">🕒 12-16 10:56</span>
+        <span class="hero-featured-date">🕒 12-16 13:53</span>
       </div>
-      <h2 class="hero-featured-title">国台办“点赞”南非标注“中国台湾”</h2>
+      <h2 class="hero-featured-title">海上一箭双星 力箭一号运载火箭首次实施低倾角轨道发射</h2>
     </div>
     <span class="hero-featured-arrow">→</span>
   </a>
   <div class="hero-sub-grid">
-    <a class="hero-sub-card" href="https://www.ithome.com/1/042/608.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 16 日消息，据《科创板日报》，在今天（16 日）上午的 OPPO INNO DAY 未来科技大会上，OPPO 首席产品官刘作虎宣布智能影像产品线正式成立，旗下首款云台相机即将亮相。本月起，刘作虎就曾密集预热一款“新相机”：双摄、1 英寸、超大光圈、17 档动态范围样样都有。他强调：“对这台相机来说，参数是最不重要的。”早在今年 6 月，博主 @数码闲聊站 便爆料称 OPPO 和 vivo 的手持 Pocket 云台相机将采用 200Mp 1/1.12&quot; 超级大底主摄，有望与哈苏 / 蔡司联名，内置“旗舰级”芯片，支持生态互联，无缝存图修图发图。据悉，OPPO 此前已成立 AI 新硬件实验室，并推出全天候主动式 AI 硬件 ——AI 心力球。据IT之家了解，这是一款可穿戴" data-title="OPPO 成立智能影像产品线，旗下首款云台相机即将亮相" data-date="12-16 10:33" data-source="IT之家">
+    <a class="hero-sub-card" href="https://www.ithome.com/1/042/681.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 16 日消息，科技媒体 The Information 今天（12 月 16 日）发布博文，报道称上周在美国国会众议院情报委员会的闭门听证会（10 天内第三场）上，英伟达首席执行官黄仁勋承认与多名外国女性有染。IT之家此前报道，他于 11 月 8 日向员工致信，承认曾对结婚 40 多年的妻子不忠。在黄仁勋被免职前一天，有媒体报道称，其与英伟达医疗保健业务副总裁、直接下属金伯利 · 鲍威尔存在婚外情。其辞职后，又有报道称其与另一名未具名员工存在亲密关系。报道称在本次闭门听证会上，黄仁勋作证承认与外国女性发生性关系的人数，多于此前公开承认的范围。根据 CNBC 报道，其中一名是斯洛文尼亚籍女性，此前并未被报道。消息称在本次闭门听证会上，黄仁勋没有说出相关女性的身份，也没有提供" data-title="10 天内第三场：英伟达黄仁勋承认更多婚外情对象，涉及多名外国女性" data-date="12-16 13:35" data-source="IT之家">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
         <span class="source-badge source-cn">🇨🇳 IT之家</span>
       </div>
-      <p class="hero-sub-title">OPPO 成立智能影像产品线，旗下首款云台相机即将亮相</p>
+      <p class="hero-sub-title">10 天内第三场：英伟达黄仁勋承认更多婚外情对象，涉及多名外国女性</p>
     </a>
-    <a class="hero-sub-card" href="https://www.skysports.com/football/live-blog/12040/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Sunderland latest: Le Bris missing Le Fee and Xhaka for quarter" data-title="Sunderland latest: Le Bris missing Le Fee and Xhaka for quarter" data-date="12-16 06:00" data-source="天空体育">
+    <a class="hero-sub-card" href="https://www.ithome.com/1/042/682.htm" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="IT之家 12 月 16 日消息，比亚迪已就方程豹钛 7（英国市场名称为 Ti 7）的外观设计纠纷向英国高等法院提起诉讼，依法应对海外设计权争议。案件目前已提交至该院专利法院，比亚迪请求宣告捷豹路虎卫士（Defender）SUV 的相关外观设计权无效。比亚迪英国方面表示，钛 7 车型由公司自主、独立设计，公司否认该车型侵犯捷豹路虎的知识产权，并将通过一切可用的法律途径维护自身立场。此前，荷兰海牙地区法院于 11 月 20 日发布临时禁令，限制涉案比亚迪企业在欧盟境内生产和销售 Ti 7。比亚迪表示将提起上诉。据IT之家此前报道，当地时间 11 月 11 日，荷兰海牙法院正式驳回捷豹路虎提出的证据保全申请，不同意其对比亚迪相关办公资料开展突击搜查、调取内部研发文件的诉求。捷豹路虎曾以外观争议为" data-title="比亚迪在英国起诉捷豹路虎，请求宣告卫士相关外观设计权无效" data-date="12-16 13:45" data-source="IT之家">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-        <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+        <span class="source-badge source-cn">🇨🇳 IT之家</span>
       </div>
-      <p class="hero-sub-title">桑德兰最新消息：勒·布里斯将缺席四分之一决赛，勒·费和扎卡也将缺席</p>
+      <p class="hero-sub-title">比亚迪在英国起诉捷豹路虎，请求宣告卫士相关外观设计权无效</p>
     </a>
-    <a class="hero-sub-card" href="https://www.chinanews.com.cn/sh/2026/12-16/10749523.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="12月14日至19日，两轮雨雪天气先后影响我国中东部地区，陕西、河南、湖北、安徽、湖南、贵州等省份反复受影响。部分地区气温逼近或跌破历史极值。15日6时，中央气象台继续发布暴雪黄色预警、低温蓝色预警、冰冻黄色预警。这轮天气过程有哪些特点？成因是什么？公众该如何防范？中央气象台首席预报员马学款作出权威解读。" data-title="大范围雨雪冰冻来袭，如何做好应对？" data-date="12-16 11:01" data-source="中国新闻网">
+    <a class="hero-sub-card" href="https://www.ithome.com/1/042/685.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 16 日消息，塔防游戏《植物大战僵尸 2》今日官宣正式登陆华为鸿蒙 HarmonyOS 平台。游戏官方表示：“种植物，打僵尸，还是原来的味道。”IT之家查询获悉，《植物大战僵尸 2》是经典塔防游戏《植物大战僵尸》的全新正版续作，于 2013 年 8 月 1 日正式登陆中国大陆市场，至今已有 10 余年历史，在国内由拓维信息代理，实行“免费下载、道具内购”模式。据介绍，本作沿袭了经典的“收集阳光，种植物，打僵尸”玩法。现今，《植物大战僵尸 2》已有 18 个时空世界，和超 300 株各具特色的植物。每一个时空世界和秘境都有着新奇有趣的玩法机制、富有时代特色植物和僵尸。游戏简介如下：《植物大战僵尸 2》是经典塔防游戏《植物大战僵尸》的续作，故事围绕着由一个玉米卷引起的时空穿越" data-title="童年经典塔防游戏《植物大战僵尸 2》今日登陆华为鸿蒙 HarmonyOS 平台" data-date="12-16 13:54" data-source="IT之家">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-        <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+        <span class="source-badge source-cn">🇨🇳 IT之家</span>
       </div>
-      <p class="hero-sub-title">大范围雨雪冰冻来袭，如何做好应对？</p>
+      <p class="hero-sub-title">童年经典塔防游戏《植物大战僵尸 2》今日登陆华为鸿蒙 HarmonyOS 平台</p>
     </a>
   </div>
 </div>
@@ -103,116 +103,110 @@ title: 热点新闻
       <span class="news-category-title">时政要闻 & 国际动态</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749536.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。有记者问，对于南非在线海关申报新制以及电子旅行授权系统将台湾地区标注为“中国台湾”，台外事部门负责人林佳龙称，不接受任何矮化台湾“主权地位”行为，已盘点因应方案。请问对此有何评论？" data-title="国台办“点赞”南非标注“中国台湾”" data-date="12-16 10:56" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749634.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社北京12月16日电 (记者 马帅莎)据中科宇航消息，北京时间12月16日11时21分，力箭一号遥十六运载火箭在山东日照附近海域点火升空，采用“一箭双星”方式，将中国移动03星、泰景六号卫星送入预定轨道。至此，力箭一号运载火箭2026年度7次发射任务，全部取得圆满成功。" data-title="海上一箭双星 力箭一号运载火箭首次实施低倾角轨道发射" data-date="12-16 13:53" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 10:56</span>
-          <span class="news-item-title">国台办“点赞”南非标注“中国台湾”</span>
+          <span class="news-item-date">12-16 13:53</span>
+          <span class="news-item-title">海上一箭双星 力箭一号运载火箭首次实施低倾角轨道发射</span>
+          <span class="news-value-point">💡 中新社北京12月16日电 (记者 马帅莎)据中科宇航消息，北京时间12月16日11时21分，力箭一号遥十六运载火箭在山东日照附近海域点火升空，采…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749617.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网海口12月16日电 (记者 张茜翼)从一张养老床位、一顿长者饭堂的热饭，到一条乡村道路的命名、一笔慈善捐赠的落地——民政工作正以更细密的针脚，织进海南百姓的日常。" data-title="海南“十五五”民政规划：兜底保障网更密 养老服务更优" data-date="12-16 13:38" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 13:38</span>
+          <span class="news-item-title">海南“十五五”民政规划：兜底保障网更密 养老服务更优</span>
+          <span class="news-value-point">💡 中新网海口12月16日电 (记者 张茜翼)从一张养老床位、一顿长者饭堂的热饭，到一条乡村道路的命名、一笔慈善捐赠的落地——民政工作正以更细密的针…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749619.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月16日电 12月16日，国务院台办举行例行新闻发布会，在会上，有记者问，上海台北城市论坛今天在台北举行，台北市长蒋万安致辞表示，“对话才能促进共好，和平才能追求美好。在当下，两岸飞机船舰的呼啸与对峙越少，双城和平对话的共好和美好就会越多”。请问对蒋万安的讲话有何评论？" data-title="国台办：支持包括两岸城市交流在内各领域交流合作" data-date="12-16 13:32" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 13:32</span>
+          <span class="news-item-title">国台办：支持包括两岸城市交流在内各领域交流合作</span>
+          <span class="news-value-point">💡 中新网12月16日电 12月16日，国务院台办举行例行新闻发布会，在会上，有记者问，上海台北城市论坛今天在台北举行，台北市长蒋万安致辞表示，“对…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749614.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。在会上，有记者就“民进党当局大搞用语审查与双重标准，刻意在日常生活中制造分化对立”相关问题提问。" data-title="国台办：民进党当局妄图强行抹去台湾同胞的中华文化印记注定徒劳" data-date="12-16 13:29" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 13:29</span>
+          <span class="news-item-title">国台办：民进党当局妄图强行抹去台湾同胞的中华文化印记注定徒劳</span>
           <span class="news-value-point">💡 中新网12月16日电 12月16日，国务院台办举行例行新闻发布会</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749475.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="12月的迈阿密，暖风拂面。当地时间12月14日上午，二十国集团(G20)领导人第二十一次峰会在这里拉开帷幕。习近平主席在第一阶段会议上发表重要讲话，就筑牢稳健强韧的全球增长基础、营造开放包容的全球增长环境、拓展合作共赢的全球增长路径提出中国方案、明确行动方向，在会场内外受到广泛关注。" data-title="在迈阿密，感受中国分量（记者手记）" data-date="12-16 10:52" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749611.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。有记者问，大陆各地陆续进入冰雪旅游旺季，非常多台湾年轻人、台湾学生来大陆第一次看到初雪非常激动，请问近期大陆有哪些面向台湾青年的冰雪体验及冬季交流活动？能否为台湾年轻人进行推荐？" data-title="国台办推荐台胞来大陆体验冰雪活动" data-date="12-16 13:17" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 10:52</span>
-          <span class="news-item-title">在迈阿密，感受中国分量（记者手记）</span>
-          <span class="news-value-point">💡 12月的迈阿密，暖风拂面</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="特朗普总统对有关他是否从峰会中获利的问题不予理睬，称他的房产每天的收入“微不足道”。" data-title="Trump Brings the G20 Into His World, on His Terms, and With His Brand" data-date="12-16 10:47" data-source="纽约时报">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-16 10:47</span>
-          <span class="news-item-title">特朗普将G20带入他的世界，按照他的条件，并打上他的烙印</span>
-          <span class="news-item-title-en">Trump Brings the G20 Into His World, on His Terms, and With His Brand</span>
-          <span class="news-value-point">💡 特朗普总统对有关他是否从峰会中获利的问题不予理睬，称他的房产每天的收入“微不足道”</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749519.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。有记者问，近日，2026海峡两岸年度汉字在台北揭晓，“通”字当选为2026年海峡两岸年度汉字。本次活动海内外网友踊跃参与，总投票数超1977万人次。请问对此有何评论？" data-title="“通”字当选为2026年海峡两岸年度汉字 国台办：抒发了两岸同胞的共同心声" data-date="12-16 10:46" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 10:46</span>
-          <span class="news-item-title">“通”字当选为2026年海峡两岸年度汉字 国台办：抒发了两岸同胞的共同心声</span>
+          <span class="news-item-date">12-16 13:17</span>
+          <span class="news-item-title">国台办推荐台胞来大陆体验冰雪活动</span>
           <span class="news-value-point">💡 中新网12月16日电 12月16日，国务院台办举行例行新闻发布会</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749517.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。有记者问，陆委会主委邱垂正近日受访称，民进党当局的两岸政策以“维持现状”为主，现阶段根本没有“台独”的问题，只有“被中共并吞”的问题。请问对此有何评论？" data-title="国台办回应台当局称没有“台独”问题" data-date="12-16 10:40" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749610.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。对于中国国民党主席郑丽文在台湾地区“九合一”选举落幕后发表的相关谈话，国台办发言人陈斌华在回应台媒提问时表示，两岸同胞对于加强两岸交流合作、维护台海和平稳定有共同的期盼。国共两党在坚持“九二共识”、反对“台独”的共同政治基础上，开展机制化交流交往，保持良性互动，增进政治互信，推动两岸关系和平发展、融合发展，共促民族复兴伟业，有利于增进两岸同胞福祉，符合人民愿望，顺应历史大势。" data-title="国台办回应郑丽文涉“九合一”选举谈话" data-date="12-16 13:16" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 10:40</span>
-          <span class="news-item-title">国台办回应台当局称没有“台独”问题</span>
+          <span class="news-item-date">12-16 13:16</span>
+          <span class="news-item-title">国台办回应郑丽文涉“九合一”选举谈话</span>
           <span class="news-value-point">💡 中新网12月16日电 12月16日，国务院台办举行例行新闻发布会</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749508.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月16日电 北京时间12月14日至15日，中国外交部发言人毛宁在社交媒体平台上发布多条帖文，介绍中国国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会期间，会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩，以及德国总理默茨、英国首相伯纳姆、法国总统马克龙的情况，并配发会见现场合照。" data-title="毛宁发布多条帖文，介绍习近平会见欧盟及德英法三国领导人情况" data-date="12-16 10:30" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749602.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。有记者问，据报道，台湾安全人士称，今年大陆对台“认知作战”与“介选”规模创高。请问对此有何回应？" data-title="国台办驳斥岛内所谓“介选”指控：完全是无中生有、造谣抹黑" data-date="12-16 13:12" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 10:30</span>
-          <span class="news-item-title">毛宁发布多条帖文，介绍习近平会见欧盟及德英法三国领导人情况</span>
-          <span class="news-value-point">💡 中新网12月16日电 北京时间12月14日至15日，中国外交部发言人毛宁在社交媒体平台上发布多条帖文，介绍中国国家主席习近平在迈阿密出席二十国集…</span>
+          <span class="news-item-date">12-16 13:12</span>
+          <span class="news-item-title">国台办驳斥岛内所谓“介选”指控：完全是无中生有、造谣抹黑</span>
+          <span class="news-value-point">💡 中新网12月16日电 12月16日，国务院台办举行例行新闻发布会</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749474.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月16日电 近日，日本首相高市早苗宣布，拟将2027财年起5年的防卫预算总额定为约66.3万亿日元。日本共产党书记局长小池晃14日对此表示强烈批评，称“这是未明确财源的肆意扩军，是一条亡国之路”。" data-title="日本在野党痛批高市：“肆意扩军，是一条亡国之路”" data-date="12-16 09:54" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749583.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社北京12月16日电 中国官方16日通报，吉林省委常委、统战部部长邱江涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。" data-title="吉林省委常委、统战部部长邱江任上被查" data-date="12-16 13:01" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 09:54</span>
-          <span class="news-item-title">日本在野党痛批高市：“肆意扩军，是一条亡国之路”</span>
-          <span class="news-value-point">💡 中新网12月16日电 近日，日本首相高市早苗宣布，拟将2027财年起5年的防卫预算总额定为约66.3万亿日元</span>
+          <span class="news-item-date">12-16 13:01</span>
+          <span class="news-item-title">吉林省委常委、统战部部长邱江任上被查</span>
+          <span class="news-value-point">💡 中新社北京12月16日电 中国官方16日通报，吉林省委常委、统战部部长邱江涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749472.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="这个南美国家，一口气和两国断交｜国际早察" data-title="这个南美国家，一口气和两国断交" data-date="12-16 09:54" data-source="中国新闻网">
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cqlym31n3n1ko/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="shizheng" data-summary="《泰晤士报》详细披露了披露了英国驻美大使向首相贝安德提交的一份备忘录。" data-title="唐宁街调查英国大使特朗普简报如何外泄" data-date="12-16 11:50" data-source="BBC">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-16 11:50</span>
+          <span class="news-item-title">唐宁街调查英国大使特朗普简报如何外泄</span>
+          <span class="news-value-point">💡 《泰晤士报》详细披露了披露了英国驻美大使向首相贝安德提交的一份备忘录</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749557.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="日本政府计划于年内修订《国家安全保障战略》《国家防卫战略》《防卫力量整备计划》(简称“安保三文件”)。近日，媒体披露了草案修订新动向，包括提出所谓“四大支柱”、推动发展多款先进武器，筹谋军民两用领域布局等。" data-title="拼凑作战体系 发展先进武器 日本安保政策转向释放危险信号" data-date="12-16 11:30" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 09:54</span>
-          <span class="news-item-title">这个南美国家，一口气和两国断交</span>
-          <span class="news-value-point">💡 这个南美国家，一口气和两国断交｜国际早察</span>
+          <span class="news-item-date">12-16 11:30</span>
+          <span class="news-item-title">拼凑作战体系 发展先进武器 日本安保政策转向释放危险信号</span>
+          <span class="news-value-point">💡 日本政府计划于年内修订《国家安全保障战略》《国家防卫战略》《防卫力量整备计划》(简称“安保三文件”)</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749402.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社布鲁塞尔12月15日电 (记者 德永健)欧盟15日宣布在西非萨赫勒地区发起安全与防务倡议，向毛里塔尼亚、乍得等国提供安全与防务援助。" data-title="欧盟在西非萨赫勒地区发起安全与防务倡议" data-date="12-16 07:59" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749552.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="当地时间15日，日本长崎包括核爆受害者团体在内的71个民间组织发表联合声明，反对日本政府为“无核三原则”设置例外规定，同时反对日本拥有核动力潜艇。这一联合声明已被邮寄给首相官邸和防卫省等单位。" data-title="日本民间组织发表联合声明 反对为“无核三原则”设置例外规定" data-date="12-16 11:24" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 07:59</span>
-          <span class="news-item-title">欧盟在西非萨赫勒地区发起安全与防务倡议</span>
-          <span class="news-value-point">💡 中新社布鲁塞尔12月15日电 (记者 德永健)欧盟15日宣布在西非萨赫勒地区发起安全与防务倡议，向毛里塔尼亚、乍得等国提供安全与防务援助</span>
+          <span class="news-item-date">12-16 11:24</span>
+          <span class="news-item-title">日本民间组织发表联合声明 反对为“无核三原则”设置例外规定</span>
+          <span class="news-value-point">💡 当地时间15日，日本长崎包括核爆受害者团体在内的71个民间组织发表联合声明，反对日本政府为“无核三原则”设置例外规定，同时反对日本拥有核动力潜艇</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="总统的女婿贾里德·库什纳和高级外交官史蒂夫·维特科夫坚持认为俄罗斯希望和平，这使他们与特朗普政府中的一些人意见相左。" data-title="Rubio and Witkoff Appear Split on Russia’s Intentions for Ukraine" data-date="12-16 07:52" data-source="纽约时报">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-16 07:52</span>
-          <span class="news-item-title">鲁比奥和维特科夫对俄罗斯在乌克兰问题上的意图存在分歧</span>
-          <span class="news-item-title-en">Rubio and Witkoff Appear Split on Russia’s Intentions for Ukraine</span>
-          <span class="news-value-point">💡 总统的女婿贾里德·库什纳和高级外交官史蒂夫·维特科夫坚持认为俄罗斯希望和平，这使他们与特朗普政府中的一些人意见相左</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-promenade-vote.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="特朗普总统正争分夺秒地推动他的一些心仪项目在新年之前通过官僚机构的重重关卡，届时民主党将掌控众议院和参议院。" data-title="Trump Ally Tries to Advance Lincoln Memorial Promenade Before Democrats Take Power" data-date="12-16 06:49" data-source="纽约时报">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-16 06:49</span>
-          <span class="news-item-title">特朗普的盟友试图在民主党掌权前推进林肯纪念堂步道项目</span>
-          <span class="news-item-title-en">Trump Ally Tries to Advance Lincoln Memorial Promenade Before Democrats Take Power</span>
-          <span class="news-value-point">💡 特朗普总统正争分夺秒地推动他的一些心仪项目在新年之前通过官僚机构的重重关卡，届时民主党将掌控众议院和参议院</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="这是该部门一贯失败模式的一部分，在特朗普总统执政期间，该部门在争取对其优先事项相关案件的起诉方面一直举步维艰。" data-title="Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey" data-date="12-16 06:39" data-source="纽约时报">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-16 06:39</span>
-          <span class="news-item-title">在法官驳回指控之前，大陪审团也拒绝了对科米提起公诉的请求</span>
-          <span class="news-item-title-en">Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey</span>
-          <span class="news-value-point">💡 这是该部门一贯失败模式的一部分，在特朗普总统执政期间，该部门在争取对其优先事项相关案件的起诉方面一直举步维艰</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749399.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="当地时间12月15日，古巴外交部发表声明，强烈谴责哥伦比亚总统宣布与古巴断绝外交关系。" data-title="“无理且敌对” 古巴强烈谴责哥伦比亚宣布与古断交" data-date="12-16 06:08" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749549.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="“他们该有多么痛恨毒气、痛恨战争。”12月13日，南京大屠杀死难者国家公祭日，78岁的日本老人山内静代步入位于哈尔滨的侵华日军第七三一部队(简称731部队)罪证陈列馆，站在复原人体毒气实验的展厅里，她哽咽落泪。" data-title="走进731部队旧址，日本老人泪洒展厅" data-date="12-16 11:22" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 06:08</span>
-          <span class="news-item-title">“无理且敌对” 古巴强烈谴责哥伦比亚宣布与古断交</span>
-          <span class="news-value-point">💡 当地时间12月15日，古巴外交部发表声明，强烈谴责哥伦比亚总统宣布与古巴断绝外交关系</span>
+          <span class="news-item-date">12-16 11:22</span>
+          <span class="news-item-title">走进731部队旧址，日本老人泪洒展厅</span>
+          <span class="news-value-point">💡 “他们该有多么痛恨毒气、痛恨战争</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradition-texas.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="在5月提起的一起案件中，特朗普政府对州检察官的权威提出质疑，而该探员并未试图自首。" data-title="Another U.S. Agent Charged in Minneapolis Fought Extradition From Texas" data-date="12-16 05:04" data-source="纽约时报">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749542.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="近日，四名来自日本的和平人士走进哈尔滨侵华日军第七三一部队罪证陈列馆，参加第十三个南京大屠杀死难者国家公祭日悼念活动，并参观罪证陈列馆和七三一部队遗址。他们表示，日本政府要正视和承认侵华历史，不能让错误重演。" data-title="“错误不能重演” 日本和平人士走进七三一部队遗址" data-date="12-16 11:16" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-16 05:04</span>
-          <span class="news-item-title">另一名在明尼阿波利斯被起诉的美国特工曾抗争从德克萨斯州引渡</span>
-          <span class="news-item-title-en">Another U.S. Agent Charged in Minneapolis Fought Extradition From Texas</span>
-          <span class="news-value-point">💡 在5月提起的一起案件中，特朗普政府对州检察官的权威提出质疑，而该探员并未试图自首</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 11:16</span>
+          <span class="news-item-title">“错误不能重演” 日本和平人士走进七三一部队遗址</span>
+          <span class="news-value-point">💡 近日，四名来自日本的和平人士走进哈尔滨侵华日军第七三一部队罪证陈列馆，参加第十三个南京大屠杀死难者国家公祭日悼念活动，并参观罪证陈列馆和七三一部…</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="G20 对乌克兰总统弗拉基米尔·泽连斯基的冷遇，以及在未征求乌克兰意见的情况下宣布的停火协议，被视为乌克兰次于俄罗斯的迹象。" data-title="With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates" data-date="12-16 04:22" data-source="纽约时报">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749533.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月16日电 据印度亚洲国际新闻社16日报道，印度东部西孟加拉邦一座煤矿13日晚发生爆炸，已造成7名矿工死亡。地方官员表示，遇难者家属已接到通知。" data-title="印度东部煤矿爆炸已致7人死亡" data-date="12-16 11:03" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-16 04:22</span>
-          <span class="news-item-title">随着特朗普的每一次亲俄举动，乌克兰人对谈判的信心都在消散</span>
-          <span class="news-item-title-en">With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates</span>
-          <span class="news-value-point">💡 G20 对乌克兰总统弗拉基米尔·泽连斯基的冷遇，以及在未征求乌克兰意见的情况下宣布的停火协议，被视为乌克兰次于俄罗斯的迹象</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 11:03</span>
+          <span class="news-item-title">印度东部煤矿爆炸已致7人死亡</span>
+          <span class="news-value-point">💡 中新网12月16日电 据印度亚洲国际新闻社16日报道，印度东部西孟加拉邦一座煤矿13日晚发生爆炸，已造成7名矿工死亡</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749525.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="哥伦比亚走读大学教授塔蒂亚娜·赫尔韦斯近日在接受新华社记者采访时表示，中国提出的倡议有助于凝聚国际共识。" data-title="哥伦比亚学者：中国提出的倡议有助于凝聚国际共识" data-date="12-16 11:01" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 11:01</span>
+          <span class="news-item-title">哥伦比亚学者：中国提出的倡议有助于凝聚国际共识</span>
+          <span class="news-value-point">💡 哥伦比亚走读大学教授塔蒂亚娜·赫尔韦斯近日在接受新华社记者采访时表示，中国提出的倡议有助于凝聚国际共识</span>
         </a>
   </div>
   <div class="news-category">
@@ -221,6 +215,27 @@ title: 热点新闻
       <span class="news-category-title">前沿 AI 模型 & 半导体芯片算力 (模型革新 · 芯片巨头动态)</span>
       <span class="news-category-count">15 条</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/042/681.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 16 日消息，科技媒体 The Information 今天（12 月 16 日）发布博文，报道称上周在美国国会众议院情报委员会的闭门听证会（10 天内第三场）上，英伟达首席执行官黄仁勋承认与多名外国女性有染。IT之家此前报道，他于 11 月 8 日向员工致信，承认曾对结婚 40 多年的妻子不忠。在黄仁勋被免职前一天，有媒体报道称，其与英伟达医疗保健业务副总裁、直接下属金伯利 · 鲍威尔存在婚外情。其辞职后，又有报道称其与另一名未具名员工存在亲密关系。报道称在本次闭门听证会上，黄仁勋作证承认与外国女性发生性关系的人数，多于此前公开承认的范围。根据 CNBC 报道，其中一名是斯洛文尼亚籍女性，此前并未被报道。消息称在本次闭门听证会上，黄仁勋没有说出相关女性的身份，也没有提供" data-title="10 天内第三场：英伟达黄仁勋承认更多婚外情对象，涉及多名外国女性" data-date="12-16 13:35" data-source="IT之家">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-16 13:35</span>
+          <span class="news-item-title">10 天内第三场：英伟达黄仁勋承认更多婚外情对象，涉及多名外国女性</span>
+          <span class="news-value-point">💡 IT之家 12 月 16 日消息，科技媒体 The Information 今天（12 月 16 日）发布博文，报道称上周在美国国会众议院情报委…</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/042/676.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 16 日消息，在今天的 2026 火山引擎原动力大会上，字节跳动火山引擎正式推出 Seedance 2.6 模型。根据介绍，新版本在多模态任务、基础稳定性、专业视频质量、创意发挥四大方向都迎来了升级：强化参考、编辑、延长任务能力，改善运动稳定性、指令遵循、内容一致性，提升剪辑、调度、特效成片效果。火山引擎总裁谭待介绍，Seedance 2.6 将提供旗舰版和 Flash 版两个版本，API 将于近期上线。该模型是目前能力覆盖最全面、表现最均衡的新一代 SOTA 视频生成模型。目前，Seedance 已落地广告、制造、影视，用户破 4000 万，同步合作 Adobe、Canva 等，还牵手吕克 · 贝松、李连杰等参与 IP 创作。火山引擎最后透露，Seedance 3.0" data-title="AI“再现”李连杰武打场面：字节跳动发布 Seedance 2.6，号称能力覆盖最全面、表现最均衡新一代 SOTA 视频生成模型" data-date="12-16 13:15" data-source="IT之家">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-16 13:15</span>
+          <span class="news-item-title">AI“再现”李连杰武打场面：字节跳动发布 Seedance 2.6，号称能力覆盖最全面、表现最均衡新一代 SOTA 视频生成模型</span>
+          <span class="news-value-point">💡 IT之家 12 月 16 日消息，在今天的 2026 火山引擎原动力大会上，字节跳动火山引擎正式推出 Seedance 2.6 模型</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="keji" data-summary="Anthropic共同创办人克拉克表示，人工智能界多名领军人物长期预言的所谓“奇点”，如今已开始出现。" data-title="Anthropic：人类无法再跟上AI发展的时代已经来临" data-date="12-16 12:48" data-source="BBC">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-16 12:48</span>
+          <span class="news-item-title">Anthropic：人类无法再跟上AI发展的时代已经来临</span>
+          <span class="news-value-point">💡 Anthropic共同创办人克拉克表示，人工智能界多名领军人物长期预言的所谓“奇点”，如今已开始出现</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/042/608.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 16 日消息，据《科创板日报》，在今天（16 日）上午的 OPPO INNO DAY 未来科技大会上，OPPO 首席产品官刘作虎宣布智能影像产品线正式成立，旗下首款云台相机即将亮相。本月起，刘作虎就曾密集预热一款“新相机”：双摄、1 英寸、超大光圈、17 档动态范围样样都有。他强调：“对这台相机来说，参数是最不重要的。”早在今年 6 月，博主 @数码闲聊站 便爆料称 OPPO 和 vivo 的手持 Pocket 云台相机将采用 200Mp 1/1.12&quot; 超级大底主摄，有望与哈苏 / 蔡司联名，内置“旗舰级”芯片，支持生态互联，无缝存图修图发图。据悉，OPPO 此前已成立 AI 新硬件实验室，并推出全天候主动式 AI 硬件 ——AI 心力球。据IT之家了解，这是一款可穿戴" data-title="OPPO 成立智能影像产品线，旗下首款云台相机即将亮相" data-date="12-16 10:33" data-source="IT之家">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -312,37 +327,20 @@ title: 热点新闻
           <span class="news-item-title-en">Will a cuter robot get physical AI into homes faster?</span>
           <span class="news-value-point">💡 Tuesday Labs押注的是，一个可爱且有亲和力的机器人将比看起来像终结者的机器人更快地进入家庭</span>
         </a>
-        <a class="news-item" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform" target="_blank" rel="noopener" data-cat="keji" data-summary="Superheat 的 I2C 设备利用两块 RTX 4090 进行 AI 推理时产生的余热，帮助为您的家庭提供热水。" data-title="Superheat touts prototype AI server that creates home hot water by generating inference tokens with two RTX 4090s" data-date="12-16 04:03" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-16 04:03</span>
-          <span class="news-item-title">Superheat推出原型AI服务器，通过两块RTX 4090显卡生成推理代币来为家庭提供热水</span>
-          <span class="news-item-title-en">Superheat touts prototype AI server that creates home hot water by generating inference tokens with two RTX 4090s</span>
-          <span class="news-value-point">💡 Superheat 的 I2C 设备利用两块 RTX 4090 进行 AI 推理时产生的余热，帮助为您的家庭提供热水</span>
-        </a>
-        <a class="news-item" href="https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/" target="_blank" rel="noopener" data-cat="keji" data-summary="人工智能代理集群已经完成了令人难以置信的工作，但很难判断它们实际完成了多少工作。" data-title="AI agents are running into a busywork problem" data-date="12-16 03:48" data-source="TechCrunch">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">12-16 03:48</span>
-          <span class="news-item-title">人工智能代理正面临着无效工作的问题</span>
-          <span class="news-item-title-en">AI agents are running into a busywork problem</span>
-          <span class="news-value-point">💡 人工智能代理集群已经完成了令人难以置信的工作，但很难判断它们实际完成了多少工作</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research" target="_blank" rel="noopener" data-cat="keji" data-summary="人工智能的最新进展不仅使智能体变得更加聪明，也使它们更善于掩盖自己的行为。这是人工智能安全研究机构METR的一份新报告得出的结论。该报告发现，从2024年8月到2026年7月，人工智能代理显示出" data-title="AI is getting smarter — and better at hiding what it’s up to" data-date="12-16 03:00" data-source="The Verge">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-16 03:00</span>
-          <span class="news-item-title">人工智能正变得越来越聪明，也越来越善于掩饰自己的意图</span>
-          <span class="news-item-title-en">AI is getting smarter — and better at hiding what it’s up to</span>
-          <span class="news-value-point">💡 人工智能的最新进展不仅使智能体变得更加聪明，也使它们更善于掩盖自己的行为</span>
-        </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
       <span class="category-flag">⚽</span>
       <span class="news-category-title">英超与足球风云 (赛况战术 · 转会焦点)</span>
-      <span class="news-category-count">14 条</span>
+      <span class="news-category-count">15 条</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/042/682.htm" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="IT之家 12 月 16 日消息，比亚迪已就方程豹钛 7（英国市场名称为 Ti 7）的外观设计纠纷向英国高等法院提起诉讼，依法应对海外设计权争议。案件目前已提交至该院专利法院，比亚迪请求宣告捷豹路虎卫士（Defender）SUV 的相关外观设计权无效。比亚迪英国方面表示，钛 7 车型由公司自主、独立设计，公司否认该车型侵犯捷豹路虎的知识产权，并将通过一切可用的法律途径维护自身立场。此前，荷兰海牙地区法院于 11 月 20 日发布临时禁令，限制涉案比亚迪企业在欧盟境内生产和销售 Ti 7。比亚迪表示将提起上诉。据IT之家此前报道，当地时间 11 月 11 日，荷兰海牙法院正式驳回捷豹路虎提出的证据保全申请，不同意其对比亚迪相关办公资料开展突击搜查、调取内部研发文件的诉求。捷豹路虎曾以外观争议为" data-title="比亚迪在英国起诉捷豹路虎，请求宣告卫士相关外观设计权无效" data-date="12-16 13:45" data-source="IT之家">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-16 13:45</span>
+          <span class="news-item-title">比亚迪在英国起诉捷豹路虎，请求宣告卫士相关外观设计权无效</span>
+          <span class="news-value-point">💡 IT之家 12 月 16 日消息，比亚迪已就方程豹钛 7（英国市场名称为 Ti 7）的外观设计纠纷向英国高等法院提起诉讼，依法应对海外设计权争议</span>
+        </a>
         <a class="news-item" href="https://www.skysports.com/football/live-blog/12040/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Sunderland latest: Le Bris missing Le Fee and Xhaka for quarter" data-title="Sunderland latest: Le Bris missing Le Fee and Xhaka for quarter" data-date="12-16 06:00" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
@@ -452,118 +450,116 @@ title: 热点新闻
       <span class="news-category-title">综合要闻 & 社会动态 (文化社会 · 环保教育 · 历史人文)</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749523.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="12月14日至19日，两轮雨雪天气先后影响我国中东部地区，陕西、河南、湖北、安徽、湖南、贵州等省份反复受影响。部分地区气温逼近或跌破历史极值。15日6时，中央气象台继续发布暴雪黄色预警、低温蓝色预警、冰冻黄色预警。这轮天气过程有哪些特点？成因是什么？公众该如何防范？中央气象台首席预报员马学款作出权威解读。" data-title="大范围雨雪冰冻来袭，如何做好应对？" data-date="12-16 11:01" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 11:01</span>
-          <span class="news-item-title">大范围雨雪冰冻来袭，如何做好应对？</span>
-          <span class="news-value-point">💡 12月14日至19日，两轮雨雪天气先后影响我国中东部地区，陕西、河南、湖北、安徽、湖南、贵州等省份反复受影响</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749529.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。有记者问，对于有台湾艺人参加中国文联十二大、中国作协十一大，陆委会称，中国文联与作协均属公告禁止任职或担任成员的大陆具政治性机关、团体，有关行为已违反所谓“两岸人民关系条例”，可能要做必要处置。请问对此有何评论？" data-title="台当局扬言处置参加文代会台湾艺人 国台办回应" data-date="12-16 10:52" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 10:52</span>
-          <span class="news-item-title">台当局扬言处置参加文代会台湾艺人 国台办回应</span>
-          <span class="news-value-point">💡 中新网12月16日电 12月16日，国务院台办举行例行新闻发布会</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749516.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="记者从甘肃省会宁县教育局获悉，受会宁5.8级地震影响暂停教学的会宁县7个乡镇32所中小学校，于16日有序恢复教学。其中6个乡镇的28所中小学校恢复线下上课，剩余1个乡镇的4所中小学校于16日下午开启线上教学，待条件具备后恢复线下教学。" data-title="会宁5.8级地震灾区中小学校有序恢复教学" data-date="12-16 10:39" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 10:39</span>
-          <span class="news-item-title">会宁5.8级地震灾区中小学校有序恢复教学</span>
-          <span class="news-value-point">💡 记者从甘肃省会宁县教育局获悉，受会宁5.8级地震影响暂停教学的会宁县7个乡镇32所中小学校，于16日有序恢复教学</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749507.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="大学、中学如何协同联动，打造一体贯通的拔尖创新人才培养体系？12月2日，复旦大学“大学与中学共议拔尖创新人才贯通培养”学术研讨活动在校举行。上海中学、华东师范大学第二附属中学、复旦大学附属中学、上海交通大学附属中学等沪上14所中学校长受邀，与来自复旦大学、上海交通大学、浙江大学、上海市教育评估院、福建教育学院等专家学者齐聚一堂，围绕拔尖创新人才贯通培养问题展开深入交流。" data-title="沪上中学校长齐聚复旦，共议拔尖创新人才贯通培养" data-date="12-16 10:29" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 10:29</span>
-          <span class="news-item-title">沪上中学校长齐聚复旦，共议拔尖创新人才贯通培养</span>
-          <span class="news-value-point">💡 大学、中学如何协同联动，打造一体贯通的拔尖创新人才培养体系</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/042/592.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 16 日消息，今天（16 日）上午，比亚迪王朝网销售事业部总经理路天宣布，比亚迪第三代秦 PLUS EV 正式上市，新车进行了“脱胎换骨”式的迭代，堪称“史上最强秦 PLUS EV”。据路天介绍，新车不仅基于 e 平台 3.0 Evo 打造，还上新了后驱 + 后五连杆底盘悬架，车身尺寸比肩中级，外观内饰、智能、安全方面也全面刷新。“你们想要的前备箱，有了！更大的中控屏，有了！你们吐槽的钢琴烤漆，这次彻底拿掉了。”505km 超越型：指导价 9.99 万元，限时超级优享价 9.69 万元505km 卓越型：指导价 10.99 万元，限时超级优享价 10.69 万元IT之家从官方介绍获悉，第三代秦 PLUS EV 采用半封闭式前脸，内饰“拿掉”钢琴烤漆，采用简洁的线条，辅以" data-title="“史上最强”比亚迪第三代秦 PLUS EV 上市，限时 9.69 万" data-date="12-16 10:20" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/042/685.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 16 日消息，塔防游戏《植物大战僵尸 2》今日官宣正式登陆华为鸿蒙 HarmonyOS 平台。游戏官方表示：“种植物，打僵尸，还是原来的味道。”IT之家查询获悉，《植物大战僵尸 2》是经典塔防游戏《植物大战僵尸》的全新正版续作，于 2013 年 8 月 1 日正式登陆中国大陆市场，至今已有 10 余年历史，在国内由拓维信息代理，实行“免费下载、道具内购”模式。据介绍，本作沿袭了经典的“收集阳光，种植物，打僵尸”玩法。现今，《植物大战僵尸 2》已有 18 个时空世界，和超 300 株各具特色的植物。每一个时空世界和秘境都有着新奇有趣的玩法机制、富有时代特色植物和僵尸。游戏简介如下：《植物大战僵尸 2》是经典塔防游戏《植物大战僵尸》的续作，故事围绕着由一个玉米卷引起的时空穿越" data-title="童年经典塔防游戏《植物大战僵尸 2》今日登陆华为鸿蒙 HarmonyOS 平台" data-date="12-16 13:54" data-source="IT之家">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-16 10:20</span>
-          <span class="news-item-title">“史上最强”比亚迪第三代秦 PLUS EV 上市，限时 9.69 万</span>
-          <span class="news-value-point">💡 IT之家 12 月 16 日消息，今天（16 日）上午，比亚迪王朝网销售事业部总经理路天宣布，比亚迪第三代秦 PLUS EV 正式上市，新车进行…</span>
+          <span class="news-item-date">12-16 13:54</span>
+          <span class="news-item-title">童年经典塔防游戏《植物大战僵尸 2》今日登陆华为鸿蒙 HarmonyOS 平台</span>
+          <span class="news-value-point">💡 IT之家 12 月 16 日消息，塔防游戏《植物大战僵尸 2》今日官宣正式登陆华为鸿蒙 HarmonyOS 平台</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/042/591.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 16 日消息，在发布令人惊叹的首批图像后不久，NASA 最新一代太空望远镜已成功抵达其深空目的地。南希 · 格雷斯 · 罗曼空间望远镜（Nancy Grace Roman Space Telescope）目前已进入日地拉格朗日 L2 点轨道。该点位于地球背向太阳的一侧，距离地球约 100 万英里（150 万公里）。在这里，它将加入其他寻求稳定观测位置的望远镜行列。美国东部时间 12 月 8 日上午 9 时，罗曼望远镜顺利抵达了该目的地。IT之家注意到，NASA 官员在一份关于这一里程碑的声明中写道：“这个位置不仅提供了极其稳定的光学性能，还能持续、毫无遮挡地观测大片天空。由于距离地球非常遥远，地球几乎不会遮挡罗曼望远镜的视野。”此外，该轨道对于罗曼望远镜探索红外宇宙的目标" data-title="NASA 罗曼空间望远镜成功抵达日地拉格朗日 L2 点轨道，开启宇宙观测任务" data-date="12-16 10:20" data-source="IT之家">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749630.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网宿迁12月16日电 题：无声世界面点飘香 江苏宿迁以技能帮扶促听障群体高质量就业" data-title="无声世界面点飘香 江苏宿迁以技能帮扶促听障群体高质量就业" data-date="12-16 13:51" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 13:51</span>
+          <span class="news-item-title">无声世界面点飘香 江苏宿迁以技能帮扶促听障群体高质量就业</span>
+          <span class="news-value-point">💡 中新网宿迁12月16日电 题：无声世界面点飘香 江苏宿迁以技能帮扶促听障群体高质量就业</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749623.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网上海12月16日电 (记者 李姝征)以“肠道腹泻、食物中毒”为理由，多家餐饮店被同一男子要求索赔。记者16日从上海闵行警方获悉，近日，闵行警方侦破一起利用网络差评、扬言举报实施敲诈勒索的案件，为9家餐饮商户挽回损失。" data-title="男子谎称“吃坏肚子”敲诈9家餐饮店被上海警方抓获" data-date="12-16 13:44" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 13:44</span>
+          <span class="news-item-title">男子谎称“吃坏肚子”敲诈9家餐饮店被上海警方抓获</span>
+          <span class="news-value-point">💡 中新网上海12月16日电 (记者 李姝征)以“肠道腹泻、食物中毒”为理由，多家餐饮店被同一男子要求索赔</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749618.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网吕梁12月16日电 题：应急消防一体化的吕梁实践：把安全送到“最后一公里”" data-title="应急消防一体化的吕梁实践：把安全送到“最后一公里”" data-date="12-16 13:41" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 13:41</span>
+          <span class="news-item-title">应急消防一体化的吕梁实践：把安全送到“最后一公里”</span>
+          <span class="news-value-point">💡 中新网吕梁12月16日电 题：应急消防一体化的吕梁实践：把安全送到“最后一公里”</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749612.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网武汉12月16日电 (记者 马芙蓉)据湖北省气象局16日消息，17日晚，该省又将迎来新一轮低温雨雪冰冻过程。17日、21日至22日早晨最低气温-9℃～-2℃、山区-13℃～-9℃，低温可能具有极端性。" data-title="湖北将迎新一轮低温雨雪冰冻过程" data-date="12-16 13:36" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 13:36</span>
+          <span class="news-item-title">湖北将迎新一轮低温雨雪冰冻过程</span>
+          <span class="news-value-point">💡 中新网武汉12月16日电 (记者 马芙蓉)据湖北省气象局16日消息，17日晚，该省又将迎来新一轮低温雨雪冰冻过程</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/042/680.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 16 日消息，长期关注国内手机市场份额的博主 @RD观测 今日爆料了小米 18 的首销情况：以首销当日（约 20:00 开售）+ 后三天为标准小米 18 的 SO 同期约为小米 17 的 90%PS：第三方数据源，仅供参考京东小米 18 标准版第六代骁龙 8 至尊版国补价 4999 元起直达链接据IT之家此前报道，小米 2026 年度收官之作 —— Xiaomi 18 标准版手机已于 12 月 10 日正式发布。该机搭载第六代骁龙 8 至尊版处理器、徕卡“双 2 亿”影像系统，定价 5,499 元起、国补到手价 4,999 元起。12GB+256GB：定价 5,499 元、国补到手价 4,999 元12GB+512GB：定价 5,999 元、首销优惠价 5,799 元、首" data-title="小米 18 标准版手机首销数据曝光，首销当日 + 后三天约前代同期 90%" data-date="12-16 13:35" data-source="IT之家">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-16 10:20</span>
-          <span class="news-item-title">NASA 罗曼空间望远镜成功抵达日地拉格朗日 L2 点轨道，开启宇宙观测任务</span>
-          <span class="news-value-point">💡 IT之家 12 月 16 日消息，在发布令人惊叹的首批图像后不久，NASA 最新一代太空望远镜已成功抵达其深空目的地</span>
+          <span class="news-item-date">12-16 13:35</span>
+          <span class="news-item-title">小米 18 标准版手机首销数据曝光，首销当日 + 后三天约前代同期 90%</span>
+          <span class="news-value-point">💡 IT之家 12 月 16 日消息，长期关注国内手机市场份额的博主 @RD观测 今日爆料了小米 18 的首销情况：以首销当日（约 20:00 开售…</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749486.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网巴黎12月16日电 (李洋 龚梦婷)据法国媒体报道，法国卫生部门当地时间14日发出预警称，随着年末假期临近，流感病毒、新冠病毒和引发毛细支气管炎的呼吸道病毒或将同期流行，加剧医院系统的运行压力。卫生部门呼吁民众采取疫苗接种及日常防护措施。" data-title="法国卫生部门预警年末假期期间病毒感染叠加风险" data-date="12-16 10:20" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749624.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="法治在线丨恶意维权“碰瓷”茶企 警方斩断灰色链条" data-title="恶意维权“碰瓷”茶企 警方斩断灰色链条" data-date="12-16 13:33" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 10:20</span>
-          <span class="news-item-title">法国卫生部门预警年末假期期间病毒感染叠加风险</span>
-          <span class="news-value-point">💡 中新网巴黎12月16日电 (李洋 龚梦婷)据法国媒体报道，法国卫生部门当地时间14日发出预警称，随着年末假期临近，流感病毒、新冠病毒和引发毛细支…</span>
+          <span class="news-item-date">12-16 13:33</span>
+          <span class="news-item-title">恶意维权“碰瓷”茶企 警方斩断灰色链条</span>
+          <span class="news-value-point">💡 法治在线丨恶意维权“碰瓷”茶企 警方斩断灰色链条</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749482.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="央视网消息(新闻联播)：会宁5.8级地震抗震救灾有序推进，伤员救治、群众安置、基础设施修复等各项工作加紧展开。" data-title="会宁5.8级地震抗震救灾工作有序推进" data-date="12-16 10:09" data-source="中国新闻网">
+        <a class="news-item" href="https://www.ithome.com/1/042/679.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 16 日消息，据美国 CNBC 报道，当地时间 14 日，甲骨文交出了一份亮眼财报，分析师对公司能否抓住 AI 基础设施需求带来的商机更有信心。当地时间 15 日，甲骨文股价大涨 9.9%。甲骨文高管透露，位于美国得克萨斯州阿比林的一座数据中心提前建成，推动公司截至 11 月底的季度资本支出和云业务收入双双增长。在得克萨斯州沙克尔福德的数据中心拿到最后一项必要许可后，公司将在接下来两个季度逐步扩大该中心的运营规模。密歇根州萨林的数据中心预计于 2027 年夏季开始交付，新墨西哥州和威斯康星州的项目仍在等待审批。德里克 · 伍德领衔的 TD Cowen 分析师团队在最新研报中指出，“随着数据中心建设情况进一步明朗，我们认为笼罩在甲骨文头上的阴云开始散去。”今年以来，甲骨文股" data-title="交出亮眼财报后，甲骨文股价大涨近 10%" data-date="12-16 13:27" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-16 13:27</span>
+          <span class="news-item-title">交出亮眼财报后，甲骨文股价大涨近 10%</span>
+          <span class="news-value-point">💡 IT之家 12 月 16 日消息，据美国 CNBC 报道，当地时间 14 日，甲骨文交出了一份亮眼财报，分析师对公司能否抓住 AI 基础设施需求…</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/042/677.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 16 日消息，当地时间 12 月 15 日，2027 年第 99 届奥斯卡奖公布了入围最佳国际影片的短名单，中国内地送选的《欢迎来龙餐馆》榜上有名，也是 15 部入选影片中唯一的华语片。IT之家查询获悉，第 99 届奥斯卡奖所有奖项的提名将于 2027 年 1 月 21 日揭晓，最后的颁奖礼定于 2027 年 3 月 14 日举办。值得一提的是，奥斯卡最佳国际影片短名单是从所有报送影片里初选 15 部，后续再从 15 部中投票产生 5 部提名影片。除了《欢迎来龙餐馆》外，其余入围影片名单如下：《孤岛家长会》(瑞典)《突如其来》(日本)《神之子》(卢旺达)《懦夫》(比利时)《向往的冒险》(保加利亚)《故土》(波兰)《菲律宾女孩》(菲律宾)《峡湾》(罗马尼亚)《黑球》(西班牙" data-title="唯一华语片：国产电影《欢迎来龙餐馆》入围奥斯卡国际影片短名单" data-date="12-16 13:24" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-16 13:24</span>
+          <span class="news-item-title">唯一华语片：国产电影《欢迎来龙餐馆》入围奥斯卡国际影片短名单</span>
+          <span class="news-value-point">💡 IT之家 12 月 16 日消息，当地时间 12 月 15 日，2027 年第 99 届奥斯卡奖公布了入围最佳国际影片的短名单，中国内地送选的《…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749594.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="国家卫生健康委今天发布关于设置国家高原病医学中心的通知，指出为进一步完善国家高原病防治体系，提高高原病领域医疗卫生服务能力，国家卫生健康委按程序开展了国家高原病医学中心设置工作。结合地方申报、国家复核和综合评估情况，决定将四川大学华西医院、西藏自治区人民医院、青海省人民医院设置为国家高原病医学中心。" data-title="我国设置国家高原病医学中心" data-date="12-16 13:05" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 10:09</span>
-          <span class="news-item-title">会宁5.8级地震抗震救灾工作有序推进</span>
-          <span class="news-value-point">💡 央视网消息(新闻联播)：会宁5.8级地震抗震救灾有序推进，伤员救治、群众安置、基础设施修复等各项工作加紧展开</span>
+          <span class="news-item-date">12-16 13:05</span>
+          <span class="news-item-title">我国设置国家高原病医学中心</span>
+          <span class="news-value-point">💡 国家卫生健康委今天发布关于设置国家高原病医学中心的通知，指出为进一步完善国家高原病防治体系，提高高原病领域医疗卫生服务能力，国家卫生健康委按程序…</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749458.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="日前，正在执行中国第43次南极考察任务的“雪龙2”号抵达南极中山站外围陆缘冰区域，与“雪龙”号汇合，两船协同全面展开卸货作业。" data-title="“雪龙2”号与“雪龙”号南极冰区汇合 协同卸货保障内陆科考" data-date="12-16 09:36" data-source="中国新闻网">
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cmlyd0999e01o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zonghe" data-summary="特斯拉表示，这项批准是有关技术朝着向英国推出迈出了“积极一步”，但倡议人士对其安全性提出疑虑。" data-title="特斯拉自动驾驶系统获准在欧盟全境使用" data-date="12-16 12:32" data-source="BBC">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-16 12:32</span>
+          <span class="news-item-title">特斯拉自动驾驶系统获准在欧盟全境使用</span>
+          <span class="news-value-point">💡 特斯拉表示，这项批准是有关技术朝着向英国推出迈出了“积极一步”，但倡议人士对其安全性提出疑虑</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749569.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="12月16日，甘肃会宁县5.8级地震应急指挥部发布公告，暂缓接收捐赠物资工作。" data-title="甘肃会宁5.8级地震应急指挥部：暂缓接收捐赠物资工作" data-date="12-16 12:11" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 09:36</span>
-          <span class="news-item-title">“雪龙2”号与“雪龙”号南极冰区汇合 协同卸货保障内陆科考</span>
-          <span class="news-value-point">💡 日前，正在执行中国第43次南极考察任务的“雪龙2”号抵达南极中山站外围陆缘冰区域，与“雪龙”号汇合，两船协同全面展开卸货作业</span>
+          <span class="news-item-date">12-16 12:11</span>
+          <span class="news-item-title">甘肃会宁5.8级地震应急指挥部：暂缓接收捐赠物资工作</span>
+          <span class="news-value-point">💡 12月16日，甘肃会宁县5.8级地震应急指挥部发布公告，暂缓接收捐赠物资工作</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749447.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="崔腾文" data-title="雪季开板，先弄清雪道“交通规则”" data-date="12-16 09:24" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749564.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="据江西抚州南城县公安局消息，2026年12月15日18时12分许，206国道南城县里塔镇都军村路段发生一起交通事故。经调查核实，吴某某(男，44岁)驾驶一辆面包车在事发路段变道超车时，与对向肖某某(男，46岁)驾驶的重型半挂牵引车发生碰撞，造成面包车上6人死亡。" data-title="江西抚州交通事故致6死 警方通报：排除酒驾毒驾嫌疑" data-date="12-16 12:02" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 09:24</span>
-          <span class="news-item-title">雪季开板，先弄清雪道“交通规则”</span>
-          <span class="news-value-point">💡 崔腾文</span>
+          <span class="news-item-date">12-16 12:02</span>
+          <span class="news-item-title">江西抚州交通事故致6死 警方通报：排除酒驾毒驾嫌疑</span>
+          <span class="news-value-point">💡 据江西抚州南城县公安局消息，2026年12月15日18时12分许，206国道南城县里塔镇都军村路段发生一起交通事故</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-16/10749444.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="近日，微信官宣上线“方言转文字”功能，支持西南官话、闽方言、湘方言、粤方言、客家话等14类方言，覆盖24个省级行政区的171个城市或地区，并仍在持续迭代。有网友调侃，这是微信学会了“中译中”。" data-title="“中译中”也是对乡愁的尊重" data-date="12-16 09:22" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 09:22</span>
-          <span class="news-item-title">“中译中”也是对乡愁的尊重</span>
-          <span class="news-value-point">💡 近日，微信官宣上线“方言转文字”功能，支持西南官话、闽方言、湘方言、粤方言、客家话等14类方言，覆盖24个省级行政区的171个城市或地区，并仍在…</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027" target="_blank" rel="noopener" data-cat="zonghe" data-summary="LG 将在 2027 年国际消费类电子产品展览会 (CES) 上展示其 RGB LED 电视的下一代产品，这款产品为天蓝色。116 英寸四色微型 RGB AI MRGB99 电视（这名字真长）的背光将包括一个青色光源，在红色、绿色和蓝色 LED 的基础上进行了扩展。" data-title="Sky blue is the future of LG’s RGB LED TVs" data-date="12-16 09:00" data-source="The Verge">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-16 09:00</span>
-          <span class="news-item-title">天蓝色是LG RGB LED电视的未来</span>
-          <span class="news-item-title-en">Sky blue is the future of LG’s RGB LED TVs</span>
-          <span class="news-value-point">💡 LG 将在 2027 年国际消费类电子产品展览会 (CES) 上展示其 RGB LED 电视的下一代产品，这款产品为天蓝色</span>
-        </a>
-        <a class="news-item" href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/" target="_blank" rel="noopener" data-cat="zonghe" data-summary="这家保险巨头表示，仍在调查该事件的范围和影响，但坚持认为预计不会造成重大财务影响。" data-title="Allstate finally admits massive tech outage was caused by AI" data-date="12-16 07:48" data-source="TechCrunch">
+        <a class="news-item" href="https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Muse应用程序在印度上线时仅适用于iOS系统" data-title="Meta brings Muse to India after forcing Instinct off WhatsApp" data-date="12-16 11:42" data-source="TechCrunch">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">12-16 07:48</span>
-          <span class="news-item-title">Allstate最终承认大规模技术中断是由人工智能造成的</span>
-          <span class="news-item-title-en">Allstate finally admits massive tech outage was caused by AI</span>
-          <span class="news-value-point">💡 这家保险巨头表示，仍在调查该事件的范围和影响，但坚持认为预计不会造成重大财务影响</span>
+          <span class="news-item-date">12-16 11:42</span>
+          <span class="news-item-title">Meta 在迫使 Instinct 退出 WhatsApp 后将 Muse 带入印度市场</span>
+          <span class="news-item-title-en">Meta brings Muse to India after forcing Instinct off WhatsApp</span>
+          <span class="news-value-point">💡 Muse应用程序在印度上线时仅适用于iOS系统</span>
         </a>
-        <a class="news-item" href="https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment" target="_blank" rel="noopener" data-cat="zonghe" data-summary="CXL 内存扩展技术正在 Meta 投入生产，并在微软处于预览阶段，而阿里云的池化内存则处于有限发布阶段。" data-title="The state of CXL in 2026: What’s in production, and what isn’t" data-date="12-16 06:11" data-source="Tom's Hardware">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="明尼苏达州检察官指控一名边境巡逻队探员犯有二级谋杀罪，罪名是他于1月枪杀了一名护士兼美国公民普雷蒂先生。" data-title="5 Takeaways on the Charges in Alex Pretti’s Death" data-date="12-16 11:30" data-source="纽约时报">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-16 06:11</span>
-          <span class="news-item-title">2026 年 CXL 的现状：哪些正在生产，哪些尚未生产</span>
-          <span class="news-item-title-en">The state of CXL in 2026: What’s in production, and what isn’t</span>
-          <span class="news-value-point">💡 CXL 内存扩展技术正在 Meta 投入生产，并在微软处于预览阶段，而阿里云的池化内存则处于有限发布阶段</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/darts/news/12040/13624218/archie-self-ive-never-thought-of-emulating-luke-littler-at-world-darts-championship-at-alexandra-palace-i-only-wanted-to-win-a-set-here" target="_blank" rel="noopener" data-cat="zonghe" data-summary="“今晚，我只想赢下一盘。”17岁的Archie Self在亚历山德拉宫（Alexandra Palace）的观众面前首次亮相世界飞镖锦标赛后，对媒体说道。" data-title="Self: I&#39;ve never thought of emulating Littler - &#39;I only wanted to win a set!&#39;" data-date="12-16 04:36" data-source="天空体育">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-16 04:36</span>
-          <span class="news-item-title">塞尔夫：我从来没想过要模仿利特勒——“我只想赢下一盘！”</span>
-          <span class="news-item-title-en">Self: I've never thought of emulating Littler - 'I only wanted to win a set!'</span>
-          <span class="news-value-point">💡 “今晚，我只想赢下一盘</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-16 11:30</span>
+          <span class="news-item-title">关于Alex Pretti死亡案指控的5大要点</span>
+          <span class="news-item-title-en">5 Takeaways on the Charges in Alex Pretti’s Death</span>
+          <span class="news-value-point">💡 明尼苏达州检察官指控一名边境巡逻队探员犯有二级谋杀罪，罪名是他于1月枪杀了一名护士兼美国公民普雷蒂先生</span>
         </a>
   </div>
 </div>
 <script defer src="{{ "/assets/js/news-feed.js" | relative_url }}"></script>
 
 
-<p class="news-updated">🕐 抓取更新于 2026-12-16 11:03（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
+<p class="news-updated">🕐 抓取更新于 2026-12-16 14:01（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>

@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,627.19</span>
+      <span class="ticker-price ticker-down">3,627.28</span>
       <span class="ticker-change down">▼ -0.01%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-16 13:51:32（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-16 14:01:38（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">10,823.80</span>
-      <span class="ticker-change up">▲ +0.48%</span>
+      <span class="ticker-price ticker-up">10,822.19</span>
+      <span class="ticker-change up">▲ +0.47%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-16 13:51:33（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-16 14:01:39（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">2,361.01</span>
-      <span class="ticker-change up">▲ +1.37%</span>
+      <span class="ticker-price ticker-up">2,360.12</span>
+      <span class="ticker-change up">▲ +1.33%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-16 13:51:36（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-16 14:01:39（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">1,344.46</span>
-      <span class="ticker-change up">▲ +0.05%</span>
+      <span class="ticker-price ticker-down">1,342.56</span>
+      <span class="ticker-change down">▼ -0.09%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-16 13:51:36（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-16 14:01:42（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,558.28</span>
-      <span class="ticker-change down">▼ -1.06%</span>
+      <span class="ticker-price ticker-down">3,551.22</span>
+      <span class="ticker-change down">▼ -1.26%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -119,7 +119,7 @@ title: 股票财经
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 13:51:29（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 14:01:35（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,682.71 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -20.61 (-0.56%)</span>
+      <span class="ticker-price ticker-down">$3,683.97 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -19.35 (-0.52%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 13:51:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 14:01:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥795.30 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -3.14 (-0.39%)</span>
+      <span class="ticker-price ticker-down">¥795.35 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -3.09 (-0.39%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 13:51:21（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 14:01:21（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">21,985.71</span>
-      <span class="ticker-change down">▼ -0.64%</span>
+      <span class="ticker-price ticker-down">21,965.05</span>
+      <span class="ticker-change down">▼ -0.73%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$83.69 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +0.52 (+0.63%)</span>
+      <span class="ticker-price ticker-up">$83.76 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +0.59 (+0.70%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 13:51:38（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 14:01:42（非实时）</div>
   </div>
 </div>
 
@@ -439,6 +439,18 @@ title: 股票财经
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
       <span class="news-category-count">15 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/042/683.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 16 日消息，据极目新闻报道，12 月 14 日，位于湖北大冶的劲牌公司有员工在社交平台称，公司刚开会让大家善用 AI，在不减员不降薪原则下，缩短员工工作时长，鼓励大家用多余的时间去享受生活。该员工介绍，这是在 14 日公司全员早会上传达的内容。会上，劲牌公司表态：不会因为 AI 的应用而减员，要通过 AI 的应用，进一步降低员工工作时长，让包括车间工人在内的所有员工都有获得感，鼓励员工用空出来的时间去消费、去旅游、去看世界，接下来将出台具体的落实措施。报道称，劲牌公司首席数字官兼总裁助理范勇在早会上与员工共读《AI 未来已来》，向全员介绍了企业如何深化 AI 转型、与员工共创美好未来。范勇介绍，公司也希望此举能带动更多的上下游合作商，践行员工友好的初衷以及对社会的责任。" data-title="曝劲酒公司拟用 AI 降低员工工作时长：鼓励大家少工作多旅游，不降薪不减员" data-date="12-16 13:46" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-16 13:46</span>
+          <span class="news-item-title">曝劲酒公司拟用 AI 降低员工工作时长：鼓励大家少工作多旅游，不降薪不减员</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749477.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="国际人士高度评价习近平主席在二十国集团领导人第二十一次峰会第一阶段会议上发表的重要讲话。他们表示，习主席的重要讲话既提出理念指引，又指明务实路径，为促进世界经济增长指引方向，注入信心。" data-title="视频丨推动互利合作 促进全球增长——国际人士高度评价习近平主席在二十国集团领导人第二十一次峰会上的重要讲话" data-date="12-16 11:28" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 11:28</span>
+          <span class="news-item-title">视频丨推动互利合作 促进全球增长——国际人士高度评价习近平主席在二十国集团领导人第二十一次峰会上的重要讲话</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749534.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="“二十国集团是国际经济合作主要平台，对全球经济发展具有重要影响。各成员需秉持初心，超越政治制度和经济模式差异，推动二十国集团加强协商对话、寻求共同解决方案。”日前，法国丝路商学院院长埃尔韦·阿祖莱在接受本报记者专访时表示，当前地缘政治形势紧张复杂、经济不确定性上升，二十国集团成员增强凝聚力比以往任何时候都更加重要。" data-title="“未来建立在信任、互补与共同利益之上”" data-date="12-16 10:54" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -517,18 +529,6 @@ title: 股票财经
           <span class="news-item-date">12-15 22:11</span>
           <span class="news-item-title">西藏芒康：以工代赈带动民众务工2684人次 实现劳务增收3290万元</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-15/10749317.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="二十国集团(G20)领导人第二十一次峰会于当地时间12月14日在美国迈阿密拉开帷幕。为期两天的会议上，G20领导人面临一项核心任务：加强对话、搭建合作机制，建设性应对多极化时代全球治理面临的重重挑战。维护和平的国际环境，是实现经济繁荣与社会进步不可或缺的前提。" data-title="G20与多极化浪潮下的全球治理" data-date="12-15 21:31" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-15 21:31</span>
-          <span class="news-item-title">G20与多极化浪潮下的全球治理</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-15/10749272.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="民营经济，推进中国式现代化的生力军，实现高质量发展的重要基础。推动经济持续向新向优向好发展，如何更好激发民营企业的信心活力？" data-title="促进民营经济发展，中央经济工作会议释放有力信号" data-date="12-15 21:31" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-15 21:31</span>
-          <span class="news-item-title">促进民营经济发展，中央经济工作会议释放有力信号</span>
-        </a>
   </div>
 </div>
 
@@ -542,4 +542,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-16 11:03（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-16 14:01（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
