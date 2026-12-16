@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,627.28</span>
-      <span class="ticker-change down">▼ -0.01%</span>
+      <span class="ticker-price ticker-down">3,622.14</span>
+      <span class="ticker-change down">▼ -0.15%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-16 14:01:38（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-16 15:35:57（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">10,822.19</span>
-      <span class="ticker-change up">▲ +0.47%</span>
+      <span class="ticker-price ticker-up">10,806.19</span>
+      <span class="ticker-change up">▲ +0.32%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-16 14:01:39（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-16 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">2,360.12</span>
-      <span class="ticker-change up">▲ +1.33%</span>
+      <span class="ticker-price ticker-up">2,359.21</span>
+      <span class="ticker-change up">▲ +1.29%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-16 14:01:39（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-16 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">1,342.56</span>
-      <span class="ticker-change down">▼ -0.09%</span>
+      <span class="ticker-price ticker-down">1,343.79</span>
+      <span class="ticker-change down">▼ -0.00%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-16 14:01:42（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-16 15:35:39（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,551.22</span>
-      <span class="ticker-change down">▼ -1.26%</span>
+      <span class="ticker-price ticker-down">3,556.93</span>
+      <span class="ticker-change down">▼ -1.10%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.7146</span>
+      <span class="ticker-price ticker-up">6.7131</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 14:01:35（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 20:57:12（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,683.97 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -19.35 (-0.52%)</span>
+      <span class="ticker-price ticker-down">$3,659.54 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -43.78 (-1.18%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 14:01:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 20:57:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥795.35 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -3.09 (-0.39%)</span>
+      <span class="ticker-price ticker-down">¥790.79 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -4.68 (-0.59%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 14:01:21（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 20:56:52（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">21,965.05</span>
-      <span class="ticker-change down">▼ -0.73%</span>
+      <span class="ticker-price ticker-down">21,956.81</span>
+      <span class="ticker-change down">▼ -0.77%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$83.76 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +0.59 (+0.70%)</span>
+      <span class="ticker-price ticker-up">$84.94 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +1.77 (+2.13%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 14:01:42（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 20:57:15（非实时）</div>
   </div>
 </div>
 
@@ -439,6 +439,54 @@ title: 股票财经
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
       <span class="news-category-count">15 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/043/135.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 16 日消息，当地时间 12 月 16 日，奥迪宣布，大众汽车集团监事会已一致批准在美国佐治亚州建设一座奥迪制造工厂。据介绍，奥迪的主要竞争对手在美国销售的车辆中，约有 50% 是在当地生产的；而奥迪目前在美国市场销售的所有车辆均依赖进口。这使得奥迪每年面临约 10 亿欧元（IT之家注：现汇率约合 72.1 亿元人民币）的关税负担。通过本土化生产，奥迪旨在降低贸易壁垒和汇率波动带来的风险。奥迪计划向佐治亚州的新工厂投资约 40 亿美元（现汇率约合 268.29 亿元人民币），并创造约 4500 个就业岗位。该工厂预计年产能约为 20 万辆汽车。筹备工作预计将于近期启动，计划在 2030 年代初投入生产。官方表示，在美国建立制造业务是奥迪转型战略的重要一环。公司目前正在调整" data-title="大众批准奥迪投资 40 亿美元在美国建厂，年产能预计约 20 万辆" data-date="12-16 20:31" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-16 20:31</span>
+          <span class="news-item-title">大众批准奥迪投资 40 亿美元在美国建厂，年产能预计约 20 万辆</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/043/134.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 16 日消息，工信部今日公布了第三十八批减免车辆购置税的新能源汽车车型目录，涵盖纯电动汽车和插电式混合动力汽车，涉及乘用车及商用车等车型。根据目录附件，涉及小米、比亚迪、奇瑞、吉利、零跑、长城、东风、上汽、广汽埃安等车企，涵盖小米 SU7 Ultra、智界 RX、智界 R7、MG 07T、长城 V8X、比亚迪秦 MAX、比亚迪大汉、广汽丰田 bZ3X、宝马 iX5 等车型。其中，比亚迪大汉纯电车型最高标注续航为 850/1001 公里（CLTC）；宝马 iX5 为 921 公里；MG 07T 标注续航为 825 公里；小米 SU7 Ultra 为 630/555/616/530/506/475km。" data-title="工信部第三十八批车购税减免目录公布：小米 SU7 Ultra 等车型在列" data-date="12-16 20:30" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-16 20:30</span>
+          <span class="news-item-title">工信部第三十八批车购税减免目录公布：小米 SU7 Ultra 等车型在列</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/043/129.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 16 日消息，据每日经济新闻消息，吉利控股集团及旗下吉利汽车正在与沃尔沃汽车谈判，双方计划就沃尔沃汽车比利时根特工厂、中国成都工厂的生产业务展开协同。针对比利时根特工厂，双方有望成立合资公司进行产能协同，该工厂继续生产沃尔沃品牌汽车的同时，将导入吉利控股旗下全新高端车型，以此推进吉利在欧洲市场的本地化生产。IT之家注意到，当地时间 12 月 15 日，沃尔沃汽车发布公告确认，正就涉及其根特和成都业务的潜在交易进行商讨。沃尔沃汽车称相关商讨仍在进行中，但尚未达成或批准任何最终协议。后续信息将根据相关法律法规予以披露。公开信息显示，沃尔沃汽车成都工厂总占地 50 万平方米，2013 年正式投产，一期规划年产能 12 万辆，可柔性生产 SPA 平台车型，主力生产 XC60，产品" data-title="消息称吉利与沃尔沃洽谈工厂产能协同，根特工厂拟导入吉利高端车型" data-date="12-16 20:20" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-16 20:20</span>
+          <span class="news-item-title">消息称吉利与沃尔沃洽谈工厂产能协同，根特工厂拟导入吉利高端车型</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/043/128.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 16 日消息，惠科股份今日发布公告，宣布其计划投资约 30 亿元人民币的氧化物 (Oxide) 显示技术研发及产业化项目由原定的长沙迁至绵阳，该项目内部投资结构也进行了调整。IT之家注意到，该项目实施方式从自建厂房调整为租赁厂房，建筑工程费从约 6 亿元下调至约 1.5 亿元，设备购置及安装费从约 20.7 亿元增长至约 23.7 亿元，新增约 1.5 亿元开发升级费。惠科表示，本次募投项目变更及调整将依托公司在绵阳的现有产业基础、供应链及人才资源，降低项目建设成本、提高项目实施效率。投资结构的调整是为了适应氧化物显示技术向更高迁移率、更高分辨率方向演进的趋势。参考https://www.cninfo.com.cn/new/disclosure/detail?plate=" data-title="惠科 30 亿元氧化物显示技术研发及产业化项目由长沙迁至绵阳" data-date="12-16 20:19" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-16 20:19</span>
+          <span class="news-item-title">惠科 30 亿元氧化物显示技术研发及产业化项目由长沙迁至绵阳</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-16/10749960.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="新华社澳门12月16日电(记者宋晨、齐菲、何宇喆)12月15日至16日，学习贯彻党的二十届五中全会精神中央宣讲团在澳门特区为中央驻澳机构和中资企业代表、澳门特区管治团队和社会各界代表进行两场宣讲，并赴政府综合服务中心调研交流。" data-title="学习贯彻党的二十届五中全会精神中央宣讲团在澳门宣讲" data-date="12-16 20:06" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 20:06</span>
+          <span class="news-item-title">学习贯彻党的二十届五中全会精神中央宣讲团在澳门宣讲</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution." data-title="The U.S. Takeover of Cuba’s Economy Has Already Begun" data-date="12-16 18:07" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-16 18:07</span>
+          <span class="news-item-title">The U.S. Takeover of Cuba’s Economy Has Already Begun</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749817.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="全球洞察｜全面零关税带来新机遇 中国经验助力非洲现代化" data-title="全面零关税带来新机遇 中国经验助力非洲现代化" data-date="12-16 17:13" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 17:13</span>
+          <span class="news-item-title">全面零关税带来新机遇 中国经验助力非洲现代化</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749795.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社北京12月16日电 二十国集团(G20)领导人第二十一次峰会12月14日至15日在美国迈阿密举行。多国媒体关注中国为应对全球性挑战提出的主张和方案，并聚焦G20在推动全球经济增长、完善全球治理、促进国际合作方面的作用。" data-title="外媒关注G20峰会：中国主张完善全球治理  多边合作承载各方期待" data-date="12-16 16:50" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-16 16:50</span>
+          <span class="news-item-title">外媒关注G20峰会：中国主张完善全球治理  多边合作承载各方期待</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/042/683.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 16 日消息，据极目新闻报道，12 月 14 日，位于湖北大冶的劲牌公司有员工在社交平台称，公司刚开会让大家善用 AI，在不减员不降薪原则下，缩短员工工作时长，鼓励大家用多余的时间去享受生活。该员工介绍，这是在 14 日公司全员早会上传达的内容。会上，劲牌公司表态：不会因为 AI 的应用而减员，要通过 AI 的应用，进一步降低员工工作时长，让包括车间工人在内的所有员工都有获得感，鼓励员工用空出来的时间去消费、去旅游、去看世界，接下来将出台具体的落实措施。报道称，劲牌公司首席数字官兼总裁助理范勇在早会上与员工共读《AI 未来已来》，向全员介绍了企业如何深化 AI 转型、与员工共创美好未来。范勇介绍，公司也希望此举能带动更多的上下游合作商，践行员工友好的初衷以及对社会的责任。" data-title="曝劲酒公司拟用 AI 降低员工工作时长：鼓励大家少工作多旅游，不降薪不减员" data-date="12-16 13:46" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -481,54 +529,6 @@ title: 股票财经
           <span class="news-item-date">12-16 10:12</span>
           <span class="news-item-title">曝深圳某网赚游戏业务公司宣布全面转型 AI：全员协商解除劳动关系，重新面试、择优聘用</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749405.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社约翰内斯堡12月15日电 南非统计局15日公布的数据显示，11月消费者价格指数(CPI)同比上涨5.4%，高于10月的5.2%，创2024年2月以来新高，进一步偏离南非央行设定的3%通胀目标。" data-title="南非11月通胀率升至5.4% 创近三年新高" data-date="12-16 08:00" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 08:00</span>
-          <span class="news-item-title">南非11月通胀率升至5.4% 创近三年新高</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749393.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社圣保罗12月15日电 (记者 林春茵)巴西农业部15日公布，今年1月至11月，巴西农牧业产品出口额达1646亿美元，同比增长6%，实现贸易顺差约1457亿美元。其中，11月出口额达154亿美元，同比增长16.3%，出口额和出口量均创历史同期新高。" data-title="巴西前11个月农牧业产品出口达1646亿美元" data-date="12-16 04:45" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 04:45</span>
-          <span class="news-item-title">巴西前11个月农牧业产品出口达1646亿美元</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-16/10749392.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社加德满都12月15日电 (记者 崔楠)尼泊尔中央银行15日发布的宏观经济与金融形势报告显示，2026/27财年前4个月，按尼泊尔卢比计算，尼泊尔对华商品出口额同比增长236.9%，自华商品进口额同比增长23.9%。" data-title="尼泊尔本财年前4个月对华出口额同比增逾两倍" data-date="12-16 04:44" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-16 04:44</span>
-          <span class="news-item-title">尼泊尔本财年前4个月对华出口额同比增逾两倍</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="在世界领导人聚首之际，金融界和其他领域的权势人物正在筹备一系列平行活动，以彰显迈阿密正日益成为超富人群的重心所在。" data-title="Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight" data-date="12-16 01:52" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-16 01:52</span>
-          <span class="news-item-title">Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="在一个供应链正被武器化的世界里，各国正在寻找它们可以控制的下一个技术瓶颈。" data-title="The U.S. Has the Chips but China Controls the Robots" data-date="12-16 01:37" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-16 01:37</span>
-          <span class="news-item-title">The U.S. Has the Chips but China Controls the Robots</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-15/10749383.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月15日电 当地时间12月14日上午，中国国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。在峰会第一阶段会议围绕“增长和去监管”议题讨论时，习近平发表题为《建设合作伙伴关系 促进世界经济增长》的重要讲话，国际媒体对此高度关注。" data-title="外媒关注习近平G20峰会重要讲话：中国主张助力全球经济发展 为世界注入稳定性" data-date="12-15 22:33" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-15 22:33</span>
-          <span class="news-item-title">外媒关注习近平G20峰会重要讲话：中国主张助力全球经济发展 为世界注入稳定性</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-15/10749358.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网青岛12月15日电 (张孝鹏)海丰航运智能仓储物流基地(捷丰自动化堆场)项目15日在中国(山东)自贸试验区青岛片区(简称“青岛自贸片区”)投产启用。该堆场在中国国内首创全自动化港外集装箱堆场模式，可实现24小时连续运转，单口作业效率达每小时23个自然箱，综合效率是传统作业模式的2.5倍。" data-title="青岛自贸片区启用全自动化港外集装箱堆场 作业综合效率大幅提升" data-date="12-15 22:11" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-15 22:11</span>
-          <span class="news-item-title">青岛自贸片区启用全自动化港外集装箱堆场 作业综合效率大幅提升</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-15/10749357.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网拉萨12月15日电 (李林)15日，西藏昌都市芒康县委宣传部介绍，2026年，芒康县紧扣巩固拓展脱贫攻坚成果同乡村振兴有效衔接，获评西藏自治区以工代赈项目建设重点县。全年获批实施项目15个、总投资8731万元(人民币，下同)，完成投资8200万元，带动民众务工2684人次、实现劳务增收3290万元。" data-title="西藏芒康：以工代赈带动民众务工2684人次 实现劳务增收3290万元" data-date="12-15 22:11" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-15 22:11</span>
-          <span class="news-item-title">西藏芒康：以工代赈带动民众务工2684人次 实现劳务增收3290万元</span>
-        </a>
   </div>
 </div>
 
@@ -542,4 +542,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-16 14:01（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-16 20:56（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
