@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">26,026.74</span>
-      <span class="ticker-change up">▲ +1.16%</span>
+      <span class="ticker-price ticker-up">26,252.68</span>
+      <span class="ticker-change up">▲ +2.04%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-17 02:14:45（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-17 05:19:30（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.7197</span>
+      <span class="ticker-price ticker-up">6.7186</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 02:14:34（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 05:19:23（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,619.41 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -83.91 (-2.27%)</span>
+      <span class="ticker-price ticker-down">$3,657.33 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -45.99 (-1.24%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 02:14:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 05:19:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -147,7 +147,7 @@ title: 股票财经
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 02:14:25（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:08:51（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$86.27 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +3.10 (+3.73%)</span>
+      <span class="ticker-price ticker-up">$86.57 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +3.40 (+4.09%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 02:14:43（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 05:19:31（非实时）</div>
   </div>
 </div>
 
@@ -439,6 +439,12 @@ title: 股票财经
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
       <span class="news-category-count">5 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc" target="_blank" rel="noopener" data-cat="caijing" data-summary="根据与美国联邦贸易委员会（FTC）达成的和解协议，Google已撤销其要求在面向学校的产品中提供AI概览及其他功能的政策。周三，谷歌副总裁兼教育总经理Chris Phillips在博客文章中写道：" data-title="Google scraps plan to force schools to allow AI summaries to use search" data-date="12-17 02:20" data-source="The Verge">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-17 02:20</span>
+          <span class="news-item-title">Google scraps plan to force schools to allow AI summaries to use search</span>
+        </a>
         <a class="news-item" href="https://www.tomshardware.com/pc-components/start-an-am5-rig-with-32gb-of-ddr5-for-usd205-less-with-this-premium-gaming-combo-from-newegg-3-item-combo-includes-the-venerable-9800x3d-32gb-teamgroup-ddr5-6400-ram-and-a-solid-asus-tuf-gaming-x870e-plus-wi-fi-7-motherboard-for-only-usd1-078" target="_blank" rel="noopener" data-cat="caijing" data-summary="Newegg 的最新捆绑优惠缓解了组装一台电脑的经济压力。这款包含 9800X3D、32GB 高速 DDR5-6400 内存和华硕 X870E 主板的 3 件套组合仅售 1078 美元，可以说是市面上最超值的组合之一。" data-title="Start an AM5 rig with 32GB of DDR5 for $205 less with this premium gaming combo from Newegg" data-date="12-17 01:22" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
@@ -450,12 +456,6 @@ title: 股票财经
           <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
           <span class="news-item-date">12-16 23:54</span>
           <span class="news-item-title">Ramp’s valuation nearly doubles in 6 months with $3B raise</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai" target="_blank" rel="noopener" data-cat="caijing" data-summary="After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off &quot;all generative AI features in Creative Cloud&quot; starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transpare" data-title="Photoshop and Lightroom will let you disable generative AI" data-date="12-16 23:45" data-source="The Verge">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-16 23:45</span>
-          <span class="news-item-title">Photoshop and Lightroom will let you disable generative AI</span>
         </a>
         <a class="news-item" href="https://www.ithome.com/1/043/181.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 16 日消息，一款名为 Pironman 5 Ultra 的树莓派 5 专用机箱最近在海外发布，该产品可将树莓派 5 化身成迷你 NAS 或入门级 AI 工作站。据介绍，这款机型正面配备两颗 RGB 风扇，可配合铝制散热器让树莓派 5 工作得更加稳定。内置两个 M.2 SSD 插槽，可以扩展树莓派 5 的存储空间。同时，该设备还带有 2000mAh 备用电池，可作为 UPS（不间断电源）使用。其正面还带有 0.96 英寸 OLED 小屏，用于显示树莓派 5 的 CPU 温度、内存占用率。机箱内附带立体声扬声器、两个 HDMI 接口，机箱背面还带有原主板的 I/O 开孔。此外，该机箱最少需要搭配 25W 的 USB-C 适配器使用，售价 122 欧元（IT之家注：现汇率约合" data-title="将树莓派 5 变身迷你 NAS：Pironman 5 Ultra 机箱发布" data-date="12-16 23:40" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -482,4 +482,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-17 02:12（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-17 05:17（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
