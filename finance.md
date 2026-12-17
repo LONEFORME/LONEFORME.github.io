@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">26,818.45</span>
-      <span class="ticker-change up">▲ +2.16%</span>
+      <span class="ticker-price ticker-up">27,281.55</span>
+      <span class="ticker-change up">▲ +3.92%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-17 22:33:31（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-18 01:59:37（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">6.7130</span>
+      <span class="ticker-price ticker-down">6.7121</span>
       <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 22:33:22（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 01:59:32（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,670.67 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +12.67 (+0.35%)</span>
+      <span class="ticker-price ticker-up">$3,707.44 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change up">▲ +49.44 (+1.35%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 22:33:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 01:59:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥792.72 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -3.65 (-0.46%)</span>
+      <span class="ticker-price ticker-up">¥800.23 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change up">▲ +3.86 (+0.48%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 22:33:25（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 01:59:26（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$88.87 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +2.69 (+3.13%)</span>
+      <span class="ticker-price ticker-up">$89.29 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +3.11 (+3.60%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 22:33:24（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 01:59:41（非实时）</div>
   </div>
 </div>
 
@@ -437,8 +437,20 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">15 条精选资讯</span>
+      <span class="news-category-count">11 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="黄金是德黑兰的金融命脉。伊朗央行、军方金融机构以及与最高领袖有联系的公司大量进口这种贵金属。" data-title="How Iran Uses Billions in Gold to Evade U.S. Sanctions" data-date="12-18 01:17" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-18 01:17</span>
+          <span class="news-item-title">How Iran Uses Billions in Gold to Evade U.S. Sanctions</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-18/10750730.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社布鲁塞尔12月17日电 (记者 德永健)欧盟17日对俄罗斯发起第22轮制裁，涉及能源、金融、贸易、体育、签证等多个领域，同时将针对俄罗斯的经济制裁延长至2029年12月末。" data-title="欧盟对俄罗斯发起第22轮制裁" data-date="12-18 00:03" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-18 00:03</span>
+          <span class="news-item-title">欧盟对俄罗斯发起第22轮制裁</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-17/10750714.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月17日电 (记者 杜燕)北京市朝阳区将围绕时尚、潮流、活力、国际化的区域资源禀赋，持续以特色文旅场景吸引年轻客群，以客群结构优化助推消费升级，以消费升级引领商业更新、企业聚集和产业升级，不断推动活力青年友好城区和国际消费中心城市建设。据悉，未来五年，朝阳区将进一步推动“五大片区”规划建设，坚持空间运营、内容运营、产品运营协调联动，更好推动文商旅体展融合发展和区域经济社会高质量发展。" data-title="北京朝阳以特色文旅场景吸引年轻客群 奥塔等将焕新亮相" data-date="12-17 22:02" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -475,24 +487,6 @@ title: 股票财经
           <span class="news-item-date">12-17 21:53</span>
           <span class="news-item-title">新加坡国立大学高级副校长：中国创新生态带来机遇</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-17/10750695.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="【好评中国】农业“稳”字当头，经济“进”有底气" data-title="农业“稳”字当头，经济“进”有底气" data-date="12-17 21:45" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-17 21:45</span>
-          <span class="news-item-title">农业“稳”字当头，经济“进”有底气</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/043/743.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 17 日消息，12 月 16 日，工信部公布了第三十八批《减免车辆购置税的新能源汽车车型目录》，国产全新宝马 iX5（G78）的电池容量及续航也被曝光。新车的动力电池总能量达到 145.8kWh，CLTC 续航里程为 921 公里。序号汽车生产企业名称车辆型号通用名称产品名称纯电动续驶里程 (km)整车整备质量 (kg)动力电池组总质量 (kg)动力电池组总能量 (kWh)34华晨宝马汽车有限公司BMW6517AM BEV宝马 iX5纯电动多用途乘用车9212917725.9145.8IT之家查询获悉，工信部 11 月 26 日晚发布第 414 批《道路机动车辆生产企业及产品公告》新产品公示，华晨宝马 iX5 60L 便完成申报。本次申报的华晨宝马 iX5 60L 属于纯" data-title="国产宝马 iX5 电池曝光：145.8 度大容量，CLTC 续航达 921 公里" data-date="12-17 21:43" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-17 21:43</span>
-          <span class="news-item-title">国产宝马 iX5 电池曝光：145.8 度大容量，CLTC 续航达 921 公里</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/043/738.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 17 日消息，12 月 15 日，中国汽车动力电池产业创新联盟公布 2026 年 11 月动力电池月度信息，IT之家附主要内容如下：产量方面：11 月，我国动力和储能电池合计产量为 263.7GWh，环比增长 7.6%，同比增长 49.6%。1-11 月，我国动力和储能电池累计产量为 2341.8GWh，累计同比增长 59.4%。销量方面：11 月，我国动力和储能电池销量为 261.5GWh，环比增长 13.5%，同比增长 45.8%。其中，动力电池销量为 177.1GWh，占总销量 67.7%，环比增长 11.2%，同比增长 32.2%；储能电池销量为 84.4GWh，占总销量 32.3%，环比增长 18.8%，同比增长 86.0%。1-11 月，我国动力和储能电池累计" data-title="11 月国内动力电池装车量 123.3GWh 同比增长 31.8%，近九成磷酸铁锂" data-date="12-17 21:20" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-17 21:20</span>
-          <span class="news-item-title">11 月国内动力电池装车量 123.3GWh 同比增长 31.8%，近九成磷酸铁锂</span>
-        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-17/10750638.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网吉隆坡12月17日电(记者 刘育英)据马新社报道，马来西亚内政部16日在国会书面答复中披露，今年境外执法机构共查获61起涉及马来西亚出境路线的毒品走私案件，缴获毒品1927.5公斤，价值约8755万林吉特(约合1.4亿元人民币)。" data-title="马来西亚内政部：今年境外查获61起涉马来西亚毒品走私案" data-date="12-17 21:17" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -505,29 +499,11 @@ title: 股票财经
           <span class="news-item-date">12-17 21:15</span>
           <span class="news-item-title">欧盟对俄罗斯发起第22轮制裁</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="黄金是德黑兰的金融命脉。伊朗央行、军方金融机构以及与最高领袖有联系的公司大量进口这种贵金属。" data-title="How Iran Uses Billions in Gold to Evade U.S. Sanctions" data-date="12-17 20:09" data-source="纽约时报">
+        <a class="news-item" href="https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/" target="_blank" rel="noopener" data-cat="caijing" data-summary="Higgsfield的联合创始人解释了是什么推动了这家AI视频初创企业的快速发展，以及它如何力求在竞争中保持领先。" data-title="How Higgsfield built a fast-growing business around AI video" data-date="12-17 12:53" data-source="TechCrunch">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-17 20:09</span>
-          <span class="news-item-title">How Iran Uses Billions in Gold to Evade U.S. Sanctions</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="9·11事件后制定的安全工具旨在侦查与恐怖分子和被列入黑名单的政府的交易。但该计划并非旨在追踪黄金。" data-title="The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar" data-date="12-17 18:08" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-17 18:08</span>
-          <span class="news-item-title">The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-17/10750358.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月17日电 (记者 张素 李京泽)中国外交部发言人郭嘉昆17日主持例行记者会。" data-title="中方：望欧盟机构重视在欧中国企业的合理关切和意见建议" data-date="12-17 15:37" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-17 15:37</span>
-          <span class="news-item-title">中方：望欧盟机构重视在欧中国企业的合理关切和意见建议</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-17/10750356.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月17日电 (记者 张素)中国外交部发言人郭嘉昆17日主持例行记者会。会上，有记者就日本与台湾地区签署所谓经济框架协议一事提问。" data-title="日本与台湾地区签署所谓经济框架协议 中方已向日方提出严正交涉" data-date="12-17 15:34" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-17 15:34</span>
-          <span class="news-item-title">日本与台湾地区签署所谓经济框架协议 中方已向日方提出严正交涉</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-17 12:53</span>
+          <span class="news-item-title">How Higgsfield built a fast-growing business around AI video</span>
         </a>
   </div>
 </div>
@@ -542,4 +518,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-17 22:31（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-18 01:58（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
