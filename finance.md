@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">27,757.34</span>
-      <span class="ticker-change up">▲ +1.28%</span>
+      <span class="ticker-price ticker-up">27,733.63</span>
+      <span class="ticker-change up">▲ +1.19%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-19 01:38:57（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-19 01:47:53（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">6.7095</span>
+      <span class="ticker-price ticker-down">6.7091</span>
       <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 01:38:49（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 01:47:42（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,651.00 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -43.65 (-1.18%)</span>
+      <span class="ticker-price ticker-down">$3,655.59 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -39.06 (-1.06%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 01:38:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 01:47:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥788.65 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -4.03 (-0.51%)</span>
+      <span class="ticker-price ticker-down">¥789.50 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -3.18 (-0.40%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 01:38:56（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 01:47:56（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$88.16 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +0.45 (+0.51%)</span>
+      <span class="ticker-price ticker-up">$88.23 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +0.52 (+0.59%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 01:39:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 01:47:59（非实时）</div>
   </div>
 </div>
 
@@ -437,61 +437,31 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">15 条精选资讯</span>
+      <span class="news-category-count">7 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-18/10751311.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="世界经济面临诸多挑战之际，如何促进全球增长？如何推进全球治理？如何共谋发展合作？当地时间14日至15日在美国迈阿密举行的二十国集团(G20)领导人第二十一次峰会上，中国国家主席习近平发表一系列重要讲话，为这些问题提供了清晰答案。" data-title="国际锐评丨引领全球增长与治理的中国担当" data-date="12-18 21:45" data-source="中国新闻网">
+        <a class="news-item" href="https://www.ithome.com/1/044/340.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 18 日消息，据西班牙 IE 大学 17 日发布的《2026 年欧洲科技洞察》（European Tech Insights Report 2026）报告，92% 的欧洲受访者认为应主动放缓 AI 发展速度，先落地社会层面的保护措施；仅 8% 认为不应为保护措施牺牲发展速度。该报告由 IE 大学变革治理中心发布。调查于 2026 年 10 月开展，覆盖爱沙尼亚、法国、德国、意大利、荷兰、波兰、罗马尼亚、西班牙、瑞典、英国共 10 个欧洲国家，回收 3000 多份成年受访者样本，样本按年龄、性别、地区和教育水平做全国代表性抽样。报告披露的 AI 相关结论如下：90% 受访者认为当前 AI 投资热潮存在金融泡沫风险；76% 认为 AI 除少数具体场景外，尚未证明有意义的经济价" data-title="调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度" data-date="12-18 23:13" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-18 23:13</span>
+          <span class="news-item-title">调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-18/10751434.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="问：12月18日，日本政府通过新版“安保三文件”(《国家安全保障战略》《国家防卫战略》《防卫力整备计划》)，提出未来5年防卫预算增加54%，2031年防卫相关经费占GDP的3%，发展中远程进攻性武器、加强持续作战能力、寻求强化“延伸威慑”等。文件并继续将中国称作“最大战略挑战”。请问中方有何评论？" data-title="外交部发言人就日本政府通过新版“安保三文件”答记者问" data-date="12-18 22:34" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-18 21:45</span>
-          <span class="news-item-title">国际锐评丨引领全球增长与治理的中国担当</span>
+          <span class="news-item-date">12-18 22:34</span>
+          <span class="news-item-title">外交部发言人就日本政府通过新版“安保三文件”答记者问</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/044/319.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 18 日消息，OPPO 闪充生态大会今日在东莞滨海湾举行。IT之家获悉，截至 2026 年 12 月，国内搭载 OPPO 闪充专利技术的汽车已超 4000 万辆。官方称该数据呈阶梯式快速增长态势，并有望在中国车企出海、海外头部车企标配的带动下，迎来更强劲的发展势头。OPPO 闪充生态项目负责人郑毅成表示：“自 2018 年以来，OPPO 累计向 60 余家优秀企业开放闪充授权，覆盖家居、车载、办公等场景，其中车载场景是闪充生态规模化落地的重要支点之一。”延伸阅读VOOC 闪充技术自 2014 年商用；2020 年 OPPO 将 SUPERVOOC 超级闪充与 AIRVOOC 无线闪充技术开放至车载快充领域，并先后上车比亚迪、小鹏、理想、大众、本田、小米汽车等车型。该技术采" data-title="OPPO：国内搭载 OPPO 闪充专利技术的汽车已超 4000 万辆，呈阶梯式快速增长态势" data-date="12-18 21:14" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-18 21:14</span>
-          <span class="news-item-title">OPPO：国内搭载 OPPO 闪充专利技术的汽车已超 4000 万辆，呈阶梯式快速增长态势</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/044/316.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 18 日消息，北京产权交易所官网显示，北京现代汽车有限公司沧州分公司名下土地使用权、地上建（构）筑物及相关设备等资产再度挂牌转让，转让底价 7.78 亿元，信息披露期自 2026 年 12 月 18 日至 12 月 24 日。这已是该资产自 2026 年 10 月以来连续第七轮挂牌。此次挂牌的底价较首次已大幅下调。2026 年 10 月 15 日该资产首次挂牌时底价为 15.85 亿元，此后历经六轮降价，本次降至 7.78 亿元，累计下调约 8.07 亿元，降幅超过 50%。截至目前，北京产权交易所官网尚无公开成交记录，资产仍处于征集意向受让方阶段。IT之家注意到，挂牌标的包括土地面积约 182.28 万平方米、房屋建筑面积约 29.52 万平方米、机械设备 1529 项" data-title="价格腰斩仍无人接盘：北京现代沧州工厂第七次挂牌，底价降至 7.78 亿元" data-date="12-18 21:05" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-18 21:05</span>
-          <span class="news-item-title">价格腰斩仍无人接盘：北京现代沧州工厂第七次挂牌，底价降至 7.78 亿元</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban" target="_blank" rel="noopener" data-cat="caijing" data-summary="TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its &quot;long-term commitment to the United States,&quot; alongside reaffirming existing commitments to invest $1 billion into US research and development and establ" data-title="TP-Link changed its name to Arqorem in the US" data-date="12-18 19:55" data-source="The Verge">
+        <a class="news-item" href="https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date" target="_blank" rel="noopener" data-cat="caijing" data-summary="Nintendo has one big reveal in store for 2026. This morning the company announced that it&#39;s holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream &quot;will feature footage from the film, giving a first look at the […]" data-title="The first live-action Zelda movie footage is coming next week" data-date="12-18 22:21" data-source="The Verge">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-18 19:55</span>
-          <span class="news-item-title">TP-Link changed its name to Arqorem in the US</span>
+          <span class="news-item-date">12-18 22:21</span>
+          <span class="news-item-title">The first live-action Zelda movie footage is coming next week</span>
         </a>
         <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c862pp11g1dwo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="英国首相公布十年计划：废上议院改民选参议院、限制儿童手机、大举兴建社会住宅、免费巴士与能源公有化，誓言让英国重拾方向。" data-title="取缔上议院、权力下放与火车票价：英国十年计划都有哪些内容" data-date="12-18 15:45" data-source="BBC">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
           <span class="news-item-date">12-18 15:45</span>
           <span class="news-item-title">取缔上议院、权力下放与火车票价：英国十年计划都有哪些内容</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-18/10750932.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="国际人士表示，习近平主席出席二十国集团领导人第二十一次峰会，把脉世界经济，共谋发展合作，为推动全球增长凝聚共识，传递信心，展现大国担当。" data-title="视频丨凝聚共识谋大势 传递信心展担当——国际人士高度评价习近平主席出席二十国集团领导人第二十一次峰会" data-date="12-18 15:16" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-18 15:16</span>
-          <span class="news-item-title">视频丨凝聚共识谋大势 传递信心展担当——国际人士高度评价习近平主席出席二十国集团领导人第二十一次峰会</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/044/024.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 18 日消息，凤凰网财经今天（12 月 18 日）报道，针对安卓版微信漏洞，微信安全团队回应称在 10 月初收到报告，并快速完成全量修复，用户无需进行任何操作，请大家放心使用。多伦多大学公民实验室（The Citizen Lab）于 12 月 17 日发布深度安全研究报告，披露称商业间谍软件供应商 Candiru 借助 AI，针对安卓版微信（Wechat）客户端，开发了一套零点击远程代码执行（RCE）漏洞利用链，代号为“BADFRIEND”。攻击链共六步，涉及微信服务器端的两个漏洞和安卓客户端的四个漏洞。攻击者先在头像链接中植入非法引号，再通过好友请求触发 XML 属性注入，进而引发 SQL 注入。随后，攻击者借助路径遍历漏洞和哈希校验逻辑漏洞，向微信植入恶意版本的 XW" data-title="官方安全团队回应“AI 攻破安卓版微信”：已全量修复，请大家放心使用" data-date="12-18 15:09" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-18 15:09</span>
-          <span class="news-item-title">官方安全团队回应“AI 攻破安卓版微信”：已全量修复，请大家放心使用</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/044/022.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 18 日消息，在今天（18 日）的中国游戏产业年会上，音数协游戏工委发布《2026 中国游戏产业未成年人保护进展报告》。数据显示，71.6% 未成年人每周游戏时长控制在 3 小时内，防沉迷新规持续见效。超时用户中，近 7 成未成年人用家长身份或账号绕开防沉迷，其中与家长共用账号未成年人占比由 2022 年的 12% 增长至 22.1%。在孩子触发人脸识别后，70.3% 家长会配合通过验证，家庭监管成防沉迷主要突破口。IT之家从数据中获悉，未成年人网络娱乐用时中，刷视频占 26.5% 位居首位；玩游戏的比重为 17.6% 位居第二，较去年下降 2.1%；听音乐占 12.2%，排第三；第四位是看短剧占 8.5%，是当前未成年人网络娱乐的新选择。消费方面，游戏消费占未成年人网络" data-title="游戏工委：未成年超时用户中，近 7 成用家长身份或账号绕开防沉迷" data-date="12-18 15:07" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-18 15:07</span>
-          <span class="news-item-title">游戏工委：未成年超时用户中，近 7 成用家长身份或账号绕开防沉迷</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-18/10750956.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网临汾12月18日电 (记者 李庭耀)记者18日从山西省临汾市公安局尧都分局获悉，警方跨区域收网，打掉一个披着“企业外衣”的网贷诈骗团伙，抓获犯罪嫌疑人23名，涉诈资金268万余元。" data-title="山西临汾警方跨区域打掉“企业外衣”网贷诈骗团伙 23人落网" data-date="12-18 14:46" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-18 14:46</span>
-          <span class="news-item-title">山西临汾警方跨区域打掉“企业外衣”网贷诈骗团伙 23人落网</span>
         </a>
         <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="中国的《三角洲行动》玩家付费聘请非洲年轻玩家，代替他们完成游戏中枯燥乏味的部分。" data-title="中国企业为何聘请非洲年轻人打电子游戏“代跑刀”？" data-date="12-18 09:21" data-source="BBC">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -505,29 +475,11 @@ title: 股票财经
           <span class="news-item-date">12-18 09:02</span>
           <span class="news-item-title">India’s deep tech ambitions collide with its VCs’ risk appetite</span>
         </a>
-        <a class="news-item" href="https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble" target="_blank" rel="noopener" data-cat="caijing" data-summary="在今年的CES上，一位追觅的公关代表告诉我，该公司刚刚签署了2027年CES的参展协议，届时将拥有CES历史上最大的展位。11 个月后，这家抱有远大抱负的扫地机器人公司……" data-title="Dreame drops out of CES 2027 amid signs of financial trouble" data-date="12-18 07:05" data-source="The Verge">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-18 07:05</span>
-          <span class="news-item-title">Dreame drops out of CES 2027 amid signs of financial trouble</span>
-        </a>
         <a class="news-item" href="https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/" target="_blank" rel="noopener" data-cat="caijing" data-summary="风险资本对工业硬件的推动往往采取自上而下的方式：火箭和核反应堆等高知名度产品激发了人们的想象力，然后随着企业家深入研究制造这些产品所需的具体细节，" data-title="Small pipes could be a big business—if Autofac can automate it" data-date="12-18 03:30" data-source="TechCrunch">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
           <span class="news-item-date">12-18 03:30</span>
           <span class="news-item-title">Small pipes could be a big business—if Autofac can automate it</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="黄金是德黑兰的金融命脉。伊朗央行、军方金融机构以及与最高领袖有联系的公司大量进口这种贵金属。" data-title="How Iran Uses Billions in Gold to Evade U.S. Sanctions" data-date="12-18 01:17" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-18 01:17</span>
-          <span class="news-item-title">How Iran Uses Billions in Gold to Evade U.S. Sanctions</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-18/10750730.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社布鲁塞尔12月17日电 (记者 德永健)欧盟17日对俄罗斯发起第22轮制裁，涉及能源、金融、贸易、体育、签证等多个领域，同时将针对俄罗斯的经济制裁延长至2029年12月末。" data-title="欧盟对俄罗斯发起第22轮制裁" data-date="12-18 00:03" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-18 00:03</span>
-          <span class="news-item-title">欧盟对俄罗斯发起第22轮制裁</span>
         </a>
   </div>
 </div>
@@ -542,4 +494,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-18 22:13（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-19 01:46（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
