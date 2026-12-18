@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,616.04</span>
-      <span class="ticker-change down">▼ -0.17%</span>
+      <span class="ticker-price ticker-up">3,619.74</span>
+      <span class="ticker-change up">▲ +0.10%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-17 15:35:57（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-18 15:28:09（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">10,813.23</span>
-      <span class="ticker-change up">▲ +0.07%</span>
+      <span class="ticker-price ticker-down">10,722.55</span>
+      <span class="ticker-change down">▼ -0.84%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-17 15:00:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-18 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">2,366.47</span>
-      <span class="ticker-change up">▲ +0.31%</span>
+      <span class="ticker-price ticker-down">2,338.39</span>
+      <span class="ticker-change down">▼ -1.19%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-17 15:00:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-18 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">1,340.12</span>
-      <span class="ticker-change down">▼ -0.27%</span>
+      <span class="ticker-price ticker-up">1,343.90</span>
+      <span class="ticker-change up">▲ +0.28%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-17 15:35:39（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-18 15:28:15（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,553.97</span>
-      <span class="ticker-change down">▼ -0.08%</span>
+      <span class="ticker-price ticker-down">3,534.80</span>
+      <span class="ticker-change down">▼ -0.54%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -105,7 +105,7 @@ title: 股票财经
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-18 06:30:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-18 09:17:42（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.7126</span>
-      <span class="ticker-change up">▲ +0 bp</span>
+      <span class="ticker-price ticker-down">6.7078</span>
+      <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 08:23:47（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 15:28:11（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,689.05 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -5.60 (-0.15%)</span>
+      <span class="ticker-price ticker-down">$3,671.68 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -22.97 (-0.62%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 08:23:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 15:28:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">¥801.56 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change up">▲ +5.19 (+0.65%)</span>
+      <span class="ticker-price ticker-down">¥792.80 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -3.57 (-0.45%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 02:29:55（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 15:27:39（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">21,872.67</span>
-      <span class="ticker-change down">▼ -0.38%</span>
+      <span class="ticker-price ticker-up">21,956.95</span>
+      <span class="ticker-change up">▲ +0.39%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$87.55 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +2.95 (+3.48%)</span>
+      <span class="ticker-price ticker-down">$87.50 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -0.21 (-0.24%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 06:58:32（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 15:28:18（非实时）</div>
   </div>
 </div>
 
@@ -437,8 +437,62 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">11 条精选资讯</span>
+      <span class="news-category-count">15 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-18/10750932.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="国际人士表示，习近平主席出席二十国集团领导人第二十一次峰会，把脉世界经济，共谋发展合作，为推动全球增长凝聚共识，传递信心，展现大国担当。" data-title="视频丨凝聚共识谋大势 传递信心展担当——国际人士高度评价习近平主席出席二十国集团领导人第二十一次峰会" data-date="12-18 15:16" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-18 15:16</span>
+          <span class="news-item-title">视频丨凝聚共识谋大势 传递信心展担当——国际人士高度评价习近平主席出席二十国集团领导人第二十一次峰会</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/044/024.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 18 日消息，凤凰网财经今天（12 月 18 日）报道，针对安卓版微信漏洞，微信安全团队回应称在 10 月初收到报告，并快速完成全量修复，用户无需进行任何操作，请大家放心使用。多伦多大学公民实验室（The Citizen Lab）于 12 月 17 日发布深度安全研究报告，披露称商业间谍软件供应商 Candiru 借助 AI，针对安卓版微信（Wechat）客户端，开发了一套零点击远程代码执行（RCE）漏洞利用链，代号为“BADFRIEND”。攻击链共六步，涉及微信服务器端的两个漏洞和安卓客户端的四个漏洞。攻击者先在头像链接中植入非法引号，再通过好友请求触发 XML 属性注入，进而引发 SQL 注入。随后，攻击者借助路径遍历漏洞和哈希校验逻辑漏洞，向微信植入恶意版本的 XW" data-title="官方安全团队回应“AI 攻破安卓版微信”：已全量修复，请大家放心使用" data-date="12-18 15:09" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-18 15:09</span>
+          <span class="news-item-title">官方安全团队回应“AI 攻破安卓版微信”：已全量修复，请大家放心使用</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/044/022.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 18 日消息，在今天（18 日）的中国游戏产业年会上，音数协游戏工委发布《2026 中国游戏产业未成年人保护进展报告》。数据显示，71.6% 未成年人每周游戏时长控制在 3 小时内，防沉迷新规持续见效。超时用户中，近 7 成未成年人用家长身份或账号绕开防沉迷，其中与家长共用账号未成年人占比由 2022 年的 12% 增长至 22.1%。在孩子触发人脸识别后，70.3% 家长会配合通过验证，家庭监管成防沉迷主要突破口。IT之家从数据中获悉，未成年人网络娱乐用时中，刷视频占 26.5% 位居首位；玩游戏的比重为 17.6% 位居第二，较去年下降 2.1%；听音乐占 12.2%，排第三；第四位是看短剧占 8.5%，是当前未成年人网络娱乐的新选择。消费方面，游戏消费占未成年人网络" data-title="游戏工委：未成年超时用户中，近 7 成用家长身份或账号绕开防沉迷" data-date="12-18 15:07" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-18 15:07</span>
+          <span class="news-item-title">游戏工委：未成年超时用户中，近 7 成用家长身份或账号绕开防沉迷</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-18/10750956.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网临汾12月18日电 (记者 李庭耀)记者18日从山西省临汾市公安局尧都分局获悉，警方跨区域收网，打掉一个披着“企业外衣”的网贷诈骗团伙，抓获犯罪嫌疑人23名，涉诈资金268万余元。" data-title="山西临汾警方跨区域打掉“企业外衣”网贷诈骗团伙 23人落网" data-date="12-18 14:46" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-18 14:46</span>
+          <span class="news-item-title">山西临汾警方跨区域打掉“企业外衣”网贷诈骗团伙 23人落网</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="中国的《三角洲行动》玩家付费聘请非洲年轻玩家，代替他们完成游戏中枯燥乏味的部分。" data-title="中国企业为何聘请非洲年轻人打电子游戏“代跑刀”？" data-date="12-18 09:21" data-source="BBC">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-18 09:21</span>
+          <span class="news-item-title">中国企业为何聘请非洲年轻人打电子游戏“代跑刀”？</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble" target="_blank" rel="noopener" data-cat="caijing" data-summary="At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance […]" data-title="Dreame drops out of CES 2027 amid signs of financial trouble" data-date="12-18 07:05" data-source="The Verge">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-18 07:05</span>
+          <span class="news-item-title">Dreame drops out of CES 2027 amid signs of financial trouble</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034" target="_blank" rel="noopener" data-cat="caijing" data-summary="Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men&#39;s World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on […]" data-title="Netflix will stream the World Cup in 2030 and 2034" data-date="12-18 07:04" data-source="The Verge">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-18 07:04</span>
+          <span class="news-item-title">Netflix will stream the World Cup in 2030 and 2034</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale" target="_blank" rel="noopener" data-cat="caijing" data-summary="If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 off) at Amazon and Hoto’s online storefront, where i" data-title="Hoto’s electric PixelDrive screwdriver is matching its lowest price to date" data-date="12-18 04:15" data-source="The Verge">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-18 04:15</span>
+          <span class="news-item-title">Hoto’s electric PixelDrive screwdriver is matching its lowest price to date</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally" target="_blank" rel="noopener" data-cat="caijing" data-summary="Buffalo&#39;s price cuts are exclusive to the Japanese market and only apply to external SSDs. Price cuts outside of Japan may be comparatively mild, but in any case, this is a good sign that consumer SSD pricing will fall sooner than previously expected." data-title="Consumer external SSD prices plunge by up to 60% in Japan" data-date="12-18 04:00" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-18 04:00</span>
+          <span class="news-item-title">Consumer external SSD prices plunge by up to 60% in Japan</span>
+        </a>
         <a class="news-item" href="https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="黄金是德黑兰的金融命脉。伊朗央行、军方金融机构以及与最高领袖有联系的公司大量进口这种贵金属。" data-title="How Iran Uses Billions in Gold to Evade U.S. Sanctions" data-date="12-18 01:17" data-source="纽约时报">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
@@ -475,36 +529,6 @@ title: 股票财经
           <span class="news-item-date">12-17 21:55</span>
           <span class="news-item-title">北京丰台重点功能区向价值高地跃升 南中轴“文博矩阵”加速成型</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-17/10750705.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月17日电 (记者 杜燕)北京市朝阳区文化产业持续增长，截至目前，北京市朝阳区规模以上文化企业数量达2090家，居全市首位。2027年，将加快泡泡玛特城市乐园二期、全球IP首发中心建设，聚力建设“国际潮玩之都”；建强文化出海公共服务平台，推动企业从项目单点出海向产业集群出海转变，用好“两区”建设政策机遇，培育一批具备国际竞争力的文化市场主体。" data-title="北京朝阳聚力建设“国际潮玩之都” 持续完善文化出海服务体系" data-date="12-17 21:55" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-17 21:55</span>
-          <span class="news-item-title">北京朝阳聚力建设“国际潮玩之都” 持续完善文化出海服务体系</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-17/10750708.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="新华社新加坡12月17日电(记者舒畅#8195;姬杨)新加坡国立大学高级副校长(创新与企业)陈善威近日接受新华社记者专访时表示，中国拥有庞大的市场、完善的产业链和充满活力的创新生态，为初创企业提供了广阔的发展空间。他看好新中两国在科技和产业领域的合作潜力，期待双方发挥各自优势，共同开拓区域市场。" data-title="新加坡国立大学高级副校长：中国创新生态带来机遇" data-date="12-17 21:53" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-17 21:53</span>
-          <span class="news-item-title">新加坡国立大学高级副校长：中国创新生态带来机遇</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-17/10750638.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网吉隆坡12月17日电(记者 刘育英)据马新社报道，马来西亚内政部16日在国会书面答复中披露，今年境外执法机构共查获61起涉及马来西亚出境路线的毒品走私案件，缴获毒品1927.5公斤，价值约8755万林吉特(约合1.4亿元人民币)。" data-title="马来西亚内政部：今年境外查获61起涉马来西亚毒品走私案" data-date="12-17 21:17" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-17 21:17</span>
-          <span class="news-item-title">马来西亚内政部：今年境外查获61起涉马来西亚毒品走私案</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-17/10750628.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网布鲁塞尔12月17日电(记者 德永健)欧盟17日对俄罗斯发起第22轮制裁，涉及能源、金融、贸易、体育、签证等多个领域，同时将针对俄罗斯的经济制裁延长至2029年12月末。" data-title="欧盟对俄罗斯发起第22轮制裁" data-date="12-17 21:15" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-17 21:15</span>
-          <span class="news-item-title">欧盟对俄罗斯发起第22轮制裁</span>
-        </a>
-        <a class="news-item" href="https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/" target="_blank" rel="noopener" data-cat="caijing" data-summary="Higgsfield的联合创始人解释了是什么推动了这家AI视频初创企业的快速发展，以及它如何力求在竞争中保持领先。" data-title="How Higgsfield built a fast-growing business around AI video" data-date="12-17 12:53" data-source="TechCrunch">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">12-17 12:53</span>
-          <span class="news-item-title">How Higgsfield built a fast-growing business around AI video</span>
-        </a>
   </div>
 </div>
 
@@ -518,4 +542,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-18 01:58（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-18 15:26（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
