@@ -100,7 +100,7 @@ title: 股票财经
     </div>
     <div class="ticker-body">
       <span class="ticker-price ticker-up">27,406.29</span>
-      <span class="ticker-change up">▲ +4.39%</span>
+      <span class="ticker-change up">▲ +0.00%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
@@ -119,7 +119,7 @@ title: 股票财经
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 17:24:15（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 22:17:28（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,652.25 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -42.40 (-1.15%)</span>
+      <span class="ticker-price ticker-down">$3,641.97 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -52.68 (-1.43%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 17:24:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 22:17:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥792.69 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -3.68 (-0.46%)</span>
+      <span class="ticker-price ticker-down">¥787.03 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -5.65 (-0.71%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 15:30:01（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 22:17:25（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$86.68 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -1.03 (-1.18%)</span>
+      <span class="ticker-price ticker-up">$88.13 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +0.42 (+0.48%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 17:24:26（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 22:17:35（非实时）</div>
   </div>
 </div>
 
@@ -439,6 +439,36 @@ title: 股票财经
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
       <span class="news-category-count">15 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-18/10751311.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="世界经济面临诸多挑战之际，如何促进全球增长？如何推进全球治理？如何共谋发展合作？当地时间14日至15日在美国迈阿密举行的二十国集团(G20)领导人第二十一次峰会上，中国国家主席习近平发表一系列重要讲话，为这些问题提供了清晰答案。" data-title="国际锐评丨引领全球增长与治理的中国担当" data-date="12-18 21:45" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-18 21:45</span>
+          <span class="news-item-title">国际锐评丨引领全球增长与治理的中国担当</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/044/319.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 18 日消息，OPPO 闪充生态大会今日在东莞滨海湾举行。IT之家获悉，截至 2026 年 12 月，国内搭载 OPPO 闪充专利技术的汽车已超 4000 万辆。官方称该数据呈阶梯式快速增长态势，并有望在中国车企出海、海外头部车企标配的带动下，迎来更强劲的发展势头。OPPO 闪充生态项目负责人郑毅成表示：“自 2018 年以来，OPPO 累计向 60 余家优秀企业开放闪充授权，覆盖家居、车载、办公等场景，其中车载场景是闪充生态规模化落地的重要支点之一。”延伸阅读VOOC 闪充技术自 2014 年商用；2020 年 OPPO 将 SUPERVOOC 超级闪充与 AIRVOOC 无线闪充技术开放至车载快充领域，并先后上车比亚迪、小鹏、理想、大众、本田、小米汽车等车型。该技术采" data-title="OPPO：国内搭载 OPPO 闪充专利技术的汽车已超 4000 万辆，呈阶梯式快速增长态势" data-date="12-18 21:14" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-18 21:14</span>
+          <span class="news-item-title">OPPO：国内搭载 OPPO 闪充专利技术的汽车已超 4000 万辆，呈阶梯式快速增长态势</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/044/316.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 18 日消息，北京产权交易所官网显示，北京现代汽车有限公司沧州分公司名下土地使用权、地上建（构）筑物及相关设备等资产再度挂牌转让，转让底价 7.78 亿元，信息披露期自 2026 年 12 月 18 日至 12 月 24 日。这已是该资产自 2026 年 10 月以来连续第七轮挂牌。此次挂牌的底价较首次已大幅下调。2026 年 10 月 15 日该资产首次挂牌时底价为 15.85 亿元，此后历经六轮降价，本次降至 7.78 亿元，累计下调约 8.07 亿元，降幅超过 50%。截至目前，北京产权交易所官网尚无公开成交记录，资产仍处于征集意向受让方阶段。IT之家注意到，挂牌标的包括土地面积约 182.28 万平方米、房屋建筑面积约 29.52 万平方米、机械设备 1529 项" data-title="价格腰斩仍无人接盘：北京现代沧州工厂第七次挂牌，底价降至 7.78 亿元" data-date="12-18 21:05" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-18 21:05</span>
+          <span class="news-item-title">价格腰斩仍无人接盘：北京现代沧州工厂第七次挂牌，底价降至 7.78 亿元</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban" target="_blank" rel="noopener" data-cat="caijing" data-summary="TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its &quot;long-term commitment to the United States,&quot; alongside reaffirming existing commitments to invest $1 billion into US research and development and establ" data-title="TP-Link changed its name to Arqorem in the US" data-date="12-18 19:55" data-source="The Verge">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-18 19:55</span>
+          <span class="news-item-title">TP-Link changed its name to Arqorem in the US</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c862pp11g1dwo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="英国首相公布十年计划：废上议院改民选参议院、限制儿童手机、大举兴建社会住宅、免费巴士与能源公有化，誓言让英国重拾方向。" data-title="取缔上议院、权力下放与火车票价：英国十年计划都有哪些内容" data-date="12-18 15:45" data-source="BBC">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-18 15:45</span>
+          <span class="news-item-title">取缔上议院、权力下放与火车票价：英国十年计划都有哪些内容</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-18/10750932.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="国际人士表示，习近平主席出席二十国集团领导人第二十一次峰会，把脉世界经济，共谋发展合作，为推动全球增长凝聚共识，传递信心，展现大国担当。" data-title="视频丨凝聚共识谋大势 传递信心展担当——国际人士高度评价习近平主席出席二十国集团领导人第二十一次峰会" data-date="12-18 15:16" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -469,29 +499,23 @@ title: 股票财经
           <span class="news-item-date">12-18 09:21</span>
           <span class="news-item-title">中国企业为何聘请非洲年轻人打电子游戏“代跑刀”？</span>
         </a>
-        <a class="news-item" href="https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble" target="_blank" rel="noopener" data-cat="caijing" data-summary="At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance […]" data-title="Dreame drops out of CES 2027 amid signs of financial trouble" data-date="12-18 07:05" data-source="The Verge">
+        <a class="news-item" href="https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/" target="_blank" rel="noopener" data-cat="caijing" data-summary="Copperhead在筹资方面举步维艰，与此同时，2026年获得首笔投资的印度深度科技初创企业数量下降了53%。" data-title="India’s deep tech ambitions collide with its VCs’ risk appetite" data-date="12-18 09:02" data-source="TechCrunch">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-18 09:02</span>
+          <span class="news-item-title">India’s deep tech ambitions collide with its VCs’ risk appetite</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble" target="_blank" rel="noopener" data-cat="caijing" data-summary="在今年的CES上，一位追觅的公关代表告诉我，该公司刚刚签署了2027年CES的参展协议，届时将拥有CES历史上最大的展位。11 个月后，这家抱有远大抱负的扫地机器人公司……" data-title="Dreame drops out of CES 2027 amid signs of financial trouble" data-date="12-18 07:05" data-source="The Verge">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-theverge">🌐 The Verge</span>
           <span class="news-item-date">12-18 07:05</span>
           <span class="news-item-title">Dreame drops out of CES 2027 amid signs of financial trouble</span>
         </a>
-        <a class="news-item" href="https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034" target="_blank" rel="noopener" data-cat="caijing" data-summary="Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men&#39;s World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on […]" data-title="Netflix will stream the World Cup in 2030 and 2034" data-date="12-18 07:04" data-source="The Verge">
+        <a class="news-item" href="https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/" target="_blank" rel="noopener" data-cat="caijing" data-summary="风险资本对工业硬件的推动往往采取自上而下的方式：火箭和核反应堆等高知名度产品激发了人们的想象力，然后随着企业家深入研究制造这些产品所需的具体细节，" data-title="Small pipes could be a big business—if Autofac can automate it" data-date="12-18 03:30" data-source="TechCrunch">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-18 07:04</span>
-          <span class="news-item-title">Netflix will stream the World Cup in 2030 and 2034</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale" target="_blank" rel="noopener" data-cat="caijing" data-summary="If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 off) at Amazon and Hoto’s online storefront, where i" data-title="Hoto’s electric PixelDrive screwdriver is matching its lowest price to date" data-date="12-18 04:15" data-source="The Verge">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-18 04:15</span>
-          <span class="news-item-title">Hoto’s electric PixelDrive screwdriver is matching its lowest price to date</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally" target="_blank" rel="noopener" data-cat="caijing" data-summary="Buffalo&#39;s price cuts are exclusive to the Japanese market and only apply to external SSDs. Price cuts outside of Japan may be comparatively mild, but in any case, this is a good sign that consumer SSD pricing will fall sooner than previously expected." data-title="Consumer external SSD prices plunge by up to 60% in Japan" data-date="12-18 04:00" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-18 04:00</span>
-          <span class="news-item-title">Consumer external SSD prices plunge by up to 60% in Japan</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-18 03:30</span>
+          <span class="news-item-title">Small pipes could be a big business—if Autofac can automate it</span>
         </a>
         <a class="news-item" href="https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="黄金是德黑兰的金融命脉。伊朗央行、军方金融机构以及与最高领袖有联系的公司大量进口这种贵金属。" data-title="How Iran Uses Billions in Gold to Evade U.S. Sanctions" data-date="12-18 01:17" data-source="纽约时报">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -504,30 +528,6 @@ title: 股票财经
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
           <span class="news-item-date">12-18 00:03</span>
           <span class="news-item-title">欧盟对俄罗斯发起第22轮制裁</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-17/10750714.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月17日电 (记者 杜燕)北京市朝阳区将围绕时尚、潮流、活力、国际化的区域资源禀赋，持续以特色文旅场景吸引年轻客群，以客群结构优化助推消费升级，以消费升级引领商业更新、企业聚集和产业升级，不断推动活力青年友好城区和国际消费中心城市建设。据悉，未来五年，朝阳区将进一步推动“五大片区”规划建设，坚持空间运营、内容运营、产品运营协调联动，更好推动文商旅体展融合发展和区域经济社会高质量发展。" data-title="北京朝阳以特色文旅场景吸引年轻客群 奥塔等将焕新亮相" data-date="12-17 22:02" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-17 22:02</span>
-          <span class="news-item-title">北京朝阳以特色文旅场景吸引年轻客群 奥塔等将焕新亮相</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-17/10750700.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="德国联邦经济发展和对外贸易协会主席米夏埃尔·舒曼日前接受新华社记者采访时表示，中国积极倡导以发展为导向的国际经济合作，推动发展中国家的诉求和利益得到更多关注，为改革全球经济治理体系、构建更加包容的国际秩序提供了重要理念。" data-title="德国专家：中国倡议为全球经济治理改革注入新动力" data-date="12-17 22:00" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-17 22:00</span>
-          <span class="news-item-title">德国专家：中国倡议为全球经济治理改革注入新动力</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-17/10750704.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网西安12月17日电 (记者 党田野)西安市公安局经济技术开发区分局17日发布警情通报称，近日，有网民在社交平台发布“向甘肃灾区捐款100万元”截图，经核对，同名捐款人实际仅捐0.1元，引发关注。目前，该网民已被依法予以行政拘留。" data-title="伪造百万元灾区捐款截图 一男子被西安警方行政拘留" data-date="12-17 21:56" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-17 21:56</span>
-          <span class="news-item-title">伪造百万元灾区捐款截图 一男子被西安警方行政拘留</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-17/10750706.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月17日电 (记者 杜燕)2027年，北京市丰台区将加快推进重点功能区发展，坚持重点引领、错位发展，提速南中轴、“两园一河”两大城市活力片区建设，持续提升金融科创双核驱动效能，推动重点片区由空间载体向价值高地加速跃升。" data-title="北京丰台重点功能区向价值高地跃升 南中轴“文博矩阵”加速成型" data-date="12-17 21:55" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-17 21:55</span>
-          <span class="news-item-title">北京丰台重点功能区向价值高地跃升 南中轴“文博矩阵”加速成型</span>
         </a>
   </div>
 </div>
@@ -542,4 +542,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-18 15:26（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-18 22:13（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
