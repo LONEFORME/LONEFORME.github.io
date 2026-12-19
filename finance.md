@@ -437,13 +437,55 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">7 条精选资讯</span>
+      <span class="news-category-count">10 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-19/10751577.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月19日电 (金志成 李百加)大江论坛·第九届两岸青年成长创业论坛18日在北京举行。近20名台湾青年与会，就青年如何在发展中开创民生经济文化福祉作交流研讨。" data-title="台青聚大江论坛：发挥所长 顺势而为" data-date="12-19 14:30" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-19 14:30</span>
+          <span class="news-item-title">台青聚大江论坛：发挥所长 顺势而为</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-19/10751561.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社北京12月19日电 (记者 李百加)两岸多位专家近日接受中新社采访时指出，2026年，台商台企借新质生产力发展机遇推进转型升级。两岸经贸融合呈现流量向好、增量拓展、红利释放并行的发展态势。" data-title="专家“复盘”2026年两岸经贸：流量向好、增量拓展、红利释放" data-date="12-19 13:56" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-19 13:56</span>
+          <span class="news-item-title">专家“复盘”2026年两岸经贸：流量向好、增量拓展、红利释放</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-19/10751558.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月19日电 由海峡经济科技合作中心与北京市台办共同主办的“潮起两岸 智慧康养”两岸智慧康养产业对接会近日在北京举办。相关部门、专家学者、企业代表及台湾65名医疗康养领域业者等共约110人参会。" data-title="“潮起两岸 智慧康养”两岸智慧康养产业对接会在北京举办" data-date="12-19 13:40" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-19 13:40</span>
+          <span class="news-item-title">“潮起两岸 智慧康养”两岸智慧康养产业对接会在北京举办</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-19/10751513.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="2026年中央经济工作会议在部署明年经济工作重点任务时，把“统筹近中远期问题”列为需要把握好的六个重大问题之一。近中远期问题各有侧重，会议将其作为一个整体来谋划，不仅仅是一项工作部署，还是党领导经济工作的方法论和推进中国式现代化的战略考量。" data-title="中央经济工作会议为何强调“统筹近中远期问题”" data-date="12-19 12:46" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-19 12:46</span>
+          <span class="news-item-title">中央经济工作会议为何强调“统筹近中远期问题”</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-19/10751529.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社圣保罗12月18日电 (记者 林春茵)继本月首次在中国债券市场发行45亿元人民币主权熊猫债后，巴西拟于2027年继续在华发行债券。" data-title="巴西将再赴华发行人民币债券" data-date="12-19 12:10" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-19 12:10</span>
+          <span class="news-item-title">巴西将再赴华发行人民币债券</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-19/10751507.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="国际在线报道(记者 石丽敏)：“这是我在北京学到的最重要的一课：单靠文字不足以认识一个国家，你必须亲自去体验它。”12月18日，摩洛哥网红博主苏子安在结束为期四天的北京之行时，用这句话总结了自己的参访感受。12月15日至18日，他随“全球南方Z世代看北京”网络国际传播活动走访了北京的历史文化地标、科创企业、国潮街区等，并用镜头记录下所见所感。" data-title="“单靠文字不足以认识一个国家！”摩洛哥网红博主苏子安在北京看见多元鲜活的中国" data-date="12-19 10:55" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-19 10:55</span>
+          <span class="news-item-title">“单靠文字不足以认识一个国家！”摩洛哥网红博主苏子安在北京看见多元鲜活的中国</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/044/340.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 18 日消息，据西班牙 IE 大学 17 日发布的《2026 年欧洲科技洞察》（European Tech Insights Report 2026）报告，92% 的欧洲受访者认为应主动放缓 AI 发展速度，先落地社会层面的保护措施；仅 8% 认为不应为保护措施牺牲发展速度。该报告由 IE 大学变革治理中心发布。调查于 2026 年 10 月开展，覆盖爱沙尼亚、法国、德国、意大利、荷兰、波兰、罗马尼亚、西班牙、瑞典、英国共 10 个欧洲国家，回收 3000 多份成年受访者样本，样本按年龄、性别、地区和教育水平做全国代表性抽样。报告披露的 AI 相关结论如下：90% 受访者认为当前 AI 投资热潮存在金融泡沫风险；76% 认为 AI 除少数具体场景外，尚未证明有意义的经济价" data-title="调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度" data-date="12-18 23:13" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
           <span class="news-item-date">12-18 23:13</span>
           <span class="news-item-title">调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度</span>
+        </a>
+        <a class="news-item" href="https://www.qbitai.com/2026/12/517984.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一" data-title="创造奇迹！腾势Z量产电车纽北圈速第一" data-date="12-18 22:40" data-source="量子位">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-techcrunch">🧠 量子位</span>
+          <span class="news-item-date">12-18 22:40</span>
+          <span class="news-item-title">创造奇迹！腾势Z量产电车纽北圈速第一</span>
         </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-18/10751434.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="问：12月18日，日本政府通过新版“安保三文件”(《国家安全保障战略》《国家防卫战略》《防卫力整备计划》)，提出未来5年防卫预算增加54%，2031年防卫相关经费占GDP的3%，发展中远程进攻性武器、加强持续作战能力、寻求强化“延伸威慑”等。文件并继续将中国称作“最大战略挑战”。请问中方有何评论？" data-title="外交部发言人就日本政府通过新版“安保三文件”答记者问" data-date="12-18 22:34" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -451,35 +493,11 @@ title: 股票财经
           <span class="news-item-date">12-18 22:34</span>
           <span class="news-item-title">外交部发言人就日本政府通过新版“安保三文件”答记者问</span>
         </a>
-        <a class="news-item" href="https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date" target="_blank" rel="noopener" data-cat="caijing" data-summary="Nintendo has one big reveal in store for 2026. This morning the company announced that it&#39;s holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream &quot;will feature footage from the film, giving a first look at the […]" data-title="The first live-action Zelda movie footage is coming next week" data-date="12-18 22:21" data-source="The Verge">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-18 22:21</span>
-          <span class="news-item-title">The first live-action Zelda movie footage is coming next week</span>
-        </a>
         <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c862pp11g1dwo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="英国首相公布十年计划：废上议院改民选参议院、限制儿童手机、大举兴建社会住宅、免费巴士与能源公有化，誓言让英国重拾方向。" data-title="取缔上议院、权力下放与火车票价：英国十年计划都有哪些内容" data-date="12-18 15:45" data-source="BBC">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
           <span class="news-item-date">12-18 15:45</span>
           <span class="news-item-title">取缔上议院、权力下放与火车票价：英国十年计划都有哪些内容</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="中国的《三角洲行动》玩家付费聘请非洲年轻玩家，代替他们完成游戏中枯燥乏味的部分。" data-title="中国企业为何聘请非洲年轻人打电子游戏“代跑刀”？" data-date="12-18 09:21" data-source="BBC">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-18 09:21</span>
-          <span class="news-item-title">中国企业为何聘请非洲年轻人打电子游戏“代跑刀”？</span>
-        </a>
-        <a class="news-item" href="https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/" target="_blank" rel="noopener" data-cat="caijing" data-summary="Copperhead在筹资方面举步维艰，与此同时，2026年获得首笔投资的印度深度科技初创企业数量下降了53%。" data-title="India’s deep tech ambitions collide with its VCs’ risk appetite" data-date="12-18 09:02" data-source="TechCrunch">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">12-18 09:02</span>
-          <span class="news-item-title">India’s deep tech ambitions collide with its VCs’ risk appetite</span>
-        </a>
-        <a class="news-item" href="https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/" target="_blank" rel="noopener" data-cat="caijing" data-summary="风险资本对工业硬件的推动往往采取自上而下的方式：火箭和核反应堆等高知名度产品激发了人们的想象力，然后随着企业家深入研究制造这些产品所需的具体细节，" data-title="Small pipes could be a big business—if Autofac can automate it" data-date="12-18 03:30" data-source="TechCrunch">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">12-18 03:30</span>
-          <span class="news-item-title">Small pipes could be a big business—if Autofac can automate it</span>
         </a>
   </div>
 </div>
@@ -494,4 +512,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-19 01:46（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-19 15:07（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
