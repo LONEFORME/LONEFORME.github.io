@@ -437,8 +437,20 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">10 条精选资讯</span>
+      <span class="news-category-count">11 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-19/10751776.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="据日本方面18日消息，日本首相高市早苗计划将负责首相及政策宣传的内阁广报室的2027财年预算提高至61亿日元(约合人民币2.53亿元)，这一数字将近2026财年预算的9倍。此举引发日本舆论的质疑与批评。" data-title="高市政府公关预算暴增引发日本舆论批评" data-date="12-19 20:52" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-19 20:52</span>
+          <span class="news-item-title">高市政府公关预算暴增引发日本舆论批评</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-19/10751765.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月19日电 (记者 柳棽 孟湘君)12月19日，由教育部大数据与国家传播战略实验室主办，华中科技大学新闻与信息传播学院、华中科技大学国家传播战略研究院、中央民族大学新闻与传播学院协办的第十二届国家传播战略高峰论坛于北京召开。" data-title="第十二届国家传播战略高峰论坛在京举行 《寰球民意指数（2026）》报告正式发布" data-date="12-19 20:51" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-19 20:51</span>
+          <span class="news-item-title">第十二届国家传播战略高峰论坛在京举行 《寰球民意指数（2026）》报告正式发布</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-19/10751577.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月19日电 (金志成 李百加)大江论坛·第九届两岸青年成长创业论坛18日在北京举行。近20名台湾青年与会，就青年如何在发展中开创民生经济文化福祉作交流研讨。" data-title="台青聚大江论坛：发挥所长 顺势而为" data-date="12-19 14:30" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -493,12 +505,6 @@ title: 股票财经
           <span class="news-item-date">12-18 22:34</span>
           <span class="news-item-title">外交部发言人就日本政府通过新版“安保三文件”答记者问</span>
         </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c862pp11g1dwo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="英国首相公布十年计划：废上议院改民选参议院、限制儿童手机、大举兴建社会住宅、免费巴士与能源公有化，誓言让英国重拾方向。" data-title="取缔上议院、权力下放与火车票价：英国十年计划都有哪些内容" data-date="12-18 15:45" data-source="BBC">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-18 15:45</span>
-          <span class="news-item-title">取缔上议院、权力下放与火车票价：英国十年计划都有哪些内容</span>
-        </a>
   </div>
 </div>
 
@@ -512,4 +518,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-19 15:07（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-19 21:28（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
