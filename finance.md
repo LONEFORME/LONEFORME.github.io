@@ -437,8 +437,20 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">11 条精选资讯</span>
+      <span class="news-category-count">4 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-19/10751804.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="刚刚闭幕的中央农村工作会议，全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神，分析当前“三农”工作面临的形势，对做好明年“三农”工作作出重要部署。" data-title="持续筑牢农业农村发展基础" data-date="12-19 22:12" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-19 22:12</span>
+          <span class="news-item-title">持续筑牢农业农村发展基础</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-19/10751773.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="【本期导读】" data-title="【讲习所·中国与世界】直面世界经济增长之困 习近平主席开出中国良方" data-date="12-19 21:33" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-19 21:33</span>
+          <span class="news-item-title">【讲习所·中国与世界】直面世界经济增长之困 习近平主席开出中国良方</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-19/10751776.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="据日本方面18日消息，日本首相高市早苗计划将负责首相及政策宣传的内阁广报室的2027财年预算提高至61亿日元(约合人民币2.53亿元)，这一数字将近2026财年预算的9倍。此举引发日本舆论的质疑与批评。" data-title="高市政府公关预算暴增引发日本舆论批评" data-date="12-19 20:52" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -450,60 +462,6 @@ title: 股票财经
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
           <span class="news-item-date">12-19 20:51</span>
           <span class="news-item-title">第十二届国家传播战略高峰论坛在京举行 《寰球民意指数（2026）》报告正式发布</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-19/10751577.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月19日电 (金志成 李百加)大江论坛·第九届两岸青年成长创业论坛18日在北京举行。近20名台湾青年与会，就青年如何在发展中开创民生经济文化福祉作交流研讨。" data-title="台青聚大江论坛：发挥所长 顺势而为" data-date="12-19 14:30" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-19 14:30</span>
-          <span class="news-item-title">台青聚大江论坛：发挥所长 顺势而为</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-19/10751561.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社北京12月19日电 (记者 李百加)两岸多位专家近日接受中新社采访时指出，2026年，台商台企借新质生产力发展机遇推进转型升级。两岸经贸融合呈现流量向好、增量拓展、红利释放并行的发展态势。" data-title="专家“复盘”2026年两岸经贸：流量向好、增量拓展、红利释放" data-date="12-19 13:56" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-19 13:56</span>
-          <span class="news-item-title">专家“复盘”2026年两岸经贸：流量向好、增量拓展、红利释放</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-19/10751558.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月19日电 由海峡经济科技合作中心与北京市台办共同主办的“潮起两岸 智慧康养”两岸智慧康养产业对接会近日在北京举办。相关部门、专家学者、企业代表及台湾65名医疗康养领域业者等共约110人参会。" data-title="“潮起两岸 智慧康养”两岸智慧康养产业对接会在北京举办" data-date="12-19 13:40" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-19 13:40</span>
-          <span class="news-item-title">“潮起两岸 智慧康养”两岸智慧康养产业对接会在北京举办</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-19/10751513.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="2026年中央经济工作会议在部署明年经济工作重点任务时，把“统筹近中远期问题”列为需要把握好的六个重大问题之一。近中远期问题各有侧重，会议将其作为一个整体来谋划，不仅仅是一项工作部署，还是党领导经济工作的方法论和推进中国式现代化的战略考量。" data-title="中央经济工作会议为何强调“统筹近中远期问题”" data-date="12-19 12:46" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-19 12:46</span>
-          <span class="news-item-title">中央经济工作会议为何强调“统筹近中远期问题”</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-19/10751529.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社圣保罗12月18日电 (记者 林春茵)继本月首次在中国债券市场发行45亿元人民币主权熊猫债后，巴西拟于2027年继续在华发行债券。" data-title="巴西将再赴华发行人民币债券" data-date="12-19 12:10" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-19 12:10</span>
-          <span class="news-item-title">巴西将再赴华发行人民币债券</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-19/10751507.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="国际在线报道(记者 石丽敏)：“这是我在北京学到的最重要的一课：单靠文字不足以认识一个国家，你必须亲自去体验它。”12月18日，摩洛哥网红博主苏子安在结束为期四天的北京之行时，用这句话总结了自己的参访感受。12月15日至18日，他随“全球南方Z世代看北京”网络国际传播活动走访了北京的历史文化地标、科创企业、国潮街区等，并用镜头记录下所见所感。" data-title="“单靠文字不足以认识一个国家！”摩洛哥网红博主苏子安在北京看见多元鲜活的中国" data-date="12-19 10:55" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-19 10:55</span>
-          <span class="news-item-title">“单靠文字不足以认识一个国家！”摩洛哥网红博主苏子安在北京看见多元鲜活的中国</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/044/340.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 18 日消息，据西班牙 IE 大学 17 日发布的《2026 年欧洲科技洞察》（European Tech Insights Report 2026）报告，92% 的欧洲受访者认为应主动放缓 AI 发展速度，先落地社会层面的保护措施；仅 8% 认为不应为保护措施牺牲发展速度。该报告由 IE 大学变革治理中心发布。调查于 2026 年 10 月开展，覆盖爱沙尼亚、法国、德国、意大利、荷兰、波兰、罗马尼亚、西班牙、瑞典、英国共 10 个欧洲国家，回收 3000 多份成年受访者样本，样本按年龄、性别、地区和教育水平做全国代表性抽样。报告披露的 AI 相关结论如下：90% 受访者认为当前 AI 投资热潮存在金融泡沫风险；76% 认为 AI 除少数具体场景外，尚未证明有意义的经济价" data-title="调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度" data-date="12-18 23:13" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-18 23:13</span>
-          <span class="news-item-title">调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/517984.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一" data-title="创造奇迹！腾势Z量产电车纽北圈速第一" data-date="12-18 22:40" data-source="量子位">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-18 22:40</span>
-          <span class="news-item-title">创造奇迹！腾势Z量产电车纽北圈速第一</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-18/10751434.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="问：12月18日，日本政府通过新版“安保三文件”(《国家安全保障战略》《国家防卫战略》《防卫力整备计划》)，提出未来5年防卫预算增加54%，2031年防卫相关经费占GDP的3%，发展中远程进攻性武器、加强持续作战能力、寻求强化“延伸威慑”等。文件并继续将中国称作“最大战略挑战”。请问中方有何评论？" data-title="外交部发言人就日本政府通过新版“安保三文件”答记者问" data-date="12-18 22:34" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-18 22:34</span>
-          <span class="news-item-title">外交部发言人就日本政府通过新版“安保三文件”答记者问</span>
         </a>
   </div>
 </div>
@@ -518,4 +476,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-19 21:28（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-20 01:13（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
