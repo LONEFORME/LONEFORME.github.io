@@ -437,8 +437,50 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">7 条精选资讯</span>
+      <span class="news-category-count">11 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-20/10752106.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="总台《财经调查》栏目接到群众反映，在个别地区的二手农机市场，一些不法商家通过借户申领、虚购报补、违规倒卖等行为，套取国家的惠农补贴资金。" data-title="30万元拖拉机只卖19.8万元 跨省倒卖套取惠农补贴被曝光" data-date="12-20 20:45" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-20 20:45</span>
+          <span class="news-item-title">30万元拖拉机只卖19.8万元 跨省倒卖套取惠农补贴被曝光</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-20/10752099.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="【本期导读】" data-title="【讲习所·中国与世界】习近平：推动经济持续向新向优向好发展" data-date="12-20 20:34" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-20 20:34</span>
+          <span class="news-item-title">【讲习所·中国与世界】习近平：推动经济持续向新向优向好发展</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-20/10752094.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="丨热解读丨“二十国集团成员都是国际和地区重要力量，应该展现应有担当，为世界经济谋增长，为全球治理谋动力，为各国人民谋福祉。”" data-title="热解读 | G20谋发展：中国方案回应全球南方共同关切" data-date="12-20 20:32" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-20 20:32</span>
+          <span class="news-item-title">热解读 | G20谋发展：中国方案回应全球南方共同关切</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-20/10752092.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="12月13日至16日，习近平主席应邀赴美国迈阿密出席二十国集团领导人第二十一次峰会。其间，习近平主席密集出席一系列重要多双边活动，把脉世界经济，促进大国互动，共商全球治理，共谋发展合作，充分彰显以人类前途为怀、以人民福祉为念的世界级领袖担当。" data-title="近镜头｜共商全球治理 共谋发展合作" data-date="12-20 20:29" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-20 20:29</span>
+          <span class="news-item-title">近镜头｜共商全球治理 共谋发展合作</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-20/10752057.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="近日，按照工业和信息化部6G创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6G工业场景技术试验，探索新一代通信网在工业领域的应用方向。" data-title="6G工业场景技术试验在湖北武汉启动" data-date="12-20 18:56" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-20 18:56</span>
+          <span class="news-item-title">6G工业场景技术试验在湖北武汉启动</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-20/10752009.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社金边12月20日电 (张安琪 杨强)“我们想把更多产品推向世界，单靠大米做不到这一点，所以才有了米饼、三角脆等健康零食。”柬埔寨IBIS大米公司首席运营官布赖恩·莫里森在第19届柬埔寨贸易博览会上对记者说。" data-title="“柬埔寨制造”出海谋求新身价" data-date="12-20 17:27" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-20 17:27</span>
+          <span class="news-item-title">“柬埔寨制造”出海谋求新身价</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="美国商务部周五（12月18日）宣布，在其出口管制清单上新增47个企业及个人，多个台湾实体罕见入列。" data-title="美国扩大出口管制清单  台湾实体罕见入列" data-date="12-20 16:14" data-source="BBC">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-20 16:14</span>
+          <span class="news-item-title">美国扩大出口管制清单  台湾实体罕见入列</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-20/10751940.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社马尼拉12月20日电 (记者 周璟)菲律宾大气地球物理天文局发布预警称，20日菲律宾大部分地区高温指数达到33至41摄氏度，处于“高度警戒级”，提醒公众注意防范高温天气。" data-title="菲律宾大部分地区高温指数达33至41摄氏度  气象部门提醒防暑" data-date="12-20 15:09" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -463,24 +505,6 @@ title: 股票财经
           <span class="news-item-date">12-19 22:12</span>
           <span class="news-item-title">持续筑牢农业农村发展基础</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-19/10751773.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="【本期导读】" data-title="【讲习所·中国与世界】直面世界经济增长之困 习近平主席开出中国良方" data-date="12-19 21:33" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-19 21:33</span>
-          <span class="news-item-title">【讲习所·中国与世界】直面世界经济增长之困 习近平主席开出中国良方</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-19/10751776.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="据日本方面18日消息，日本首相高市早苗计划将负责首相及政策宣传的内阁广报室的2027财年预算提高至61亿日元(约合人民币2.53亿元)，这一数字将近2026财年预算的9倍。此举引发日本舆论的质疑与批评。" data-title="高市政府公关预算暴增引发日本舆论批评" data-date="12-19 20:52" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-19 20:52</span>
-          <span class="news-item-title">高市政府公关预算暴增引发日本舆论批评</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-19/10751765.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月19日电 (记者 柳棽 孟湘君)12月19日，由教育部大数据与国家传播战略实验室主办，华中科技大学新闻与信息传播学院、华中科技大学国家传播战略研究院、中央民族大学新闻与传播学院协办的第十二届国家传播战略高峰论坛于北京召开。" data-title="第十二届国家传播战略高峰论坛在京举行 《寰球民意指数（2026）》报告正式发布" data-date="12-19 20:51" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-19 20:51</span>
-          <span class="news-item-title">第十二届国家传播战略高峰论坛在京举行 《寰球民意指数（2026）》报告正式发布</span>
-        </a>
   </div>
 </div>
 
@@ -494,4 +518,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-20 15:15（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-20 21:38（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
