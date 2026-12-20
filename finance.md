@@ -437,8 +437,20 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">11 条精选资讯</span>
+      <span class="news-category-count">10 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/044/838.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 20 日消息，工信部 12 月 16 日公布减免车辆购置税的新能源汽车车型目录（第三十八批），其中出现了新款小米 SU7 Ultra 的身影。目录显示该车型搭载了 93.7kWh 电池包，纯电续航申报了 475km、506km、530km、555km、616km、630km 多个版本，整车整备质量 2380kg 或 2375kg。在此之前，该车已经出现在工信部发布第 414 批《道路机动车辆生产企业及产品公告》新产品公示。车长区间为 5086mm - 5315mm，车宽为 1970mm 或 2014mm，车高为 1465mm 或 1509mm，轴距固定为 3000mm。IT之家注意到，该车采用三电机四驱布局，前电机峰值功率 288kW，左右后电机峰值功率均为 425kW，" data-title="新款小米 SU7 Ultra 动力信息曝光：最大续航 630km，综合功率 1138kW" data-date="12-20 23:02" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-20 23:02</span>
+          <span class="news-item-title">新款小米 SU7 Ultra 动力信息曝光：最大续航 630km，综合功率 1138kW</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/044/837.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 20 日消息，Firesprite 工作室本周（12 月 17 日）宣布，惊悚游戏《直到黎明 2》已经开发完成，进入压盘阶段。IT之家了解到，《直到黎明 2》将于 2027 年 1 月 28 日发售，独占 PS5 平台，港服 PS Store 商店预售价 278 港元（IT之家注：现汇率约合 238.2 元人民币）起。本作是 2015 年经典游戏《直到黎明》的续作，主打独立故事线，带来全新角色阵容，呈现充满悬疑、情感的现代恐怖体验。剧情方面，本作将以名为 Dead True 的灵异探险团队展开。他们前往神秘的昭岛探索超自然事件。岛屿表面看似风景优美，却隐藏着延续数百年的黑暗秘密和危险存在。此外，本作采用多角色叙事手法，玩家将在游戏中扮演 Dead True 团队的不同成员" data-title="PS5 独占惊悚游戏《直到黎明 2》开发完成进厂压盘，2027 年 1 月 28 日发售" data-date="12-20 22:57" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-20 22:57</span>
+          <span class="news-item-title">PS5 独占惊悚游戏《直到黎明 2》开发完成进厂压盘，2027 年 1 月 28 日发售</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-20/10752106.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="总台《财经调查》栏目接到群众反映，在个别地区的二手农机市场，一些不法商家通过借户申领、虚购报补、违规倒卖等行为，套取国家的惠农补贴资金。" data-title="30万元拖拉机只卖19.8万元 跨省倒卖套取惠农补贴被曝光" data-date="12-20 20:45" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -487,24 +499,6 @@ title: 股票财经
           <span class="news-item-date">12-20 15:09</span>
           <span class="news-item-title">菲律宾大部分地区高温指数达33至41摄氏度  气象部门提醒防暑</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/044/717.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 20 日消息，据证券时报报道，在 NIO DAY 2026 媒体沟通会上，蔚来李斌回应“智驾收费”话题。李斌认为，这个问题本身是一种商业决策；智驾收费是否包含在车价内，是不同的商业取舍。就像去电信运营商开户手机卡，按需使用可能是更好的方式。这种模式可以让车企的研发团队和后续维护更有保障。IT之家注意到，李斌此前曾透露：“现在我们的（智能辅助驾驶）付费订阅率我还是比较满意的，主要是来自二手车的用户，因为新车主目前都还在免费期。我认为 AD（智能辅助驾驶）的订阅是非常有必要的商业方式，AD 不停地需要维护、需要迭代，越往后要花的钱越多的。”李斌强调：“如果没有一个可持续的商业模式去支持这件事情，我认为这些承诺是假的，因为到最后要花好多钱，而且越往后，你的分支越多，对用户的责任" data-title="蔚来李斌谈“智驾收费”：本质是一种商业决策和取舍，这种模式可以让车企研发团队和后续维护更有保障" data-date="12-20 14:50" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-20 14:50</span>
-          <span class="news-item-title">蔚来李斌谈“智驾收费”：本质是一种商业决策和取舍，这种模式可以让车企研发团队和后续维护更有保障</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-20/10751922.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月20日电 (陈昊星)中国新闻社19日在北京举办“国是论坛：2026年会”。中国区域经济学会副会长、中国社会科学院工业经济研究所研究员陈耀表示，民营经济发展环境“向优而进”，需要政府和企业双方共同发力。" data-title="陈耀：民营经济发展环境“向优而进”需政府企业双向发力" data-date="12-20 13:21" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-20 13:21</span>
-          <span class="news-item-title">陈耀：民营经济发展环境“向优而进”需政府企业双向发力</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-19/10751804.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="刚刚闭幕的中央农村工作会议，全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神，分析当前“三农”工作面临的形势，对做好明年“三农”工作作出重要部署。" data-title="持续筑牢农业农村发展基础" data-date="12-19 22:12" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-19 22:12</span>
-          <span class="news-item-title">持续筑牢农业农村发展基础</span>
-        </a>
   </div>
 </div>
 
@@ -518,4 +512,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-20 21:38（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-21 01:25（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
