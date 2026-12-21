@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">3,629.81</span>
-      <span class="ticker-change up">▲ +0.28%</span>
+      <span class="ticker-price ticker-up">3,624.26</span>
+      <span class="ticker-change up">▲ +0.12%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-21 13:16:02（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-21 15:35:57（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">10,836.44</span>
-      <span class="ticker-change up">▲ +1.06%</span>
+      <span class="ticker-price ticker-up">10,833.03</span>
+      <span class="ticker-change up">▲ +1.03%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-21 13:16:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-21 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">2,366.07</span>
-      <span class="ticker-change up">▲ +1.18%</span>
+      <span class="ticker-price ticker-up">2,365.32</span>
+      <span class="ticker-change up">▲ +1.15%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-21 13:16:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-21 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">1,338.14</span>
-      <span class="ticker-change down">▼ -0.43%</span>
+      <span class="ticker-price ticker-down">1,329.98</span>
+      <span class="ticker-change down">▼ -1.04%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-21 13:16:06（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-21 15:35:39（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">3,654.23</span>
-      <span class="ticker-change up">▲ +2.86%</span>
+      <span class="ticker-price ticker-up">3,644.30</span>
+      <span class="ticker-change up">▲ +2.58%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.7117</span>
+      <span class="ticker-price ticker-up">6.7129</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 13:16:02（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 16:00:54（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,663.71 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +5.69 (+0.16%)</span>
+      <span class="ticker-price ticker-down">$3,647.81 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -10.21 (-0.28%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 13:16:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 16:00:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥791.22 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -1.46 (-0.18%)</span>
+      <span class="ticker-price ticker-down">¥789.37 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -3.31 (-0.42%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 13:15:58（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 15:30:00（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">22,201.26</span>
-      <span class="ticker-change up">▲ +0.88%</span>
+      <span class="ticker-price ticker-up">22,213.42</span>
+      <span class="ticker-change up">▲ +0.94%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$88.31 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +0.51 (+0.58%)</span>
+      <span class="ticker-price ticker-down">$87.56 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -0.24 (-0.27%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 13:16:06（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 16:01:07（非实时）</div>
   </div>
 </div>
 
@@ -437,8 +437,44 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">10 条精选资讯</span>
+      <span class="news-category-count">15 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-21/10752376.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月21日电 据应急管理部微信公众号消息，为进一步推动各地区、有关部门、企业单位和社会公众深刻认识化工非法生产的严重危害性和“打非”工作的严峻复杂性，举一反三提升社会安全意识，保持严查严治高压态势，认真做好岁末年初安全生产工作，切实保护人民群众生命安全，应急管理部近日公布3起化工非法生产典型案例。" data-title="应急管理部公布2026年第四批化工非法生产典型案例" data-date="12-21 15:49" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-21 15:49</span>
+          <span class="news-item-title">应急管理部公布2026年第四批化工非法生产典型案例</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-21/10752365.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="央视网消息(新闻联播)：习近平总书记指出，要把海南自由贸易港打造成为引领我国新时代对外开放的重要门户。锚定这个目标，海南自由贸易港科学有序推进全岛封关运作，让政策红利持续释放，高水平对外开放迈出坚实步伐。" data-title="【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放" data-date="12-21 15:47" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-21 15:47</span>
+          <span class="news-item-title">【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-21/10752360.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="10年前，杭州G20峰会，习近平主席期待二十国集团勇做世界经济的弄潮儿。10年后，迈阿密G20峰会，习近平主席把脉世界经济，促进大国互动，共商全球治理，共谋发展合作，提出了一系列新的中国倡议、中国主张，充分彰显了以人类前途为怀、以人民福祉为念的世界级领袖担当。一个勇立时代潮头的中国，将同各方一道，扬帆驶向世界经济共同繁荣发展的壮阔航程。" data-title="微视频｜勇立潮头共扬帆" data-date="12-21 15:46" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-21 15:46</span>
+          <span class="news-item-title">微视频｜勇立潮头共扬帆</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/045/075.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 21 日消息，据外媒 Not a Tesla App 当地时间 12 月 20 日报道，特斯拉正在推送 4.64.0 版手机应用，新增对 Cybercab 的支持，包括车辆 3D 模型以及一整套面向私人车主的控制功能。这意味着，首批 Cybercab 正式交付后，私人车主可以直接通过特斯拉主应用管理车辆，无需使用专门的 Robotaxi 应用。今年 11 月，特斯拉以邀请制的方式向个人消费者开放 Cybercab 订购，售价为 29,990 美元（IT之家注：现汇率约合 20.1 万元人民币），预计于今年 12 月开始交付。按照这一时间表，留给特斯拉交付首辆私人 Cybercab 的时间已不足两周。“反向召唤”功能终于来了尽管特斯拉并未将这项功能命名为“Banish”（反" data-title="特斯拉 App 新增 Cybercab 支持，车主下车后可让车辆自行找车位、充电后开回家" data-date="12-21 15:19" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-21 15:19</span>
+          <span class="news-item-title">特斯拉 App 新增 Cybercab 支持，车主下车后可让车辆自行找车位、充电后开回家</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/045/063.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 21 日消息，Khadas 今日启动 Mind Pro 迷你主机高配预售。其包含英特尔酷睿 Ultra X9 处理器 388H、96GB LPDDR5X-9600 内存、2TB M.2 PCIe Gen4 SSD 存储，预售价 28,499 元。作为参考，该配置在本月初的海外预售价为 3,799 美元（IT之家注：现汇率约合 25,485 元人民币）；Mind Pro 的英特尔酷睿 Ultra X7 处理器 358H + 64GB LPDDR5X-8533 + 2TB 配置国行当前标价 19,999 元。Khadas Mind Pro 迷你主机三维 146×105×28 (mm)，质量 562g，内置 7.98Wh 电池，支持 65W 性能释放。其配备 PCIe Gen5" data-title="Khadas Mind Pro 迷你主机 388H + 96GB 版国行预售，到手价 28499 元" data-date="12-21 15:16" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-21 15:16</span>
+          <span class="news-item-title">Khadas Mind Pro 迷你主机 388H + 96GB 版国行预售，到手价 28499 元</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-21/10752335.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网台州12月21日电(周健)冬日东海，寒风凛冽。浙江台州近海之上，“垦荒一号”养殖平台人影忙碌。曾经，这片海域野生大黄鱼近乎绝迹；而今，管护人员耕海牧渔，一尾尾金黄的大黄鱼，游出一条蓬勃的金色产业链。" data-title="东海之滨七十载，垦荒精神如何滋养一座城？" data-date="12-21 14:30" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-21 14:30</span>
+          <span class="news-item-title">东海之滨七十载，垦荒精神如何滋养一座城？</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/044/838.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 20 日消息，工信部 12 月 16 日公布减免车辆购置税的新能源汽车车型目录（第三十八批），其中出现了新款小米 SU7 Ultra 的身影。目录显示该车型搭载了 93.7kWh 电池包，纯电续航申报了 475km、506km、530km、555km、616km、630km 多个版本，整车整备质量 2380kg 或 2375kg。在此之前，该车已经出现在工信部发布第 414 批《道路机动车辆生产企业及产品公告》新产品公示。车长区间为 5086mm - 5315mm，车宽为 1970mm 或 2014mm，车高为 1465mm 或 1509mm，轴距固定为 3000mm。IT之家注意到，该车采用三电机四驱布局，前电机峰值功率 288kW，左右后电机峰值功率均为 425kW，" data-title="新款小米 SU7 Ultra 动力信息曝光：最大续航 630km，综合功率 1138kW" data-date="12-20 23:02" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -493,12 +529,6 @@ title: 股票财经
           <span class="news-item-date">12-20 16:14</span>
           <span class="news-item-title">美国扩大出口管制清单  台湾实体罕见入列</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-20/10751940.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社马尼拉12月20日电 (记者 周璟)菲律宾大气地球物理天文局发布预警称，20日菲律宾大部分地区高温指数达到33至41摄氏度，处于“高度警戒级”，提醒公众注意防范高温天气。" data-title="菲律宾大部分地区高温指数达33至41摄氏度  气象部门提醒防暑" data-date="12-20 15:09" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-20 15:09</span>
-          <span class="news-item-title">菲律宾大部分地区高温指数达33至41摄氏度  气象部门提醒防暑</span>
-        </a>
   </div>
 </div>
 
@@ -512,4 +542,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-21 01:25（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-21 15:59（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
