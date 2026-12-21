@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">27,766.63</span>
-      <span class="ticker-change down">▼ -0.22%</span>
+      <span class="ticker-price ticker-up">27,897.92</span>
+      <span class="ticker-change up">▲ +0.26%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-22 01:04:41（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-22 05:12:29（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">6.7102</span>
+      <span class="ticker-price ticker-down">6.7094</span>
       <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 01:04:31（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 05:12:26（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,625.72 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -32.30 (-0.88%)</span>
+      <span class="ticker-price ticker-down">$3,618.98 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -39.04 (-1.07%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 01:04:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 05:12:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥784.07 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -5.09 (-0.64%)</span>
+      <span class="ticker-price ticker-down">¥783.00 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -6.16 (-0.78%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 01:03:31（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:29:49（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$87.91 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +0.11 (+0.12%)</span>
+      <span class="ticker-price ticker-up">$88.69 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +0.89 (+1.02%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 01:04:45（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 05:12:18（非实时）</div>
   </div>
 </div>
 
@@ -437,8 +437,20 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">7 条精选资讯</span>
+      <span class="news-category-count">9 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children." data-title="Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children" data-date="12-22 05:06" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-22 05:06</span>
+          <span class="news-item-title">Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children</span>
+        </a>
+        <a class="news-item" href="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/" target="_blank" rel="noopener" data-cat="caijing" data-summary="The company says the since-deleted Google Cloud post was framed too broadly and didn&#39;t reflect its Search team&#39;s official guidance." data-title="Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines" data-date="12-22 04:14" data-source="TechCrunch">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-22 04:14</span>
+          <span class="news-item-title">Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/045/414.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 21 日消息，据科技媒体 TechCrunch 今天报道，美国电信运营商 AT&amp;T 将向 43 个州支付 5,900 万美元（IT之家注：现汇率约合 3.96 亿元人民币），就其未能妥善保护客户数据的指控达成和解。纽约州总检察长利蒂希娅 · 詹姆斯表示，纽约州联合美国其他 42 个州与 AT&amp;T 达成和解协议。该事件源于某黑客 2024 年在网上公布大量混淆处理的 AT&amp;T 数据，涉及约 7300 万名现有和曾经的客户，并包含 3900 万个 SSN（社会安全号码）、姓名、家庭住址、出生日期等。AT&amp;T 最初否认这些数据与公司有关联，直至安全研究人员成功还原混淆处理的数据，证实相关信息属于 AT&amp;T 客户。同年 7 月，AT&amp;T 又披露了另一起独立的数据泄露事件。黑客从该" data-title="两起数据泄露事件波及上亿用户，美国电信巨头 AT&amp;T 同意支付 5900 万美元与 43 个州和解" data-date="12-21 23:41" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -494,4 +506,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-22 01:02（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-22 05:11（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
