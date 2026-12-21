@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">27,774.21</span>
-      <span class="ticker-change down">▼ -0.19%</span>
+      <span class="ticker-price ticker-down">27,766.63</span>
+      <span class="ticker-change down">▼ -0.22%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-21 22:54:58（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-22 01:04:41（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">6.7083</span>
+      <span class="ticker-price ticker-down">6.7102</span>
       <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 22:54:52（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 01:04:31（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,626.13 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -31.89 (-0.87%)</span>
+      <span class="ticker-price ticker-down">$3,625.72 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -32.30 (-0.88%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 22:54:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 01:04:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥783.80 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -5.36 (-0.68%)</span>
+      <span class="ticker-price ticker-down">¥784.07 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -5.09 (-0.64%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 22:54:49（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 01:03:31（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$88.56 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +0.76 (+0.87%)</span>
+      <span class="ticker-price ticker-up">$87.91 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +0.11 (+0.12%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 22:55:04（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 01:04:45（非实时）</div>
   </div>
 </div>
 
@@ -437,97 +437,49 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">15 条精选资讯</span>
+      <span class="news-category-count">7 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-21/10752376.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月21日电 据应急管理部微信公众号消息，为进一步推动各地区、有关部门、企业单位和社会公众深刻认识化工非法生产的严重危害性和“打非”工作的严峻复杂性，举一反三提升社会安全意识，保持严查严治高压态势，认真做好岁末年初安全生产工作，切实保护人民群众生命安全，应急管理部近日公布3起化工非法生产典型案例。" data-title="应急管理部公布2026年第四批化工非法生产典型案例" data-date="12-21 15:49" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-21 15:49</span>
-          <span class="news-item-title">应急管理部公布2026年第四批化工非法生产典型案例</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-21/10752365.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="央视网消息(新闻联播)：习近平总书记指出，要把海南自由贸易港打造成为引领我国新时代对外开放的重要门户。锚定这个目标，海南自由贸易港科学有序推进全岛封关运作，让政策红利持续释放，高水平对外开放迈出坚实步伐。" data-title="【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放" data-date="12-21 15:47" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-21 15:47</span>
-          <span class="news-item-title">【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-21/10752360.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="10年前，杭州G20峰会，习近平主席期待二十国集团勇做世界经济的弄潮儿。10年后，迈阿密G20峰会，习近平主席把脉世界经济，促进大国互动，共商全球治理，共谋发展合作，提出了一系列新的中国倡议、中国主张，充分彰显了以人类前途为怀、以人民福祉为念的世界级领袖担当。一个勇立时代潮头的中国，将同各方一道，扬帆驶向世界经济共同繁荣发展的壮阔航程。" data-title="微视频｜勇立潮头共扬帆" data-date="12-21 15:46" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-21 15:46</span>
-          <span class="news-item-title">微视频｜勇立潮头共扬帆</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/045/075.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 21 日消息，据外媒 Not a Tesla App 当地时间 12 月 20 日报道，特斯拉正在推送 4.64.0 版手机应用，新增对 Cybercab 的支持，包括车辆 3D 模型以及一整套面向私人车主的控制功能。这意味着，首批 Cybercab 正式交付后，私人车主可以直接通过特斯拉主应用管理车辆，无需使用专门的 Robotaxi 应用。今年 11 月，特斯拉以邀请制的方式向个人消费者开放 Cybercab 订购，售价为 29,990 美元（IT之家注：现汇率约合 20.1 万元人民币），预计于今年 12 月开始交付。按照这一时间表，留给特斯拉交付首辆私人 Cybercab 的时间已不足两周。“反向召唤”功能终于来了尽管特斯拉并未将这项功能命名为“Banish”（反" data-title="特斯拉 App 新增 Cybercab 支持，车主下车后可让车辆自行找车位、充电后开回家" data-date="12-21 15:19" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/045/414.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 21 日消息，据科技媒体 TechCrunch 今天报道，美国电信运营商 AT&amp;T 将向 43 个州支付 5,900 万美元（IT之家注：现汇率约合 3.96 亿元人民币），就其未能妥善保护客户数据的指控达成和解。纽约州总检察长利蒂希娅 · 詹姆斯表示，纽约州联合美国其他 42 个州与 AT&amp;T 达成和解协议。该事件源于某黑客 2024 年在网上公布大量混淆处理的 AT&amp;T 数据，涉及约 7300 万名现有和曾经的客户，并包含 3900 万个 SSN（社会安全号码）、姓名、家庭住址、出生日期等。AT&amp;T 最初否认这些数据与公司有关联，直至安全研究人员成功还原混淆处理的数据，证实相关信息属于 AT&amp;T 客户。同年 7 月，AT&amp;T 又披露了另一起独立的数据泄露事件。黑客从该" data-title="两起数据泄露事件波及上亿用户，美国电信巨头 AT&amp;T 同意支付 5900 万美元与 43 个州和解" data-date="12-21 23:41" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-21 15:19</span>
-          <span class="news-item-title">特斯拉 App 新增 Cybercab 支持，车主下车后可让车辆自行找车位、充电后开回家</span>
+          <span class="news-item-date">12-21 23:41</span>
+          <span class="news-item-title">两起数据泄露事件波及上亿用户，美国电信巨头 AT&T 同意支付 5900 万美元与 43 个州和解</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/045/063.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 21 日消息，Khadas 今日启动 Mind Pro 迷你主机高配预售。其包含英特尔酷睿 Ultra X9 处理器 388H、96GB LPDDR5X-9600 内存、2TB M.2 PCIe Gen4 SSD 存储，预售价 28,499 元。作为参考，该配置在本月初的海外预售价为 3,799 美元（IT之家注：现汇率约合 25,485 元人民币）；Mind Pro 的英特尔酷睿 Ultra X7 处理器 358H + 64GB LPDDR5X-8533 + 2TB 配置国行当前标价 19,999 元。Khadas Mind Pro 迷你主机三维 146×105×28 (mm)，质量 562g，内置 7.98Wh 电池，支持 65W 性能释放。其配备 PCIe Gen5" data-title="Khadas Mind Pro 迷你主机 388H + 96GB 版国行预售，到手价 28499 元" data-date="12-21 15:16" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/045/412.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 21 日消息，据美国《商业内幕》（Business Insider）12 月 21 日深度报道，在甲骨文从企业软件转向 AI 数据中心业务的过程中，部分高层目标将员工总数削减至 10 万人以下；联席 CEO Clay Magouyrk 多次向管理层表示，云计算业务 500 人甚至更少即可运营。甲骨文拒绝就报道内容置评。据报道，截至 2026 年 5 月 31 日，甲骨文全职员工约 14.1 万人，上一财年已减少约 2.1 万人（降幅 13%）；按 10 万人以下目标测算，还需减员逾 4.1 万人。2026 年 9 月，甲骨文启动新一轮裁员，以降低薪酬成本、抵消部分基础设施开支。报道援引匿名知情人士回忆称，2024 年转型初期，几名高管曾在会议室交流通宵与每周长达 100" data-title="甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下" data-date="12-21 23:27" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-21 15:16</span>
-          <span class="news-item-title">Khadas Mind Pro 迷你主机 388H + 96GB 版国行预售，到手价 28499 元</span>
+          <span class="news-item-date">12-21 23:27</span>
+          <span class="news-item-title">甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-21/10752335.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网台州12月21日电(周健)冬日东海，寒风凛冽。浙江台州近海之上，“垦荒一号”养殖平台人影忙碌。曾经，这片海域野生大黄鱼近乎绝迹；而今，管护人员耕海牧渔，一尾尾金黄的大黄鱼，游出一条蓬勃的金色产业链。" data-title="东海之滨七十载，垦荒精神如何滋养一座城？" data-date="12-21 14:30" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-21 14:30</span>
-          <span class="news-item-title">东海之滨七十载，垦荒精神如何滋养一座城？</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/044/838.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 20 日消息，工信部 12 月 16 日公布减免车辆购置税的新能源汽车车型目录（第三十八批），其中出现了新款小米 SU7 Ultra 的身影。目录显示该车型搭载了 93.7kWh 电池包，纯电续航申报了 475km、506km、530km、555km、616km、630km 多个版本，整车整备质量 2380kg 或 2375kg。在此之前，该车已经出现在工信部发布第 414 批《道路机动车辆生产企业及产品公告》新产品公示。车长区间为 5086mm - 5315mm，车宽为 1970mm 或 2014mm，车高为 1465mm 或 1509mm，轴距固定为 3000mm。IT之家注意到，该车采用三电机四驱布局，前电机峰值功率 288kW，左右后电机峰值功率均为 425kW，" data-title="新款小米 SU7 Ultra 动力信息曝光：最大续航 630km，综合功率 1138kW" data-date="12-20 23:02" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/045/409.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 21 日消息，消息人士 billbil-kun 今日在 Dealabs 平台发文，曝光 JBL Clip 6 便携式蓝牙音箱。该产品零售价预计为 74.99 欧元（IT之家注：现汇率约合 536.9 元人民币），提供七种配色可选。据介绍，这款音箱配备多功能挂扣，可以向机身后方折叠，用户可以将音箱挂在背包、腰带、背带、淋浴喷头或帐篷顶部，也可以将其夹在物体上，或者直接当作支架使用。规格方面，该产品的扬声器单元从 45mm 增大至 50.8mm，额定输出功率从 7W 提升至 9W，支持蓝牙 6.0，通过 IP68 防尘防水认证。新增氛围灯、智能均衡器模式、USB-C 无损音频播放等功能，电池容量为 1600mAh，续航可达 12 小时。此外，该产品还将支持 AirTouch" data-title="JBL Clip 6 蓝牙音箱曝光：自带挂扣可当支架使用" data-date="12-21 23:12" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-20 23:02</span>
-          <span class="news-item-title">新款小米 SU7 Ultra 动力信息曝光：最大续航 630km，综合功率 1138kW</span>
+          <span class="news-item-date">12-21 23:12</span>
+          <span class="news-item-title">JBL Clip 6 蓝牙音箱曝光：自带挂扣可当支架使用</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/044/837.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 20 日消息，Firesprite 工作室本周（12 月 17 日）宣布，惊悚游戏《直到黎明 2》已经开发完成，进入压盘阶段。IT之家了解到，《直到黎明 2》将于 2027 年 1 月 28 日发售，独占 PS5 平台，港服 PS Store 商店预售价 278 港元（IT之家注：现汇率约合 238.2 元人民币）起。本作是 2015 年经典游戏《直到黎明》的续作，主打独立故事线，带来全新角色阵容，呈现充满悬疑、情感的现代恐怖体验。剧情方面，本作将以名为 Dead True 的灵异探险团队展开。他们前往神秘的昭岛探索超自然事件。岛屿表面看似风景优美，却隐藏着延续数百年的黑暗秘密和危险存在。此外，本作采用多角色叙事手法，玩家将在游戏中扮演 Dead True 团队的不同成员" data-title="PS5 独占惊悚游戏《直到黎明 2》开发完成进厂压盘，2027 年 1 月 28 日发售" data-date="12-20 22:57" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-20 22:57</span>
-          <span class="news-item-title">PS5 独占惊悚游戏《直到黎明 2》开发完成进厂压盘，2027 年 1 月 28 日发售</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-20/10752106.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="总台《财经调查》栏目接到群众反映，在个别地区的二手农机市场，一些不法商家通过借户申领、虚购报补、违规倒卖等行为，套取国家的惠农补贴资金。" data-title="30万元拖拉机只卖19.8万元 跨省倒卖套取惠农补贴被曝光" data-date="12-20 20:45" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-21/10752646.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="海南热带海洋学院国际学院意大利籍教授周纳丹(Natan Colombo)12月18日在《中国日报》撰文称，海南自贸港封关首年成效丰硕，贸易效率、经济增长、企业竞争力和国际吸引力全面提升，彰显了高标准制度设计的有效性。" data-title="意大利学者：海南自贸港封关首年跑出加速度" data-date="12-21 22:58" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-20 20:45</span>
-          <span class="news-item-title">30万元拖拉机只卖19.8万元 跨省倒卖套取惠农补贴被曝光</span>
+          <span class="news-item-date">12-21 22:58</span>
+          <span class="news-item-title">意大利学者：海南自贸港封关首年跑出加速度</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-20/10752099.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="【本期导读】" data-title="【讲习所·中国与世界】习近平：推动经济持续向新向优向好发展" data-date="12-20 20:34" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-21/10752645.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="据《日本时报》12月21日报道称，中国的绿色产业不仅对中国经济增长做出贡献，也帮助其他国家实现减碳。" data-title="全球媒体聚焦 | 外媒：绿色产业不仅拉动中国经济增长更帮助其他国家减碳" data-date="12-21 22:56" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-20 20:34</span>
-          <span class="news-item-title">【讲习所·中国与世界】习近平：推动经济持续向新向优向好发展</span>
+          <span class="news-item-date">12-21 22:56</span>
+          <span class="news-item-title">全球媒体聚焦 | 外媒：绿色产业不仅拉动中国经济增长更帮助其他国家减碳</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-20/10752094.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="丨热解读丨“二十国集团成员都是国际和地区重要力量，应该展现应有担当，为世界经济谋增长，为全球治理谋动力，为各国人民谋福祉。”" data-title="热解读 | G20谋发展：中国方案回应全球南方共同关切" data-date="12-20 20:32" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-21/10752601.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网广州12月21日电 (记者 程景伟)中国共产党广东省第十三届委员会第十次全体会议暨省委经济工作会议21日在广州召开。广东省委书记黄坤明代表省委常委会作工作报告，广东省委副书记、省长孟凡利就经济工作作具体部署。" data-title="中共广东省委十三届十次全会暨省委经济工作会议召开" data-date="12-21 22:32" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-20 20:32</span>
-          <span class="news-item-title">热解读 | G20谋发展：中国方案回应全球南方共同关切</span>
+          <span class="news-item-date">12-21 22:32</span>
+          <span class="news-item-title">中共广东省委十三届十次全会暨省委经济工作会议召开</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-20/10752092.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="12月13日至16日，习近平主席应邀赴美国迈阿密出席二十国集团领导人第二十一次峰会。其间，习近平主席密集出席一系列重要多双边活动，把脉世界经济，促进大国互动，共商全球治理，共谋发展合作，充分彰显以人类前途为怀、以人民福祉为念的世界级领袖担当。" data-title="近镜头｜共商全球治理 共谋发展合作" data-date="12-20 20:29" data-source="中国新闻网">
+        <a class="news-item" href="https://www.tomshardware.com/pc-components/ssds/kioxia-to-buy-the-toshiba-business-that-assembles-its-data-center-ssds-as-ai-demand-grows-toshiba-keeps-hard-drives-and-aims-to-nearly-double-production-capacity" target="_blank" rel="noopener" data-cat="caijing" data-summary="铠侠将收购东芝在菲律宾的业务，该业务负责组装其数据中心和企业级固态硬盘。" data-title="Kioxia to buy Toshiba&#39;s Philippine enterprise SSD assembly business for an estimated $186 million+" data-date="12-21 22:00" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-20 20:29</span>
-          <span class="news-item-title">近镜头｜共商全球治理 共谋发展合作</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-20/10752057.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="近日，按照工业和信息化部6G创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6G工业场景技术试验，探索新一代通信网在工业领域的应用方向。" data-title="6G工业场景技术试验在湖北武汉启动" data-date="12-20 18:56" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-20 18:56</span>
-          <span class="news-item-title">6G工业场景技术试验在湖北武汉启动</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-20/10752009.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社金边12月20日电 (张安琪 杨强)“我们想把更多产品推向世界，单靠大米做不到这一点，所以才有了米饼、三角脆等健康零食。”柬埔寨IBIS大米公司首席运营官布赖恩·莫里森在第19届柬埔寨贸易博览会上对记者说。" data-title="“柬埔寨制造”出海谋求新身价" data-date="12-20 17:27" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-20 17:27</span>
-          <span class="news-item-title">“柬埔寨制造”出海谋求新身价</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="美国商务部周五（12月18日）宣布，在其出口管制清单上新增47个企业及个人，多个台湾实体罕见入列。" data-title="美国扩大出口管制清单  台湾实体罕见入列" data-date="12-20 16:14" data-source="BBC">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-20 16:14</span>
-          <span class="news-item-title">美国扩大出口管制清单  台湾实体罕见入列</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-21 22:00</span>
+          <span class="news-item-title">Kioxia to buy Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+</span>
         </a>
   </div>
 </div>
@@ -542,4 +494,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-21 15:59（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-22 01:02（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
