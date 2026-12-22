@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">27,375.31</span>
-      <span class="ticker-change down">▼ -1.87%</span>
+      <span class="ticker-price ticker-down">27,470.44</span>
+      <span class="ticker-change down">▼ -1.53%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-23 00:37:54（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-23 03:32:23（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.7113</span>
+      <span class="ticker-price ticker-up">6.7102</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 00:37:50（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 03:32:07（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,596.93 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -21.75 (-0.60%)</span>
+      <span class="ticker-price ticker-down">$3,594.06 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -24.62 (-0.68%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 00:37:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 03:32:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥777.50 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -0.48 (-0.06%)</span>
+      <span class="ticker-price ticker-down">¥775.50 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -2.48 (-0.32%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 00:38:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:07:15（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$91.30 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +2.71 (+3.06%)</span>
+      <span class="ticker-price ticker-up">$91.49 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +2.90 (+3.27%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 00:38:04（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 03:32:28（非实时）</div>
   </div>
 </div>
 
@@ -437,97 +437,37 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">15 条精选资讯</span>
+      <span class="news-category-count">5 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.ithome.com/1/045/984.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 22 日消息，TCL 于 12 月 17 日宣布将携多款全球首发产品亮相 CES 2027，参展主题为“AI for Real”。其中，最新款 115 英寸 SQD-Mini LED 电视将作为重点产品迎来全球首秀。根据 TCL 官方公告，此次参展产品涵盖电视、显示器、移动设备、家用电器和能源产品等多个品类。TCL 还将在名为“Screen Universe”的展示区域呈现最新款 NXTPAPER 产品，进一步展示其在显示技术及相关产品领域的布局。115 英寸 SQD-Mini LED 电视是此次参展的重点新品。TCL 将通过这款超大尺寸电视展示其在 Mini LED 显示技术和大屏产品领域的最新进展，具体配置、技术参数及上市信息尚未公布。TCL 表示，公司是全球第一的" data-title="TCL 公布 CES 2027 参展阵容，全球首发 115 英寸 SQD" data-date="12-22 23:03" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/045/992.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 22 日消息，今日，“2026 新能源汽车安全标准与信任共建研讨会”在北京举行，由新华社中国经济信息社主办。此次会议围绕新能源汽车安全标准、智能驾驶权责划分及动力电池全生命周期安全展开讨论，动力电池安全责任划分成为焦点议题。中国工程院院士陈清泉在会上指出，动力电池安全需要压实全链条责任，整车企业与电池企业要共同筑牢安全防线，打破责任壁垒。北京理工大学机械与车辆学院副教授刘鹏表示，现阶段动力电池的安全性和寿命已有很大提升，但使用过程中的退化和风险升高是必然。他认为，从责任角度，动力电池应遵循“谁定义、谁兜底”的原则。动力电池是新能源汽车的心脏，由车企做更多定义、电池厂配合车企深度协同做好生产制造，会让车企更有底气敢去兜底。“谁定义、谁兜底”指由主导产品定义的一方承担最终质量" data-title="专家倡议动力电池“谁定义、谁兜底”，车企应承担最终质量责任" data-date="12-22 23:33" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-22 23:03</span>
-          <span class="news-item-title">TCL 公布 CES 2027 参展阵容，全球首发 115 英寸 SQD</span>
+          <span class="news-item-date">12-22 23:33</span>
+          <span class="news-item-title">专家倡议动力电池“谁定义、谁兜底”，车企应承担最终质量责任</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-22/10753147.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网长治12月22日电 (记者 李庭耀)15次化疗、25次放疗……22日冬至，14岁的琪琪(化名)站在台上讲述曾经难熬的日子，山西民营企业振东集团向她伸出援手。当日，该集团第26届“冬助日”资助大会在山西长治上党区举行，本届共资助孤儿552人、残疾人516人、孤寡老人4168人、大病特困家庭837户，资助总额1962.57万元。" data-title="山西一民企“冬助日”资助1962.57万元 惠及孤儿、残疾人等困难群体" data-date="12-22 22:18" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-22/10753213.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="英国伯明翰大学商学院教授大卫·贝利12月22日在《中国日报》撰文称，美国禁止中国汽车进入本土市场可能带来短期保护作用，但从长远来看，封杀竞争不是推动产业发展的最好办法，应该通过提升电池技术、生产力与电动车行业创新能力来增强竞争力，以应对全球化挑战并推动工业强国建设。" data-title="英教授：“封杀”中国汽车只能拖慢美国产业升级" data-date="12-22 23:32" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-22 22:18</span>
-          <span class="news-item-title">山西一民企“冬助日”资助1962.57万元 惠及孤儿、残疾人等困难群体</span>
+          <span class="news-item-date">12-22 23:32</span>
+          <span class="news-item-title">英教授：“封杀”中国汽车只能拖慢美国产业升级</span>
         </a>
-        <a class="news-item" href="https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer" target="_blank" rel="noopener" data-cat="caijing" data-summary="Nintendo is capping off The Legend of Zelda&#39;s 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the […]" data-title="Hyrule comes to life in the first Legend of Zelda movie trailer" data-date="12-22 22:09" data-source="The Verge">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-22/10753210.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="日本政府12月18日召开内阁会议，正式通过新版《国家安全保障战略》《国家防卫战略》和《防卫力整备计划》(统称“安保三文件”)。新文件提出将防卫开支大幅提升至66.3万亿日元(约合2.75万亿元人民币)，并明确表示将研究是否引进核动力潜艇。日本政府加速推进“再军事化”的举动，在日本国内引发了各界人士的强烈批评与抗议。" data-title="新版“安保三文件”遭日本国内各界强烈批评与反对" data-date="12-22 23:21" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-22 23:21</span>
+          <span class="news-item-title">新版“安保三文件”遭日本国内各界强烈批评与反对</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit" target="_blank" rel="noopener" data-cat="caijing" data-summary="周一，美国联邦贸易委员会（FTC）与宾夕法尼亚州和犹他州联手对Roblox及其首席执行官大卫·巴斯祖基（David Baszucki）提起诉讼，指控其涉嫌从事欺诈性商业行为，在安全功能方面欺骗家长，以及未能保护儿童和青少年的个人信息。" data-title="FTC sues Roblox for allegedly misleading parents about child safety" data-date="12-22 23:19" data-source="The Verge">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-22 22:09</span>
-          <span class="news-item-title">Hyrule comes to life in the first Legend of Zelda movie trailer</span>
+          <span class="news-item-date">12-22 23:19</span>
+          <span class="news-item-title">FTC sues Roblox for allegedly misleading parents about child safety</span>
         </a>
-        <a class="news-item" href="https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy" target="_blank" rel="noopener" data-cat="caijing" data-summary="There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made […]" data-title="The Arc browser is dead. It’s also everywhere" data-date="12-22 21:00" data-source="The Verge">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-22 21:00</span>
-          <span class="news-item-title">The Arc browser is dead. It’s also everywhere</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/22/us/worcester-wreath-company-deaths-maine-federal-investigation.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="Three workers at a company that makes holiday wreaths, a big seasonal industry in Down East Maine, died during a respiratory virus outbreak in November." data-title="Federal Officials Investigate Maine Wreath Company After 3 Workers’ Deaths" data-date="12-22 18:02" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-22 18:02</span>
-          <span class="news-item-title">Federal Officials Investigate Maine Wreath Company After 3 Workers’ Deaths</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-22/10752928.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月22日电(记者 高萌)近年来，我国跨境电商新业态蓬勃发展，但一些不法分子利用跨境电商监管与税收优惠政策，通过伪造“三单”信息、“刷单”造假、伪报瞒报等手段实施走私违法活动，偷逃国家税款，破坏海关监管秩序和市场公平竞争环境。12月22日，最高人民法院、最高人民检察院、公安部、海关总署联合发布了一批打击跨境电商走私犯罪典型案例。" data-title="虚构订单走私货物超32亿元 一跨境电商平台被判罚金5亿元、12人获刑" data-date="12-22 16:01" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-22/10753209.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="簪花汉服、茶馆闲坐，老外如今来中国玩的是“地道”。今年上半年入境外国人2291.4万人次，同比增长20.4%。入境游为何如此火爆？一起破译政策、产业、文化背后的密码。" data-title="【国际3分钟】入境游为什么这么火？政策降门槛、产业强供给、文化留人心" data-date="12-22 23:17" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-22 16:01</span>
-          <span class="news-item-title">虚构订单走私货物超32亿元 一跨境电商平台被判罚金5亿元、12人获刑</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/045/752.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 22 日消息，乘联分会秘书长崔东树今日发文，称长期来看，中国汽车全球销量将站稳 5000 万辆以上规模，其中国内市场支撑近 3000 万辆基本盘，海外市场贡献超 2000 万辆增量。他表示，支撑这一判断的核心逻辑，既非高端化溢价，也非大型化升级，而是全链条低成本能力。据乘联分会海关口径统计，2026 年前 11 个月中国汽车累计出口达 1092 万辆，同比增长 49%；出口额 1906 亿美元，同比增长 52%；这一数据尚未包含中国车企海外本土化生产的车辆。结合中汽协整车出口 1030.3 万辆的产业统计口径，2026 年全年中国汽车出口毫无悬念突破 1200 万台，叠加海外本地化生产的全口径海外销量将超 1250 万台。崔东树指出，中国汽车出海已越过简单量变的阶段，进入" data-title="乘联分会崔东树：中国汽车全球销量剑指 5000 万辆，海外市场将贡献超 2000 万辆增量" data-date="12-22 15:57" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-22 15:57</span>
-          <span class="news-item-title">乘联分会崔东树：中国汽车全球销量剑指 5000 万辆，海外市场将贡献超 2000 万辆增量</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-22/10752926.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月22日电 据印度总理办公室21日发布的声明，印度总理莫迪当天在议会冬季会议开幕前对媒体发表讲话时表示，在全球面临诸多不确定性的背景下，印度经济仍保持近8%的增速。" data-title="莫迪：印度经济保持近8%的增速" data-date="12-22 15:51" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-22 15:51</span>
-          <span class="news-item-title">莫迪：印度经济保持近8%的增速</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-22/10752901.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="新华社北京12月21日电 题：丰富形式、见行见效——天津、山西、海南、金融央企组织开展多种形式宣讲活动" data-title="丰富形式、见行见效——天津、山西、海南、金融央企组织开展多种形式宣讲活动" data-date="12-22 15:46" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-22 15:46</span>
-          <span class="news-item-title">丰富形式、见行见效——天津、山西、海南、金融央企组织开展多种形式宣讲活动</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/045/723.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 22 日消息，上海市土地交易事务中心显示，汇智观云（上海）科技有限公司 12 月 21 日以 23.32 亿元的价格，获得上海市徐汇区 WS5 单元 188S-R-1、188S-R-3 地块。抖音集团（香港）有限公司持有北京字跳网络技术有限公司 100% 股权，而汇智观云（上海）科技有限公司为北京字跳网络技术有限公司全资子公司。延伸阅读该地块位于徐汇滨江（西岸）WS5 单元，出让面积 19862.64 平方米，成交楼板价约 22515 元 / 平方米，容积率分别为 4.9 和 5.63，规划建筑面积约 10.36 万平方米，其中办公约 8.8 万平方米、商业约 1.5 万平方米。从位置看，该地块周边互联网与传媒企业总部集聚，往北不远是阿里巴巴徐汇滨江园区，附近还有腾讯华东" data-title="字节跳动 23.32 亿元上海徐汇再拿地，规划建筑面积超 10 万平方米" data-date="12-22 15:45" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-22 15:45</span>
-          <span class="news-item-title">字节跳动 23.32 亿元上海徐汇再拿地，规划建筑面积超 10 万平方米</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-22/10752922.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月22日电 (记者 郭超凯)中国外交部发言人郭嘉昆22日主持例行记者会。" data-title="中方谈中俄贸易额预计再创新高：愿同俄方持续深化互利合作" data-date="12-22 15:43" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-22 15:43</span>
-          <span class="news-item-title">中方谈中俄贸易额预计再创新高：愿同俄方持续深化互利合作</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children." data-title="Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children" data-date="12-22 05:06" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-22 05:06</span>
-          <span class="news-item-title">Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children</span>
-        </a>
-        <a class="news-item" href="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/" target="_blank" rel="noopener" data-cat="caijing" data-summary="The company says the since-deleted Google Cloud post was framed too broadly and didn&#39;t reflect its Search team&#39;s official guidance." data-title="Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines" data-date="12-22 04:14" data-source="TechCrunch">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">12-22 04:14</span>
-          <span class="news-item-title">Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/045/414.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 21 日消息，据科技媒体 TechCrunch 今天报道，美国电信运营商 AT&amp;T 将向 43 个州支付 5,900 万美元（IT之家注：现汇率约合 3.96 亿元人民币），就其未能妥善保护客户数据的指控达成和解。纽约州总检察长利蒂希娅 · 詹姆斯表示，纽约州联合美国其他 42 个州与 AT&amp;T 达成和解协议。该事件源于某黑客 2024 年在网上公布大量混淆处理的 AT&amp;T 数据，涉及约 7300 万名现有和曾经的客户，并包含 3900 万个 SSN（社会安全号码）、姓名、家庭住址、出生日期等。AT&amp;T 最初否认这些数据与公司有关联，直至安全研究人员成功还原混淆处理的数据，证实相关信息属于 AT&amp;T 客户。同年 7 月，AT&amp;T 又披露了另一起独立的数据泄露事件。黑客从该" data-title="两起数据泄露事件波及上亿用户，美国电信巨头 AT&amp;T 同意支付 5900 万美元与 43 个州和解" data-date="12-21 23:41" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-21 23:41</span>
-          <span class="news-item-title">两起数据泄露事件波及上亿用户，美国电信巨头 AT&T 同意支付 5900 万美元与 43 个州和解</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/045/412.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 21 日消息，据美国《商业内幕》（Business Insider）12 月 21 日深度报道，在甲骨文从企业软件转向 AI 数据中心业务的过程中，部分高层目标将员工总数削减至 10 万人以下；联席 CEO Clay Magouyrk 多次向管理层表示，云计算业务 500 人甚至更少即可运营。甲骨文拒绝就报道内容置评。据报道，截至 2026 年 5 月 31 日，甲骨文全职员工约 14.1 万人，上一财年已减少约 2.1 万人（降幅 13%）；按 10 万人以下目标测算，还需减员逾 4.1 万人。2026 年 9 月，甲骨文启动新一轮裁员，以降低薪酬成本、抵消部分基础设施开支。报道援引匿名知情人士回忆称，2024 年转型初期，几名高管曾在会议室交流通宵与每周长达 100" data-title="甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下" data-date="12-21 23:27" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-21 23:27</span>
-          <span class="news-item-title">甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下</span>
+          <span class="news-item-date">12-22 23:17</span>
+          <span class="news-item-title">【国际3分钟】入境游为什么这么火？政策降门槛、产业强供给、文化留人心</span>
         </a>
   </div>
 </div>
@@ -542,4 +482,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-22 23:13（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-23 03:30（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
