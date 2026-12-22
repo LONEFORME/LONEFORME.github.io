@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,600.89</span>
-      <span class="ticker-change down">▼ -0.64%</span>
+      <span class="ticker-price ticker-down">3,603.06</span>
+      <span class="ticker-change down">▼ -0.59%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-22 14:32:02（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-22 15:35:57（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">10,646.38</span>
-      <span class="ticker-change down">▼ -1.72%</span>
+      <span class="ticker-price ticker-down">10,621.37</span>
+      <span class="ticker-change down">▼ -1.95%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-22 14:32:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-22 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">2,296.00</span>
-      <span class="ticker-change down">▼ -2.93%</span>
+      <span class="ticker-price ticker-down">2,284.84</span>
+      <span class="ticker-change down">▼ -3.40%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-22 14:32:06（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-22 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">1,289.31</span>
-      <span class="ticker-change down">▼ -3.06%</span>
+      <span class="ticker-price ticker-down">1,280.35</span>
+      <span class="ticker-change down">▼ -3.73%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-22 14:32:06（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-22 15:35:39（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,567.85</span>
-      <span class="ticker-change down">▼ -2.06%</span>
+      <span class="ticker-price ticker-down">3,543.12</span>
+      <span class="ticker-change down">▼ -2.74%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.7126</span>
+      <span class="ticker-price ticker-up">6.7120</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 14:32:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 16:07:45（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,599.64 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -19.04 (-0.53%)</span>
+      <span class="ticker-price ticker-down">$3,591.20 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -27.48 (-0.76%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 14:32:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 16:07:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥777.90 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -11.26 (-1.43%)</span>
+      <span class="ticker-price ticker-down">¥778.25 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -10.91 (-1.38%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 14:31:58（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 15:29:59（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">22,259.32</span>
-      <span class="ticker-change up">▲ +0.20%</span>
+      <span class="ticker-price ticker-up">22,216.13</span>
+      <span class="ticker-change up">▲ +0.01%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$88.28 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -0.31 (-0.35%)</span>
+      <span class="ticker-price ticker-down">$88.33 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -0.26 (-0.29%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 14:32:07（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 16:07:59（非实时）</div>
   </div>
 </div>
 
@@ -437,8 +437,44 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">9 条精选资讯</span>
+      <span class="news-category-count">15 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-22/10752928.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月22日电(记者 高萌)近年来，我国跨境电商新业态蓬勃发展，但一些不法分子利用跨境电商监管与税收优惠政策，通过伪造“三单”信息、“刷单”造假、伪报瞒报等手段实施走私违法活动，偷逃国家税款，破坏海关监管秩序和市场公平竞争环境。12月22日，最高人民法院、最高人民检察院、公安部、海关总署联合发布了一批打击跨境电商走私犯罪典型案例。" data-title="虚构订单走私货物超32亿元 一跨境电商平台被判罚金5亿元、12人获刑" data-date="12-22 16:01" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-22 16:01</span>
+          <span class="news-item-title">虚构订单走私货物超32亿元 一跨境电商平台被判罚金5亿元、12人获刑</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/045/752.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 22 日消息，乘联分会秘书长崔东树今日发文，称长期来看，中国汽车全球销量将站稳 5000 万辆以上规模，其中国内市场支撑近 3000 万辆基本盘，海外市场贡献超 2000 万辆增量。他表示，支撑这一判断的核心逻辑，既非高端化溢价，也非大型化升级，而是全链条低成本能力。据乘联分会海关口径统计，2026 年前 11 个月中国汽车累计出口达 1092 万辆，同比增长 49%；出口额 1906 亿美元，同比增长 52%；这一数据尚未包含中国车企海外本土化生产的车辆。结合中汽协整车出口 1030.3 万辆的产业统计口径，2026 年全年中国汽车出口毫无悬念突破 1200 万台，叠加海外本地化生产的全口径海外销量将超 1250 万台。崔东树指出，中国汽车出海已越过简单量变的阶段，进入" data-title="乘联分会崔东树：中国汽车全球销量剑指 5000 万辆，海外市场将贡献超 2000 万辆增量" data-date="12-22 15:57" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-22 15:57</span>
+          <span class="news-item-title">乘联分会崔东树：中国汽车全球销量剑指 5000 万辆，海外市场将贡献超 2000 万辆增量</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-22/10752926.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月22日电 据印度总理办公室21日发布的声明，印度总理莫迪当天在议会冬季会议开幕前对媒体发表讲话时表示，在全球面临诸多不确定性的背景下，印度经济仍保持近8%的增速。" data-title="莫迪：印度经济保持近8%的增速" data-date="12-22 15:51" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-22 15:51</span>
+          <span class="news-item-title">莫迪：印度经济保持近8%的增速</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-22/10752901.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="新华社北京12月21日电 题：丰富形式、见行见效——天津、山西、海南、金融央企组织开展多种形式宣讲活动" data-title="丰富形式、见行见效——天津、山西、海南、金融央企组织开展多种形式宣讲活动" data-date="12-22 15:46" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-22 15:46</span>
+          <span class="news-item-title">丰富形式、见行见效——天津、山西、海南、金融央企组织开展多种形式宣讲活动</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/045/723.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 22 日消息，上海市土地交易事务中心显示，汇智观云（上海）科技有限公司 12 月 21 日以 23.32 亿元的价格，获得上海市徐汇区 WS5 单元 188S-R-1、188S-R-3 地块。抖音集团（香港）有限公司持有北京字跳网络技术有限公司 100% 股权，而汇智观云（上海）科技有限公司为北京字跳网络技术有限公司全资子公司。延伸阅读该地块位于徐汇滨江（西岸）WS5 单元，出让面积 19862.64 平方米，成交楼板价约 22515 元 / 平方米，容积率分别为 4.9 和 5.63，规划建筑面积约 10.36 万平方米，其中办公约 8.8 万平方米、商业约 1.5 万平方米。从位置看，该地块周边互联网与传媒企业总部集聚，往北不远是阿里巴巴徐汇滨江园区，附近还有腾讯华东" data-title="字节跳动 23.32 亿元上海徐汇再拿地，规划建筑面积超 10 万平方米" data-date="12-22 15:45" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-22 15:45</span>
+          <span class="news-item-title">字节跳动 23.32 亿元上海徐汇再拿地，规划建筑面积超 10 万平方米</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-22/10752922.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月22日电 (记者 郭超凯)中国外交部发言人郭嘉昆22日主持例行记者会。" data-title="中方谈中俄贸易额预计再创新高：愿同俄方持续深化互利合作" data-date="12-22 15:43" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-22 15:43</span>
+          <span class="news-item-title">中方谈中俄贸易额预计再创新高：愿同俄方持续深化互利合作</span>
+        </a>
         <a class="news-item" href="https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children." data-title="Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children" data-date="12-22 05:06" data-source="纽约时报">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
@@ -506,4 +542,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-22 05:11（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-22 16:06（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>

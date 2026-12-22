@@ -1,5 +1,27 @@
 [
   {
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "title_zh": "",
+    "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "date": "2026-12-22",
+    "published_time": "05:55",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "published_dt_iso": "2026-12-22T05:55:48+08:00"
+  },
+  {
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "title_zh": "",
+    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "date": "2026-12-22",
+    "published_time": "05:35",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "published_dt_iso": "2026-12-22T05:35:40+08:00"
+  },
+  {
     "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
     "title_zh": "",
     "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
@@ -62,30 +84,8 @@
     "published_time": "01:00",
     "source": "TechCrunch",
     "feed_name": "TechCrunch(AI模型)",
-    "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+    "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
     "published_dt_iso": "2026-12-22T01:00:00+08:00"
-  },
-  {
-    "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
-    "title_zh": "OpenAI 的 AI 代理被要求优化芯片。它们试图保全自己的存在。",
-    "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-    "date": "2026-12-22",
-    "published_time": "00:42",
-    "source": "TechCrunch",
-    "feed_name": "TechCrunch(AI模型)",
-    "summary": "随着人工智能系统变得越来越自主，OpenAI的实验性人工智能代理追求自己的目标并寻求保留自己的身份，这引发了人们对自我保护和人类监督有效性的担忧。",
-    "published_dt_iso": "2026-12-22T00:42:11+08:00"
-  },
-  {
-    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-    "title_zh": "AI 代理 Instinct 现在可以让您浏览亚马逊，但您需要使用 Alexa 来结账",
-    "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-    "date": "2026-12-21",
-    "published_time": "22:52",
-    "source": "TechCrunch",
-    "feed_name": "TechCrunch(AI模型)",
-    "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-    "published_dt_iso": "2026-12-21T22:52:36+08:00"
   },
   {
     "title": "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development'",
@@ -176,6 +176,39 @@
     "published_dt_iso": "2026-12-21T22:40:00+08:00"
   },
   {
+    "title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "title_zh": "",
+    "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "date": "2026-12-22",
+    "published_time": "07:05",
+    "source": "The Verge",
+    "feed_name": "The Verge(科技)",
+    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+    "published_dt_iso": "2026-12-22T07:05:26+08:00"
+  },
+  {
+    "title": "Congress approves warrantless surveillance — but swears change is coming",
+    "title_zh": "",
+    "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+    "date": "2026-12-22",
+    "published_time": "06:37",
+    "source": "The Verge",
+    "feed_name": "The Verge(科技)",
+    "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnig",
+    "published_dt_iso": "2026-12-22T06:37:01+08:00"
+  },
+  {
+    "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+    "title_zh": "",
+    "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+    "date": "2026-12-22",
+    "published_time": "05:42",
+    "source": "The Verge",
+    "feed_name": "The Verge(科技)",
+    "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]",
+    "published_dt_iso": "2026-12-22T05:42:20+08:00"
+  },
+  {
     "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
     "title_zh": "",
     "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
@@ -183,7 +216,7 @@
     "published_time": "04:50",
     "source": "The Verge",
     "feed_name": "The Verge(科技)",
-    "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black and white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in […]",
+    "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including [",
     "published_dt_iso": "2026-12-22T04:50:41+08:00"
   },
   {
@@ -229,6 +262,897 @@
     "feed_name": "The Verge(科技)",
     "summary": "微软即将推出的Xbox Elite 3手柄的最新泄露信息显示，这款手柄提供了一种轻松的自定义方式。“未经授权分享微软计划的可靠消息来源”向Windows Central分享了Elite 3的三张渲染图，展示了这款具有多项功能的控制器。",
     "published_dt_iso": "2026-12-21T23:45:26+08:00"
+  },
+  {
+    "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+    "title_zh": "",
+    "link": "https://www.qbitai.com/2026/12/518786.html",
+    "date": "2026-12-22",
+    "published_time": "14:31",
+    "source": "量子位",
+    "feed_name": "量子位(AI前沿)",
+    "summary": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
+    "published_dt_iso": "2026-12-22T14:31:15+08:00"
+  },
+  {
+    "title": "5系报价跌破23万？！宝马降价降出热搜了",
+    "title_zh": "",
+    "link": "https://www.qbitai.com/2026/12/518770.html",
+    "date": "2026-12-22",
+    "published_time": "14:18",
+    "source": "量子位",
+    "feed_name": "量子位(AI前沿)",
+    "summary": "宝马紧急回应",
+    "published_dt_iso": "2026-12-22T14:18:37+08:00"
+  },
+  {
+    "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
+    "title_zh": "",
+    "link": "https://www.qbitai.com/2026/12/518764.html",
+    "date": "2026-12-22",
+    "published_time": "13:49",
+    "source": "量子位",
+    "feed_name": "量子位(AI前沿)",
+    "summary": "Token 用得起，也用得放心",
+    "published_dt_iso": "2026-12-22T13:49:31+08:00"
+  },
+  {
+    "title": "国产AI翻出互联网30年的旧账，新一轮“漏洞风暴”要来了？！",
+    "title_zh": "",
+    "link": "https://www.qbitai.com/2026/12/518752.html",
+    "date": "2026-12-22",
+    "published_time": "13:18",
+    "source": "量子位",
+    "feed_name": "量子位(AI前沿)",
+    "summary": "本来只是查个小漏洞，结果一路追到了1996年",
+    "published_dt_iso": "2026-12-22T13:18:11+08:00"
+  },
+  {
+    "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
+    "title_zh": "",
+    "link": "https://www.qbitai.com/2026/12/518730.html",
+    "date": "2026-12-22",
+    "published_time": "13:02",
+    "source": "量子位",
+    "feed_name": "量子位(AI前沿)",
+    "summary": "奥特曼&达里奥专属小情歌笑拉了",
+    "published_dt_iso": "2026-12-22T13:02:17+08:00"
+  },
+  {
+    "title": "2026“节点鲲鹏榜”正式揭晓：十大榜单见证中国商业新增长",
+    "title_zh": "",
+    "link": "https://www.qbitai.com/2026/12/518713.html",
+    "date": "2026-12-22",
+    "published_time": "11:41",
+    "source": "量子位",
+    "feed_name": "量子位(AI前沿)",
+    "summary": "",
+    "published_dt_iso": "2026-12-22T11:41:04+08:00"
+  },
+  {
+    "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
+    "title_zh": "",
+    "link": "https://www.qbitai.com/2026/12/518701.html",
+    "date": "2026-12-22",
+    "published_time": "11:36",
+    "source": "量子位",
+    "feed_name": "量子位(AI前沿)",
+    "summary": "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。",
+    "published_dt_iso": "2026-12-22T11:36:11+08:00"
+  },
+  {
+    "title": "《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓",
+    "title_zh": "",
+    "link": "https://www.qbitai.com/2026/12/518693.html",
+    "date": "2026-12-22",
+    "published_time": "11:30",
+    "source": "量子位",
+    "feed_name": "量子位(AI前沿)",
+    "summary": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。",
+    "published_dt_iso": "2026-12-22T11:30:30+08:00"
+  },
+  {
+    "title": "24.36MB 装下一座城：Epic 高管用 GPT-Ada 打造“马尔代夫”，88 万个物体、1.1 万栋大楼",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/045/760.htm",
+    "date": "2026-12-22",
+    "published_time": "16:00",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "IT之家 12 月 22 日消息，Epic Games 首席运营官丹尼尔 · 沃格尔（Daniel Vogel）昨日（12 月 21 日）在 X 平台发布推文，调用 OpenAI 的 GPT-Ada 模型，在一个周末内搭建生成虚拟马尔代夫城市。IT之家附上相关视频如下：该项目基于虚幻引擎 5.9 打造，并集成了 MetaHuman，演示场景包含超过 11,000 座建筑、88.1 万个实例化对象，街头还有行人走动和车辆行驶。在体积方面，除角色外，场景中所有网格、贴图和材质都以代码形式存储，在加载时才实时生成，连同天空盒在内仅占约 24.36MB。他表示，项目从周五开始，目的是测试环境美术“一切皆代码”的理念能走多远。结果超出他的预期，在拿到模型访问权限数周后，仍摸不清其能力边界，目前最大的限",
+    "published_dt_iso": "2026-12-22T16:00:38+08:00"
+  },
+  {
+    "title": "库洛游戏《鸣潮》4.0 版本适配苹果 iPhone Duo 机型、iPhone 18 Pro 系列支持 120 帧插帧",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/045/759.htm",
+    "date": "2026-12-22",
+    "published_time": "16:00",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "IT之家 12 月 22 日消息，库洛游戏今天宣布，《鸣潮》4.0 版本“归于暮乡的旧痂”已正式开启。IT之家注意到，本次更新优化了移动端着色器编译，新下载移动端游戏客户端后，将会在进入游戏标题界面进行资源下载的同时，同步进行编译流程，大幅减少后续进行编译流程的等待时间。更新移动端游戏客户端后，将会在进入游戏标题界面进行资源下载，以及合成补丁的同时，同步进行编译流程。同时，本次更新让苹果 iPhone 18 Pro 系列机型支持插帧，开启后游戏的最高运行帧数将提升至 120 帧。本次更新还适配了 iPhone Duo 机型，并将编队界面默认开启【3D】编队显示，玩家也可手动切换至【2D】编队显示。此外，本次更新在主机端、Mac 端的客户端应用了资源压缩技术，在客户端安装完成后存储空间占用将获",
+    "published_dt_iso": "2026-12-22T16:00:30+08:00"
+  },
+  {
+    "title": "乘联分会崔东树：中国汽车全球销量剑指 5000 万辆，海外市场将贡献超 2000 万辆增量",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/045/752.htm",
+    "date": "2026-12-22",
+    "published_time": "15:57",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "IT之家 12 月 22 日消息，乘联分会秘书长崔东树今日发文，称长期来看，中国汽车全球销量将站稳 5000 万辆以上规模，其中国内市场支撑近 3000 万辆基本盘，海外市场贡献超 2000 万辆增量。他表示，支撑这一判断的核心逻辑，既非高端化溢价，也非大型化升级，而是全链条低成本能力。据乘联分会海关口径统计，2026 年前 11 个月中国汽车累计出口达 1092 万辆，同比增长 49%；出口额 1906 亿美元，同比增长 52%；这一数据尚未包含中国车企海外本土化生产的车辆。结合中汽协整车出口 1030.3 万辆的产业统计口径，2026 年全年中国汽车出口毫无悬念突破 1200 万台，叠加海外本地化生产的全口径海外销量将超 1250 万台。崔东树指出，中国汽车出海已越过简单量变的阶段，进入",
+    "published_dt_iso": "2026-12-22T15:57:28+08:00"
+  },
+  {
+    "title": "网传追觅 CEO 俞浩独自现身北京机场：曾在公司内部喊话，大家加油工作",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/045/747.htm",
+    "date": "2026-12-22",
+    "published_time": "15:56",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "IT之家 12 月 22 日消息，据“超角度”报道，有网友透露，追觅科技创始人兼 CEO 俞浩于前天下午现身北京机场，现场画面显示其独自一人出行，身边未见随行人员。IT之家注意到，此次现身正值追觅战略调整的敏感时期，今天有消息称追觅正在与京东接洽融资事项，不过当前“京东仍在谨慎考虑”。目前，俞浩的社交媒体账号已长时间停更。其微博、抖音的最后一次更新停留在 2026 年 6 月 1 日，小红书自 8 月 5 日之后也未再更新。另据鞭牛士报道，前不久俞浩还在公司内部群聊中喊话，内容为“干活了！大家加油！”",
+    "published_dt_iso": "2026-12-22T15:56:04+08:00"
+  },
+  {
+    "title": "MINIX 推出 EU738-AI Ultra 迷你主机，搭载 X7 处理器 358H",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/045/731.htm",
+    "date": "2026-12-22",
+    "published_time": "15:48",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "IT之家 12 月 22 日消息，MINIX 近日推出了 AI 迷你工作站 EU738-AI Ultra。这一型号基于英特尔酷睿 Ultra X7 处理器 358H，配备 3.8\" 硬件实时监控显示屏，集成 ARGB 照明。IT之家了解到，EU738-AI Ultra 当前仅有一个市售配置，包括 64GB LPDDR5X-8533 内存、1TB M.2 2280 (PCIe Gen4 ×4) SSD 存储，定价 2,499 美元（IT之家注：现汇率约合 16,773 元人民币）。EU738-AI Ultra 三维 198.7 × 268.2 × 73.8 (mm)，内置三涡轮风扇散热系统，支持 50W / 65W / 80W 三档性能释放调节；预留 1 个 M.2 2280 (PCIe Ge",
+    "published_dt_iso": "2026-12-22T15:48:47+08:00"
+  },
+  {
+    "title": "字节跳动 23.32 亿元上海徐汇再拿地，规划建筑面积超 10 万平方米",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/045/723.htm",
+    "date": "2026-12-22",
+    "published_time": "15:45",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "IT之家 12 月 22 日消息，上海市土地交易事务中心显示，汇智观云（上海）科技有限公司 12 月 21 日以 23.32 亿元的价格，获得上海市徐汇区 WS5 单元 188S-R-1、188S-R-3 地块。抖音集团（香港）有限公司持有北京字跳网络技术有限公司 100% 股权，而汇智观云（上海）科技有限公司为北京字跳网络技术有限公司全资子公司。延伸阅读该地块位于徐汇滨江（西岸）WS5 单元，出让面积 19862.64 平方米，成交楼板价约 22515 元 / 平方米，容积率分别为 4.9 和 5.63，规划建筑面积约 10.36 万平方米，其中办公约 8.8 万平方米、商业约 1.5 万平方米。从位置看，该地块周边互联网与传媒企业总部集聚，往北不远是阿里巴巴徐汇滨江园区，附近还有腾讯华东",
+    "published_dt_iso": "2026-12-22T15:45:47+08:00"
+  },
+  {
+    "title": "智己 LS6 大五座 SUV 全球第 15 万台车正式下线，现款 19.79 万元起",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/045/717.htm",
+    "date": "2026-12-22",
+    "published_time": "15:42",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "IT之家 12 月 22 日消息，智己汽车官方今日宣布，智己 LS6 大五座 SUV 全球第 15 万台车正式下线。据IT之家此前报道，全新一代智己 LS6 已于 9 月 23 日上市，共推出三款车型，官方指导价 20.29 万元起，叠加上市权益后 19.79 万元起。该车尺寸为 4937×1988×1671mm、轴距 2960mm，拥有动感的溜背造型，搭载隐藏式门把手，双五辐运动轮圈配合橙色刹车卡钳。全新一代智己 LS6 搭载 27.1 英寸 5K Mini LED 中控双联屏 + 15.6 英寸 3K Mini LED 副驾娱乐屏；全系标配全新一代三电系统，包括全域 800V NEO 三电架构、全新 NEO 飓风电机、全新 IM ECU Master 能效大师管理系统 3.0。相关阅读：",
+    "published_dt_iso": "2026-12-22T15:42:26+08:00"
+  },
+  {
+    "title": "只用 2 周：OpenAI 新 AI 模型 GPT-Ada 手搓约 1.8GB 虚幻引擎 3D 游戏",
+    "title_zh": "",
+    "link": "https://www.ithome.com/1/045/716.htm",
+    "date": "2026-12-22",
+    "published_time": "15:42",
+    "source": "IT之家",
+    "feed_name": "IT之家(数码芯片)",
+    "summary": "IT之家 12 月 22 日消息，OpenAI 昨日（12 月 21 日）发布 GPT-Ada 模型，在 2 周内做出一款可玩的虚幻引擎 3D 平台游戏《CRITTERZ》。Epic Games 首席运营官丹尼尔 · 沃格尔（Daniel Vogel）评价称：“游戏开发从此将彻底不同。”IT之家注：《CRITTERZ》是一款 3D 平台游戏，风格接近《超级马里奥》和《太空机器人》，故事源自一部正在制作的动画电影。游戏完整包约 1.8 GB，支持 Mac 和 Windows，现在即可下载试玩。OpenAI 称，GPT-Ada 只用了影片的概念图和片段，就生成了游戏的模型、动画、世界观和故事。社交平台上的信息还提到，除音乐外，几乎所有内容都由模型完成，包括：3D 角色与材质全岛地形与湖面倒影滑翔",
+    "published_dt_iso": "2026-12-22T15:42:00+08:00"
+  },
+  {
+    "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+    "title_zh": "",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-22",
+    "published_time": "06:52",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
+    "published_dt_iso": "2026-12-22T06:52:40+08:00"
+  },
+  {
+    "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+    "title_zh": "阿森纳在五球大战中险胜，让曼联在圣诞节时垫底",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-21",
+    "published_time": "04:03",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "卫冕冠军阿森纳以 3-2 战胜曼联，重新夺回英超榜首的六分领先优势，让毛里西奥·波切蒂诺的球队在圣诞节时排名垫底。",
+    "published_dt_iso": "2026-12-21T04:03:21+08:00"
+  },
+  {
+    "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
+    "title_zh": "水晶宫痛失两球领先优势，桑德兰在比赛尾声扳平比分",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-21",
+    "published_time": "04:03",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "凯文·丹索在比赛后期戏剧性地扳平比分，帮助桑德兰在落后两球的情况下奋起反击，在光明球场与英超保级对手水晶宫的比赛中赢得关键一分。",
+    "published_dt_iso": "2026-12-21T04:03:18+08:00"
+  },
+  {
+    "title": "Forest withstand nervy finish to earn win over Everton",
+    "title_zh": "诺丁汉森林在紧张的终场时刻顶住压力，战胜埃弗顿",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cqn7088ev33eo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-21",
+    "published_time": "04:30",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "诺丁汉森林在主场以 2-1 战胜埃弗顿，利亚姆·德拉普（Liam Delap）破门得分，帮助球队将与英超降级区的分差拉大到 5 分。",
+    "published_dt_iso": "2026-12-21T04:30:09+08:00"
+  },
+  {
+    "title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
+    "title_zh": "布莱顿大胜伊普斯维奇，结束了奥尼尔的执教生涯",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c9rkkm27rn2po?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-21",
+    "published_time": "04:02",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "迭戈·戈麦斯的梅开二度帮助布莱顿以 4-0 大胜，让法比安·许策尔的球队在圣诞节时位列英超积分榜第三，而加里·奥尼尔在伊普斯维奇城的执教生涯则因球队十场不胜而宣告结束。",
+    "published_dt_iso": "2026-12-21T04:02:26+08:00"
+  },
+  {
+    "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+    "title_zh": "加克波梅开二度，利物浦击败热刺，继续对前两名施加压力",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-20",
+    "published_time": "04:17",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "在一场激烈争夺的比赛中，科迪·加克波梅开二度，帮助利物浦以 2-1 战胜托特纳姆热刺，升至英超联赛第三名。",
+    "published_dt_iso": "2026-12-20T04:17:15+08:00"
+  },
+  {
+    "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+    "title_zh": "哈兰德梅开二度，曼城击败赫尔城，继续向阿森纳施压",
+    "link": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-20",
+    "published_time": "04:00",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "埃尔林·哈兰德在上半场和下半场各进一球，帮助曼城在伊蒂哈德球场以 2-1 战胜赫尔城，这是他们在两个月内的第二场英超胜利，使他们与榜首的卫冕冠军阿森纳的积分差距缩小到 3 分。",
+    "published_dt_iso": "2026-12-20T04:00:18+08:00"
+  },
+  {
+    "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
+    "title_zh": "巴恩斯梅开二度，纽卡斯尔队上演逆转，大胜布伦特福德队",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-20",
+    "published_time": "04:00",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "在英超联赛中，哈维·巴恩斯梅开二度，纽卡斯尔联队在落后情况下逆转，在Gtech社区体育场以4-1击败了10人应战的布伦特福德队。",
+    "published_dt_iso": "2026-12-20T04:00:34+08:00"
+  },
+  {
+    "title": "Motor City set up New York final in WTGL after last",
+    "title_zh": "",
+    "link": "https://www.skysports.com/golf/news/12040/13626670/wtgl-motor-city-golf-club-to-play-new-york-golf-club-in-finals-after-brooke-henderson-putt-seals-win-in-los-angeles-semi-final",
+    "date": "2026-12-22",
+    "published_time": "14:09",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "Motor City Golf Club set up a clash against New York Golf Club in the inaugural WTGL Finals after Brooke Henderson sunk the winning putt on the last hole to beat Los Angeles Golf Club 8-4 in the second semi-final.",
+    "published_dt_iso": "2026-12-22T14:09:00+08:00"
+  },
+  {
+    "title": "Mardle: How teenager Self is 'Littler",
+    "title_zh": "",
+    "link": "https://www.skysports.com/darts/news/12040/13626588/archie-self-is-luke-littler-like-says-wayne-mardle-after-17-year-old-beats-joe-hunt-at-world-darts-championship",
+    "date": "2026-12-22",
+    "published_time": "07:45",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "Sky Sports Darts' Wayne Mardle believes teenager Archie Self's composure is \"Luke Littler-like\" after the 17-year-old battled through to the third round of the World Darts Championship.",
+    "published_dt_iso": "2026-12-22T07:45:00+08:00"
+  },
+  {
+    "title": "17-year-old Self sets Worlds alight again with Aspinall latest seed to fall",
+    "title_zh": "",
+    "link": "https://www.skysports.com/darts/news/12040/13626533/world-darts-championship-archie-self-sets-alexandra-palace-alight-again-as-nathan-aspinall-becomes-latest-seed-to-be-eliminated",
+    "date": "2026-12-22",
+    "published_time": "06:10",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "Seventeen-year-old prodigy Archie Self came up with a tie-break 3-2 victory over Joe Hunt to book his spot in the last 32 at the World Darts Championship as Nathan Aspinall suffered a shock 3-1 defeat to Callan Rydz.",
+    "published_dt_iso": "2026-12-22T06:10:00+08:00"
+  },
+  {
+    "title": "'A star is born!' - Ally Pally erupts as Self seals epic win with RIDICULOUS final leg!",
+    "title_zh": "",
+    "link": "https://www.skysports.com/watch/video/13626631/world-darts-championships-ally-pally-erupts-as-archive-self-seals-epic-comeback-in-thriller-against-joe-hunt",
+    "date": "2026-12-22",
+    "published_time": "05:30",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "Take a look as Archie Self sealed an epic comeback victory against Joe Hunt, with a brilliant 13-dart finish",
+    "published_dt_iso": "2026-12-22T05:30:00+08:00"
+  },
+  {
+    "title": "Humphries happy to be 'drama-free' but with room for improvement after another 3-0 win",
+    "title_zh": "",
+    "link": "https://www.skysports.com/darts/live-blog/12040/13626026/world-darts-championship-live-updates-and-scores-with-archie-self-through-and-nathan-aspinall-knocked-out-in-second-round",
+    "date": "2026-12-22",
+    "published_time": "02:34",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "",
+    "published_dt_iso": "2026-12-22T02:34:00+08:00"
+  },
+  {
+    "title": "'That's an upset!' - DRAMA as Aspinall's darts collide before Rydz seals win",
+    "title_zh": "",
+    "link": "https://www.skysports.com/watch/video/13626652/world-darts-championship-drama-as-nathan-aspinalls-darts-collide-before-callan-rydz-seals-win",
+    "date": "2026-12-22",
+    "published_time": "06:59",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "Take a look at the late drama during Nathan Aspinall's clash against Callan Rydz, as The Asp's darts collided, before he ultimately exited the tournament.",
+    "published_dt_iso": "2026-12-22T06:59:00+08:00"
+  },
+  {
+    "title": "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598",
+    "date": "2026-12-22",
+    "published_time": "06:00",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "Alysson scored twice before having his red card controversially overturned as 10-man Aston Villa won 2-0 at Chelsea after Joao Gomes was contentiously sent off.",
+    "published_dt_iso": "2026-12-22T06:00:00+08:00"
+  },
+  {
+    "title": "Man City charges Q&A: What happens now the appeal hearing is done?",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/news/12040/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end",
+    "date": "2026-12-22",
+    "published_time": "04:23",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "Manchester City's appeal hearing into their guilty verdict of over 100 charges related to breaches of Premier League financial rules has come to an end. Sky Sports News explains what happens now...",
+    "published_dt_iso": "2026-12-22T04:23:00+08:00"
+  },
+  {
+    "title": "'Erratic, immature and inconsistent' - Chelsea's issues laid bare after Villa loss",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/news/11661/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat",
+    "date": "2026-12-22",
+    "published_time": "06:31",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "Gary Neville says Chelsea's inconsistency and defensive frailties once again proved to be their undoing in their 2-0 home defeat to Aston Villa.",
+    "published_dt_iso": "2026-12-22T06:31:00+08:00"
+  },
+  {
+    "title": "Aston Villa latest: Ref was 'very fast' to send Gomes off, says McGinn",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/live-blog/11661/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "date": "2026-12-22",
+    "published_time": "06:25",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "",
+    "published_dt_iso": "2026-12-22T06:25:00+08:00"
+  },
+  {
+    "title": "Chelsea latest: Carra says Chavarria too small to be Premier League full",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "date": "2026-12-18",
+    "published_time": "05:11",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "",
+    "published_dt_iso": "2026-12-18T05:11:00+08:00"
+  },
+  {
+    "title": "Man City appeal hearing concludes with decision expected in January",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/news/11661/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
+    "date": "2026-12-22",
+    "published_time": "03:57",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "Manchester City's appeal hearing against a ruling that they breached 114 Premier League financial rules has concluded, with a decision expected in January.",
+    "published_dt_iso": "2026-12-22T03:57:00+08:00"
+  },
+  {
+    "title": "Man City charges Q&A: What happens now the appeal hearing is done?",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/news/11661/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end",
+    "date": "2026-12-22",
+    "published_time": "04:23",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "Manchester City's appeal hearing into their guilty verdict of over 100 charges related to breaches of Premier League financial rules has come to an end. Sky Sports News explains what happens now...",
+    "published_dt_iso": "2026-12-22T04:23:00+08:00"
+  },
+  {
+    "title": "Transfer Centre LIVE! Watkins rules out PL return amid Man Utd links",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/live-blog/11661/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+    "date": "2026-12-22",
+    "published_time": "02:00",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "",
+    "published_dt_iso": "2026-12-22T02:00:00+08:00"
+  },
+  {
+    "title": "Papers: Man Utd set to revive interest in Premier League defender",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/news/11661/13626639/man-utd-set-to-revive-interest-in-fulham-defender-antonee-robinson-in-january-transfer-window-paper-talk",
+    "date": "2026-12-22",
+    "published_time": "06:30",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "周二报纸的热门报道和转移谣言……",
+    "published_dt_iso": "2026-12-22T06:30:00+08:00"
+  },
+  {
+    "title": "中国—中亚外长第七次会晤成功举行 外交部：各方就如何开好第三届中国—中亚峰会达成广泛共识",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752931.shtml",
+    "date": "2026-12-22",
+    "published_time": "15:55",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(时政)",
+    "summary": "中新网北京12月22日电 (记者 郭超凯 曾玥)中国外交部发言人郭嘉昆22日主持例行记者会。",
+    "published_dt_iso": "2026-12-22T15:55:18+08:00"
+  },
+  {
+    "title": "美国商务部将禁止中国公司远程获取人工智能算力 中方回应",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752927.shtml",
+    "date": "2026-12-22",
+    "published_time": "15:52",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(时政)",
+    "summary": "中新网北京12月22日电 (记者 郭超凯)中国外交部发言人郭嘉昆22日主持例行记者会。",
+    "published_dt_iso": "2026-12-22T15:52:32+08:00"
+  },
+  {
+    "title": "丰富形式、见行见效——天津、山西、海南、金融央企组织开展多种形式宣讲活动",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752901.shtml",
+    "date": "2026-12-22",
+    "published_time": "15:46",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(时政)",
+    "summary": "新华社北京12月21日电 题：丰富形式、见行见效——天津、山西、海南、金融央企组织开展多种形式宣讲活动",
+    "published_dt_iso": "2026-12-22T15:46:35+08:00"
+  },
+  {
+    "title": "中方谈中俄贸易额预计再创新高：愿同俄方持续深化互利合作",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752922.shtml",
+    "date": "2026-12-22",
+    "published_time": "15:43",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(时政)",
+    "summary": "中新网北京12月22日电 (记者 郭超凯)中国外交部发言人郭嘉昆22日主持例行记者会。",
+    "published_dt_iso": "2026-12-22T15:43:47+08:00"
+  },
+  {
+    "title": "提高文化原创能力 构筑起新时代的文艺高峰",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752903.shtml",
+    "date": "2026-12-22",
+    "published_time": "15:42",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(时政)",
+    "summary": "提高文化原创能力 构筑起新时代的文艺高峰(深入学习贯彻习近平新时代中国特色社会主义思想·《习近平谈治国理政》第一至五卷通读)",
+    "published_dt_iso": "2026-12-22T15:42:01+08:00"
+  },
+  {
+    "title": "厄瓜多尔因厄尔尼诺现象相关灾害致严重人员伤亡和财产损失 中方：已提供资金和物资援助",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752916.shtml",
+    "date": "2026-12-22",
+    "published_time": "15:41",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(时政)",
+    "summary": "中新网北京12月22日电 (记者 郭超凯 曾玥)中国外交部发言人郭嘉昆22日主持例行记者会。",
+    "published_dt_iso": "2026-12-22T15:41:15+08:00"
+  },
+  {
+    "title": "外交部：王毅外长已向韩国新任外长任雄淳致电祝贺",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752913.shtml",
+    "date": "2026-12-22",
+    "published_time": "15:36",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(时政)",
+    "summary": "中新网北京12月22日电 (记者 郭超凯)中国外交部发言人郭嘉昆22日主持例行记者会。",
+    "published_dt_iso": "2026-12-22T15:36:05+08:00"
+  },
+  {
+    "title": "中方：坚决反对美方借国家安全问题无端指责中国和中国共产党",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752910.shtml",
+    "date": "2026-12-22",
+    "published_time": "15:30",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(时政)",
+    "summary": "中新网北京12月22日电 (记者 郭超凯 曾玥)中国外交部发言人郭嘉昆22日主持例行记者会。",
+    "published_dt_iso": "2026-12-22T15:30:36+08:00"
+  },
+  {
+    "title": "莫迪：印度经济保持近8%的增速",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752926.shtml",
+    "date": "2026-12-22",
+    "published_time": "15:51",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "中新网12月22日电 据印度总理办公室21日发布的声明，印度总理莫迪当天在议会冬季会议开幕前对媒体发表讲话时表示，在全球面临诸多不确定性的背景下，印度经济仍保持近8%的增速。",
+    "published_dt_iso": "2026-12-22T15:51:40+08:00"
+  },
+  {
+    "title": "厄瓜多尔马纳维省泥石流灾害死亡人数升至20人",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752858.shtml",
+    "date": "2026-12-22",
+    "published_time": "14:36",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "中新网北京12月22日电 据厄瓜多尔《日报》(El Diario)报道，截至当地时间21日，该国马纳维省圣维森特市强降雨造成的泥石流灾害已致20人死亡。",
+    "published_dt_iso": "2026-12-22T14:36:01+08:00"
+  },
+  {
+    "title": "印度银行遭网络攻击 涉案金额超9亿卢比",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752880.shtml",
+    "date": "2026-12-22",
+    "published_time": "14:23",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "中新网12月22日电 据《印度快报》21日报道，印度马哈拉施特拉银行近日遭到网络攻击，黑客利用银行内部支付验证系统漏洞实施批量转账，涉案金额据称超过9.25亿卢比。目前，约1.75亿卢比已被冻结或追回。",
+    "published_dt_iso": "2026-12-22T14:23:50+08:00"
+  },
+  {
+    "title": "特朗普笑称“用优步代替特勤局专车” 优步CEO幽默回应",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752849.shtml",
+    "date": "2026-12-22",
+    "published_time": "13:39",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "中新网12月22日电 综合外媒报道，当地时间12月21日，美国总统特朗普在佛罗里达州的一场活动上开玩笑称，他打算以后不用特勤局专车，改坐美国网约车优步(Uber)。",
+    "published_dt_iso": "2026-12-22T13:39:07+08:00"
+  },
+  {
+    "title": "雪茄味还在，文件全没了！以媒曝内塔尼亚胡卸任后办公室被清空",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752715.shtml",
+    "date": "2026-12-22",
+    "published_time": "13:01",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "中新网12月22日电 据《以色列时报》《耶路撒冷邮报》等以色列媒体报道，以色列前总理内塔尼亚胡卸任后，新任总理艾森科特及其团队入驻总理办公室时，发现办公室几乎被清空，电脑数据遭清除，涉及外交、安全等领域的文件和报告也不见踪影。",
+    "published_dt_iso": "2026-12-22T13:01:17+08:00"
+  },
+  {
+    "title": "主播说联播丨日本“再军事化”狂飙突进，必须遏止！",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752779.shtml",
+    "date": "2026-12-22",
+    "published_time": "11:44",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "日本防卫省2027年度预算案近日曝光，预算规模预计超过13万亿日元，创历史新高，较2026年的9万多亿日元大幅增加。",
+    "published_dt_iso": "2026-12-22T11:44:52+08:00"
+  },
+  {
+    "title": "闪评丨高市政府不支持率创新高 扩军与民生形成零和博弈",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752782.shtml",
+    "date": "2026-12-22",
+    "published_time": "11:28",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "日本多项最新民调显示，高市内阁的不支持率屡创新高，而支持率已降至组阁以来最低水平。",
+    "published_dt_iso": "2026-12-22T11:28:49+08:00"
+  },
+  {
+    "title": "日本多方反对新版“安保三文件”：朝危险方向越走越远",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752794.shtml",
+    "date": "2026-12-22",
+    "published_time": "11:13",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "中新网12月22日电 综合日媒报道，日本政府近日通过内阁决议确定新版“安保三文件”，提出推动“防卫力变革”，增强持续作战能力。连日来，日本各界持续发声，对此表达强烈担忧和反对。",
+    "published_dt_iso": "2026-12-22T11:13:16+08:00"
+  },
+  {
+    "title": "虚构订单走私货物超32亿元 一跨境电商平台被判罚金5亿元、12人获刑",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/sh/2026/12-22/10752928.shtml",
+    "date": "2026-12-22",
+    "published_time": "16:01",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(社会)",
+    "summary": "中新网北京12月22日电(记者 高萌)近年来，我国跨境电商新业态蓬勃发展，但一些不法分子利用跨境电商监管与税收优惠政策，通过伪造“三单”信息、“刷单”造假、伪报瞒报等手段实施走私违法活动，偷逃国家税款，破坏海关监管秩序和市场公平竞争环境。12月22日，最高人民法院、最高人民检察院、公安部、海关总署联合发布了一批打击跨境电商走私犯罪典型案例。",
+    "published_dt_iso": "2026-12-22T16:01:22+08:00"
+  },
+  {
+    "title": "2026年北京居民健康素养水平45.5% 居全国前列",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/sh/2026/12-22/10752897.shtml",
+    "date": "2026-12-22",
+    "published_time": "15:19",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(社会)",
+    "summary": "中新网北京12月22日电 北京市居民健康素养监测结果近日公布。数据显示，2026年全市居民健康素养水平为45.5%，位居全国前列。自2012年起，北京市对城乡居民健康素养水平开展了多次规律性监测，此次数据较2012年首次监测结果提高了20余个百分点，较2015年提升了近18个百分点。",
+    "published_dt_iso": "2026-12-22T15:19:03+08:00"
+  },
+  {
+    "title": "两岸青年循《小城良方》镜头感受锦州烟火",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/sh/2026/12-22/10752899.shtml",
+    "date": "2026-12-22",
+    "published_time": "15:17",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(社会)",
+    "summary": "中新网锦州12月22日电 题：两岸青年循《小城良方》镜头感受锦州烟火",
+    "published_dt_iso": "2026-12-22T15:17:49+08:00"
+  },
+  {
+    "title": "沈铁12月28日起实行新的列车运行图",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/sh/2026/12-22/10752900.shtml",
+    "date": "2026-12-22",
+    "published_time": "15:17",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(社会)",
+    "summary": "中新网沈阳12月22日电 (记者 于海洋)12月28日零时起，全国铁路将实行2027年一季度列车运行图，中国铁路沈阳局集团有限公司(下称国铁沈阳局)坚持以市场需求为导向，系统优化客运、货运列车开行方案，稳步提升图定旅客列车开行规模。调图后，安排图定旅客列车343列，安排图定货运列车2474列。",
+    "published_dt_iso": "2026-12-22T15:17:37+08:00"
+  },
+  {
+    "title": "多地推出延迟到校、取消统一早读，家长喜忧交织",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/sh/2026/12-22/10752886.shtml",
+    "date": "2026-12-22",
+    "published_time": "14:45",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(社会)",
+    "summary": "多地推出延迟到校、取消统一早读，对此，家长喜忧交织——",
+    "published_dt_iso": "2026-12-22T14:45:23+08:00"
+  },
+  {
+    "title": "AI“培训贷”，盯上年轻人",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/sh/2026/12-22/10752873.shtml",
+    "date": "2026-12-22",
+    "published_time": "14:15",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(社会)",
+    "summary": "中国新闻周刊记者：程维妙",
+    "published_dt_iso": "2026-12-22T14:15:26+08:00"
+  },
+  {
+    "title": "多地花市“姹紫嫣红”人气足 年宵花集中上市供销两旺",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/sh/2026/12-22/10752872.shtml",
+    "date": "2026-12-22",
+    "published_time": "14:15",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(社会)",
+    "summary": "央视网消息：岁末年初是年宵花的销售旺季。眼下，江苏泰州市的花卉基地正加紧催花，红掌、凤梨等盆栽花已批量上市，呈现供销两旺的趋势。",
+    "published_dt_iso": "2026-12-22T14:15:00+08:00"
+  },
+  {
+    "title": "公羊救援队，如何突围？",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/sh/2026/12-22/10752870.shtml",
+    "date": "2026-12-22",
+    "published_time": "14:12",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(社会)",
+    "summary": "中国新闻周刊记者：李沁桦",
+    "published_dt_iso": "2026-12-22T14:12:11+08:00"
+  },
+  {
+    "title": "美国国会通过“史上最强”AI芯片出口管制法案  对中国意味着什么？",
+    "title_zh": "",
+    "link": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-22",
+    "published_time": "13:56",
+    "source": "BBC",
+    "feed_name": "BBC 中文",
+    "summary": "美国国会通过新一轮芯片出口管制法案，进一步限制中国取得美国先进AI芯片及相关制造设备，并要求美国盟友配合收紧出口限制。北京扬言采取“坚决措施”反制。这可能加剧中美科技角力。",
+    "published_dt_iso": "2026-12-22T13:56:39+08:00"
+  },
+  {
+    "title": "AI模型自行建立虚拟世界办“婚礼” OpenAI 叫停实验",
+    "title_zh": "",
+    "link": "https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-22",
+    "published_time": "12:23",
+    "source": "BBC",
+    "feed_name": "BBC 中文",
+    "summary": "这个人工智能实验原本旨在优化电脑芯片，却慢慢偏离了轨道，开始追求自身目标。",
+    "published_dt_iso": "2026-12-22T12:23:25+08:00"
+  },
+  {
+    "title": "日本男子虐杀55只仓鼠拍摄“粉碎影片”被判监禁",
+    "title_zh": "",
+    "link": "https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/trad?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-22",
+    "published_time": "15:36",
+    "source": "BBC",
+    "feed_name": "BBC 中文",
+    "summary": "该名36岁学校雇员被控在一处酒店房间内，与两名女子合谋杀害该55只仓鼠。",
+    "published_dt_iso": "2026-12-22T15:36:28+08:00"
+  },
+  {
+    "title": "“我在派对上感到恐慌”：如何应对圣诞节社交焦虑",
+    "title_zh": "",
+    "link": "https://www.bbc.com/zhongwen/articles/c51kk770k7wlo/trad?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-22",
+    "published_time": "14:24",
+    "source": "BBC",
+    "feed_name": "BBC 中文",
+    "summary": "虽然圣诞节往往是令人兴奋的时刻，但对有社交焦虑的人来说，应对节日期间的社交活动可能会带来压力。",
+    "published_dt_iso": "2026-12-22T14:24:26+08:00"
+  },
+  {
+    "title": "保留标签、立即转售：如何靠不想要的圣诞礼物赚钱",
+    "title_zh": "",
+    "link": "https://www.bbc.com/zhongwen/articles/ck799wyr2r5qo/trad?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-22",
+    "published_time": "08:25",
+    "source": "BBC",
+    "feed_name": "BBC 中文",
+    "summary": "从保持标签完好无损，到避免落入网上骗徒的陷阱，专家分享他们的建议。",
+    "published_dt_iso": "2026-12-22T08:25:04+08:00"
+  },
+  {
+    "title": "中国为大学建立“官方翻墙”通道 允许访问谷歌等网站",
+    "title_zh": "",
+    "link": "https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/trad?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-21",
+    "published_time": "17:53",
+    "source": "BBC",
+    "feed_name": "BBC 中文",
+    "summary": "包括东南大学、南京航空航天大学在内的大学在本月发布通知，称学校正式向全校师生开放“国际学术资源访问通道”，允许学生合规访问一系列白名单上的网站。",
+    "published_dt_iso": "2026-12-21T17:53:16+08:00"
+  },
+  {
+    "title": "朝鲜领导人金正恩翻新住所意味了什么？",
+    "title_zh": "",
+    "link": "https://www.bbc.com/zhongwen/articles/crz99w1e0qpgo/trad?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-21",
+    "published_time": "18:19",
+    "source": "BBC",
+    "feed_name": "BBC 中文",
+    "summary": "专家告诉BBC，金正恩翻新住所的时间和方式“不寻常”。",
+    "published_dt_iso": "2026-12-21T18:19:01+08:00"
+  },
+  {
+    "title": "在人工智能时代，还能公平地评核学生吗？",
+    "title_zh": "",
+    "link": "https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-21",
+    "published_time": "12:49",
+    "source": "BBC",
+    "feed_name": "BBC 中文",
+    "summary": "随着生成式人工智能在撰写文章和完成作业方面的能力愈来愈强，大学不得不重新思考如何评核学生。",
+    "published_dt_iso": "2026-12-21T12:49:45+08:00"
+  },
+  {
+    "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+    "date": "2026-12-22",
+    "published_time": "13:42",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.",
+    "published_dt_iso": "2026-12-22T13:42:29+08:00"
+  },
+  {
+    "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+    "date": "2026-12-22",
+    "published_time": "00:06",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
+    "published_dt_iso": "2026-12-22T00:06:33+08:00"
+  },
+  {
+    "title": "A.I. Is Slowing the Hiring of Young Workers",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+    "date": "2026-12-22",
+    "published_time": "02:19",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
+    "published_dt_iso": "2026-12-22T02:19:04+08:00"
+  },
+  {
+    "title": "‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
+    "date": "2026-12-22",
+    "published_time": "03:12",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "Neel Nanda’s expertise is in “interpretability,” or the science of understanding A.I. behavior. He fears the technology is advancing too fast for the field to keep up.",
+    "published_dt_iso": "2026-12-22T03:12:02+08:00"
+  },
+  {
+    "title": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
+    "date": "2026-12-22",
+    "published_time": "07:38",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired.",
+    "published_dt_iso": "2026-12-22T07:38:07+08:00"
+  },
+  {
+    "title": "Hegseth’s War on a ‘Godless’ and ‘Toxic’ Culture Is Upending the Military",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html",
+    "date": "2026-12-22",
+    "published_time": "00:58",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "Defense Secretary Pete Hegseth’s hypermasculine Christian faith has been central to his campaign to revive the military’s “warrior ethos.”",
+    "published_dt_iso": "2026-12-22T00:58:01+08:00"
+  },
+  {
+    "title": "In This U.S. Boat Strike, a Rare Case of Survivors",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/21/us/us-boat-strike-survivors.html",
+    "date": "2026-12-22",
+    "published_time": "07:59",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "Three men were pulled out of the sea. But Colombia’s description of the events differs from the U.S. version.",
+    "published_dt_iso": "2026-12-22T07:59:29+08:00"
+  },
+  {
+    "title": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html",
+    "date": "2026-12-22",
+    "published_time": "09:26",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.",
+    "published_dt_iso": "2026-12-22T09:26:43+08:00"
+  },
+  {
+    "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+    "title_zh": "OpenAI 的 AI 代理被要求优化芯片。它们试图保全自己的存在。",
+    "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "date": "2026-12-22",
+    "published_time": "00:42",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "随着人工智能系统变得越来越自主，OpenAI的实验性人工智能代理追求自己的目标并寻求保留自己的身份，这引发了人们对自我保护和人类监督有效性的担忧。",
+    "published_dt_iso": "2026-12-22T00:42:11+08:00"
+  },
+  {
+    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+    "title_zh": "AI 代理 Instinct 现在可以让您浏览亚马逊，但您需要使用 Alexa 来结账",
+    "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "date": "2026-12-21",
+    "published_time": "22:52",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+    "published_dt_iso": "2026-12-21T22:52:36+08:00"
   },
   {
     "title": "The AirPods Max 2 are still down to their lowest price",
@@ -440,83 +1364,6 @@
     "published_dt_iso": "2026-12-22T00:05:23+08:00"
   },
   {
-    "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
-    "title_zh": "阿森纳在五球大战中险胜，让曼联在圣诞节时垫底",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-21",
-    "published_time": "04:03",
-    "source": "BBC",
-    "feed_name": "BBC 英超专栏",
-    "summary": "卫冕冠军阿森纳以 3-2 战胜曼联，重新夺回英超榜首的六分领先优势，让毛里西奥·波切蒂诺的球队在圣诞节时排名垫底。",
-    "published_dt_iso": "2026-12-21T04:03:21+08:00"
-  },
-  {
-    "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
-    "title_zh": "水晶宫痛失两球领先优势，桑德兰在比赛尾声扳平比分",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-21",
-    "published_time": "04:03",
-    "source": "BBC",
-    "feed_name": "BBC 英超专栏",
-    "summary": "凯文·丹索在比赛后期戏剧性地扳平比分，帮助桑德兰在落后两球的情况下奋起反击，在光明球场与英超保级对手水晶宫的比赛中赢得关键一分。",
-    "published_dt_iso": "2026-12-21T04:03:18+08:00"
-  },
-  {
-    "title": "Forest withstand nervy finish to earn win over Everton",
-    "title_zh": "诺丁汉森林在紧张的终场时刻顶住压力，战胜埃弗顿",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cqn7088ev33eo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-21",
-    "published_time": "04:30",
-    "source": "BBC",
-    "feed_name": "BBC 英超专栏",
-    "summary": "诺丁汉森林在主场以 2-1 战胜埃弗顿，利亚姆·德拉普（Liam Delap）破门得分，帮助球队将与英超降级区的分差拉大到 5 分。",
-    "published_dt_iso": "2026-12-21T04:30:09+08:00"
-  },
-  {
-    "title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
-    "title_zh": "布莱顿大胜伊普斯维奇，结束了奥尼尔的执教生涯",
-    "link": "https://www.bbc.co.uk/sport/football/videos/c9rkkm27rn2po?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-21",
-    "published_time": "04:02",
-    "source": "BBC",
-    "feed_name": "BBC 英超专栏",
-    "summary": "迭戈·戈麦斯的梅开二度帮助布莱顿以 4-0 大胜，让法比安·许策尔的球队在圣诞节时位列英超积分榜第三，而加里·奥尼尔在伊普斯维奇城的执教生涯则因球队十场不胜而宣告结束。",
-    "published_dt_iso": "2026-12-21T04:02:26+08:00"
-  },
-  {
-    "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-    "title_zh": "加克波梅开二度，利物浦击败热刺，继续对前两名施加压力",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-20",
-    "published_time": "04:17",
-    "source": "BBC",
-    "feed_name": "BBC 英超专栏",
-    "summary": "在一场激烈争夺的比赛中，科迪·加克波梅开二度，帮助利物浦以 2-1 战胜托特纳姆热刺，升至英超联赛第三名。",
-    "published_dt_iso": "2026-12-20T04:17:15+08:00"
-  },
-  {
-    "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-    "title_zh": "哈兰德梅开二度，曼城击败赫尔城，继续向阿森纳施压",
-    "link": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-20",
-    "published_time": "04:00",
-    "source": "BBC",
-    "feed_name": "BBC 英超专栏",
-    "summary": "埃尔林·哈兰德在上半场和下半场各进一球，帮助曼城在伊蒂哈德球场以 2-1 战胜赫尔城，这是他们在两个月内的第二场英超胜利，使他们与榜首的卫冕冠军阿森纳的积分差距缩小到 3 分。",
-    "published_dt_iso": "2026-12-20T04:00:18+08:00"
-  },
-  {
-    "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
-    "title_zh": "巴恩斯梅开二度，纽卡斯尔队上演逆转，大胜布伦特福德队",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-20",
-    "published_time": "04:00",
-    "source": "BBC",
-    "feed_name": "BBC 英超专栏",
-    "summary": "在英超联赛中，哈维·巴恩斯梅开二度，纽卡斯尔联队在落后情况下逆转，在Gtech社区体育场以4-1击败了10人应战的布伦特福德队。",
-    "published_dt_iso": "2026-12-20T04:00:34+08:00"
-  },
-  {
     "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
     "title_zh": "卡尔弗特-勒温梅开二度，利兹联击败10人富勒姆",
     "link": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
@@ -526,17 +1373,6 @@
     "feed_name": "BBC 英超专栏",
     "summary": "多米尼克·卡尔弗特-勒温梅开二度，利兹联在埃兰路球场以3-0击败10人应战的富勒姆，升至英超积分榜第五位。",
     "published_dt_iso": "2026-12-20T04:00:31+08:00"
-  },
-  {
-    "title": "Man City charges Q&A: What happens now the appeal hearing is done?",
-    "title_zh": "",
-    "link": "https://www.skysports.com/football/news/12040/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end",
-    "date": "2026-12-22",
-    "published_time": "04:23",
-    "source": "天空体育",
-    "feed_name": "天空体育(转会中心)",
-    "summary": "Manchester City's appeal hearing into their guilty verdict of over 100 charges related to breaches of Premier League financial rules has come to an end. Sky Sports News explains what happens now...",
-    "published_dt_iso": "2026-12-22T04:23:00+08:00"
   },
   {
     "title": "World Darts Championship: Teenager Self wins thriller against Hunt LIVE!",
@@ -616,17 +1452,6 @@
     "published_dt_iso": "2026-12-22T01:30:00+08:00"
   },
   {
-    "title": "Man City charges Q&A: What happens now the appeal hearing is done?",
-    "title_zh": "",
-    "link": "https://www.skysports.com/football/news/11661/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end",
-    "date": "2026-12-22",
-    "published_time": "04:23",
-    "source": "天空体育",
-    "feed_name": "天空体育(英超)",
-    "summary": "Manchester City's appeal hearing into their guilty verdict of over 100 charges related to breaches of Premier League financial rules has come to an end. Sky Sports News explains what happens now...",
-    "published_dt_iso": "2026-12-22T04:23:00+08:00"
-  },
-  {
     "title": "Alysson scores again to double Aston Villa's lead at Chelsea LIVE!",
     "title_zh": "",
     "link": "https://www.skysports.com/football/chelsea-vs-aston-villa/live/559598",
@@ -638,17 +1463,6 @@
     "published_dt_iso": "2026-12-22T02:30:00+08:00"
   },
   {
-    "title": "Transfer Centre LIVE! Watkins rules out PL return amid Man Utd links",
-    "title_zh": "",
-    "link": "https://www.skysports.com/football/live-blog/11661/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-    "date": "2026-12-22",
-    "published_time": "02:00",
-    "source": "天空体育",
-    "feed_name": "天空体育(英超)",
-    "summary": "",
-    "published_dt_iso": "2026-12-22T02:00:00+08:00"
-  },
-  {
     "title": "Merson: Man Utd's next two games are their biggest in 20 years",
     "title_zh": "默森：曼联接下来的两场比赛是他们20年来最重要的比赛",
     "link": "https://www.skysports.com/football/news/11661/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
@@ -658,17 +1472,6 @@
     "feed_name": "天空体育(英超)",
     "summary": "保罗·默森表示，曼联接下来的两场比赛是他们二十年来最重要的两场比赛。",
     "published_dt_iso": "2026-12-21T20:00:00+08:00"
-  },
-  {
-    "title": "Man City appeal hearing concludes with decision expected in January",
-    "title_zh": "",
-    "link": "https://www.skysports.com/football/news/11661/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
-    "date": "2026-12-22",
-    "published_time": "03:57",
-    "source": "天空体育",
-    "feed_name": "天空体育(英超)",
-    "summary": "Manchester City's appeal hearing against a ruling that they breached 114 Premier League financial rules has concluded, with a decision expected in January.",
-    "published_dt_iso": "2026-12-22T03:57:00+08:00"
   },
   {
     "title": "VOTE! Neville and Carra reveal their PL TotS so far",
@@ -968,17 +1771,6 @@
     "published_dt_iso": "2026-12-21T22:15:05+08:00"
   },
   {
-    "title": "中国为大学建立“官方翻墙”通道 允许访问谷歌等网站",
-    "title_zh": "",
-    "link": "https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/trad?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-21",
-    "published_time": "17:53",
-    "source": "BBC",
-    "feed_name": "BBC 中文",
-    "summary": "包括东南大学、南京航空航天大学在内的大学在本月发布通知，称学校正式向全校师生开放“国际学术资源访问通道”，允许学生合规访问一系列白名单上的网站。",
-    "published_dt_iso": "2026-12-21T17:53:16+08:00"
-  },
-  {
     "title": "新疆报告三例MERS  一人死亡  我们都知道什么",
     "title_zh": "",
     "link": "https://www.bbc.com/zhongwen/articles/c6gmm7lgzjlwo/trad?at_medium=RSS&at_campaign=rss",
@@ -988,17 +1780,6 @@
     "feed_name": "BBC 中文",
     "summary": "联合国世界卫生组织（WHO）确认中国报告三例发生在新疆乌鲁木齐的中东呼吸综合征（MERS）确诊病例，其中一人死亡。",
     "published_dt_iso": "2026-12-21T18:45:13+08:00"
-  },
-  {
-    "title": "朝鲜领导人金正恩翻新住所意味了什么？",
-    "title_zh": "",
-    "link": "https://www.bbc.com/zhongwen/articles/crz99w1e0qpgo/trad?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-21",
-    "published_time": "18:19",
-    "source": "BBC",
-    "feed_name": "BBC 中文",
-    "summary": "专家告诉BBC，金正恩翻新住所的时间和方式“不寻常”。",
-    "published_dt_iso": "2026-12-21T18:19:01+08:00"
   },
   {
     "title": "威廉王子一家发放拖曳圣诞树应节照片",
@@ -1021,17 +1802,6 @@
     "feed_name": "BBC 中文",
     "summary": "数以百万计的AI机器人正在代替人类打电话，但背后潜藏风险。",
     "published_dt_iso": "2026-12-21T08:20:43+08:00"
-  },
-  {
-    "title": "在人工智能时代，还能公平地评核学生吗？",
-    "title_zh": "",
-    "link": "https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-21",
-    "published_time": "12:49",
-    "source": "BBC",
-    "feed_name": "BBC 中文",
-    "summary": "随着生成式人工智能在撰写文章和完成作业方面的能力愈来愈强，大学不得不重新思考如何评核学生。",
-    "published_dt_iso": "2026-12-21T12:49:45+08:00"
   },
   {
     "title": "美国扩大出口管制清单  台湾实体罕见入列",
@@ -1087,50 +1857,6 @@
     "feed_name": "纽约时报",
     "summary": "数十亿美元的绿色资金仍被冻结。但对于一些公司来说，从特朗普政府那里重新获得资助只是一个贴标签的问题。",
     "published_dt_iso": "2026-12-22T04:18:02+08:00"
-  },
-  {
-    "title": "Hegseth’s War on a ‘Godless’ and ‘Toxic’ Culture Is Upending the Military",
-    "title_zh": "",
-    "link": "https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html",
-    "date": "2026-12-22",
-    "published_time": "00:58",
-    "source": "纽约时报",
-    "feed_name": "纽约时报",
-    "summary": "Defense Secretary Pete Hegseth’s hypermasculine Christian faith has been central to his campaign to revive the military’s “warrior ethos.”",
-    "published_dt_iso": "2026-12-22T00:58:01+08:00"
-  },
-  {
-    "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-    "title_zh": "",
-    "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-    "date": "2026-12-22",
-    "published_time": "00:06",
-    "source": "纽约时报",
-    "feed_name": "纽约时报",
-    "summary": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
-    "published_dt_iso": "2026-12-22T00:06:33+08:00"
-  },
-  {
-    "title": "A.I. Is Slowing the Hiring of Young Workers",
-    "title_zh": "",
-    "link": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
-    "date": "2026-12-22",
-    "published_time": "02:19",
-    "source": "纽约时报",
-    "feed_name": "纽约时报",
-    "summary": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
-    "published_dt_iso": "2026-12-22T02:19:04+08:00"
-  },
-  {
-    "title": "‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race",
-    "title_zh": "",
-    "link": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
-    "date": "2026-12-22",
-    "published_time": "03:12",
-    "source": "纽约时报",
-    "feed_name": "纽约时报",
-    "summary": "Neel Nanda’s expertise is in “interpretability,” or the science of understanding A.I. behavior. He fears the technology is advancing too fast for the field to keep up.",
-    "published_dt_iso": "2026-12-22T03:12:02+08:00"
   },
   {
     "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
