@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,543.12</span>
-      <span class="ticker-change down">▼ -2.74%</span>
+      <span class="ticker-price ticker-down">3,545.74</span>
+      <span class="ticker-change down">▼ -2.66%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">27,897.92</span>
-      <span class="ticker-change up">▲ +0.26%</span>
+      <span class="ticker-price ticker-down">27,436.04</span>
+      <span class="ticker-change down">▼ -1.66%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-22 09:19:32（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-22 23:15:49（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.7120</span>
+      <span class="ticker-price ticker-up">6.7112</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 16:07:45（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:15:42（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,591.20 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -27.48 (-0.76%)</span>
+      <span class="ticker-price ticker-down">$3,607.83 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -10.85 (-0.30%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 16:07:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:15:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥778.25 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -10.91 (-1.38%)</span>
+      <span class="ticker-price ticker-up">¥779.76 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change up">▲ +1.78 (+0.23%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 15:29:59（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:15:30（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">22,216.13</span>
-      <span class="ticker-change up">▲ +0.01%</span>
+      <span class="ticker-price ticker-up">22,230.68</span>
+      <span class="ticker-change up">▲ +0.07%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$88.33 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -0.26 (-0.29%)</span>
+      <span class="ticker-price ticker-up">$91.05 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +2.46 (+2.77%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 16:07:59（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:15:53（非实时）</div>
   </div>
 </div>
 
@@ -439,6 +439,36 @@ title: 股票财经
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
       <span class="news-category-count">15 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/045/984.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 22 日消息，TCL 于 12 月 17 日宣布将携多款全球首发产品亮相 CES 2027，参展主题为“AI for Real”。其中，最新款 115 英寸 SQD-Mini LED 电视将作为重点产品迎来全球首秀。根据 TCL 官方公告，此次参展产品涵盖电视、显示器、移动设备、家用电器和能源产品等多个品类。TCL 还将在名为“Screen Universe”的展示区域呈现最新款 NXTPAPER 产品，进一步展示其在显示技术及相关产品领域的布局。115 英寸 SQD-Mini LED 电视是此次参展的重点新品。TCL 将通过这款超大尺寸电视展示其在 Mini LED 显示技术和大屏产品领域的最新进展，具体配置、技术参数及上市信息尚未公布。TCL 表示，公司是全球第一的" data-title="TCL 公布 CES 2027 参展阵容，全球首发 115 英寸 SQD" data-date="12-22 23:03" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-22 23:03</span>
+          <span class="news-item-title">TCL 公布 CES 2027 参展阵容，全球首发 115 英寸 SQD</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-22/10753147.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网长治12月22日电 (记者 李庭耀)15次化疗、25次放疗……22日冬至，14岁的琪琪(化名)站在台上讲述曾经难熬的日子，山西民营企业振东集团向她伸出援手。当日，该集团第26届“冬助日”资助大会在山西长治上党区举行，本届共资助孤儿552人、残疾人516人、孤寡老人4168人、大病特困家庭837户，资助总额1962.57万元。" data-title="山西一民企“冬助日”资助1962.57万元 惠及孤儿、残疾人等困难群体" data-date="12-22 22:18" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-22 22:18</span>
+          <span class="news-item-title">山西一民企“冬助日”资助1962.57万元 惠及孤儿、残疾人等困难群体</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer" target="_blank" rel="noopener" data-cat="caijing" data-summary="Nintendo is capping off The Legend of Zelda&#39;s 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the […]" data-title="Hyrule comes to life in the first Legend of Zelda movie trailer" data-date="12-22 22:09" data-source="The Verge">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-22 22:09</span>
+          <span class="news-item-title">Hyrule comes to life in the first Legend of Zelda movie trailer</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy" target="_blank" rel="noopener" data-cat="caijing" data-summary="There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made […]" data-title="The Arc browser is dead. It’s also everywhere" data-date="12-22 21:00" data-source="The Verge">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-22 21:00</span>
+          <span class="news-item-title">The Arc browser is dead. It’s also everywhere</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/22/us/worcester-wreath-company-deaths-maine-federal-investigation.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="Three workers at a company that makes holiday wreaths, a big seasonal industry in Down East Maine, died during a respiratory virus outbreak in November." data-title="Federal Officials Investigate Maine Wreath Company After 3 Workers’ Deaths" data-date="12-22 18:02" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-22 18:02</span>
+          <span class="news-item-title">Federal Officials Investigate Maine Wreath Company After 3 Workers’ Deaths</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-22/10752928.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月22日电(记者 高萌)近年来，我国跨境电商新业态蓬勃发展，但一些不法分子利用跨境电商监管与税收优惠政策，通过伪造“三单”信息、“刷单”造假、伪报瞒报等手段实施走私违法活动，偷逃国家税款，破坏海关监管秩序和市场公平竞争环境。12月22日，最高人民法院、最高人民检察院、公安部、海关总署联合发布了一批打击跨境电商走私犯罪典型案例。" data-title="虚构订单走私货物超32亿元 一跨境电商平台被判罚金5亿元、12人获刑" data-date="12-22 16:01" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -499,36 +529,6 @@ title: 股票财经
           <span class="news-item-date">12-21 23:27</span>
           <span class="news-item-title">甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/045/409.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 21 日消息，消息人士 billbil-kun 今日在 Dealabs 平台发文，曝光 JBL Clip 6 便携式蓝牙音箱。该产品零售价预计为 74.99 欧元（IT之家注：现汇率约合 536.9 元人民币），提供七种配色可选。据介绍，这款音箱配备多功能挂扣，可以向机身后方折叠，用户可以将音箱挂在背包、腰带、背带、淋浴喷头或帐篷顶部，也可以将其夹在物体上，或者直接当作支架使用。规格方面，该产品的扬声器单元从 45mm 增大至 50.8mm，额定输出功率从 7W 提升至 9W，支持蓝牙 6.0，通过 IP68 防尘防水认证。新增氛围灯、智能均衡器模式、USB-C 无损音频播放等功能，电池容量为 1600mAh，续航可达 12 小时。此外，该产品还将支持 AirTouch" data-title="JBL Clip 6 蓝牙音箱曝光：自带挂扣可当支架使用" data-date="12-21 23:12" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-21 23:12</span>
-          <span class="news-item-title">JBL Clip 6 蓝牙音箱曝光：自带挂扣可当支架使用</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-21/10752646.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="海南热带海洋学院国际学院意大利籍教授周纳丹(Natan Colombo)12月18日在《中国日报》撰文称，海南自贸港封关首年成效丰硕，贸易效率、经济增长、企业竞争力和国际吸引力全面提升，彰显了高标准制度设计的有效性。" data-title="意大利学者：海南自贸港封关首年跑出加速度" data-date="12-21 22:58" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-21 22:58</span>
-          <span class="news-item-title">意大利学者：海南自贸港封关首年跑出加速度</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-21/10752645.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="据《日本时报》12月21日报道称，中国的绿色产业不仅对中国经济增长做出贡献，也帮助其他国家实现减碳。" data-title="全球媒体聚焦 | 外媒：绿色产业不仅拉动中国经济增长更帮助其他国家减碳" data-date="12-21 22:56" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-21 22:56</span>
-          <span class="news-item-title">全球媒体聚焦 | 外媒：绿色产业不仅拉动中国经济增长更帮助其他国家减碳</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-21/10752601.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网广州12月21日电 (记者 程景伟)中国共产党广东省第十三届委员会第十次全体会议暨省委经济工作会议21日在广州召开。广东省委书记黄坤明代表省委常委会作工作报告，广东省委副书记、省长孟凡利就经济工作作具体部署。" data-title="中共广东省委十三届十次全会暨省委经济工作会议召开" data-date="12-21 22:32" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-21 22:32</span>
-          <span class="news-item-title">中共广东省委十三届十次全会暨省委经济工作会议召开</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/pc-components/ssds/kioxia-to-buy-the-toshiba-business-that-assembles-its-data-center-ssds-as-ai-demand-grows-toshiba-keeps-hard-drives-and-aims-to-nearly-double-production-capacity" target="_blank" rel="noopener" data-cat="caijing" data-summary="铠侠将收购东芝在菲律宾的业务，该业务负责组装其数据中心和企业级固态硬盘。" data-title="Kioxia to buy Toshiba&#39;s Philippine enterprise SSD assembly business for an estimated $186 million+" data-date="12-21 22:00" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-21 22:00</span>
-          <span class="news-item-title">Kioxia to buy Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+</span>
-        </a>
   </div>
 </div>
 
@@ -542,4 +542,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-22 16:06（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-22 23:13（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
