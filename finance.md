@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">27,528.26</span>
-      <span class="ticker-change down">▼ -1.33%</span>
+      <span class="ticker-price ticker-up">27,697.84</span>
+      <span class="ticker-change up">▲ +0.62%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-23 09:16:40（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-23 23:04:14（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.7097</span>
+      <span class="ticker-price ticker-up">6.7119</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 21:33:52（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:04:08（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,601.33 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +2.01 (+0.06%)</span>
+      <span class="ticker-price ticker-down">$3,577.36 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -21.96 (-0.61%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 21:33:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:04:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥777.44 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -1.18 (-0.15%)</span>
+      <span class="ticker-price ticker-down">¥773.62 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -5.00 (-0.64%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 21:33:39（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:04:09（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$88.89 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -2.45 (-2.68%)</span>
+      <span class="ticker-price ticker-down">$88.12 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -3.22 (-3.53%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 21:33:58（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:04:17（非实时）</div>
   </div>
 </div>
 
@@ -437,8 +437,38 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">6 条精选资讯</span>
+      <span class="news-category-count">11 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/046/589.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 23 日消息，达美乐英国前天在 X 平台发文，再度调侃索尼 PlayStation 停产实体光盘的计划：“今年圣诞节，或许可以给 PlayStation 送一份数字版披萨。”据IT之家此前报道，索尼今年 7 月宣布，自 2028 年 1 月起，PlayStation 平台的新游戏将仅以数字形式发售，不再推出实体光盘版本。此举引发众怒，玩家们担忧游戏所有权、游戏保存等问题，也担心实体游戏媒介可能慢慢消亡。几天前，索尼 PlayStation 德国 X 账号发文，询问玩家在圣诞树下，收到过最难忘的 PlayStation 游戏是哪款，引发网友批评，该帖子随后被索尼删除，结果招来了更多网友的嘲讽。此外，达美乐已经不是第一次拿索尼开涮。这家餐饮企业曾在索尼宣布停产实体游戏盘不久后" data-title="达美乐再次拿索尼开涮：今年圣诞节，或许可以给 PlayStation 送一份数字版披萨" data-date="12-23 22:30" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-23 22:30</span>
+          <span class="news-item-title">达美乐再次拿索尼开涮：今年圣诞节，或许可以给 PlayStation 送一份数字版披萨</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="个人消费支出指数是美联储首选的通胀指标，该指数显示消费物价较上年同期上涨3.8%。" data-title="Prices Remained Elevated in November Despite Falling Energy Costs" data-date="12-23 22:24" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-23 22:24</span>
+          <span class="news-item-title">Prices Remained Elevated in November Despite Falling Energy Costs</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-23/10753781.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网丽江12月23日电 (朱金磊)由云南省建设投资控股集团有限公司投资建设的云南丽江古城至宁蒗高速公路(下称“古宁高速”)先行建设段23日举行通车仪式。该路段将于24日24时起正式通车，标志着丽江城区外环快速通道顺利闭环成型。" data-title="云南古宁高速公路先行建设段举行通车仪式 丽江城区外环快速闭环" data-date="12-23 22:18" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-23 22:18</span>
+          <span class="news-item-title">云南古宁高速公路先行建设段举行通车仪式 丽江城区外环快速闭环</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-23/10753805.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网阿斯塔纳12月23日电 (记者 单璐)据哈通社23日消息，哈萨克斯坦今年原计划猎捕约57万只赛加羚羊，受肉类加工企业产能不足影响，实际猎捕约17.4万只，仅为计划数量的三成。" data-title="肉类加工能力不足 哈萨克斯坦赛加羚羊猎捕量仅达计划三成" data-date="12-23 21:59" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-23 21:59</span>
+          <span class="news-item-title">肉类加工能力不足 哈萨克斯坦赛加羚羊猎捕量仅达计划三成</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-23/10753599.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="日本政府18日召开内阁会议，正式通过新修订的《国家安全保障战略》等“安保三文件”。综观新版三文件，其内容已远超所谓“应对严峻安全环境”的政策调整，而是在安全观念、经济基础和军事战略三个层面同时转向，释放出值得高度警惕的危险信号。" data-title="日本新“安保三文件”，为扩军备战猛踩油门" data-date="12-23 16:48" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-23 16:48</span>
+          <span class="news-item-title">日本新“安保三文件”，为扩军备战猛踩油门</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-23/10753430.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月23日电 利马消息：秘鲁经济和财政部长埃尔默·库巴当地时间22日表示，受厄尔尼诺现象影响，秘鲁今年渔业预计萎缩40.5%，创1972年以来最大跌幅。" data-title="厄尔尼诺致秘鲁渔业预计萎缩40.5% 创54年来最大跌幅" data-date="12-23 14:31" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -488,4 +518,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-23 15:58（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-23 23:02（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
