@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">27,697.84</span>
-      <span class="ticker-change up">▲ +0.62%</span>
+      <span class="ticker-price ticker-up">27,764.42</span>
+      <span class="ticker-change up">▲ +0.86%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-23 23:04:14（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-24 03:12:05（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.7119</span>
+      <span class="ticker-price ticker-up">6.7102</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 23:04:08（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 03:11:53（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,577.36 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -21.96 (-0.61%)</span>
+      <span class="ticker-price ticker-up">$3,607.31 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change up">▲ +7.99 (+0.22%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 23:04:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 03:12:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥773.62 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -5.00 (-0.64%)</span>
+      <span class="ticker-price ticker-up">¥778.99 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change up">▲ +0.37 (+0.05%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 23:04:09（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:13:46（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$88.12 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -3.22 (-3.53%)</span>
+      <span class="ticker-price ticker-down">$88.15 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -3.19 (-3.49%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 23:04:17（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 03:12:11（非实时）</div>
   </div>
 </div>
 
@@ -437,19 +437,37 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">11 条精选资讯</span>
+      <span class="news-category-count">8 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.ithome.com/1/046/589.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 23 日消息，达美乐英国前天在 X 平台发文，再度调侃索尼 PlayStation 停产实体光盘的计划：“今年圣诞节，或许可以给 PlayStation 送一份数字版披萨。”据IT之家此前报道，索尼今年 7 月宣布，自 2028 年 1 月起，PlayStation 平台的新游戏将仅以数字形式发售，不再推出实体光盘版本。此举引发众怒，玩家们担忧游戏所有权、游戏保存等问题，也担心实体游戏媒介可能慢慢消亡。几天前，索尼 PlayStation 德国 X 账号发文，询问玩家在圣诞树下，收到过最难忘的 PlayStation 游戏是哪款，引发网友批评，该帖子随后被索尼删除，结果招来了更多网友的嘲讽。此外，达美乐已经不是第一次拿索尼开涮。这家餐饮企业曾在索尼宣布停产实体游戏盘不久后" data-title="达美乐再次拿索尼开涮：今年圣诞节，或许可以给 PlayStation 送一份数字版披萨" data-date="12-23 22:30" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-23 22:30</span>
-          <span class="news-item-title">达美乐再次拿索尼开涮：今年圣诞节，或许可以给 PlayStation 送一份数字版披萨</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="个人消费支出指数是美联储首选的通胀指标，该指数显示消费物价较上年同期上涨3.8%。" data-title="Prices Remained Elevated in November Despite Falling Energy Costs" data-date="12-23 22:24" data-source="纽约时报">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress next year." data-title="Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes" data-date="12-24 02:26" data-source="纽约时报">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-23 22:24</span>
-          <span class="news-item-title">Prices Remained Elevated in November Despite Falling Energy Costs</span>
+          <span class="news-item-date">12-24 02:26</span>
+          <span class="news-item-title">Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-24/10753847.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社金边12月23日电 (张堰林 杨强)柬埔寨当地时间23日发布的《2025—2026年柬埔寨社会经济调查报告》显示，该国人口目前约为1780万。" data-title="最新调查显示：柬埔寨全国人口约1780万" data-date="12-24 01:04" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-24 01:04</span>
+          <span class="news-item-title">最新调查显示：柬埔寨全国人口约1780万</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-24/10753844.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="12月23日22时10分左右山西运城新绛经济技术开发区新绛德鑫化工有限公司发生爆炸，目前至少造成2人死亡。" data-title="山西运城新绛县一厂区发生爆炸 已致2人死亡" data-date="12-24 00:40" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-24 00:40</span>
+          <span class="news-item-title">山西运城新绛县一厂区发生爆炸 已致2人死亡</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-24/10753843.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网运城12月24日电 (陆祁国)12月23日22时10分左右，山西新绛县经济技术开发区德鑫化工有限公司发生爆炸。" data-title="山西新绛一化工企业发生爆炸  处置正在进行" data-date="12-24 00:27" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-24 00:27</span>
+          <span class="news-item-title">山西新绛一化工企业发生爆炸  处置正在进行</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/046/606.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 24 日消息，博主 @鹏鹏君驾到 分享了一个华为鸿蒙 HarmonyOS 系统的小彩蛋 ——“遥遥领先”Emoji 表情。他表示：“听说上面的表情，只有鸿蒙手机才能看到。”IT之家注意到，从网页端查看博主的微博确实无法看见这一表情，不过搭载鸿蒙系统的手机上却可以正常显示（安卓 / iOS 端也无法正常显示，安卓显示为空白，iOS 显示“？”）。IT之家注：Emoji 表情符号系统最初由栗田穰崇创作，采用 12×12 像素设计。2010 年 10 月，Emoji 被纳入 Unicode 标准；2011 年 iOS 5 加入 Emoji 输入法后，该符号开始在国际市场普及。2023 年，央视财经报道，研究数据显示我国表情包日发送量达到了 6 亿次左右。目前，华为鸿蒙 Harm" data-title="华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”Emoji 表情" data-date="12-24 00:13" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-24 00:13</span>
+          <span class="news-item-title">华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”Emoji 表情</span>
         </a>
         <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-23/10753781.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网丽江12月23日电 (朱金磊)由云南省建设投资控股集团有限公司投资建设的云南丽江古城至宁蒗高速公路(下称“古宁高速”)先行建设段23日举行通车仪式。该路段将于24日24时起正式通车，标志着丽江城区外环快速通道顺利闭环成型。" data-title="云南古宁高速公路先行建设段举行通车仪式 丽江城区外环快速闭环" data-date="12-23 22:18" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -469,42 +487,6 @@ title: 股票财经
           <span class="news-item-date">12-23 16:48</span>
           <span class="news-item-title">日本新“安保三文件”，为扩军备战猛踩油门</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-23/10753430.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月23日电 利马消息：秘鲁经济和财政部长埃尔默·库巴当地时间22日表示，受厄尔尼诺现象影响，秘鲁今年渔业预计萎缩40.5%，创1972年以来最大跌幅。" data-title="厄尔尼诺致秘鲁渔业预计萎缩40.5% 创54年来最大跌幅" data-date="12-23 14:31" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-23 14:31</span>
-          <span class="news-item-title">厄尔尼诺致秘鲁渔业预计萎缩40.5% 创54年来最大跌幅</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/045/992.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 22 日消息，今日，“2026 新能源汽车安全标准与信任共建研讨会”在北京举行，由新华社中国经济信息社主办。此次会议围绕新能源汽车安全标准、智能驾驶权责划分及动力电池全生命周期安全展开讨论，动力电池安全责任划分成为焦点议题。中国工程院院士陈清泉在会上指出，动力电池安全需要压实全链条责任，整车企业与电池企业要共同筑牢安全防线，打破责任壁垒。北京理工大学机械与车辆学院副教授刘鹏表示，现阶段动力电池的安全性和寿命已有很大提升，但使用过程中的退化和风险升高是必然。他认为，从责任角度，动力电池应遵循“谁定义、谁兜底”的原则。动力电池是新能源汽车的心脏，由车企做更多定义、电池厂配合车企深度协同做好生产制造，会让车企更有底气敢去兜底。“谁定义、谁兜底”指由主导产品定义的一方承担最终质量" data-title="专家倡议动力电池“谁定义、谁兜底”，车企应承担最终质量责任" data-date="12-22 23:33" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-22 23:33</span>
-          <span class="news-item-title">专家倡议动力电池“谁定义、谁兜底”，车企应承担最终质量责任</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-22/10753213.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="英国伯明翰大学商学院教授大卫·贝利12月22日在《中国日报》撰文称，美国禁止中国汽车进入本土市场可能带来短期保护作用，但从长远来看，封杀竞争不是推动产业发展的最好办法，应该通过提升电池技术、生产力与电动车行业创新能力来增强竞争力，以应对全球化挑战并推动工业强国建设。" data-title="英教授：“封杀”中国汽车只能拖慢美国产业升级" data-date="12-22 23:32" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-22 23:32</span>
-          <span class="news-item-title">英教授：“封杀”中国汽车只能拖慢美国产业升级</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-22/10753210.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="日本政府12月18日召开内阁会议，正式通过新版《国家安全保障战略》《国家防卫战略》和《防卫力整备计划》(统称“安保三文件”)。新文件提出将防卫开支大幅提升至66.3万亿日元(约合2.75万亿元人民币)，并明确表示将研究是否引进核动力潜艇。日本政府加速推进“再军事化”的举动，在日本国内引发了各界人士的强烈批评与抗议。" data-title="新版“安保三文件”遭日本国内各界强烈批评与反对" data-date="12-22 23:21" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-22 23:21</span>
-          <span class="news-item-title">新版“安保三文件”遭日本国内各界强烈批评与反对</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit" target="_blank" rel="noopener" data-cat="caijing" data-summary="周一，美国联邦贸易委员会（FTC）与宾夕法尼亚州和犹他州联手对Roblox及其首席执行官大卫·巴斯祖基（David Baszucki）提起诉讼，指控其涉嫌从事欺诈性商业行为，在安全功能方面欺骗家长，以及未能保护儿童和青少年的个人信息。" data-title="FTC sues Roblox for allegedly misleading parents about child safety" data-date="12-22 23:19" data-source="The Verge">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-22 23:19</span>
-          <span class="news-item-title">FTC sues Roblox for allegedly misleading parents about child safety</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-22/10753209.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="簪花汉服、茶馆闲坐，老外如今来中国玩的是“地道”。今年上半年入境外国人2291.4万人次，同比增长20.4%。入境游为何如此火爆？一起破译政策、产业、文化背后的密码。" data-title="【国际3分钟】入境游为什么这么火？政策降门槛、产业强供给、文化留人心" data-date="12-22 23:17" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-22 23:17</span>
-          <span class="news-item-title">【国际3分钟】入境游为什么这么火？政策降门槛、产业强供给、文化留人心</span>
-        </a>
   </div>
 </div>
 
@@ -518,4 +500,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-23 23:02（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-24 03:11（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
