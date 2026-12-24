@@ -105,7 +105,7 @@ title: 股票财经
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-25 02:38:13（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-25 03:03:02（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">6.6818</span>
+      <span class="ticker-price ticker-down">6.6817</span>
       <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 02:38:05（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 03:02:56（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,638.62 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +14.41 (+0.40%)</span>
+      <span class="ticker-price ticker-up">$3,636.76 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change up">▲ +12.55 (+0.35%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 02:38:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:45:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$87.92 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -0.53 (-0.60%)</span>
+      <span class="ticker-price ticker-down">$87.91 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -0.54 (-0.61%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 02:38:15（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 03:00:00（非实时）</div>
   </div>
 </div>
 
@@ -437,13 +437,25 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">12 条精选资讯</span>
+      <span class="news-category-count">6 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.ithome.com/1/047/219.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 24 日消息，据科技媒体 Engadget 今天报道，美国联邦通信委员会（FCC）正式实施新禁令，禁止在美国进口和销售“换标”的大疆无人机、相机产品。据报道，该禁令于今年 7 月提出，涉及 Xtra、Anzu、Cogito、Fikaxo、Lyno、Skyhigh Tech、Spatial Hover、SZ Knowact 和 WaveGo 等多个品牌，并包含广州极飞科技（XAG）生产的无人机零部件。上述企业的关联公司或子公司生产的零部件和产品，也在禁令之内。相关企业和零售商有两个月时间下架产品，此前获得 FCC 批准的设备和零部件也得下架。已经购买产品的消费者仍可继续使用，但未来可能面临消耗品无法采购的问题。FCC 称其通过设备认证记录等公开信息，发现多家企业与大疆存在关" data-title="FCC 实施新禁令，“换标”大疆无人机、相机无法在美国销售" data-date="12-24 22:27" data-source="IT之家">
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges" target="_blank" rel="noopener" data-cat="caijing" data-summary="投资者押注纸质文件可以保护公司免受网络攻击导致的数据丢失。" data-title="120-year-old Xerox&#39;s shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks" data-date="12-24 23:50" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-24 22:27</span>
-          <span class="news-item-title">FCC 实施新禁令，“换标”大疆无人机、相机无法在美国销售</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-24 23:50</span>
+          <span class="news-item-title">120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale" target="_blank" rel="noopener" data-cat="caijing" data-summary="如果您的取暖费用今冬已经开始攀升，智能恒温器是一种在不牺牲舒适度的前提下，可能控制能源成本的方法。Aqara 的恒温器集线器 W200 是一款功能特别丰富的选择，现在起至……结束" data-title="Aqara’s feature-rich smart thermostat is 25 percent off for today only" data-date="12-24 23:30" data-source="The Verge">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-24 23:30</span>
+          <span class="news-item-title">Aqara’s feature-rich smart thermostat is 25 percent off for today only</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-24/10754463.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="编者按：南渡江、万泉河、昌化江三大母亲河从热带雨林源头奔涌而出，构筑起海南岛发展的天然骨架。时值“十五五”开局之年，海南自由贸易港全岛封关运作满一年，央广网大型融媒体行进式纪实专题《顺着大河流向海》如约启程。专题秉持“同饮一江水，共赴一片海”的理念，紧扣海南“三极一带一区”开放发展格局，走访沿线12个市县，深入山林村寨、河畔城乡与开放前沿，记录雨林保护、流域治水实践，解码生态价值转化、乡村振兴、产业转型样本，循着江河脉络讲述人与自然和谐共生的故事。" data-title="顺着大河流向海｜江河尽处是潮头" data-date="12-24 23:20" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-24 23:20</span>
+          <span class="news-item-title">顺着大河流向海｜江河尽处是潮头</span>
         </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-24/10754424.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月24日电 (记者 余湛奕)为大力弘扬劳模精神、劳动精神、工匠精神，“中国梦·劳动美”全国职工宣讲团24日走进自然资源部，来自能源、地质、林业等战线的7名劳模工匠和一线职工分享奋斗心声。" data-title="“中国梦·劳动美”全国职工宣讲团走进自然资源部" data-date="12-24 22:17" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -457,59 +469,11 @@ title: 股票财经
           <span class="news-item-date">12-24 21:30</span>
           <span class="news-item-title">哈萨克斯坦今年拦截逾1.18亿通诈骗电话 强化金融机构赔偿责任</span>
         </a>
-        <a class="news-item" href="https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands" target="_blank" rel="noopener" data-cat="caijing" data-summary="A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe&#39;s GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]" data-title="Meta ordered to stop selling smart glasses in the Netherlands" data-date="12-24 20:34" data-source="The Verge">
+        <a class="news-item" href="https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands" target="_blank" rel="noopener" data-cat="caijing" data-summary="荷兰一家法院今天下令Meta停止在全国范围内销售其智能眼镜。法官认定，Meta未实施保护他人隐私的保障措施，且在处理过程中违反了欧洲的《通用数据保护条例》（GDPR）。" data-title="Meta ordered to stop selling smart glasses in the Netherlands" data-date="12-24 20:34" data-source="The Verge">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-theverge">🌐 The Verge</span>
           <span class="news-item-date">12-24 20:34</span>
           <span class="news-item-title">Meta ordered to stop selling smart glasses in the Netherlands</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/046/916.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 24 日消息，商务部新闻发言人黄玲今日在例行新闻发布会上表示，2026 年消费品以旧换新政策扎实有序推进，持续发挥扩大消费、促进转型、改善民生等作用。截至 12 月 22 日，全国消费品以旧换新累计带动相关商品销售额超过 2.4 万亿元，惠及超过 3 亿人次。黄玲还表示，商务部 2027 年将会同相关部门进一步优化消费品以旧换新实施机制，更好发挥政策效能。商务部表示，2026 年消费品以旧换新政策更加突出智能化导向，顺应居民消费升级需求，推动智能穿戴、智能机器人等智能产品加速普及。同时，政策持续促进消费绿色转型，支持资源高效循环利用和绿色低碳发展。据央视财经报道，2026 年全年安排超长期特别国债 2500 亿元用于消费品以旧换新补贴，财政资金的消费撬动比从 2025 年" data-title="今年我国以旧换新带动相关商品销售超 2.4 万亿元、惠及超 3 亿人次，明年将优化消费品以旧换新实施机制" data-date="12-24 15:15" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-24 15:15</span>
-          <span class="news-item-title">今年我国以旧换新带动相关商品销售超 2.4 万亿元、惠及超 3 亿人次，明年将优化消费品以旧换新实施机制</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-24/10754066.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网南宁12月24日电(黄令妍 卢麒平 李晓珊)广西壮族自治区自然资源厅24日介绍，全区第五批自然资源领域生态产品价值实现7个典型案例近日发布，覆盖生态产业化、林业碳汇、水权改革、要素组合供应、林旅融合、土地整治等多元模式，进一步拓宽“绿水青山”向“金山银山”转化的实践路径。" data-title="广西已发布五批生态产品价值实现典型案例 拓宽“两山”转化路径" data-date="12-24 14:24" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-24 14:24</span>
-          <span class="news-item-title">广西已发布五批生态产品价值实现典型案例 拓宽“两山”转化路径</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="矿业公司和制造商正在竞相开发国内的关键矿产资源，以避免卷入中美贸易争端。" data-title="U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China" data-date="12-24 09:57" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-24 09:57</span>
-          <span class="news-item-title">U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="阿联酋统治家族成员谢赫·塔赫农（Sheikh Tahnoon）已退出World Liberty Financial，因为阿联酋正为明年美国国会加强审查做好准备。" data-title="Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes" data-date="12-24 02:26" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-24 02:26</span>
-          <span class="news-item-title">Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-24/10753847.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社金边12月23日电 (张堰林 杨强)柬埔寨当地时间23日发布的《2025—2026年柬埔寨社会经济调查报告》显示，该国人口目前约为1780万。" data-title="最新调查显示：柬埔寨全国人口约1780万" data-date="12-24 01:04" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-24 01:04</span>
-          <span class="news-item-title">最新调查显示：柬埔寨全国人口约1780万</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-24/10753844.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="12月23日22时10分左右山西运城新绛经济技术开发区新绛德鑫化工有限公司发生爆炸，目前至少造成2人死亡。" data-title="山西运城新绛县一厂区发生爆炸 已致2人死亡" data-date="12-24 00:40" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-24 00:40</span>
-          <span class="news-item-title">山西运城新绛县一厂区发生爆炸 已致2人死亡</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-24/10753843.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网运城12月24日电 (陆祁国)12月23日22时10分左右，山西新绛县经济技术开发区德鑫化工有限公司发生爆炸。" data-title="山西新绛一化工企业发生爆炸  处置正在进行" data-date="12-24 00:27" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-24 00:27</span>
-          <span class="news-item-title">山西新绛一化工企业发生爆炸  处置正在进行</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/046/606.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 24 日消息，博主 @鹏鹏君驾到 分享了一个华为鸿蒙 HarmonyOS 系统的小彩蛋 ——“遥遥领先”Emoji 表情。他表示：“听说上面的表情，只有鸿蒙手机才能看到。”IT之家注意到，从网页端查看博主的微博确实无法看见这一表情，不过搭载鸿蒙系统的手机上却可以正常显示（安卓 / iOS 端也无法正常显示，安卓显示为空白，iOS 显示“？”）。IT之家注：Emoji 表情符号系统最初由栗田穰崇创作，采用 12×12 像素设计。2010 年 10 月，Emoji 被纳入 Unicode 标准；2011 年 iOS 5 加入 Emoji 输入法后，该符号开始在国际市场普及。2023 年，央视财经报道，研究数据显示我国表情包日发送量达到了 6 亿次左右。目前，华为鸿蒙 Harm" data-title="华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”Emoji 表情" data-date="12-24 00:13" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-24 00:13</span>
-          <span class="news-item-title">华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”Emoji 表情</span>
         </a>
   </div>
 </div>
@@ -524,4 +488,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-24 22:59（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-25 03:01（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
