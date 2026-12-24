@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">27,865.04</span>
-      <span class="ticker-change up">▲ +1.22%</span>
+      <span class="ticker-price ticker-up">28,057.37</span>
+      <span class="ticker-change up">▲ +0.69%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-24 09:17:11（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-24 23:00:53（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">6.6827</span>
+      <span class="ticker-price ticker-down">6.6801</span>
       <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 18:05:43（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:00:50（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,655.11 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +30.90 (+0.85%)</span>
+      <span class="ticker-price ticker-up">$3,642.32 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change up">▲ +18.11 (+0.50%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 18:05:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:00:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">¥785.30 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change up">▲ +6.68 (+0.86%)</span>
+      <span class="ticker-price ticker-down">¥784.00 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -1.30 (-0.17%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 15:30:01（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:00:51（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$87.80 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -0.65 (-0.73%)</span>
+      <span class="ticker-price ticker-down">$87.75 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -0.70 (-0.79%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 18:05:43（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:01:02（非实时）</div>
   </div>
 </div>
 
@@ -437,8 +437,32 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">11 条精选资讯</span>
+      <span class="news-category-count">12 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/047/219.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 24 日消息，据科技媒体 Engadget 今天报道，美国联邦通信委员会（FCC）正式实施新禁令，禁止在美国进口和销售“换标”的大疆无人机、相机产品。据报道，该禁令于今年 7 月提出，涉及 Xtra、Anzu、Cogito、Fikaxo、Lyno、Skyhigh Tech、Spatial Hover、SZ Knowact 和 WaveGo 等多个品牌，并包含广州极飞科技（XAG）生产的无人机零部件。上述企业的关联公司或子公司生产的零部件和产品，也在禁令之内。相关企业和零售商有两个月时间下架产品，此前获得 FCC 批准的设备和零部件也得下架。已经购买产品的消费者仍可继续使用，但未来可能面临消耗品无法采购的问题。FCC 称其通过设备认证记录等公开信息，发现多家企业与大疆存在关" data-title="FCC 实施新禁令，“换标”大疆无人机、相机无法在美国销售" data-date="12-24 22:27" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-24 22:27</span>
+          <span class="news-item-title">FCC 实施新禁令，“换标”大疆无人机、相机无法在美国销售</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-24/10754424.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月24日电 (记者 余湛奕)为大力弘扬劳模精神、劳动精神、工匠精神，“中国梦·劳动美”全国职工宣讲团24日走进自然资源部，来自能源、地质、林业等战线的7名劳模工匠和一线职工分享奋斗心声。" data-title="“中国梦·劳动美”全国职工宣讲团走进自然资源部" data-date="12-24 22:17" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-24 22:17</span>
+          <span class="news-item-title">“中国梦·劳动美”全国职工宣讲团走进自然资源部</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-24/10754402.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网阿斯塔纳12月24日电 (记者 单璐)据哈萨克斯坦总理府网站24日消息，今年以来，哈警方共拦截1.185亿通诈骗电话。为防范电信网络诈骗，该国进一步强化金融机构赔偿责任，明确银行及支付机构在特定情形下须赔偿客户的资金损失。" data-title="哈萨克斯坦今年拦截逾1.18亿通诈骗电话 强化金融机构赔偿责任" data-date="12-24 21:30" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-24 21:30</span>
+          <span class="news-item-title">哈萨克斯坦今年拦截逾1.18亿通诈骗电话 强化金融机构赔偿责任</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands" target="_blank" rel="noopener" data-cat="caijing" data-summary="A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe&#39;s GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]" data-title="Meta ordered to stop selling smart glasses in the Netherlands" data-date="12-24 20:34" data-source="The Verge">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-24 20:34</span>
+          <span class="news-item-title">Meta ordered to stop selling smart glasses in the Netherlands</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/046/916.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 24 日消息，商务部新闻发言人黄玲今日在例行新闻发布会上表示，2026 年消费品以旧换新政策扎实有序推进，持续发挥扩大消费、促进转型、改善民生等作用。截至 12 月 22 日，全国消费品以旧换新累计带动相关商品销售额超过 2.4 万亿元，惠及超过 3 亿人次。黄玲还表示，商务部 2027 年将会同相关部门进一步优化消费品以旧换新实施机制，更好发挥政策效能。商务部表示，2026 年消费品以旧换新政策更加突出智能化导向，顺应居民消费升级需求，推动智能穿戴、智能机器人等智能产品加速普及。同时，政策持续促进消费绿色转型，支持资源高效循环利用和绿色低碳发展。据央视财经报道，2026 年全年安排超长期特别国债 2500 亿元用于消费品以旧换新补贴，财政资金的消费撬动比从 2025 年" data-title="今年我国以旧换新带动相关商品销售超 2.4 万亿元、惠及超 3 亿人次，明年将优化消费品以旧换新实施机制" data-date="12-24 15:15" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -487,24 +511,6 @@ title: 股票财经
           <span class="news-item-date">12-24 00:13</span>
           <span class="news-item-title">华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”Emoji 表情</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-23/10753781.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网丽江12月23日电 (朱金磊)由云南省建设投资控股集团有限公司投资建设的云南丽江古城至宁蒗高速公路(下称“古宁高速”)先行建设段23日举行通车仪式。该路段将于24日24时起正式通车，标志着丽江城区外环快速通道顺利闭环成型。" data-title="云南古宁高速公路先行建设段举行通车仪式 丽江城区外环快速闭环" data-date="12-23 22:18" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-23 22:18</span>
-          <span class="news-item-title">云南古宁高速公路先行建设段举行通车仪式 丽江城区外环快速闭环</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-23/10753805.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网阿斯塔纳12月23日电 (记者 单璐)据哈通社23日消息，哈萨克斯坦今年原计划猎捕约57万只赛加羚羊，受肉类加工企业产能不足影响，实际猎捕约17.4万只，仅为计划数量的三成。" data-title="肉类加工能力不足 哈萨克斯坦赛加羚羊猎捕量仅达计划三成" data-date="12-23 21:59" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-23 21:59</span>
-          <span class="news-item-title">肉类加工能力不足 哈萨克斯坦赛加羚羊猎捕量仅达计划三成</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-23/10753599.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="日本政府18日召开内阁会议，正式通过新修订的《国家安全保障战略》等“安保三文件”。综观新版三文件，其内容已远超所谓“应对严峻安全环境”的政策调整，而是在安全观念、经济基础和军事战略三个层面同时转向，释放出值得高度警惕的危险信号。" data-title="日本新“安保三文件”，为扩军备战猛踩油门" data-date="12-23 16:48" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-23 16:48</span>
-          <span class="news-item-title">日本新“安保三文件”，为扩军备战猛踩油门</span>
-        </a>
   </div>
 </div>
 
@@ -518,4 +524,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-24 15:58（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-24 22:59（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
