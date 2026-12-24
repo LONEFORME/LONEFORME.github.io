@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,578.59</span>
-      <span class="ticker-change down">▼ -0.00%</span>
+      <span class="ticker-price ticker-up">3,583.72</span>
+      <span class="ticker-change up">▲ +0.14%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-24 09:20:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-24 15:35:57（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">—</span>
-      <span class="ticker-change up"> 暂无行情</span>
+      <span class="ticker-price ticker-up">10,478.06</span>
+      <span class="ticker-change up">▲ +0.39%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-24 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">—</span>
-      <span class="ticker-change up"> 暂无行情</span>
+      <span class="ticker-price ticker-up">2,238.04</span>
+      <span class="ticker-change up">▲ +0.48%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-24 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">1,246.21</span>
-      <span class="ticker-change up">▲ +0.00%</span>
+      <span class="ticker-price ticker-up">1,263.06</span>
+      <span class="ticker-change up">▲ +1.35%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-24 09:20:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-24 15:35:39（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">3,592.58</span>
-      <span class="ticker-change up">▲ +0.00%</span>
+      <span class="ticker-price ticker-up">3,621.78</span>
+      <span class="ticker-change up">▲ +0.81%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -105,7 +105,7 @@ title: 股票财经
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-24 06:30:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-24 09:17:11（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">6.7065</span>
+      <span class="ticker-price ticker-down">6.6838</span>
       <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 09:20:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 16:00:06（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,613.99 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -10.22 (-0.28%)</span>
+      <span class="ticker-price ticker-up">$3,657.84 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change up">▲ +33.63 (+0.93%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 09:19:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 16:00:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">¥780.86 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change up">▲ +2.24 (+0.29%)</span>
+      <span class="ticker-price ticker-up">¥785.30 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change up">▲ +6.68 (+0.86%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 09:20:02（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 15:30:01（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">22,593.49</span>
-      <span class="ticker-change up">▲ +0.00%</span>
+      <span class="ticker-price ticker-up">22,697.41</span>
+      <span class="ticker-change up">▲ +0.46%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$88.42 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -0.03 (-0.03%)</span>
+      <span class="ticker-price ticker-down">$87.77 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -0.68 (-0.77%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 09:20:08（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 16:00:15（非实时）</div>
   </div>
 </div>
 
@@ -437,9 +437,27 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">8 条精选资讯</span>
+      <span class="news-category-count">11 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress next year." data-title="Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes" data-date="12-24 02:26" data-source="纽约时报">
+        <a class="news-item" href="https://www.ithome.com/1/046/916.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 24 日消息，商务部新闻发言人黄玲今日在例行新闻发布会上表示，2026 年消费品以旧换新政策扎实有序推进，持续发挥扩大消费、促进转型、改善民生等作用。截至 12 月 22 日，全国消费品以旧换新累计带动相关商品销售额超过 2.4 万亿元，惠及超过 3 亿人次。黄玲还表示，商务部 2027 年将会同相关部门进一步优化消费品以旧换新实施机制，更好发挥政策效能。商务部表示，2026 年消费品以旧换新政策更加突出智能化导向，顺应居民消费升级需求，推动智能穿戴、智能机器人等智能产品加速普及。同时，政策持续促进消费绿色转型，支持资源高效循环利用和绿色低碳发展。据央视财经报道，2026 年全年安排超长期特别国债 2500 亿元用于消费品以旧换新补贴，财政资金的消费撬动比从 2025 年" data-title="今年我国以旧换新带动相关商品销售超 2.4 万亿元、惠及超 3 亿人次，明年将优化消费品以旧换新实施机制" data-date="12-24 15:15" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-24 15:15</span>
+          <span class="news-item-title">今年我国以旧换新带动相关商品销售超 2.4 万亿元、惠及超 3 亿人次，明年将优化消费品以旧换新实施机制</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-24/10754066.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网南宁12月24日电(黄令妍 卢麒平 李晓珊)广西壮族自治区自然资源厅24日介绍，全区第五批自然资源领域生态产品价值实现7个典型案例近日发布，覆盖生态产业化、林业碳汇、水权改革、要素组合供应、林旅融合、土地整治等多元模式，进一步拓宽“绿水青山”向“金山银山”转化的实践路径。" data-title="广西已发布五批生态产品价值实现典型案例 拓宽“两山”转化路径" data-date="12-24 14:24" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-24 14:24</span>
+          <span class="news-item-title">广西已发布五批生态产品价值实现典型案例 拓宽“两山”转化路径</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="矿业公司和制造商正在竞相开发国内的关键矿产资源，以避免卷入中美贸易争端。" data-title="U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China" data-date="12-24 09:57" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-24 09:57</span>
+          <span class="news-item-title">U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="阿联酋统治家族成员谢赫·塔赫农（Sheikh Tahnoon）已退出World Liberty Financial，因为阿联酋正为明年美国国会加强审查做好准备。" data-title="Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes" data-date="12-24 02:26" data-source="纽约时报">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
           <span class="news-item-date">12-24 02:26</span>
@@ -500,4 +518,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-24 03:11（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-24 15:58（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
