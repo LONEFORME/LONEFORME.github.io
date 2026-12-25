@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,583.57</span>
-      <span class="ticker-change down">▼ -0.00%</span>
+      <span class="ticker-price ticker-down">3,557.74</span>
+      <span class="ticker-change down">▼ -0.73%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-25 09:13:15（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-25 15:35:57（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">—</span>
-      <span class="ticker-change up"> 暂无行情</span>
+      <span class="ticker-price ticker-down">10,310.05</span>
+      <span class="ticker-change down">▼ -1.60%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-25 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">—</span>
-      <span class="ticker-change up"> 暂无行情</span>
+      <span class="ticker-price ticker-down">2,189.33</span>
+      <span class="ticker-change down">▼ -2.18%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-25 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">1,263.06</span>
-      <span class="ticker-change up">▲ +0.00%</span>
+      <span class="ticker-price ticker-down">1,234.62</span>
+      <span class="ticker-change down">▼ -2.25%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-25 09:13:21（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-25 15:35:39（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6825</span>
+      <span class="ticker-price ticker-up">6.6849</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 09:09:52（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 16:14:33（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥782.00 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -3.30 (-0.42%)</span>
+      <span class="ticker-price ticker-down">¥781.52 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -3.78 (-0.48%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 09:13:23（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 15:30:00（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -437,8 +437,38 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">6 条精选资讯</span>
+      <span class="news-category-count">11 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/047/551.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 25 日消息，美国证券交易委员会（SEC）文件显示，小鹏汽车副董事长兼联席总裁顾宏地于 12 月 21 日在港股市场出售了 200 万股小鹏汽车 A 类普通股，套现约 7,930 万港元（IT之家注：现汇率约合 6,767.3 万元人民币）。小鹏集团副总裁于涛（微博昵称 @托马斯电火车）今日在微博上就此事进行回应，他表示，此次高管减持 200 万股港股，所得资金用于其个人参与小鹏机器人业务相关股份认购。正常的财务安排，相关认购事项此前已经公开披露过，很容易查询。据IT之家此前报道，小鹏目前正推进机器人的岗位能力建设与量产准备。按照规划，预计 2027 年 1 月小鹏高阶通用人形机器人将进入硬件量产阶段，第一季度将率先以导购身份进入部分小鹏门店实习，目标于第二季度正式对外发" data-title="小鹏集团副总裁于涛回应“高管减持 200 万股港股”：所得资金用于其个人参与小鹏机器人业务相关股份认购" data-date="12-25 15:59" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-25 15:59</span>
+          <span class="news-item-title">小鹏集团副总裁于涛回应“高管减持 200 万股港股”：所得资金用于其个人参与小鹏机器人业务相关股份认购</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10754758.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网贵阳12月25日电 (记者 张伟)贵州省高级人民法院25日举行新闻发布会，对外发布7个涉民生执行案例涉及追索劳动报酬、赡养费、工伤赔偿、民间借贷等类型；发布了6个涉中小企业执行案例，涵盖工程分包、劳务纠纷、货物买卖、农村产业等领域。发布案例集中展现了贵州法院充分发挥执行职能，依法平等保护各类市场主体，努力打造公平透明、可预期的法治化营商环境的生动实践。" data-title="2026年度“贵在执行”系列专项行动：已执结5万元以下小标的涉民生案件16.97万件" data-date="12-25 15:56" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 15:56</span>
+          <span class="news-item-title">2026年度“贵在执行”系列专项行动：已执结5万元以下小标的涉民生案件16.97万件</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/047/518.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 25 日消息，美国能源部橡树岭国家实验室（ORNL）与汽车零部件供应商博格华纳合作，研发出一套无稀土永磁体、无电刷的电动机无线励磁系统。该技术通过非接触式方式向旋转中的转子传输电能，无需传统电刷和滑环，旨在降低电动机对稀土材料的依赖，同时减少机械部件磨损带来的维护需求。据 ORNL 介绍，当前大量电动机采用稀土永磁体，其中钕、镝等材料面临价格波动、供应受限和供应链风险。研究团队希望开发一种不依赖稀土永磁体，同时能够满足高性能应用需求的电动机方案。传统绕线转子同步电机（WRSM）不需要永磁体，而是通过转子绕组通电产生磁场。不过，这类电机通常依靠电刷和滑环向旋转转子传输励磁电流。随着转速提高，电刷和滑环容易出现磨损，需要定期维护。ORNL 与博格华纳研发的新方案采用旋转变压器" data-title="美国 ORNL 研发无磁体无电刷电机：采用无线励磁技术，旨在减少对稀土材料的依赖" data-date="12-25 15:47" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-25 15:47</span>
+          <span class="news-item-title">美国 ORNL 研发无磁体无电刷电机：采用无线励磁技术，旨在减少对稀土材料的依赖</span>
+        </a>
+        <a class="news-item" href="https://www.qbitai.com/2026/12/519467.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="脏数据清洗、网页开发一句话搞定" data-title="谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了" data-date="12-25 15:24" data-source="量子位">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-techcrunch">🧠 量子位</span>
+          <span class="news-item-date">12-25 15:24</span>
+          <span class="news-item-title">谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="中国加强追查富豪离岸信托税款，背后动因及资产外流影响引关注。" data-title="中国追查富豪离岸信托：钱转到海外，还安全吗？" data-date="12-25 15:16" data-source="BBC">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-25 15:16</span>
+          <span class="news-item-title">中国追查富豪离岸信托：钱转到海外，还安全吗？</span>
+        </a>
         <a class="news-item" href="https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges" target="_blank" rel="noopener" data-cat="caijing" data-summary="投资者押注纸质文件可以保护公司免受网络攻击导致的数据丢失。" data-title="120-year-old Xerox&#39;s shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks" data-date="12-24 23:50" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
@@ -488,4 +518,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-25 03:01（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-25 16:15（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
