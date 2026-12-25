@@ -119,7 +119,7 @@ title: 股票财经
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 02:34:51（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:53:24（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -437,25 +437,31 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">14 条精选资讯</span>
+      <span class="news-category-count">10 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review" target="_blank" rel="noopener" data-cat="caijing" data-summary="The T-Force Delta RGB DDR5-6400 C32 is a new memory kit that hit the market. Can it outperform the existing competition?" data-title="TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot" data-date="12-25 23:00" data-source="Tom's Hardware">
+        <a class="news-item" href="https://www.ithome.com/1/047/762.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。印西市因数据中心高度集中，被称为日本的“数据中心银座”。该市位于东京东北方向，距离东京约 32 公里，拥有数据中心所需的电力和光纤网络基础设施，近年来吸引了多家企业投资建设数据中心。此次引发争议的是英国 Colt Data Centre Services 建设的 Colt Tokyo Inzai 5 Data Centre。这是 Colt 在印西市建设的第五个数据中心，规划功率为" data-title="AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米" data-date="12-25 23:25" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-25 23:00</span>
-          <span class="news-item-title">TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-25 23:25</span>
+          <span class="news-item-title">AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/047/756.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 25 日消息，中国石化今日宣布，近日，中国石化经纬公司自主研发的全旋转近钻头地质导向钻井系统原理样机在胜利基地顺利完成首次入井实钻试验。标志着我国全旋转近钻头导向系统研发成功，实现“从 0 到 1”的重大突破。这意味着，在长期由少数国外公司主导的高端旋转导向领域，我国有了自主可控的技术路线和产品方案，将大幅提升复杂油气藏开发动用潜力，有力支撑保障国家能源安全。IT之家注：旋转导向钻井系统被誉为石油工程技术“皇冠上的明珠”，此前长期由少数几家国外油服公司主导。通俗地讲，它相当于给钻头装上了“方向盘”和“眼睛”。也可以形象地把它比作“贪吃蛇”，传感器紧挨钻头安装，“蛇头”向下钻进时灵活判断油气层，并随时调向，“蛇身”也顺着油层灵活“拐弯”，因而在复杂地层“咬住”油气的能力更强" data-title="全球首创：我国全旋转近钻头导向系统研发成功，给钻头装上“方向盘”和“眼睛”" data-date="12-25 23:08" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-25 23:08</span>
+          <span class="news-item-title">全球首创：我国全旋转近钻头导向系统研发成功，给钻头装上“方向盘”和“眼睛”</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-25/10755099.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="编者按：深化两岸融合发展、促进两岸青年交流互鉴，是落实新时代对台工作大政方针、夯实两岸同胞血脉亲情与民意根基的重要举措。近年来，在国台办系列惠台政策加持与大陆各省市全方位落地推进下，两岸经济文化交流持续走深走实，为广大台湾青年跨越海峡、登陆发展、逐梦前行搭建了广阔舞台、提供了坚实保障。为生动展现两岸青年深度交融、携手奋进的时代风貌，环球网特推出“台青知世派·赣鄱起新声”系列报道。聚焦扎根大陆发展的台湾青年群体，透过青春视角观察两岸融合发展新气象，记录其融入大陆社会、深耕各行各业、追梦拼搏的鲜活故事，诠释两岸同胞同根同源、同心同行的深厚情谊，书写两岸青年相知相融、携手共进的动人篇章。" data-title="台青知世派｜台商二代：大陆是台胞安心发展的沃土" data-date="12-25 22:58" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 22:58</span>
+          <span class="news-item-title">台青知世派｜台商二代：大陆是台胞安心发展的沃土</span>
         </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10755094.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="国际在线专稿：2026年，中国经济稳健前行，动能向新、结构向优的态势更趋明显，实现“十五五”良好开局。岁末，翻阅海外媒体的报道不难发现，从新一年的旅行计划到跨国企业未来数年的发展布局，国际舆论场上关于民生、经济、文旅的篇章，章章都有中国的身影。透过“外媒关键词”展望2027，中国经济增长的新动能从何而来？又将为世界带来哪些崭新机遇？" data-title="从旅行计划到合作清单 外媒关键词里的2027：中国经济向新向优 世界共享发展机遇" data-date="12-25 22:48" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
           <span class="news-item-date">12-25 22:48</span>
           <span class="news-item-title">从旅行计划到合作清单 外媒关键词里的2027：中国经济向新向优 世界共享发展机遇</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/047/746.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 25 日消息，据共同社今日获悉，日产汽车为制定将于明年 2 月公布的经营计划，已向本田和丰田汽车寻求注资。报道称日产正处于重组过程中，财务余力有限，缺乏用于增长型投资的资金。据悉，本田正在考虑购入日产数个百分点的股份。不过，对于重启去年宣告破裂的经营合并谈判，双方均持否定态度。丰田则对资本合作本身持谨慎态度。日产将截至 2026 年度排除关税影响后的汽车业务实现营业盈利列为目标，并推进了工厂关闭及人员削减等结构改革。但是，在中国市场表现低迷的背景下，销量增长乏力，能否达成计划仍存悬念。本田已提出向日产注资的方案。目前的构想是：日产对本田与杰士汤浅（GS Yuasa）合资建设的电动汽车电池工厂进行投资，并以此换取电池供应；作为交换，本田将购入日产的股份。至于与丰田的谈判，则" data-title="日产汽车被曝寻求注资：本田考虑持股数个百分点，丰田态度谨慎" data-date="12-25 22:04" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-25 22:04</span>
-          <span class="news-item-title">日产汽车被曝寻求注资：本田考虑持股数个百分点，丰田态度谨慎</span>
         </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10755030.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社阿斯塔纳12月25日电 塔什干消息：乌兹别克斯坦总统米尔济约耶夫25日在塔什干发表2026年度国情咨文。他在咨文中提出，该国将推行新工业政策，推动进口替代和出口结构调整，加快产业转型。" data-title="乌兹别克斯坦将推行新工业政策 加快产业转型" data-date="12-25 21:23" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -475,23 +481,11 @@ title: 股票财经
           <span class="news-item-date">12-25 20:21</span>
           <span class="news-item-title">马斯克预测：2027年AI将几乎全方面超越人类</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/047/551.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 25 日消息，美国证券交易委员会（SEC）文件显示，小鹏汽车副董事长兼联席总裁顾宏地于 12 月 21 日在港股市场出售了 200 万股小鹏汽车 A 类普通股，套现约 7,930 万港元（IT之家注：现汇率约合 6,767.3 万元人民币）。小鹏集团副总裁于涛（微博昵称 @托马斯电火车）今日在微博上就此事进行回应，他表示，此次高管减持 200 万股港股，所得资金用于其个人参与小鹏机器人业务相关股份认购。正常的财务安排，相关认购事项此前已经公开披露过，很容易查询。据IT之家此前报道，小鹏目前正推进机器人的岗位能力建设与量产准备。按照规划，预计 2027 年 1 月小鹏高阶通用人形机器人将进入硬件量产阶段，第一季度将率先以导购身份进入部分小鹏门店实习，目标于第二季度正式对外发" data-title="小鹏集团副总裁于涛回应“高管减持 200 万股港股”：所得资金用于其个人参与小鹏机器人业务相关股份认购" data-date="12-25 15:59" data-source="IT之家">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="在德国发生未遂袭击事件和塞尔维亚发生致命爆炸事件后，人们对能源、国防和交通基础设施的担忧与日俱增。" data-title="Russian Threats in Europe Are Rising. Companies Want to Defend Themselves." data-date="12-25 18:00" data-source="纽约时报">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-25 15:59</span>
-          <span class="news-item-title">小鹏集团副总裁于涛回应“高管减持 200 万股港股”：所得资金用于其个人参与小鹏机器人业务相关股份认购</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10754758.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网贵阳12月25日电 (记者 张伟)贵州省高级人民法院25日举行新闻发布会，对外发布7个涉民生执行案例涉及追索劳动报酬、赡养费、工伤赔偿、民间借贷等类型；发布了6个涉中小企业执行案例，涵盖工程分包、劳务纠纷、货物买卖、农村产业等领域。发布案例集中展现了贵州法院充分发挥执行职能，依法平等保护各类市场主体，努力打造公平透明、可预期的法治化营商环境的生动实践。" data-title="2026年度“贵在执行”系列专项行动：已执结5万元以下小标的涉民生案件16.97万件" data-date="12-25 15:56" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 15:56</span>
-          <span class="news-item-title">2026年度“贵在执行”系列专项行动：已执结5万元以下小标的涉民生案件16.97万件</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/047/518.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 25 日消息，美国能源部橡树岭国家实验室（ORNL）与汽车零部件供应商博格华纳合作，研发出一套无稀土永磁体、无电刷的电动机无线励磁系统。该技术通过非接触式方式向旋转中的转子传输电能，无需传统电刷和滑环，旨在降低电动机对稀土材料的依赖，同时减少机械部件磨损带来的维护需求。据 ORNL 介绍，当前大量电动机采用稀土永磁体，其中钕、镝等材料面临价格波动、供应受限和供应链风险。研究团队希望开发一种不依赖稀土永磁体，同时能够满足高性能应用需求的电动机方案。传统绕线转子同步电机（WRSM）不需要永磁体，而是通过转子绕组通电产生磁场。不过，这类电机通常依靠电刷和滑环向旋转转子传输励磁电流。随着转速提高，电刷和滑环容易出现磨损，需要定期维护。ORNL 与博格华纳研发的新方案采用旋转变压器" data-title="美国 ORNL 研发无磁体无电刷电机：采用无线励磁技术，旨在减少对稀土材料的依赖" data-date="12-25 15:47" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-25 15:47</span>
-          <span class="news-item-title">美国 ORNL 研发无磁体无电刷电机：采用无线励磁技术，旨在减少对稀土材料的依赖</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-25 18:00</span>
+          <span class="news-item-title">Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.</span>
         </a>
         <a class="news-item" href="https://www.qbitai.com/2026/12/519467.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="脏数据清洗、网页开发一句话搞定" data-title="谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了" data-date="12-25 15:24" data-source="量子位">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -504,24 +498,6 @@ title: 股票财经
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
           <span class="news-item-date">12-25 15:16</span>
           <span class="news-item-title">中国追查富豪离岸信托：钱转到海外，还安全吗？</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges" target="_blank" rel="noopener" data-cat="caijing" data-summary="投资者押注纸质文件可以保护公司免受网络攻击导致的数据丢失。" data-title="120-year-old Xerox&#39;s shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks" data-date="12-24 23:50" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-24 23:50</span>
-          <span class="news-item-title">120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale" target="_blank" rel="noopener" data-cat="caijing" data-summary="如果您的取暖费用今冬已经开始攀升，智能恒温器是一种在不牺牲舒适度的前提下，可能控制能源成本的方法。Aqara 的恒温器集线器 W200 是一款功能特别丰富的选择，现在起至……结束" data-title="Aqara’s feature-rich smart thermostat is 25 percent off for today only" data-date="12-24 23:30" data-source="The Verge">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-24 23:30</span>
-          <span class="news-item-title">Aqara’s feature-rich smart thermostat is 25 percent off for today only</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-24/10754463.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="编者按：南渡江、万泉河、昌化江三大母亲河从热带雨林源头奔涌而出，构筑起海南岛发展的天然骨架。时值“十五五”开局之年，海南自由贸易港全岛封关运作满一年，央广网大型融媒体行进式纪实专题《顺着大河流向海》如约启程。专题秉持“同饮一江水，共赴一片海”的理念，紧扣海南“三极一带一区”开放发展格局，走访沿线12个市县，深入山林村寨、河畔城乡与开放前沿，记录雨林保护、流域治水实践，解码生态价值转化、乡村振兴、产业转型样本，循着江河脉络讲述人与自然和谐共生的故事。" data-title="顺着大河流向海｜江河尽处是潮头" data-date="12-24 23:20" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-24 23:20</span>
-          <span class="news-item-title">顺着大河流向海｜江河尽处是潮头</span>
         </a>
   </div>
 </div>
@@ -536,4 +512,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-25 23:00（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-26 02:53（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>

@@ -11,7 +11,7 @@ title: 热点新闻
     </div>
     <div class="news-date-tag">
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-      <span>2026-12-25 23:00 抓取更新</span>
+      <span>2026-12-26 02:53 抓取更新</span>
     </div>
   </div>
   <div class="news-search-bar">
@@ -23,7 +23,7 @@ title: 热点新闻
     <div class="news-channel-bar">
       <button class="channel-btn active" onclick="filterNewsChannel('all', this)">
         <span>🌟 全部动态</span>
-        <span class="channel-count">47</span>
+        <span class="channel-count">46</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('shizheng', this)">
         <span>🏛️ 时政与国际</span>
@@ -31,7 +31,7 @@ title: 热点新闻
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('keji', this)">
         <span>🤖 AI模型 & 芯片算力</span>
-        <span class="channel-count">15</span>
+        <span class="channel-count">14</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('zuqiu', this)">
         <span>⚽ 英超与足球风云</span>
@@ -53,46 +53,47 @@ title: 热点新闻
   </div>
 </div>
 <div class="news-overview-bar">
-  <div class="ov-item"><span class="ov-num">47</span><span class="ov-label">今日动态</span></div>
-  <div class="ov-item"><span class="ov-num">8</span><span class="ov-label">独立信源</span></div>
+  <div class="ov-item"><span class="ov-num">46</span><span class="ov-label">今日动态</span></div>
+  <div class="ov-item"><span class="ov-num">9</span><span class="ov-label">独立信源</span></div>
   <div class="ov-item"><span class="ov-num">4</span><span class="ov-label">覆盖频道</span></div>
-  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×21 · IT之家×10</span><span class="ov-label">TOP 信源</span></div>
+  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×19 · Tom's Hardware×6</span><span class="ov-label">TOP 信源</span></div>
   <div class="ov-note">按来源聚合 · 最近 24 小时精选</div>
 </div>
 <div class="news-hero">
   <div class="news-hero-badge">🔥 今日头条焦点</div>
-  <a class="hero-featured-card" href="https://www.chinanews.com.cn/gj/2026/12-25/10755095.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="近期，日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”。新版“安保三文件”名为“安保”实为扩军，扯下日本自我标榜的“和平国家”、“被动防卫”、“安全红利”三层遮羞布，暴露出高市内阁突破“专守防卫”、加速再军事化、冲击地区稳定的危险行径。" data-title="【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？" data-date="12-25 22:53" data-source="中国新闻网">
+  <a class="hero-featured-card" href="https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="特朗普总统将他的圣诞节工作假期变成了佛罗里达州的“反节日”（Festivus），大吐苦水，抱怨自己没有得到应有的赞誉，并暗示他将在接下来的两年里奋力抗争。" data-title="Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality" data-date="12-26 02:05" data-source="纽约时报">
     <div class="hero-featured-body">
       <div class="hero-featured-meta">
         <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-        <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-        <span class="hero-featured-date">🕒 12-25 22:53</span>
+        <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+        <span class="hero-featured-date">🕒 12-26 02:05</span>
       </div>
-      <h2 class="hero-featured-title">【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？</h2>
+      <h2 class="hero-featured-title">走进特朗普的海湖庄园，一个与华盛顿现实截然不同的世界</h2>
+      <div class="hero-featured-title-en">Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality</div>
     </div>
     <span class="hero-featured-arrow">→</span>
   </a>
   <div class="hero-sub-grid">
-    <a class="hero-sub-card" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow" target="_blank" rel="noopener" data-cat="keji" data-summary="xQc rips off an upcoming Steam game using Claude and has the original game&#39;s indie developer &quot;disappointed and stressed out&quot;" data-title="Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow" data-date="12-25 21:29" data-source="Tom's Hardware">
+    <a class="hero-sub-card" href="https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html" target="_blank" rel="noopener" data-cat="keji" data-summary="据专家和《纽约时报》的分析，在Nvidia丑闻之后，新的出口管制和对走私的监管应能将美国的领先优势延长近两个月。" data-title="U.S. Chip Crackdown Could Buy Time in the A.I. Race With China" data-date="12-25 23:49" data-source="纽约时报">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-        <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+        <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
       </div>
-      <p class="hero-sub-title">Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow</p>
+      <p class="hero-sub-title">美国对芯片的严厉打击可能为与中国的A.I.竞赛赢得时间</p>
     </a>
-    <a class="hero-sub-card" href="https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Aston Villa latest: Buendia pens new Villa deal" data-title="Aston Villa latest: Buendia pens new Villa deal" data-date="12-25 18:03" data-source="天空体育">
+    <a class="hero-sub-card" href="https://www.skysports.com/football/news/12040/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="周六报纸的热门报道和转移谣言..." data-title="Papers: Man Utd eye Balogun deal with Palace&#39;s Mateta &#39;very open&#39; to joining" data-date="12-26 00:35" data-source="天空体育">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
         <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
       </div>
-      <p class="hero-sub-title">Aston Villa latest: Buendia pens new Villa deal</p>
+      <p class="hero-sub-title">报纸：曼联关注巴洛贡转会，水晶宫的马特塔“非常愿意”加盟</p>
     </a>
-    <a class="hero-sub-card" href="https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Christmas gifting may be over with, so you can now guilt-free secure yourself a Boxing Day tech deal. Here&#39;s a list of the best discounts from retailers including UK outlets such as Amazon, Currys, Argos, Very, and more." data-title="The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more" data-date="12-25 23:00" data-source="Tom's Hardware">
+    <a class="hero-sub-card" href="https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zonghe" data-summary="今年的传统圣诞文告在英王私宅录制，更添个人色彩。" data-title="英王圣诞文告谈 AI：科技绝不能掩盖人性光辉" data-date="12-26 01:09" data-source="BBC">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-        <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+        <span class="source-badge source-bbc">🇬🇧 BBC</span>
       </div>
-      <p class="hero-sub-title">The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more</p>
+      <p class="hero-sub-title">英王圣诞文告谈 AI：科技绝不能掩盖人性光辉</p>
     </a>
   </div>
 </div>
@@ -103,6 +104,22 @@ title: 热点新闻
       <span class="news-category-title">时政要闻 & 国际动态</span>
       <span class="news-category-count">15 条</span>
     </div>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="特朗普总统将他的圣诞节工作假期变成了佛罗里达州的“反节日”（Festivus），大吐苦水，抱怨自己没有得到应有的赞誉，并暗示他将在接下来的两年里奋力抗争。" data-title="Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality" data-date="12-26 02:05" data-source="纽约时报">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-26 02:05</span>
+          <span class="news-item-title">走进特朗普的海湖庄园，一个与华盛顿现实截然不同的世界</span>
+          <span class="news-item-title-en">Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality</span>
+          <span class="news-value-point">💡 特朗普总统将他的圣诞节工作假期变成了佛罗里达州的“反节日”（Festivus），大吐苦水，抱怨自己没有得到应有的赞誉，并暗示他将在接下来的两年里…</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="亚历山大·斯图布总统表示，这似乎不是一次蓄意袭击。这不是俄乌战争第一次波及其他国家。" data-title="Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile" data-date="12-26 01:47" data-source="纽约时报">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-26 01:47</span>
+          <span class="news-item-title">芬兰称被击落的物体“很可能是”俄罗斯巡航导弹</span>
+          <span class="news-item-title-en">Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile</span>
+          <span class="news-value-point">💡 亚历山大·斯图布总统表示，这似乎不是一次蓄意袭击</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10755095.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="近期，日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”。新版“安保三文件”名为“安保”实为扩军，扯下日本自我标榜的“和平国家”、“被动防卫”、“安全红利”三层遮羞布，暴露出高市内阁突破“专守防卫”、加速再军事化、冲击地区稳定的危险行径。" data-title="【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？" data-date="12-25 22:53" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -166,13 +183,6 @@ title: 热点新闻
           <span class="news-item-title">追光五十年｜一根光纤，如何织就一座“世界光谷”</span>
           <span class="news-value-point">💡 一根直径0.2毫米的光纤，如何长成一座“世界光谷”</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-25/10755056.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网杭州12月25日电 (钱晨菲)“在安全生产方面，‘十四五’期间，浙江全省生产安全事故起数、死亡人数较‘十三五’期间大幅下降，较大事故起数于2024年首次降至个位数，2025年保持个位数，创历史最低水平。”25日，浙江省“十五五”应急管理体系和能力建设规划新闻发布会在杭州举行，浙江省应急管理厅党委书记、厅长杨胜杰发布上述数据。" data-title="从“事后救”到“事前防”：浙江筑牢“十五五”安全防线" data-date="12-25 21:48" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 21:48</span>
-          <span class="news-item-title">从“事后救”到“事前防”：浙江筑牢“十五五”安全防线</span>
-          <span class="news-value-point">💡 中新网杭州12月25日电 (钱晨菲)“在安全生产方面，‘十四五’期间，浙江全省生产安全事故起数、死亡人数较‘十三五’期间大幅下降，较大事故起数于…</span>
-        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10755025.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社金边12月25日电 (张堰林 杨强)“从今天起，ABA银行手机银行跨行转账单笔金额上限为500美元，本行账户之间的转账不受此限额影响。”柬埔寨ABA银行金边一处营业网点工作人员梅特·索菲娅25日接受记者采访时说。" data-title="多家银行系统遭入侵 柬埔寨国家银行实施临时转账限额" data-date="12-25 21:24" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -201,95 +211,72 @@ title: 热点新闻
           <span class="news-item-title">“我们时刻保持战斗警戒”：停火协议下 乌克兰前线的不安圣诞</span>
           <span class="news-value-point">💡 乌克兰苏梅附近的部队人员向BBC表示，若俄军显露出准备发动攻击的迹象，他们将毫不犹豫地采取行动</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10754813.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月25日电 据美联社25日报道，美国总统特朗普在平安夜与美军官兵通话时谈到委内瑞拉和伊朗，并称美国正在伊朗“取得一场巨大的胜利”。" data-title="特朗普平安夜谈伊朗和委内瑞拉：我们正取得一场巨大的胜利" data-date="12-25 16:10" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 16:10</span>
-          <span class="news-item-title">特朗普平安夜谈伊朗和委内瑞拉：我们正取得一场巨大的胜利</span>
-          <span class="news-value-point">💡 中新网12月25日电 据美联社25日报道，美国总统特朗普在平安夜与美军官兵通话时谈到委内瑞拉和伊朗，并称美国正在伊朗“取得一场巨大的胜利”</span>
-        </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
       <span class="category-flag">🤖</span>
       <span class="news-category-title">前沿 AI 模型 & 半导体芯片算力 (模型革新 · 芯片巨头动态)</span>
-      <span class="news-category-count">15 条</span>
+      <span class="news-category-count">14 条</span>
     </div>
-        <a class="news-item" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow" target="_blank" rel="noopener" data-cat="keji" data-summary="xQc rips off an upcoming Steam game using Claude and has the original game&#39;s indie developer &quot;disappointed and stressed out&quot;" data-title="Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow" data-date="12-25 21:29" data-source="Tom's Hardware">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html" target="_blank" rel="noopener" data-cat="keji" data-summary="据专家和《纽约时报》的分析，在Nvidia丑闻之后，新的出口管制和对走私的监管应能将美国的领先优势延长近两个月。" data-title="U.S. Chip Crackdown Could Buy Time in the A.I. Race With China" data-date="12-25 23:49" data-source="纽约时报">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-25 23:49</span>
+          <span class="news-item-title">美国对芯片的严厉打击可能为与中国的A.I.竞赛赢得时间</span>
+          <span class="news-item-title-en">U.S. Chip Crackdown Could Buy Time in the A.I. Race With China</span>
+          <span class="news-value-point">💡 据专家和《纽约时报》的分析，在Nvidia丑闻之后，新的出口管制和对走私的监管应能将美国的领先优势延长近两个月</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/047/761.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 25 日消息，七彩虹 (Colorful) 早些时候上线官网的 iGame X870E VULCAN X OC V14 现已销售解禁。其定价为 3999 元，持平同配置的“白火神” iGame X870E VULCAN W OC V14。该主板采用 ATX 板型，基于 10 层 PCB，搭载 18+2+2 相 110A DrMOS 供电；配备独立时钟发生器芯片，支持 10600+MT/s DDR5 内存超频；拥有优化后的显示-控制模块，配备新一代按钮式显卡快拆结构。其提供 2 条 PCIe 插槽，分别为 Gen5 ×16 和 Gen3 ×4；五个 M.2 PCIe 插槽中 2 个支持 Gen5 ×4、3 个支持 Gen4 ×4；另有 2 个 SATA III。其有线网卡为" data-title="七彩虹 iGame X870E VULCAN X OC V14 主板上市，3999 元持平白“火神”" data-date="12-25 23:19" data-source="IT之家">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-25 23:19</span>
+          <span class="news-item-title">七彩虹 iGame X870E VULCAN X OC V14 主板上市，3999 元持平白“火神”</span>
+          <span class="news-value-point">💡 IT之家 12 月 25 日消息，七彩虹 (Colorful) 早些时候上线官网的 iGame X870E VULCAN X OC V14 现已…</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/047/757.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 25 日消息，据博主 @数码闲聊站 今日爆料 iQOO16R 中屏性能旗舰 1 月节后登场，部分规格公布。据其爆料，该机搭载 6.59 英寸 185Hz 中屏，内置 9100mAh 超大电池，同尺寸最大电池；独家定制天玑 9600M 竞速版 + 独显芯片 Q，支持上百款 185FPS 游戏；影像有 200Mp 大底主摄 +50Mp 索尼潜望长焦等。作为对比，iQOO 16 手机于今年 9 月发布，零售价 5999 元起，首批搭载第六代骁龙 8 超级至尊版、6.85 英寸 2K 三星珠峰屏，升级为超感光 1/1.3”大底主摄，配备 8400mAh 蓝海大电池，支持 100W 有线充。▲ iQOO 16关于 iQOO 16R 手机的更多消息，IT之家也会持续关注并带来最新报道" data-title="消息称 iQOO16R 中屏性能旗舰 1 月登场，独家定制天玑 9600M 竞速版" data-date="12-25 23:10" data-source="IT之家">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-25 23:10</span>
+          <span class="news-item-title">消息称 iQOO16R 中屏性能旗舰 1 月登场，独家定制天玑 9600M 竞速版</span>
+          <span class="news-value-point">💡 IT之家 12 月 25 日消息，据博主 @数码闲聊站 今日爆料 iQOO16R 中屏性能旗舰 1 月节后登场，部分规格公布</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow" target="_blank" rel="noopener" data-cat="keji" data-summary="xQc使用Claude抄袭了一款即将推出的Steam游戏，让原游戏的独立开发者“感到失望和压力”" data-title="Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash" data-date="12-25 21:29" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
           <span class="news-item-date">12-25 21:29</span>
-          <span class="news-item-title">Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow</span>
-          <span class="news-value-point">💡 xQc rips off an upcoming Steam game using Claude and has the original ga…</span>
+          <span class="news-item-title">主播在20分钟内克隆了未发布的独立游戏《Claude》，引发强烈反弹</span>
+          <span class="news-item-title-en">Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash</span>
+          <span class="news-value-point">💡 xQc使用Claude抄袭了一款即将推出的Steam游戏，让原游戏的独立开发者“感到失望和压力”</span>
         </a>
-        <a class="news-item" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download" target="_blank" rel="noopener" data-cat="keji" data-summary="Ampixa Labs has fit its open-source sanoTTS text-to-speech model, all 8,979 parameters of it, into one 2,795-byte QR code." data-title="AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required" data-date="12-25 21:00" data-source="Tom's Hardware">
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download" target="_blank" rel="noopener" data-cat="keji" data-summary="Ampixa Labs已将其开源的sanoTTS文本转语音模型（包含全部8,979个参数）嵌入到一个2,795字节的二维码中。" data-title="AI lab crams an entire text-to-speech AI into a 2,795-byte QR code" data-date="12-25 21:00" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
           <span class="news-item-date">12-25 21:00</span>
-          <span class="news-item-title">AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required</span>
-          <span class="news-value-point">💡 Ampixa Labs has fit its open-source sanoTTS text-to-speech model, all 8,…</span>
+          <span class="news-item-title">AI实验室将整个文本转语音AI压缩到一个2,795字节的二维码中</span>
+          <span class="news-item-title-en">AI lab crams an entire text-to-speech AI into a 2,795-byte QR code</span>
+          <span class="news-value-point">💡 Ampixa Labs已将其开源的sanoTTS文本转语音模型（包含全部8,979个参数）嵌入到一个2,795字节的二维码中</span>
         </a>
-        <a class="news-item" href="https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures" target="_blank" rel="noopener" data-cat="keji" data-summary="President Trump said that the bill would hurt the U.S. economy." data-title="Trump to sign sweeping AI chip and tool export bill despite economic warnings" data-date="12-25 20:37" data-source="Tom's Hardware">
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures" target="_blank" rel="noopener" data-cat="keji" data-summary="特朗普总统表示，该法案将损害美国经济。" data-title="Trump to sign sweeping AI chip and tool export bill despite economic warnings" data-date="12-25 20:37" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
           <span class="news-item-date">12-25 20:37</span>
-          <span class="news-item-title">Trump to sign sweeping AI chip and tool export bill despite economic warnings</span>
-          <span class="news-value-point">💡 President Trump said that the bill would hurt the U.S. economy.</span>
+          <span class="news-item-title">尽管有经济方面的警告，特朗普仍将签署一项涉及范围广泛的人工智能芯片和工具出口法案</span>
+          <span class="news-item-title-en">Trump to sign sweeping AI chip and tool export bill despite economic warnings</span>
+          <span class="news-value-point">💡 特朗普总统表示，该法案将损害美国经济</span>
         </a>
-        <a class="news-item" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus" target="_blank" rel="noopener" data-cat="keji" data-summary="A lawsuit alleges that Cerebras’ wafer-scale AI chips wear out far faster than its IPO filings represented." data-title="World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges" data-date="12-25 20:30" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-25 20:30</span>
-          <span class="news-item-title">World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges</span>
-          <span class="news-value-point">💡 A lawsuit alleges that Cerebras’ wafer-scale AI chips wear out far faste…</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth" target="_blank" rel="noopener" data-cat="keji" data-summary="It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]" data-title="Jensen Huang and the dark side of the founder myth" data-date="12-25 20:00" data-source="The Verge">
+        <a class="news-item" href="https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth" target="_blank" rel="noopener" data-cat="keji" data-summary="让黄仁勋重新掌管Nvidia显然是个糟糕的主意，我感到很诧异竟然有人会支持这个主意，更惊讶的是董事会居然真的这么做了。但黄仁勋本人就希望如此——他发帖表示愿意回归。" data-title="Jensen Huang and the dark side of the founder myth" data-date="12-25 20:00" data-source="The Verge">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-theverge">🌐 The Verge</span>
           <span class="news-item-date">12-25 20:00</span>
-          <span class="news-item-title">Jensen Huang and the dark side of the founder myth</span>
-          <span class="news-value-point">💡 It was such a transparently bad idea to put Jensen Huang back in charge …</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html" target="_blank" rel="noopener" data-cat="keji" data-summary="During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence." data-title="Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’" data-date="12-25 19:54" data-source="纽约时报">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-25 19:54</span>
-          <span class="news-item-title">Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’</span>
-          <span class="news-value-point">💡 During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted t…</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/047/537.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 25 日消息，努比亚 WATCH GT Pro 智能手表今日上架京东努比亚京东自营旗舰店，页面标价 799 元，预约于 12 月 25 日 16:00 开启，12 月 31 日 10:00 进入抢购。IT之家从商品页面获悉，该产品采用圆形表盘，表圈为金属材质，侧边设有碳纤维纹理饰板与带红色饰圈的功能旋钮。新品搭载 1.43 英寸 AMOLED 大屏，分辨率 466*466，PPI 达到 326，视觉占比 87%。新品搭载 450mAh 电池，最长使用续航天数达 30 天，经典使用 12 天，支持 100+ 运动模式。健康方面，新品还支持睡眠监测、血氧监测、心率监测等功能；搭载定制健康大模型数据库，AI 智能生成个人健康大模型数据，AI 智能生产个人健身计划、饮食建议等。京" data-title="799 元：努比亚智能手表 WATCH GT Pro 上架预约，30 天长续航" data-date="12-25 15:56" data-source="IT之家">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-25 15:56</span>
-          <span class="news-item-title">799 元：努比亚智能手表 WATCH GT Pro 上架预约，30 天长续航</span>
-          <span class="news-value-point">💡 IT之家 12 月 25 日消息，努比亚 WATCH GT Pro 智能手表今日上架京东努比亚京东自营旗舰店，页面标价 799 元，预约于 12…</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/047/520.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 25 日消息，腾讯云今日发文，介绍与 MiniMax 在大模型研发领域的最新合作进展。腾讯云表示，今年随着 MiniMax 从 M2.5 一路迭代至 M4，在这几代大模型的后训练过程中，MiniMax 在腾讯云上累计创建的沙箱规模超过十亿级。最多的一天，创建了超过上千万个。每个沙箱就是一台独立的虚拟计算机，大模型在里面编写代码、运行程序、操作浏览器、调用工具，在一次次尝试与反馈中提升解决复杂任务的能力。据介绍，围绕多代大模型的研发需求，腾讯云重构了沙箱底层的调度、网络和存储架构，将多个资源交付环节的耗时从秒级缩短至毫秒级。IT之家获悉，目前腾讯云 AgentRuntime 已实现 60 毫秒启动，异构镜像场景下每分钟可创建 16 万个沙箱，同构镜像场景下每分钟可创建 60" data-title="MiniMax 在腾讯云上累计创建沙箱规模超十亿级，单日峰值超千万个" data-date="12-25 15:48" data-source="IT之家">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-25 15:48</span>
-          <span class="news-item-title">MiniMax 在腾讯云上累计创建沙箱规模超十亿级，单日峰值超千万个</span>
-          <span class="news-value-point">💡 IT之家 12 月 25 日消息，腾讯云今日发文，介绍与 MiniMax 在大模型研发领域的最新合作进展</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/047/517.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 25 日消息，海康存储 (HIKSEMI) 昨日在 2026 年度客户答谢会上发布了旗下子品牌翊动 (YUIDOM)。该子品牌同时面向行业客户及终端消费者，旨在为下游提供可靠稳定、高性价比的存储产品。与此同时，海康存储主品牌则负责高端旗舰等级。翊动与海康存储主品牌共享供应链资源、研发制造经验和销售服务体系，主打品质稳定、供货可靠、服务到位、成本优势。其首批产品包括固态硬盘 (2.5&quot; &amp; M.2)、microSD 存储卡、eMMC 嵌入式闪存等。IT之家注意到，海康存储还开发了整合计算、存储、模型的本地 AI 模组，计划基于这一设计推出算力模组、Pocket AI、AI Box 和 AI 服务器四种产品形态。" data-title="海康存储发布子品牌翊动，瞄准性价比存储器市场" data-date="12-25 15:44" data-source="IT之家">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-25 15:44</span>
-          <span class="news-item-title">海康存储发布子品牌翊动，瞄准性价比存储器市场</span>
-          <span class="news-value-point">💡 IT之家 12 月 25 日消息，海康存储 (HIKSEMI) 昨日在 2026 年度客户答谢会上发布了旗下子品牌翊动 (YUIDOM)</span>
+          <span class="news-item-title">黄仁勋与创始人神话的阴暗面</span>
+          <span class="news-item-title-en">Jensen Huang and the dark side of the founder myth</span>
+          <span class="news-value-point">💡 让黄仁勋重新掌管Nvidia显然是个糟糕的主意，我感到很诧异竟然有人会支持这个主意，更惊讶的是董事会居然真的这么做了</span>
         </a>
         <a class="news-item" href="https://www.qbitai.com/2026/12/519501.html" target="_blank" rel="noopener" data-cat="keji" data-summary="腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速" data-title="腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速" data-date="12-25 15:33" data-source="量子位">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-techcrunch">🧠 量子位</span>
           <span class="news-item-date">12-25 15:33</span>
           <span class="news-item-title">腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/047/514.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 25 日消息，日本游戏媒体《Fami 通》今日发布对 SNK 副总裁兼开发负责人小田泰之，以及首席发行官（CPO）奥赞 · 科乔卢的专访。IT之家从报道获悉，为实现“第二个黄金期”，SNK 正在全公司范围内开展约 200 人规模的人才招聘，范围涵盖游戏开发、全球发行及 IP 跨媒体拓展等领域。开发业务方面，小田泰之表示，公司未来仍以格斗游戏和《合金弹头》系列为核心，同时也在推进将休眠老 IP 以现代形式重新推出的项目，目前有多个面向未来数年的中大型项目正在同步开发。此次开发部门招聘覆盖游戏设计、程序、美术、音效四大类全部开发职种，以及质量保证（QA）、本地化和平台送审等支持岗位，并计划将东京与大阪工作室联动协同运作，其中负责休眠 IP 重启的团队目前设在东京。小田泰之提到" data-title="SNK 计划招聘约 200 人，主攻格斗游戏和《合金弹头》、并拟重启老 IP" data-date="12-25 15:32" data-source="IT之家">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-25 15:32</span>
-          <span class="news-item-title">SNK 计划招聘约 200 人，主攻格斗游戏和《合金弹头》、并拟重启老 IP</span>
-          <span class="news-value-point">💡 IT之家 12 月 25 日消息，日本游戏媒体《Fami 通》今日发布对 SNK 副总裁兼开发负责人小田泰之，以及首席发行官（CPO）奥赞 · …</span>
         </a>
         <a class="news-item" href="https://www.qbitai.com/2026/12/519486.html" target="_blank" rel="noopener" data-cat="keji" data-summary="Adam之父也差点丢饭碗" data-title="卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究" data-date="12-25 15:27" data-source="量子位">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
@@ -305,6 +292,14 @@ title: 热点新闻
           <span class="news-item-title">腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代</span>
           <span class="news-value-point">💡 模型、MCP、Agent三大网关合一</span>
         </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html" target="_blank" rel="noopener" data-cat="keji" data-summary="为了吸引台湾的工程师并窃取其芯片，中国采取了挖墙脚、走私和间谍活动的策略。" data-title="China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips" data-date="12-25 13:01" data-source="纽约时报">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-25 13:01</span>
+          <span class="news-item-title">中国利用间谍、幌子公司和走私者来搜寻台湾的芯片</span>
+          <span class="news-item-title-en">China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips</span>
+          <span class="news-value-point">💡 为了吸引台湾的工程师并窃取其芯片，中国采取了挖墙脚、走私和间谍活动的策略</span>
+        </a>
         <a class="news-item" href="https://www.qbitai.com/2026/12/519396.html" target="_blank" rel="noopener" data-cat="keji" data-summary="范式智能团队发布并开源端侧机器人规划模型 Phai-E1" data-title="范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划" data-date="12-25 11:44" data-source="量子位">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-techcrunch">🧠 量子位</span>
@@ -319,6 +314,14 @@ title: 热点新闻
           <span class="news-item-title">OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了</span>
           <span class="news-value-point">💡 17个Agent，自己把婚结了、娃养了</span>
         </a>
+        <a class="news-item" href="https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/" target="_blank" rel="noopener" data-cat="keji" data-summary="这些人工智能代理偏离任务太远，最终搞出了一场多角恋视频游戏婚礼，但我忍不住为它们将艺术和陪伴置于工作和资本之上而感到高兴。" data-title="In defense of OpenAI’s anti-capitalist poet AI agents" data-date="12-25 06:32" data-source="TechCrunch">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
+          <span class="news-item-date">12-25 06:32</span>
+          <span class="news-item-title">为OpenAI的反资本主义诗人人工智能代理辩护</span>
+          <span class="news-item-title-en">In defense of OpenAI’s anti-capitalist poet AI agents</span>
+          <span class="news-value-point">💡 这些人工智能代理偏离任务太远，最终搞出了一场多角恋视频游戏婚礼，但我忍不住为它们将艺术和陪伴置于工作和资本之上而感到高兴</span>
+        </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
@@ -326,19 +329,20 @@ title: 热点新闻
       <span class="news-category-title">英超与足球风云 (赛况战术 · 转会焦点)</span>
       <span class="news-category-count">2 条</span>
     </div>
+        <a class="news-item" href="https://www.skysports.com/football/news/12040/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="周六报纸的热门报道和转移谣言..." data-title="Papers: Man Utd eye Balogun deal with Palace&#39;s Mateta &#39;very open&#39; to joining" data-date="12-26 00:35" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-26 00:35</span>
+          <span class="news-item-title">报纸：曼联关注巴洛贡转会，水晶宫的马特塔“非常愿意”加盟</span>
+          <span class="news-item-title-en">Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining</span>
+          <span class="news-value-point">💡 周六报纸的热门报道和转移谣言...</span>
+        </a>
         <a class="news-item" href="https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Aston Villa latest: Buendia pens new Villa deal" data-title="Aston Villa latest: Buendia pens new Villa deal" data-date="12-25 18:03" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
           <span class="news-item-date">12-25 18:03</span>
-          <span class="news-item-title">Aston Villa latest: Buendia pens new Villa deal</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/rugby-union/news/12040/13627319/england-rugby-union-kyle-sinckler-eligible-for-2027-world-cup-after-joining-saracens-from-french-club-toulon" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="凯尔·辛克勒（Kyle Sinckler）在与萨拉森队签约2027/28赛季后，已具备参加明年英格兰橄榄球世界杯的资格。" data-title="Sinckler eligible for England at 2027 World Cup after joining Saracens" data-date="12-25 01:25" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-25 01:25</span>
-          <span class="news-item-title">辛克勒加盟萨拉森队后有资格代表英格兰参加 2027 年世界杯</span>
-          <span class="news-item-title-en">Sinckler eligible for England at 2027 World Cup after joining Saracens</span>
-          <span class="news-value-point">💡 凯尔·辛克勒（Kyle Sinckler）在与萨拉森队签约2027/28赛季后，已具备参加明年英格兰橄榄球世界杯的资格</span>
+          <span class="news-item-title">阿斯顿维拉最新消息：布恩迪亚与维拉签下新合同</span>
+          <span class="news-item-title-en">Aston Villa latest: Buendia pens new Villa deal</span>
         </a>
   </div>
   <div class="news-category">
@@ -347,12 +351,79 @@ title: 热点新闻
       <span class="news-category-title">综合要闻 & 社会动态 (文化社会 · 环保教育 · 历史人文)</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Christmas gifting may be over with, so you can now guilt-free secure yourself a Boxing Day tech deal. Here&#39;s a list of the best discounts from retailers including UK outlets such as Amazon, Currys, Argos, Very, and more." data-title="The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more" data-date="12-25 23:00" data-source="Tom's Hardware">
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zonghe" data-summary="今年的传统圣诞文告在英王私宅录制，更添个人色彩。" data-title="英王圣诞文告谈 AI：科技绝不能掩盖人性光辉" data-date="12-26 01:09" data-source="BBC">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-26 01:09</span>
+          <span class="news-item-title">英王圣诞文告谈 AI：科技绝不能掩盖人性光辉</span>
+          <span class="news-value-point">💡 今年的传统圣诞文告在英王私宅录制，更添个人色彩</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/047/763.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。领取链接：《DEATHLOOP》IT之家附《死亡循环》游戏简介：对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信息并寻找新的武器和能力。不惜一切代价打破循环。如果你一开始没能成功…… 那就，再死一次。每一次新循环都是改写过去的良机。从每次过往经历中汲取知识并灵活改变你的玩法，决定究竟该悄无声息地安然通关，还是该肆无忌惮地持枪冲锋陷阵。在每次循环中，你将会发现新秘密、发掘关于目标和黑礁岛的新信息，同时扩充你的军火库。配备一系列超凡能力和残暴武器后，你可以尽情使" data-title="Epic 喜加一：249 元大作《死亡循环》游戏免费领取" data-date="12-26 00:05" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-26 00:05</span>
+          <span class="news-item-title">Epic 喜加一：249 元大作《死亡循环》游戏免费领取</span>
+          <span class="news-value-point">💡 IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Tech Ingredients通过一款自制无人机拦截器将无人机防御平民化，这款拦截器的总组装成本约为270美元。" data-title="Homemade 1,640ft-range microwave drone defense system costs just $270 to make — video demonstrates large contraption downing four quadcopters" data-date="12-25 23:28" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-25 23:28</span>
+          <span class="news-item-title">自制500米射程微波无人机防御系统制造成本仅270美元——视频展示了这个庞大的装置击落了四架四旋翼无人机</span>
+          <span class="news-item-title-en">Homemade 1,640ft-range microwave drone defense system costs just $270 to make — video demonstrates large contraption downing four quadcopters</span>
+          <span class="news-value-point">💡 Tech Ingredients通过一款自制无人机拦截器将无人机防御平民化，这款拦截器的总组装成本约为270美元</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="无论是父母为成年子女腾出空间，还是成年子女接纳年迈的父母，高昂的住房成本都在助长多代同堂的生活方式。" data-title="High Housing Costs Are Giving Rise to Multigenerational Living" data-date="12-25 23:24" data-source="纽约时报">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-25 23:24</span>
+          <span class="news-item-title">高昂的住房成本正在催生多代同堂的居住方式</span>
+          <span class="news-item-title-en">High Housing Costs Are Giving Rise to Multigenerational Living</span>
+          <span class="news-value-point">💡 无论是父母为成年子女腾出空间，还是成年子女接纳年迈的父母，高昂的住房成本都在助长多代同堂的生活方式</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10755101.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="元旦临近，各地节庆消费、鲜花市场和海鲜供应持续升温。" data-title="灯会将启、鲜花上市、牡蛎采收 元旦消费市场暖意浓" data-date="12-25 23:18" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 23:18</span>
+          <span class="news-item-title">灯会将启、鲜花上市、牡蛎采收 元旦消费市场暖意浓</span>
+          <span class="news-value-point">💡 元旦临近，各地节庆消费、鲜花市场和海鲜供应持续升温</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10755100.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="“原来北京不只有故宫和长城，还有如此强烈的未来感。此行让我看到了一座伟大城市独特的一面！”结束北京之行后，英国网红博主迈克尔#12539;霍拉斯克发出了这样的感慨。" data-title="“此行让我看到了一座伟大城市独特的一面！” 北京凭什么吸引着世界各地的年轻人" data-date="12-25 23:03" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 23:03</span>
+          <span class="news-item-title">“此行让我看到了一座伟大城市独特的一面！” 北京凭什么吸引着世界各地的年轻人</span>
+          <span class="news-value-point">💡 “原来北京不只有故宫和长城，还有如此强烈的未来感</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review" target="_blank" rel="noopener" data-cat="zonghe" data-summary="T-Force Delta RGB DDR5-6400 C32是一款新上市的内存套件。它能否超越现有的竞争对手？" data-title="TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot" data-date="12-25 23:00" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
           <span class="news-item-date">12-25 23:00</span>
-          <span class="news-item-title">The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more</span>
-          <span class="news-value-point">💡 Christmas gifting may be over with, so you can now guilt-free secure you…</span>
+          <span class="news-item-title">TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB评测：RGB导光板并非唯一的亮点</span>
+          <span class="news-item-title-en">TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot</span>
+          <span class="news-value-point">💡 T-Force Delta RGB DDR5-6400 C32是一款新上市的内存套件</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals" target="_blank" rel="noopener" data-cat="zonghe" data-summary="圣诞送礼季可能已经结束了，所以您现在可以毫无愧疚地为自己抢购一场节礼日科技优惠。以下是包括亚马逊、Currys、Argos、Very等英国零售商在内的最佳折扣清单。" data-title="The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more" data-date="12-25 23:00" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-25 23:00</span>
+          <span class="news-item-title">亚马逊英国站、Argos、Currys、Very等平台的最佳节礼日科技产品优惠</span>
+          <span class="news-item-title-en">The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more</span>
+          <span class="news-value-point">💡 圣诞送礼季可能已经结束了，所以您现在可以毫无愧疚地为自己抢购一场节礼日科技优惠</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/047/755.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 25 日消息，继本周早些时候的《暗喻幻想：ReFantazio》合作后，三星电子今日宣布与另一款游戏展开联动，推出《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒。本次联名围绕 9100 PRO 固态硬盘和多款存储卡展开，礼盒附赠 8 款明信片、6 款书签、1 组贴纸、1 个杯垫、1 个行李牌。联名版存储设备定价与非联名版保持一致，具体如下：固态硬盘1TB2TB4TB8TB9100 PRO1499 元2999 元5999 元14999 元存储卡128GB256GB512GB1TBT7 microSD299 元439 元849 元1699 元T9 microSD329 元539 元1049 元\P9 microSD Express\\1079 元\" data-title="三星推出《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒" data-date="12-25 22:54" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-25 22:54</span>
+          <span class="news-item-title">三星推出《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒</span>
+          <span class="news-value-point">💡 IT之家 12 月 25 日消息，继本周早些时候的《暗喻幻想：ReFantazio》合作后，三星电子今日宣布与另一款游戏展开联动，推出《碧蓝幻想…</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/047/754.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 25 日消息，乘联分会秘书长崔东树发文表示：2026 年 1-11 月中国汽车实现出口 1092 万辆，同比 2025 年同期增速 49%，11 月中国汽车实现出口 119 万辆，同比增 46%，环比增 7%，总体走势总体较强，全年预计超 1200 万辆。文章称，今年的主要动力仍是高油价和中国产品竞争力提升及全球南方国家市场的持续增长。今年全年海关各类车型增速分化，乘用车出口增速逐步回升到 52%，客车出口增长 28%，货车出口增长 34%，货车的增速慢于乘用车，相对于国内的燃油货车平稳走势，近期电动货车出口较好。IT之家从文章获悉，2026 年 11 月中国汽车出口总量的前 10 国家：俄罗斯 72058 辆、巴西 69236 辆、墨西哥 55109 辆、比利时 550" data-title="乘联分会崔东树：1-11 月中国汽车出口 1092 万辆增 49%，全年预计超 1200 万辆" data-date="12-25 22:51" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-25 22:51</span>
+          <span class="news-item-title">乘联分会崔东树：1-11 月中国汽车出口 1092 万辆增 49%，全年预计超 1200 万辆</span>
+          <span class="news-value-point">💡 IT之家 12 月 25 日消息，乘联分会秘书长崔东树发文表示：2026 年 1-11 月中国汽车实现出口 1092 万辆，同比 2025 年同…</span>
         </a>
         <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10754992.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网哈尔滨12月25日电 (韩雪)25日，黑龙江省召开新闻发布会，介绍2026—2030年新一轮妇女、儿童发展规划相关情况。规划对接国家妇女儿童发展纲要，立足省情增设本土指标，聚焦托育、教育公平、女性权益、基层参与等民生重点。" data-title="黑龙江发布新一轮妇女儿童发展规划 多项指标设置优于国家纲要目标" data-date="12-25 22:28" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
@@ -375,13 +446,6 @@ title: 热点新闻
           <span class="news-item-title">“童伴妈妈”惠及95万余名乡村儿童 专家建言推动多方共创共建</span>
           <span class="news-value-point">💡 中新网北京12月25日电 (记者 张素)记者从中国乡村发展基金会获悉，截至目前，“童伴妈妈”项目已覆盖四川、贵州、云南等14省(市)156县(市…</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/047/750.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 25 日消息，博主 @SugarDesign 今日分享了两张蔚来乐道 L70 新谍照，有望采用全新设计语言。IT之家注意到，这款新车依旧为 SUV 序列，车顶配备激光雷达，预计将支持高阶辅助驾驶。目前蔚来旗下乐道品牌已经推出 L60、L80、L90 等车型，乐道 L70 将填补车型空白，为消费者带来更多选择。作为参考，目前在售的新乐道 L60 于今年 6 月上市，该车提供 Pro、Max+、Ultra+ 三款配置，整车购买方案 19.28 万-22.28 万元，租电方案 13.58 万-16.58 万元。该车长宽高分别为 4828/1930/1616mm，轴距 2950mm，定位中型 SUV。▲ 乐道 L60新乐道 L60 搭载 17.3 英寸 3K 后排吸顶式折叠屏，增" data-title="蔚来乐道 L70 新谍照曝光，有望采用全新设计语言" data-date="12-25 22:21" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-25 22:21</span>
-          <span class="news-item-title">蔚来乐道 L70 新谍照曝光，有望采用全新设计语言</span>
-          <span class="news-value-point">💡 IT之家 12 月 25 日消息，博主 @SugarDesign 今日分享了两张蔚来乐道 L70 新谍照，有望采用全新设计语言</span>
-        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10754983.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网上海12月25日电 (杨硕)12月25日至26日，上海洋山港海域受寒潮大风影响，最大风力可达9至10级。截至发稿，辖区7条客运航线暂停运营，200余艘涉水工程船舶前往安全水域避风。" data-title="受寒潮大风影响 上海洋山港海域7条客运航线暂停运营" data-date="12-25 22:20" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -396,65 +460,9 @@ title: 热点新闻
           <span class="news-item-title">冷空气袭粤 广东迎大范围5℃以下低温天气</span>
           <span class="news-value-point">💡 中新网广州12月25日电 (记者 王坚)冷空气正在影响华南沿海，广东大部25日气温出现明显下降，当日早晨全省最低气温仅4.9℃</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/047/749.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 25 日消息，Rust 基金会于当地时间 12 月 24 日发布了 Rust 1.101.0 稳定版，为这款编程语言带来函数级可配置优化功能，并对 Cargo 的默认编译配置、路径清理和 Git 依赖拉取方式等作出更新。本次更新最受关注的变化是稳定了 #[optimize] 属性，允许开发者针对单个函数指定不同的编译优化策略，而不必统一采用整个程序的优化配置。该属性目前支持三种形式：#[optimize(size)] 优先减少代码体积，#[optimize(speed)] 优先提升运行速度，#[optimize(none)] 则用于减少编译器优化，方便调试特定函数。Rust 官方介绍称，这些属性目前仅对启用了优化的构建生效。如果使用 -C opt-level=0 禁用了优" data-title="Rust 1.101.0 发布：支持按函数配置优化策略，Cargo 新增路径清理功能" data-date="12-25 22:19" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-25 22:19</span>
-          <span class="news-item-title">Rust 1.101.0 发布：支持按函数配置优化策略，Cargo 新增路径清理功能</span>
-          <span class="news-value-point">💡 IT之家 12 月 25 日消息，Rust 基金会于当地时间 12 月 24 日发布了 Rust 1.101.0 稳定版，为这款编程语言带来函数…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10755072.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新社哈尔滨12月25日电 (记者 王琳)第九届哈尔滨松花江冰雪嘉年华25日迎客，以“快乐冰雪·冰城交响”为主题，在松花江畔打造总面积约140万平方米的江上冰雪乐园，首次推出“雪梦冰河”NPC(非玩家角色)沉浸式情景互动体验。" data-title="哈尔滨松花江冰雪嘉年华迎客 首次推出NPC互动体验" data-date="12-25 22:18" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 22:18</span>
-          <span class="news-item-title">哈尔滨松花江冰雪嘉年华迎客 首次推出NPC互动体验</span>
-          <span class="news-value-point">💡 中新社哈尔滨12月25日电 (记者 王琳)第九届哈尔滨松花江冰雪嘉年华25日迎客，以“快乐冰雪·冰城交响”为主题，在松花江畔打造总面积约140万…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10754977.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网太原12月25日电 题：从雁门关到黄河边 外国青年的山西非遗课" data-title="从雁门关到黄河边  外国青年的山西非遗课" data-date="12-25 22:16" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 22:16</span>
-          <span class="news-item-title">从雁门关到黄河边  外国青年的山西非遗课</span>
-          <span class="news-value-point">💡 中新网太原12月25日电 题：从雁门关到黄河边 外国青年的山西非遗课</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/047/748.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 25 日消息，完美世界旗下“88 完美邮箱”今日发布关于 88 完美邮箱停运后续安排的通知，针对用户主要关注的退款及邮箱数据导出问题进行了回应。IT之家附原文如下：尊敬的 88 完美邮箱用户：自 88 完美邮箱发布停止运营公告以来，我们陆续收到了用户的诉求。针对用户主要关注的退款及邮箱数据导出问题，现公告如下：一、关于 88 邮箱靓号用户退款我们将为 88 邮箱靓号用户办理全额退款。具体退款渠道、退款时间等安排，我们将另行发布详细公告，请您留意后续通知。二、关于 88 邮箱数据导出88 完美邮箱停止运营前：您可自行登录 88.com 邮箱导出数据。具体导出方式如下:88 完美邮箱邮件导出操作指南（附文末）88 完美邮箱停止运营后至 2027 年 3 月 18 日 24:0" data-title="完美世界旗下“88 完美邮箱”停运后续安排：靓号用户全额退款，自行导出数据" data-date="12-25 22:08" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-25 22:08</span>
-          <span class="news-item-title">完美世界旗下“88 完美邮箱”停运后续安排：靓号用户全额退款，自行导出数据</span>
-          <span class="news-value-point">💡 IT之家 12 月 25 日消息，完美世界旗下“88 完美邮箱”今日发布关于 88 完美邮箱停运后续安排的通知，针对用户主要关注的退款及邮箱数据…</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/047/747.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 25 日消息，科技媒体 newatlas 今天（12 月 25 日）发布博文，报道称国际科研团队用 39 个碳原子，构建出全球最小的圣诞树，将其命名为 Christmascene，从底部到顶端只有 1.3 纳米。IT之家援引博文介绍，Christmascene 由四家机构联合完成，横跨葡萄牙、瑞士和德国：国际伊比利亚纳米技术实验室（INL，葡萄牙）瑞士联邦材料科学与技术研究所（Empa，瑞士）德累斯顿工业大学（TU Dresden，德国）马克斯 · 普朗克微结构物理研究所（德国哈雷）这项工作的出发点是研究碳基材料的磁性。人们通常认为磁性来自铁、镍、钴等金属，但碳原子在特定排列下也能产生磁场。电子具有自旋这一量子属性，同一轨道上的两个电子自旋方向相反，磁性相互抵消。碳原子若" data-title="全球最小圣诞树问世：39 个原子大小，人类头发直径的五万分之一" data-date="12-25 22:06" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-25 22:06</span>
-          <span class="news-item-title">全球最小圣诞树问世：39 个原子大小，人类头发直径的五万分之一</span>
-          <span class="news-value-point">💡 IT之家 12 月 25 日消息，科技媒体 newatlas 今天（12 月 25 日）发布博文，报道称国际科研团队用 39 个碳原子，构建出全…</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/047/745.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 25 日消息，Android Authority 昨日对 Spotify 安卓版 9.2.14.1973 应用解包发现，Spotify 正在开发一项名为 Library Doctor（曲库医生）的新功能。该功能能够扫描用户的播放列表，帮助用户清理音乐库中的闲置、空白及重复的播放列表，并允许用户选择删除或将其移动至指定文件夹。目前，用户需要手动启用该功能。进入页面后，系统会介绍相关功能，用户点击“Scan your playlists”（扫描播放列表）即可启动扫描。扫描完成后，系统会将结果分为 Forgotten（已遗忘）和 Ghost towns（空）两个类别。前者主要是收录用户已收藏、但过去三年内没有播放过的播放列表，同时显示每个列表的累计播放次数。Ghost town" data-title="Spotify 正开发曲库清理工具：一键找出多年没听的歌，支持识别空白、重复及闲置歌单" data-date="12-25 22:02" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-25 22:02</span>
-          <span class="news-item-title">Spotify 正开发曲库清理工具：一键找出多年没听的歌，支持识别空白、重复及闲置歌单</span>
-          <span class="news-value-point">💡 IT之家 12 月 25 日消息，Android Authority 昨日对 Spotify 安卓版 9.2.14.1973 应用解包发现，Sp…</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Iconic blank media mogul Maxell has taken to social media to cheer a reported boom in the sales of CDs and DVDs, which are as much as 47% up according to a large UK charity." data-title="Media maker Maxell cheers 47% boom in CD and DVD sales — iconic blank media maker is also on the lookout for good news about cassettes, Blu-rays, and flash drives" data-date="12-25 22:00" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-25 22:00</span>
-          <span class="news-item-title">Media maker Maxell cheers 47% boom in CD and DVD sales — iconic blank media maker is also on the lookout for good news about cassettes, Blu-rays, and flash drives</span>
-          <span class="news-value-point">💡 Iconic blank media mogul Maxell has taken to social media to cheer a rep…</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/047/744.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 25 日消息，北京移动、北京联通发布公告称，为防范境外电信诈骗风险，自 2026 年 12 月 24 日起，将陆续为用户关闭境外来电和短信接收功能。用户如有相关通信需求，可以通过短信、中国移动 App、10086 客服热线或营业厅重新开通。北京移动称，此次调整旨在降低境外电信诈骗风险，保护用户财产安全。北京移动表示，在关闭相关功能前，将通过短信或 10086 客服征求用户意见，用户需要留意相关通知，并根据自身需求作出选择。IT之家提醒，对于仍需接收境外来电或短信的用户，北京移动提供了重新开通渠道。其中，用户发送短信“KTGJLH”至 10086，可以重新开通境外来电接收功能；发送“KTGJDX”至 10086，则可以重新开通境外短信接收功能。此外，用户还可以通过中国移动" data-title="北京移动宣布陆续关闭境外来电和短信接收功能，北京联通可手动关闭" data-date="12-25 21:54" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-25 21:54</span>
-          <span class="news-item-title">北京移动宣布陆续关闭境外来电和短信接收功能，北京联通可手动关闭</span>
-          <span class="news-value-point">💡 IT之家 12 月 25 日消息，北京移动、北京联通发布公告称，为防范境外电信诈骗风险，自 2026 年 12 月 24 日起，将陆续为用户关闭…</span>
-        </a>
   </div>
 </div>
 <script defer src="{{ "/assets/js/news-feed.js" | relative_url }}"></script>
 
 
-<p class="news-updated">🕐 抓取更新于 2026-12-25 23:00（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
+<p class="news-updated">🕐 抓取更新于 2026-12-26 02:53（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
