@@ -11,7 +11,7 @@ title: 热点新闻
     </div>
     <div class="news-date-tag">
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-      <span>2026-12-25 16:15 抓取更新</span>
+      <span>2026-12-25 23:00 抓取更新</span>
     </div>
   </div>
   <div class="news-search-bar">
@@ -23,7 +23,7 @@ title: 热点新闻
     <div class="news-channel-bar">
       <button class="channel-btn active" onclick="filterNewsChannel('all', this)">
         <span>🌟 全部动态</span>
-        <span class="channel-count">54</span>
+        <span class="channel-count">47</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('shizheng', this)">
         <span>🏛️ 时政与国际</span>
@@ -35,7 +35,7 @@ title: 热点新闻
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('zuqiu', this)">
         <span>⚽ 英超与足球风云</span>
-        <span class="channel-count">9</span>
+        <span class="channel-count">2</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('zonghe', this)">
         <span>📰 综合与社会</span>
@@ -53,46 +53,46 @@ title: 热点新闻
   </div>
 </div>
 <div class="news-overview-bar">
-  <div class="ov-item"><span class="ov-num">54</span><span class="ov-label">今日动态</span></div>
-  <div class="ov-item"><span class="ov-num">9</span><span class="ov-label">独立信源</span></div>
+  <div class="ov-item"><span class="ov-num">47</span><span class="ov-label">今日动态</span></div>
+  <div class="ov-item"><span class="ov-num">8</span><span class="ov-label">独立信源</span></div>
   <div class="ov-item"><span class="ov-num">4</span><span class="ov-label">覆盖频道</span></div>
-  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×21 · 天空体育×11</span><span class="ov-label">TOP 信源</span></div>
+  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×21 · IT之家×10</span><span class="ov-label">TOP 信源</span></div>
   <div class="ov-note">按来源聚合 · 最近 24 小时精选</div>
 </div>
 <div class="news-hero">
   <div class="news-hero-badge">🔥 今日头条焦点</div>
-  <a class="hero-featured-card" href="https://www.chinanews.com.cn/gj/2026/12-25/10754813.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月25日电 据美联社25日报道，美国总统特朗普在平安夜与美军官兵通话时谈到委内瑞拉和伊朗，并称美国正在伊朗“取得一场巨大的胜利”。" data-title="特朗普平安夜谈伊朗和委内瑞拉：我们正取得一场巨大的胜利" data-date="12-25 16:10" data-source="中国新闻网">
+  <a class="hero-featured-card" href="https://www.chinanews.com.cn/gj/2026/12-25/10755095.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="近期，日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”。新版“安保三文件”名为“安保”实为扩军，扯下日本自我标榜的“和平国家”、“被动防卫”、“安全红利”三层遮羞布，暴露出高市内阁突破“专守防卫”、加速再军事化、冲击地区稳定的危险行径。" data-title="【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？" data-date="12-25 22:53" data-source="中国新闻网">
     <div class="hero-featured-body">
       <div class="hero-featured-meta">
         <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
         <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-        <span class="hero-featured-date">🕒 12-25 16:10</span>
+        <span class="hero-featured-date">🕒 12-25 22:53</span>
       </div>
-      <h2 class="hero-featured-title">特朗普平安夜谈伊朗和委内瑞拉：我们正取得一场巨大的胜利</h2>
+      <h2 class="hero-featured-title">【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？</h2>
     </div>
     <span class="hero-featured-arrow">→</span>
   </a>
   <div class="hero-sub-grid">
-    <a class="hero-sub-card" href="https://www.ithome.com/1/047/537.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 25 日消息，努比亚 WATCH GT Pro 智能手表今日上架京东努比亚京东自营旗舰店，页面标价 799 元，预约于 12 月 25 日 16:00 开启，12 月 31 日 10:00 进入抢购。IT之家从商品页面获悉，该产品采用圆形表盘，表圈为金属材质，侧边设有碳纤维纹理饰板与带红色饰圈的功能旋钮。新品搭载 1.43 英寸 AMOLED 大屏，分辨率 466*466，PPI 达到 326，视觉占比 87%。新品搭载 450mAh 电池，最长使用续航天数达 30 天，经典使用 12 天，支持 100+ 运动模式。健康方面，新品还支持睡眠监测、血氧监测、心率监测等功能；搭载定制健康大模型数据库，AI 智能生成个人健康大模型数据，AI 智能生产个人健身计划、饮食建议等。京" data-title="799 元：努比亚智能手表 WATCH GT Pro 上架预约，30 天长续航" data-date="12-25 15:56" data-source="IT之家">
+    <a class="hero-sub-card" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow" target="_blank" rel="noopener" data-cat="keji" data-summary="xQc rips off an upcoming Steam game using Claude and has the original game&#39;s indie developer &quot;disappointed and stressed out&quot;" data-title="Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow" data-date="12-25 21:29" data-source="Tom's Hardware">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-        <span class="source-badge source-cn">🇨🇳 IT之家</span>
+        <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
       </div>
-      <p class="hero-sub-title">799 元：努比亚智能手表 WATCH GT Pro 上架预约，30 天长续航</p>
+      <p class="hero-sub-title">Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow</p>
     </a>
-    <a class="hero-sub-card" href="https://www.skysports.com/rugby-union/news/12040/13627319/england-rugby-union-kyle-sinckler-eligible-for-2027-world-cup-after-joining-saracens-from-french-club-toulon" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="凯尔·辛克勒（Kyle Sinckler）在与萨拉森队签约2027/28赛季后，已具备参加明年英格兰橄榄球世界杯的资格。" data-title="Sinckler eligible for England at 2027 World Cup after joining Saracens" data-date="12-25 01:25" data-source="天空体育">
+    <a class="hero-sub-card" href="https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Aston Villa latest: Buendia pens new Villa deal" data-title="Aston Villa latest: Buendia pens new Villa deal" data-date="12-25 18:03" data-source="天空体育">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
         <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
       </div>
-      <p class="hero-sub-title">辛克勒加盟萨拉森队后有资格代表英格兰参加 2027 年世界杯</p>
+      <p class="hero-sub-title">Aston Villa latest: Buendia pens new Villa deal</p>
     </a>
-    <a class="hero-sub-card" href="https://www.chinanews.com.cn/sh/2026/12-25/10754789.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="山西省晋中市和顺县垂直气候多样，森林覆盖率高，草食动物丰富，是华北豹理想的栖息地。近段时间，在位于和顺县的山西铁桥山省级自然保护区内，工作人员开展了野外红外相机监测影像回收工作。整理素材时发现，拍摄到了大量华北豹的画面，其中还有华北豹捕猎、进食的场景。" data-title="技防加人防织密保护网 山西和顺华北豹种群稳步增长" data-date="12-25 15:54" data-source="中国新闻网">
+    <a class="hero-sub-card" href="https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Christmas gifting may be over with, so you can now guilt-free secure yourself a Boxing Day tech deal. Here&#39;s a list of the best discounts from retailers including UK outlets such as Amazon, Currys, Argos, Very, and more." data-title="The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more" data-date="12-25 23:00" data-source="Tom's Hardware">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-        <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+        <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
       </div>
-      <p class="hero-sub-title">技防加人防织密保护网 山西和顺华北豹种群稳步增长</p>
+      <p class="hero-sub-title">The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more</p>
     </a>
   </div>
 </div>
@@ -103,110 +103,110 @@ title: 热点新闻
       <span class="news-category-title">时政要闻 & 国际动态</span>
       <span class="news-category-count">15 条</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10755095.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="近期，日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”。新版“安保三文件”名为“安保”实为扩军，扯下日本自我标榜的“和平国家”、“被动防卫”、“安全红利”三层遮羞布，暴露出高市内阁突破“专守防卫”、加速再军事化、冲击地区稳定的危险行径。" data-title="【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？" data-date="12-25 22:53" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 22:53</span>
+          <span class="news-item-title">【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？</span>
+          <span class="news-value-point">💡 近期，日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10754999.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网拉萨12月25日(西培多杰 周驿盟 张君)近日，西藏军区总医院抽组骨科、普通外科、心血管科、中医科、心理科、眼科、医学影像科等科室15名专家，其中包含多名解放军总医院代职专家，组成多学科医疗队，奔赴那曲市高原基层点位，开展为期5天巡回诊疗，把优质医疗服务送到一线战位。" data-title="西藏军区总医院：聚焦使命任务 真情服务官兵" data-date="12-25 22:27" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 22:27</span>
+          <span class="news-item-title">西藏军区总医院：聚焦使命任务 真情服务官兵</span>
+          <span class="news-value-point">💡 中新网拉萨12月25日(西培多杰 周驿盟 张君)近日，西藏军区总医院抽组骨科、普通外科、心血管科、中医科、心理科、眼科、医学影像科等科室15名专…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-25/10754990.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网北京12月25日电 (记者 孙自法)在12月上中旬举办的第十六届中国国际航空航天博览会(中国航展)上，中国自主研制的新一代大推力军用涡扇发动机“天山”首次公开亮相，备受瞩目。" data-title="探访“天山”发动机研制团队：多专业多学科多地域人才集结攻坚" data-date="12-25 22:24" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 22:24</span>
+          <span class="news-item-title">探访“天山”发动机研制团队：多专业多学科多地域人才集结攻坚</span>
+          <span class="news-value-point">💡 中新网北京12月25日电 (记者 孙自法)在12月上中旬举办的第十六届中国国际航空航天博览会(中国航展)上，中国自主研制的新一代大推力军用涡扇发…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-25/10754988.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网长沙12月25日电(付敬懿)中国国际友好城市联合会第六届理事会第二次会议25日在湖南长沙召开，会议总结了中国国际友好城市联合会2026年工作，对2027年重点工作作出安排部署。" data-title="中国国际友好城市联合会第六届理事会第二次会议在长沙召开" data-date="12-25 22:23" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 22:23</span>
+          <span class="news-item-title">中国国际友好城市联合会第六届理事会第二次会议在长沙召开</span>
+          <span class="news-value-point">💡 中新网长沙12月25日电(付敬懿)中国国际友好城市联合会第六届理事会第二次会议25日在湖南长沙召开，会议总结了中国国际友好城市联合会2026年工…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-25/10754975.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网银川12月25日电 (杨迪 李琪梁)记者25日从宁夏第四次全国农业普查现场登记新闻发布会上获悉，目前宁夏普查区划分、建筑物标绘、清查摸底、人员培训等各项前期准备全部完成，宁夏第四次全国农业普查现场登记将于2027年1月1日正式开启。" data-title="宁夏第四次全国农业普查现场登记将于2027年1月1日启动" data-date="12-25 22:17" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 22:17</span>
+          <span class="news-item-title">宁夏第四次全国农业普查现场登记将于2027年1月1日启动</span>
+          <span class="news-value-point">💡 中新网银川12月25日电 (杨迪 李琪梁)记者25日从宁夏第四次全国农业普查现场登记新闻发布会上获悉，目前宁夏普查区划分、建筑物标绘、清查摸底、…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-25/10754994.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网拉萨12月25日电 (卢鑫)拉萨市两级法院家事审判工作新闻发布会25日在拉萨召开。" data-title="拉萨市两级法院家事审判工作新闻发布会召开" data-date="12-25 22:15" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 22:15</span>
+          <span class="news-item-title">拉萨市两级法院家事审判工作新闻发布会召开</span>
+          <span class="news-value-point">💡 中新网拉萨12月25日电 (卢鑫)拉萨市两级法院家事审判工作新闻发布会25日在拉萨召开</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-25/10754965.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社北京12月25日电 据中国自然资源部消息，“深海一号”船携“蛟龙”号载人潜水器25日从深圳起航执行中国大洋101航次科学考察任务，赴中印度洋开展深海典型生境和生态环境综合调查。" data-title="探索印度洋“十字路口” 中国大洋101航次起航" data-date="12-25 22:09" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 22:09</span>
+          <span class="news-item-title">探索印度洋“十字路口” 中国大洋101航次起航</span>
+          <span class="news-value-point">💡 中新社北京12月25日电 据中国自然资源部消息，“深海一号”船携“蛟龙”号载人潜水器25日从深圳起航执行中国大洋101航次科学考察任务，赴中印度…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-25/10755039.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网广州12月25日电 (记者 程景伟)元旦、春节将至，为加强警示教育，广东省纪委监委25日对6起违反中央八项规定精神典型问题进行公开通报。具体如下：" data-title="广东省纪委监委通报六起违反中央八项规定精神典型问题" data-date="12-25 22:02" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 22:02</span>
+          <span class="news-item-title">广东省纪委监委通报六起违反中央八项规定精神典型问题</span>
+          <span class="news-value-point">💡 中新网广州12月25日电 (记者 程景伟)元旦、春节将至，为加强警示教育，广东省纪委监委25日对6起违反中央八项规定精神典型问题进行公开通报</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-25/10755048.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="一根直径0.2毫米的光纤，如何长成一座“世界光谷”？" data-title="追光五十年｜一根光纤，如何织就一座“世界光谷”" data-date="12-25 21:50" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 21:50</span>
+          <span class="news-item-title">追光五十年｜一根光纤，如何织就一座“世界光谷”</span>
+          <span class="news-value-point">💡 一根直径0.2毫米的光纤，如何长成一座“世界光谷”</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-25/10755056.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网杭州12月25日电 (钱晨菲)“在安全生产方面，‘十四五’期间，浙江全省生产安全事故起数、死亡人数较‘十三五’期间大幅下降，较大事故起数于2024年首次降至个位数，2025年保持个位数，创历史最低水平。”25日，浙江省“十五五”应急管理体系和能力建设规划新闻发布会在杭州举行，浙江省应急管理厅党委书记、厅长杨胜杰发布上述数据。" data-title="从“事后救”到“事前防”：浙江筑牢“十五五”安全防线" data-date="12-25 21:48" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 21:48</span>
+          <span class="news-item-title">从“事后救”到“事前防”：浙江筑牢“十五五”安全防线</span>
+          <span class="news-value-point">💡 中新网杭州12月25日电 (钱晨菲)“在安全生产方面，‘十四五’期间，浙江全省生产安全事故起数、死亡人数较‘十三五’期间大幅下降，较大事故起数于…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10755025.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社金边12月25日电 (张堰林 杨强)“从今天起，ABA银行手机银行跨行转账单笔金额上限为500美元，本行账户之间的转账不受此限额影响。”柬埔寨ABA银行金边一处营业网点工作人员梅特·索菲娅25日接受记者采访时说。" data-title="多家银行系统遭入侵 柬埔寨国家银行实施临时转账限额" data-date="12-25 21:24" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 21:24</span>
+          <span class="news-item-title">多家银行系统遭入侵 柬埔寨国家银行实施临时转账限额</span>
+          <span class="news-value-point">💡 中新社金边12月25日电 (张堰林 杨强)“从今天起，ABA银行手机银行跨行转账单笔金额上限为500美元，本行账户之间的转账不受此限额影响</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10755029.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社加德满都12月25日电 (记者 崔楠)“生命·自然·传承”西藏和平解放75周年图片国际巡展尼泊尔站25日在位于加德满都的尼泊尔中国文化中心开幕。" data-title="【科教文卫】西藏和平解放75周年图片国际巡展尼泊尔站开幕" data-date="12-25 21:23" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 21:23</span>
+          <span class="news-item-title">【科教文卫】西藏和平解放75周年图片国际巡展尼泊尔站开幕</span>
+          <span class="news-value-point">💡 中新社加德满都12月25日电 (记者 崔楠)“生命·自然·传承”西藏和平解放75周年图片国际巡展尼泊尔站25日在位于加德满都的尼泊尔中国文化中心…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10755042.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网吉隆坡12月25日电 (记者 刘育英)马来西亚航空业扩张势头明显，预计2026年全年将有17家新航空公司在马来西亚投入运营，进一步强化马来西亚同全球各地的航空网络联通。" data-title="马来西亚2026年预计迎来17家新航空公司 着力打造亚太航空枢纽" data-date="12-25 21:22" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 21:22</span>
+          <span class="news-item-title">马来西亚2026年预计迎来17家新航空公司 着力打造亚太航空枢纽</span>
+          <span class="news-value-point">💡 中新网吉隆坡12月25日电 (记者 刘育英)马来西亚航空业扩张势头明显，预计2026年全年将有17家新航空公司在马来西亚投入运营，进一步强化马来…</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="shizheng" data-summary="乌克兰苏梅附近的部队人员向BBC表示，若俄军显露出准备发动攻击的迹象，他们将毫不犹豫地采取行动。" data-title="“我们时刻保持战斗警戒”：停火协议下 乌克兰前线的不安圣诞" data-date="12-25 20:39" data-source="BBC">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-25 20:39</span>
+          <span class="news-item-title">“我们时刻保持战斗警戒”：停火协议下 乌克兰前线的不安圣诞</span>
+          <span class="news-value-point">💡 乌克兰苏梅附近的部队人员向BBC表示，若俄军显露出准备发动攻击的迹象，他们将毫不犹豫地采取行动</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10754813.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月25日电 据美联社25日报道，美国总统特朗普在平安夜与美军官兵通话时谈到委内瑞拉和伊朗，并称美国正在伊朗“取得一场巨大的胜利”。" data-title="特朗普平安夜谈伊朗和委内瑞拉：我们正取得一场巨大的胜利" data-date="12-25 16:10" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
           <span class="news-item-date">12-25 16:10</span>
           <span class="news-item-title">特朗普平安夜谈伊朗和委内瑞拉：我们正取得一场巨大的胜利</span>
           <span class="news-value-point">💡 中新网12月25日电 据美联社25日报道，美国总统特朗普在平安夜与美军官兵通话时谈到委内瑞拉和伊朗，并称美国正在伊朗“取得一场巨大的胜利”</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-25/10754811.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="新华社北京12月25日电 题：讲深讲透、可感可及——内蒙古、福建、重庆、共青团中央组织开展多种形式宣讲活动" data-title="学习贯彻党的二十届五中全会精神｜讲深讲透、可感可及——内蒙古、福建、重庆、共青团中央组织开展多种形式宣讲活动" data-date="12-25 16:03" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 16:03</span>
-          <span class="news-item-title">学习贯彻党的二十届五中全会精神｜讲深讲透、可感可及——内蒙古、福建、重庆、共青团中央组织开展多种形式宣讲活动</span>
-          <span class="news-value-point">💡 新华社北京12月25日电 题：讲深讲透、可感可及——内蒙古、福建、重庆、共青团中央组织开展多种形式宣讲活动</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-25/10754787.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="日前，中共中央批准：赵东斌同志任山东省委委员、常委。" data-title="赵东斌同志任山东省委常委" data-date="12-25 15:51" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 15:51</span>
-          <span class="news-item-title">赵东斌同志任山东省委常委</span>
-          <span class="news-value-point">💡 日前，中共中央批准：赵东斌同志任山东省委委员、常委</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-25/10754778.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="原标题《论文处理费，一年80亿科技论文发表“两头在外”现象调查》" data-title="花在国外的论文处理费：一年80亿" data-date="12-25 15:48" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 15:48</span>
-          <span class="news-item-title">花在国外的论文处理费：一年80亿</span>
-          <span class="news-value-point">💡 原标题《论文处理费，一年80亿科技论文发表“两头在外”现象调查》</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-25/10754781.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网北京12月25日电 (记者 李京泽)中国外交部发言人郭嘉昆25日主持例行记者会。有记者就美国武力威胁古巴提问。" data-title="中方：美方应正视国际社会呼声，立即停止对古巴的武力威胁和封锁制裁" data-date="12-25 15:42" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 15:42</span>
-          <span class="news-item-title">中方：美方应正视国际社会呼声，立即停止对古巴的武力威胁和封锁制裁</span>
-          <span class="news-value-point">💡 中新网北京12月25日电 (记者 李京泽)中国外交部发言人郭嘉昆25日主持例行记者会</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-25/10754780.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网北京12月25日电 (记者 李京泽)中国外交部发言人郭嘉昆25日主持例行记者会。" data-title="中方：对圣多美和普林西比政府的积极表态表示赞赏" data-date="12-25 15:39" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 15:39</span>
-          <span class="news-item-title">中方：对圣多美和普林西比政府的积极表态表示赞赏</span>
-          <span class="news-value-point">💡 中新网北京12月25日电 (记者 李京泽)中国外交部发言人郭嘉昆25日主持例行记者会</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-25/10754767.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="党的二十届五中全会精神进课堂——" data-title="把党的创新理论讲进学生心里" data-date="12-25 15:39" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 15:39</span>
-          <span class="news-item-title">把党的创新理论讲进学生心里</span>
-          <span class="news-value-point">💡 党的二十届五中全会精神进课堂——</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-25/10754779.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网北京12月25日电 (记者 李京泽 张素)中国外交部发言人郭嘉昆25日主持例行记者会。" data-title="中方：作为区域合作“金色样板”，澜湄合作“含金量”日益显现" data-date="12-25 15:38" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 15:38</span>
-          <span class="news-item-title">中方：作为区域合作“金色样板”，澜湄合作“含金量”日益显现</span>
-          <span class="news-value-point">💡 中新网北京12月25日电 (记者 李京泽 张素)中国外交部发言人郭嘉昆25日主持例行记者会</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-25/10754775.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网北京12月25日电 (记者 李京泽 张素)中国外交部发言人郭嘉昆25日主持例行记者会。" data-title="日本推动在有关国家设立日军“慰灵碑” 中方：必然遭到各国共同抵制" data-date="12-25 15:30" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 15:30</span>
-          <span class="news-item-title">日本推动在有关国家设立日军“慰灵碑” 中方：必然遭到各国共同抵制</span>
-          <span class="news-value-point">💡 中新网北京12月25日电 (记者 李京泽 张素)中国外交部发言人郭嘉昆25日主持例行记者会</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="shizheng" data-summary="乌克兰苏梅附近的部队人员向BBC表示，若俄军显露出准备发动攻击的迹象，他们将毫不犹豫地采取行动。" data-title="“我们时刻保持战斗警戒”：停火协议下 乌克兰前线的不安圣诞" data-date="12-25 14:07" data-source="BBC">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-25 14:07</span>
-          <span class="news-item-title">“我们时刻保持战斗警戒”：停火协议下 乌克兰前线的不安圣诞</span>
-          <span class="news-value-point">💡 乌克兰苏梅附近的部队人员向BBC表示，若俄军显露出准备发动攻击的迹象，他们将毫不犹豫地采取行动</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10754707.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月25日电 据韩联社25日报道，韩国西南部海域当天凌晨发生两船相撞事故，造成重油泄漏入海。" data-title="韩国西南部海域两船相撞造成重油泄漏" data-date="12-25 14:01" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 14:01</span>
-          <span class="news-item-title">韩国西南部海域两船相撞造成重油泄漏</span>
-          <span class="news-value-point">💡 中新网12月25日电 据韩联社25日报道，韩国西南部海域当天凌晨发生两船相撞事故，造成重油泄漏入海</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10754677.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="一边不断破坏战后和平体系根基，一边仍标榜自己是“和平国家”，日本就是在玩掩耳盗铃的把戏" data-title="日本正在撕下“和平国家”假面" data-date="12-25 13:22" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 13:22</span>
-          <span class="news-item-title">日本正在撕下“和平国家”假面</span>
-          <span class="news-value-point">💡 一边不断破坏战后和平体系根基，一边仍标榜自己是“和平国家”，日本就是在玩掩耳盗铃的把戏</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10754673.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="日本政府24日敲定强化所谓“海上保安”能力的新方针，包括加强及更新高性能巡逻船、引进并扩大无人机等无人装备的使用、强化网络安全以及改善海上保安人员待遇等。日本首相高市早苗当天表示，计划到2031财年，将海上保安厅初始预算从目前的约3000亿日元增加至约5000亿日元，增幅约为67%。当晚，部分日本民众自发聚集在首相官邸前集会，反对日本政府修宪扩军。" data-title="日本民众在首相官邸前举行集会 反对修宪扩军" data-date="12-25 13:20" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 13:20</span>
-          <span class="news-item-title">日本民众在首相官邸前举行集会 反对修宪扩军</span>
-          <span class="news-value-point">💡 日本政府24日敲定强化所谓“海上保安”能力的新方针，包括加强及更新高性能巡逻船、引进并扩大无人机等无人装备的使用、强化网络安全以及改善海上保安人…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10754699.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网12月25日电 据日本共同社报道，当地时间25日，日本内阁会议通过2027财年预算案，其中防卫费达13.3891万亿日元，创下新高。与此同时，高市早苗政府强军扩武的系列动向，持续引发日本多方的批评和反对。" data-title="日本政府大幅增加防卫费遭批：加重国民负担 极不负责" data-date="12-25 13:20" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 13:20</span>
-          <span class="news-item-title">日本政府大幅增加防卫费遭批：加重国民负担 极不负责</span>
-          <span class="news-value-point">💡 中新网12月25日电 据日本共同社报道，当地时间25日，日本内阁会议通过2027财年预算案，其中防卫费达13.3891万亿日元，创下新高</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10754687.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社北京12月25日电 的黎波里消息：据利比亚媒体24日报道，关闭12年的该国的黎波里国际机场当天重新开放。" data-title="利比亚的黎波里国际机场时隔12年重新开放" data-date="12-25 12:58" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 12:58</span>
-          <span class="news-item-title">利比亚的黎波里国际机场时隔12年重新开放</span>
-          <span class="news-value-point">💡 中新社北京12月25日电 的黎波里消息：据利比亚媒体24日报道，关闭12年的该国的黎波里国际机场当天重新开放</span>
         </a>
   </div>
   <div class="news-category">
@@ -215,6 +215,48 @@ title: 热点新闻
       <span class="news-category-title">前沿 AI 模型 & 半导体芯片算力 (模型革新 · 芯片巨头动态)</span>
       <span class="news-category-count">15 条</span>
     </div>
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow" target="_blank" rel="noopener" data-cat="keji" data-summary="xQc rips off an upcoming Steam game using Claude and has the original game&#39;s indie developer &quot;disappointed and stressed out&quot;" data-title="Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow" data-date="12-25 21:29" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-25 21:29</span>
+          <span class="news-item-title">Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow</span>
+          <span class="news-value-point">💡 xQc rips off an upcoming Steam game using Claude and has the original ga…</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download" target="_blank" rel="noopener" data-cat="keji" data-summary="Ampixa Labs has fit its open-source sanoTTS text-to-speech model, all 8,979 parameters of it, into one 2,795-byte QR code." data-title="AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required" data-date="12-25 21:00" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-25 21:00</span>
+          <span class="news-item-title">AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required</span>
+          <span class="news-value-point">💡 Ampixa Labs has fit its open-source sanoTTS text-to-speech model, all 8,…</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures" target="_blank" rel="noopener" data-cat="keji" data-summary="President Trump said that the bill would hurt the U.S. economy." data-title="Trump to sign sweeping AI chip and tool export bill despite economic warnings" data-date="12-25 20:37" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-25 20:37</span>
+          <span class="news-item-title">Trump to sign sweeping AI chip and tool export bill despite economic warnings</span>
+          <span class="news-value-point">💡 President Trump said that the bill would hurt the U.S. economy.</span>
+        </a>
+        <a class="news-item" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus" target="_blank" rel="noopener" data-cat="keji" data-summary="A lawsuit alleges that Cerebras’ wafer-scale AI chips wear out far faster than its IPO filings represented." data-title="World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges" data-date="12-25 20:30" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-25 20:30</span>
+          <span class="news-item-title">World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges</span>
+          <span class="news-value-point">💡 A lawsuit alleges that Cerebras’ wafer-scale AI chips wear out far faste…</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth" target="_blank" rel="noopener" data-cat="keji" data-summary="It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]" data-title="Jensen Huang and the dark side of the founder myth" data-date="12-25 20:00" data-source="The Verge">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-25 20:00</span>
+          <span class="news-item-title">Jensen Huang and the dark side of the founder myth</span>
+          <span class="news-value-point">💡 It was such a transparently bad idea to put Jensen Huang back in charge …</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html" target="_blank" rel="noopener" data-cat="keji" data-summary="During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence." data-title="Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’" data-date="12-25 19:54" data-source="纽约时报">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-25 19:54</span>
+          <span class="news-item-title">Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’</span>
+          <span class="news-value-point">💡 During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted t…</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/047/537.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 12 月 25 日消息，努比亚 WATCH GT Pro 智能手表今日上架京东努比亚京东自营旗舰店，页面标价 799 元，预约于 12 月 25 日 16:00 开启，12 月 31 日 10:00 进入抢购。IT之家从商品页面获悉，该产品采用圆形表盘，表圈为金属材质，侧边设有碳纤维纹理饰板与带红色饰圈的功能旋钮。新品搭载 1.43 英寸 AMOLED 大屏，分辨率 466*466，PPI 达到 326，视觉占比 87%。新品搭载 450mAh 电池，最长使用续航天数达 30 天，经典使用 12 天，支持 100+ 运动模式。健康方面，新品还支持睡眠监测、血氧监测、心率监测等功能；搭载定制健康大模型数据库，AI 智能生成个人健康大模型数据，AI 智能生产个人健身计划、饮食建议等。京" data-title="799 元：努比亚智能手表 WATCH GT Pro 上架预约，30 天长续航" data-date="12-25 15:56" data-source="IT之家">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -277,56 +319,19 @@ title: 热点新闻
           <span class="news-item-title">OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了</span>
           <span class="news-value-point">💡 17个Agent，自己把婚结了、娃养了</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html" target="_blank" rel="noopener" data-cat="keji" data-summary="President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure." data-title="Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations" data-date="12-25 07:34" data-source="纽约时报">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-25 07:34</span>
-          <span class="news-item-title">Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations</span>
-          <span class="news-value-point">💡 President Trump, who has said that the bipartisan legislation could lead…</span>
-        </a>
-        <a class="news-item" href="https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/" target="_blank" rel="noopener" data-cat="keji" data-summary="These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can&#39;t help but delight in their prioritization of art and companionship over work and capital." data-title="In defense of OpenAI’s anti-capitalist poet AI agents" data-date="12-25 06:32" data-source="TechCrunch">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">12-25 06:32</span>
-          <span class="news-item-title">In defense of OpenAI’s anti-capitalist poet AI agents</span>
-          <span class="news-value-point">💡 These AI agents strayed so far off task that they ended up with a polyam…</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers" target="_blank" rel="noopener" data-cat="keji" data-summary="New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who&#39;d export chips to Chinese companies." data-title="Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers" data-date="12-25 05:30" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-25 05:30</span>
-          <span class="news-item-title">Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers</span>
-          <span class="news-value-point">💡 New government restrictions on AI chip exports have created a sudden hig…</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips" target="_blank" rel="noopener" data-cat="keji" data-summary="AI tech companies want to ensure that they have a continuous supply of memory chips to avoid costly delays for their data center projects because of a lack of supply." data-title="AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips" data-date="12-25 05:00" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">12-25 05:00</span>
-          <span class="news-item-title">AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips</span>
-          <span class="news-value-point">💡 AI tech companies want to ensure that they have a continuous supply of m…</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html" target="_blank" rel="noopener" data-cat="keji" data-summary="An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees." data-title="OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding" data-date="12-25 03:09" data-source="纽约时报">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-25 03:09</span>
-          <span class="news-item-title">OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding</span>
-          <span class="news-value-point">💡 An employee gave A.I. agents unauthorized access to the internet and del…</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update" target="_blank" rel="noopener" data-cat="keji" data-summary="Rabbit对R1进行了更新，R1是首批上市的专用人工智能小工具之一，Rabbit为其配备了新软件，称之为这款反响不佳的硬件的“重生”。OS3（Rabbit称之为“代理操作系统”）现已登陆R1，此前曾" data-title="Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul" data-date="12-25 02:00" data-source="The Verge">
-          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-25 02:00</span>
-          <span class="news-item-title">Rabbit R1 借助 OS3 软件大改版迎来“重生”</span>
-          <span class="news-item-title-en">Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul</span>
-          <span class="news-value-point">💡 Rabbit对R1进行了更新，R1是首批上市的专用人工智能小工具之一，Rabbit为其配备了新软件，称之为这款反响不佳的硬件的“重生”</span>
-        </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
       <span class="category-flag">⚽</span>
       <span class="news-category-title">英超与足球风云 (赛况战术 · 转会焦点)</span>
-      <span class="news-category-count">9 条</span>
+      <span class="news-category-count">2 条</span>
     </div>
+        <a class="news-item" href="https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Aston Villa latest: Buendia pens new Villa deal" data-title="Aston Villa latest: Buendia pens new Villa deal" data-date="12-25 18:03" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">12-25 18:03</span>
+          <span class="news-item-title">Aston Villa latest: Buendia pens new Villa deal</span>
+        </a>
         <a class="news-item" href="https://www.skysports.com/rugby-union/news/12040/13627319/england-rugby-union-kyle-sinckler-eligible-for-2027-world-cup-after-joining-saracens-from-french-club-toulon" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="凯尔·辛克勒（Kyle Sinckler）在与萨拉森队签约2027/28赛季后，已具备参加明年英格兰橄榄球世界杯的资格。" data-title="Sinckler eligible for England at 2027 World Cup after joining Saracens" data-date="12-25 01:25" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
@@ -335,67 +340,6 @@ title: 热点新闻
           <span class="news-item-title-en">Sinckler eligible for England at 2027 World Cup after joining Saracens</span>
           <span class="news-value-point">💡 凯尔·辛克勒（Kyle Sinckler）在与萨拉森队签约2027/28赛季后，已具备参加明年英格兰橄榄球世界杯的资格</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/football/news/11661/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="谷底。这句话已经说了很多次。新低谷。老生常谈。但现在，这却是实实在在的现实。自降级以来已经过去了五十二年。自圣诞节排名垫底以来已过去九十年。论实力，有哪支球队比这更差？这就是曼联。" data-title="Bottom at Christmas: How Man Utd are pulling off the reverse Leicester" data-date="12-24 21:30" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-24 21:30</span>
-          <span class="news-item-title">圣诞节垫底：曼联如何上演莱斯特城式的逆袭</span>
-          <span class="news-item-title-en">Bottom at Christmas: How Man Utd are pulling off the reverse Leicester</span>
-          <span class="news-value-point">💡 谷底</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/live-blog/11661/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor" data-title="Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor" data-date="12-24 20:00" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-24 20:00</span>
-          <span class="news-item-title">转会中心直播！理查利森离开热刺，加盟特拉布宗体育</span>
-          <span class="news-item-title-en">Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/story-telling/12040/13625408/luke-littler-rory-mcilroy-alexia-putellas-harry-kane-the-sporting-superstars-of-2026" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="从卢克·利特勒到亚历克西亚·普特拉斯，我们来盘点一下2026年最耀眼的体育明星。" data-title="Who was 2026&#39;s biggest sporting superstar?" data-date="12-24 20:00" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-24 20:00</span>
-          <span class="news-item-title">谁是 2026 年最耀眼的体育巨星？</span>
-          <span class="news-item-title-en">Who was 2026's biggest sporting superstar?</span>
-          <span class="news-value-point">💡 从卢克·利特勒到亚历克西亚·普特拉斯，我们来盘点一下2026年最耀眼的体育明星</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor" data-title="Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor" data-date="12-24 20:00" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-24 20:00</span>
-          <span class="news-item-title">转会中心直播！理查利森离开热刺，加盟特拉布宗体育</span>
-          <span class="news-item-title-en">Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/news/11661/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="伊普斯维奇未能与安东尼·巴里就成为俱乐部新任主教练一事达成协议，目前正将目光转向其他候选人。" data-title="Ipswich fail to reach agreement with England&#39;s Barry as new head coach" data-date="12-24 19:55" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-24 19:55</span>
-          <span class="news-item-title">伊普斯维奇未能与英格兰的巴里就新任主教练一职达成协议</span>
-          <span class="news-item-title-en">Ipswich fail to reach agreement with England's Barry as new head coach</span>
-          <span class="news-value-point">💡 伊普斯维奇未能与安东尼·巴里就成为俱乐部新任主教练一事达成协议，目前正将目光转向其他候选人</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/news/12040/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="伊普斯维奇未能与安东尼·巴里就成为俱乐部新任主教练一事达成协议，目前正将目光转向其他候选人。" data-title="Ipswich fail to reach agreement with England&#39;s Barry as new head coach" data-date="12-24 19:55" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-24 19:55</span>
-          <span class="news-item-title">伊普斯维奇未能与英格兰的巴里就新任主教练一职达成协议</span>
-          <span class="news-item-title-en">Ipswich fail to reach agreement with England's Barry as new head coach</span>
-          <span class="news-value-point">💡 伊普斯维奇未能与安东尼·巴里就成为俱乐部新任主教练一事达成协议，目前正将目光转向其他候选人</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/news/11661/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Boxing Day talking points: Gakpo key for Liverpool, is this Solanke&#39;s moment?" data-title="Boxing Day talking points: Gakpo key for Liverpool, is this Solanke&#39;s moment?" data-date="12-24 18:30" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-24 18:30</span>
-          <span class="news-item-title">节礼日话题：加克波是利物浦的关键，这是索兰克的时刻吗？</span>
-          <span class="news-item-title-en">Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/news/11661/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="作为曼城门将，詹卢伊吉·多纳鲁马正承受着压力。失误接连不断。" data-title="Is it time for Donnarumma to be replaced as Man City No 1?" data-date="12-24 17:00" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-24 17:00</span>
-          <span class="news-item-title">是时候让多纳鲁马取代曼城的头号门将了吗？</span>
-          <span class="news-item-title-en">Is it time for Donnarumma to be replaced as Man City No 1?</span>
-          <span class="news-value-point">💡 作为曼城门将，詹卢伊吉·多纳鲁马正承受着压力</span>
-        </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
@@ -403,115 +347,114 @@ title: 热点新闻
       <span class="news-category-title">综合要闻 & 社会动态 (文化社会 · 环保教育 · 历史人文)</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10754789.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="山西省晋中市和顺县垂直气候多样，森林覆盖率高，草食动物丰富，是华北豹理想的栖息地。近段时间，在位于和顺县的山西铁桥山省级自然保护区内，工作人员开展了野外红外相机监测影像回收工作。整理素材时发现，拍摄到了大量华北豹的画面，其中还有华北豹捕猎、进食的场景。" data-title="技防加人防织密保护网 山西和顺华北豹种群稳步增长" data-date="12-25 15:54" data-source="中国新闻网">
+        <a class="news-item" href="https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Christmas gifting may be over with, so you can now guilt-free secure yourself a Boxing Day tech deal. Here&#39;s a list of the best discounts from retailers including UK outlets such as Amazon, Currys, Argos, Very, and more." data-title="The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more" data-date="12-25 23:00" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-25 23:00</span>
+          <span class="news-item-title">The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more</span>
+          <span class="news-value-point">💡 Christmas gifting may be over with, so you can now guilt-free secure you…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10754992.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网哈尔滨12月25日电 (韩雪)25日，黑龙江省召开新闻发布会，介绍2026—2030年新一轮妇女、儿童发展规划相关情况。规划对接国家妇女儿童发展纲要，立足省情增设本土指标，聚焦托育、教育公平、女性权益、基层参与等民生重点。" data-title="黑龙江发布新一轮妇女儿童发展规划 多项指标设置优于国家纲要目标" data-date="12-25 22:28" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 15:54</span>
-          <span class="news-item-title">技防加人防织密保护网 山西和顺华北豹种群稳步增长</span>
-          <span class="news-value-point">💡 山西省晋中市和顺县垂直气候多样，森林覆盖率高，草食动物丰富，是华北豹理想的栖息地</span>
+          <span class="news-item-date">12-25 22:28</span>
+          <span class="news-item-title">黑龙江发布新一轮妇女儿童发展规划 多项指标设置优于国家纲要目标</span>
+          <span class="news-value-point">💡 中新网哈尔滨12月25日电 (韩雪)25日，黑龙江省召开新闻发布会，介绍2026—2030年新一轮妇女、儿童发展规划相关情况</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10754746.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="半月谈专访项飙：把AI当“情绪树洞”，为何让年轻人更脆弱？" data-title="把AI当“情绪树洞”，为何让年轻人更脆弱？" data-date="12-25 15:47" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10755084.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网云南玉溪12月25日电 (记者 韩帅南)25日，云南省玉溪市江川区望海码头人声喧腾，一声鸣枪，40艘渔船划破星云湖碧波，第十九届开渔系列活动暨高原湖泊水产品交易会正式启幕。生态捕捞、鲜鱼交易、铜器展览、文艺展演等活动接连登场，湖鲜与铜韵交融。" data-title="铜韵伴渔歌 云南江川第十九届开渔系列活动启幕" data-date="12-25 22:25" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 15:47</span>
-          <span class="news-item-title">把AI当“情绪树洞”，为何让年轻人更脆弱？</span>
-          <span class="news-value-point">💡 半月谈专访项飙：把AI当“情绪树洞”，为何让年轻人更脆弱</span>
+          <span class="news-item-date">12-25 22:25</span>
+          <span class="news-item-title">铜韵伴渔歌 云南江川第十九届开渔系列活动启幕</span>
+          <span class="news-value-point">💡 中新网云南玉溪12月25日电 (记者 韩帅南)25日，云南省玉溪市江川区望海码头人声喧腾，一声鸣枪，40艘渔船划破星云湖碧波，第十九届开渔系列活…</span>
         </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zonghe" data-summary="学者对BBC中文表示，在中美竞争加剧下，地方官员为了“避免出事”，可能进一步加码了限制措施。" data-title="平安夜变长津湖胜利日？中国加码收紧圣诞节庆活动" data-date="12-25 15:43" data-source="BBC">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10754989.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网北京12月25日电 (记者 张素)记者从中国乡村发展基金会获悉，截至目前，“童伴妈妈”项目已覆盖四川、贵州、云南等14省(市)156县(市、区)1987村，惠及95万余名乡村儿童。" data-title="“童伴妈妈”惠及95万余名乡村儿童 专家建言推动多方共创共建" data-date="12-25 22:25" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-25 15:43</span>
-          <span class="news-item-title">平安夜变长津湖胜利日？中国加码收紧圣诞节庆活动</span>
-          <span class="news-value-point">💡 学者对BBC中文表示，在中美竞争加剧下，地方官员为了“避免出事”，可能进一步加码了限制措施</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 22:25</span>
+          <span class="news-item-title">“童伴妈妈”惠及95万余名乡村儿童 专家建言推动多方共创共建</span>
+          <span class="news-value-point">💡 中新网北京12月25日电 (记者 张素)记者从中国乡村发展基金会获悉，截至目前，“童伴妈妈”项目已覆盖四川、贵州、云南等14省(市)156县(市…</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/047/516.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 25 日消息，据博主 @数码闲聊站 今日爆料，国内某厂一款中低端 CX 阔直板新机处于评估阶段。从网友解读来看，CX 或指华为畅享系列。截至发稿，博主尚未公布该机的外观设计、屏幕尺寸与比例、处理器、后置摄像头与影像配置、电池容量与快充功率，也未公布上市时间与售价。IT之家此前报道，华为 12 月 24 日宣布，nova 17 系列及全场景新品发布会定于 2027 年 1 月 5 日 14:30 举行，其中 nova 17 View 为中端市场阔直板机型，阔屏形态已由高端 Pura X View 下沉至 nova 中端线。目前在售的华为畅享 100 系列为常规直板机型，暂未见阔形态规划信息。" data-title="消息称某厂中低端阔直板评估中，预计为华为畅享系列" data-date="12-25 15:41" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/047/750.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 25 日消息，博主 @SugarDesign 今日分享了两张蔚来乐道 L70 新谍照，有望采用全新设计语言。IT之家注意到，这款新车依旧为 SUV 序列，车顶配备激光雷达，预计将支持高阶辅助驾驶。目前蔚来旗下乐道品牌已经推出 L60、L80、L90 等车型，乐道 L70 将填补车型空白，为消费者带来更多选择。作为参考，目前在售的新乐道 L60 于今年 6 月上市，该车提供 Pro、Max+、Ultra+ 三款配置，整车购买方案 19.28 万-22.28 万元，租电方案 13.58 万-16.58 万元。该车长宽高分别为 4828/1930/1616mm，轴距 2950mm，定位中型 SUV。▲ 乐道 L60新乐道 L60 搭载 17.3 英寸 3K 后排吸顶式折叠屏，增" data-title="蔚来乐道 L70 新谍照曝光，有望采用全新设计语言" data-date="12-25 22:21" data-source="IT之家">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-25 15:41</span>
-          <span class="news-item-title">消息称某厂中低端阔直板评估中，预计为华为畅享系列</span>
-          <span class="news-value-point">💡 IT之家 12 月 25 日消息，据博主 @数码闲聊站 今日爆料，国内某厂一款中低端 CX 阔直板新机处于评估阶段</span>
+          <span class="news-item-date">12-25 22:21</span>
+          <span class="news-item-title">蔚来乐道 L70 新谍照曝光，有望采用全新设计语言</span>
+          <span class="news-value-point">💡 IT之家 12 月 25 日消息，博主 @SugarDesign 今日分享了两张蔚来乐道 L70 新谍照，有望采用全新设计语言</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/047/515.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 25 日消息，美国 NBC 报道，一名 24 岁 SpaceX 员工因长期高强度工作，于今年 7 月 28 日自杀身亡，其母亲已于当地时间 12 月 22 日向美国联邦法院起诉 SpaceX。IT之家援引博文介绍，死者名为伊莱贾 · 戴尔 · 巴克利（Elijah Dale Barclay），来自美国南卡罗来纳州，在马斯克旗下 SpaceX 公司星舰发动机总装部门担任集成技术员。巴克莱 19 岁起便受慢性背痛困扰，后被诊断为中轴型脊柱关节炎，于 2026 年 7 月 28 日自杀身亡，当天他原本与一名风湿病专科医生有预约，但因工作安排而错过。诉状称他的疼痛程度可达 8 至 9 级（满分 10 级），并伴有极度疲劳，每天早晨的僵硬感需两到三个小时才能缓解。两种消炎药物均未见" data-title="每周 80 小时连轴转：24 岁 SpaceX 技术员病痛中绝望轻生，家属怒告马斯克旗下公司" data-date="12-25 15:35" data-source="IT之家">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10754983.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网上海12月25日电 (杨硕)12月25日至26日，上海洋山港海域受寒潮大风影响，最大风力可达9至10级。截至发稿，辖区7条客运航线暂停运营，200余艘涉水工程船舶前往安全水域避风。" data-title="受寒潮大风影响 上海洋山港海域7条客运航线暂停运营" data-date="12-25 22:20" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 22:20</span>
+          <span class="news-item-title">受寒潮大风影响 上海洋山港海域7条客运航线暂停运营</span>
+          <span class="news-value-point">💡 中新网上海12月25日电 (杨硕)12月25日至26日，上海洋山港海域受寒潮大风影响，最大风力可达9至10级</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10754981.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网广州12月25日电 (记者 王坚)冷空气正在影响华南沿海，广东大部25日气温出现明显下降，当日早晨全省最低气温仅4.9℃。广东省气象部门表示，预计在冷空气影响下，25日至27日，全省日平均气温将下降6℃至8℃，中北部将出现霜(冰)冻，粤北气温将降到0℃以下。" data-title="冷空气袭粤 广东迎大范围5℃以下低温天气" data-date="12-25 22:19" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 22:19</span>
+          <span class="news-item-title">冷空气袭粤 广东迎大范围5℃以下低温天气</span>
+          <span class="news-value-point">💡 中新网广州12月25日电 (记者 王坚)冷空气正在影响华南沿海，广东大部25日气温出现明显下降，当日早晨全省最低气温仅4.9℃</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/047/749.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 25 日消息，Rust 基金会于当地时间 12 月 24 日发布了 Rust 1.101.0 稳定版，为这款编程语言带来函数级可配置优化功能，并对 Cargo 的默认编译配置、路径清理和 Git 依赖拉取方式等作出更新。本次更新最受关注的变化是稳定了 #[optimize] 属性，允许开发者针对单个函数指定不同的编译优化策略，而不必统一采用整个程序的优化配置。该属性目前支持三种形式：#[optimize(size)] 优先减少代码体积，#[optimize(speed)] 优先提升运行速度，#[optimize(none)] 则用于减少编译器优化，方便调试特定函数。Rust 官方介绍称，这些属性目前仅对启用了优化的构建生效。如果使用 -C opt-level=0 禁用了优" data-title="Rust 1.101.0 发布：支持按函数配置优化策略，Cargo 新增路径清理功能" data-date="12-25 22:19" data-source="IT之家">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-25 15:35</span>
-          <span class="news-item-title">每周 80 小时连轴转：24 岁 SpaceX 技术员病痛中绝望轻生，家属怒告马斯克旗下公司</span>
-          <span class="news-value-point">💡 IT之家 12 月 25 日消息，美国 NBC 报道，一名 24 岁 SpaceX 员工因长期高强度工作，于今年 7 月 28 日自杀身亡，其母…</span>
+          <span class="news-item-date">12-25 22:19</span>
+          <span class="news-item-title">Rust 1.101.0 发布：支持按函数配置优化策略，Cargo 新增路径清理功能</span>
+          <span class="news-value-point">💡 IT之家 12 月 25 日消息，Rust 基金会于当地时间 12 月 24 日发布了 Rust 1.101.0 稳定版，为这款编程语言带来函数…</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10754736.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网邵阳12月25日电 (刘剑平 许振东 肖建华)冬日的南山，草甸覆着一层薄霜，远处山脊在薄雾中若隐若现。山脚下，赧水穿城而过，清浅的水面映着岸边林木。在湖南邵阳市城步苗族自治县，这片山水既是生态家底，也是发展必须守住的底线。" data-title="分区管控为发展“划界” 湖南城步守好苗乡绿水青山" data-date="12-25 15:05" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10755072.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新社哈尔滨12月25日电 (记者 王琳)第九届哈尔滨松花江冰雪嘉年华25日迎客，以“快乐冰雪·冰城交响”为主题，在松花江畔打造总面积约140万平方米的江上冰雪乐园，首次推出“雪梦冰河”NPC(非玩家角色)沉浸式情景互动体验。" data-title="哈尔滨松花江冰雪嘉年华迎客 首次推出NPC互动体验" data-date="12-25 22:18" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 15:05</span>
-          <span class="news-item-title">分区管控为发展“划界” 湖南城步守好苗乡绿水青山</span>
-          <span class="news-value-point">💡 中新网邵阳12月25日电 (刘剑平 许振东 肖建华)冬日的南山，草甸覆着一层薄霜，远处山脊在薄雾中若隐若现</span>
+          <span class="news-item-date">12-25 22:18</span>
+          <span class="news-item-title">哈尔滨松花江冰雪嘉年华迎客 首次推出NPC互动体验</span>
+          <span class="news-value-point">💡 中新社哈尔滨12月25日电 (记者 王琳)第九届哈尔滨松花江冰雪嘉年华25日迎客，以“快乐冰雪·冰城交响”为主题，在松花江畔打造总面积约140万…</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10754735.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新社重庆12月25日电 (梁钦卿)“共话历史，携手未来——史迪威中美青年桥”活动25日在重庆史迪威博物馆举行。来访的美国加利福尼亚州帕萨迪纳市师生与北京语言大学多国留学生，重温中美并肩抗战的共同记忆。" data-title="多国青年走进重庆史迪威博物馆重温中美并肩抗战记忆" data-date="12-25 15:03" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10754977.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网太原12月25日电 题：从雁门关到黄河边 外国青年的山西非遗课" data-title="从雁门关到黄河边  外国青年的山西非遗课" data-date="12-25 22:16" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 15:03</span>
-          <span class="news-item-title">多国青年走进重庆史迪威博物馆重温中美并肩抗战记忆</span>
-          <span class="news-value-point">💡 中新社重庆12月25日电 (梁钦卿)“共话历史，携手未来——史迪威中美青年桥”活动25日在重庆史迪威博物馆举行</span>
+          <span class="news-item-date">12-25 22:16</span>
+          <span class="news-item-title">从雁门关到黄河边  外国青年的山西非遗课</span>
+          <span class="news-value-point">💡 中新网太原12月25日电 题：从雁门关到黄河边 外国青年的山西非遗课</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10754734.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新社江西上饶12月25日电 题：从台北到江西上饶：“老游”咖啡店成了“街坊聚集点”" data-title="从台北到江西上饶：“老游”咖啡店成了“街坊聚集点”" data-date="12-25 15:00" data-source="中国新闻网">
+        <a class="news-item" href="https://www.ithome.com/1/047/748.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 25 日消息，完美世界旗下“88 完美邮箱”今日发布关于 88 完美邮箱停运后续安排的通知，针对用户主要关注的退款及邮箱数据导出问题进行了回应。IT之家附原文如下：尊敬的 88 完美邮箱用户：自 88 完美邮箱发布停止运营公告以来，我们陆续收到了用户的诉求。针对用户主要关注的退款及邮箱数据导出问题，现公告如下：一、关于 88 邮箱靓号用户退款我们将为 88 邮箱靓号用户办理全额退款。具体退款渠道、退款时间等安排，我们将另行发布详细公告，请您留意后续通知。二、关于 88 邮箱数据导出88 完美邮箱停止运营前：您可自行登录 88.com 邮箱导出数据。具体导出方式如下:88 完美邮箱邮件导出操作指南（附文末）88 完美邮箱停止运营后至 2027 年 3 月 18 日 24:0" data-title="完美世界旗下“88 完美邮箱”停运后续安排：靓号用户全额退款，自行导出数据" data-date="12-25 22:08" data-source="IT之家">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 15:00</span>
-          <span class="news-item-title">从台北到江西上饶：“老游”咖啡店成了“街坊聚集点”</span>
-          <span class="news-value-point">💡 中新社江西上饶12月25日电 题：从台北到江西上饶：“老游”咖啡店成了“街坊聚集点”</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-25 22:08</span>
+          <span class="news-item-title">完美世界旗下“88 完美邮箱”停运后续安排：靓号用户全额退款，自行导出数据</span>
+          <span class="news-value-point">💡 IT之家 12 月 25 日消息，完美世界旗下“88 完美邮箱”今日发布关于 88 完美邮箱停运后续安排的通知，针对用户主要关注的退款及邮箱数据…</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/cricket/news/12040/13627211/south-africa-vs-england-cricket-dale-steyn-backs-proteas-to-win-test-series-2-1-as-he-praises-joe-root-and-sonny-baker" target="_blank" rel="noopener" data-cat="zonghe" data-summary="South Africa fast-bowling great Dale Steyn has backed his country to come from behind and beat England 2-1 in the three-Test series." data-title="Steyn backs South Africa to beat England 2-1 despite Johannesburg thrashing" data-date="12-25 15:00" data-source="天空体育">
+        <a class="news-item" href="https://www.ithome.com/1/047/747.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 25 日消息，科技媒体 newatlas 今天（12 月 25 日）发布博文，报道称国际科研团队用 39 个碳原子，构建出全球最小的圣诞树，将其命名为 Christmascene，从底部到顶端只有 1.3 纳米。IT之家援引博文介绍，Christmascene 由四家机构联合完成，横跨葡萄牙、瑞士和德国：国际伊比利亚纳米技术实验室（INL，葡萄牙）瑞士联邦材料科学与技术研究所（Empa，瑞士）德累斯顿工业大学（TU Dresden，德国）马克斯 · 普朗克微结构物理研究所（德国哈雷）这项工作的出发点是研究碳基材料的磁性。人们通常认为磁性来自铁、镍、钴等金属，但碳原子在特定排列下也能产生磁场。电子具有自旋这一量子属性，同一轨道上的两个电子自旋方向相反，磁性相互抵消。碳原子若" data-title="全球最小圣诞树问世：39 个原子大小，人类头发直径的五万分之一" data-date="12-25 22:06" data-source="IT之家">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-25 15:00</span>
-          <span class="news-item-title">Steyn backs South Africa to beat England 2-1 despite Johannesburg thrashing</span>
-          <span class="news-value-point">💡 South Africa fast-bowling great Dale Steyn has backed his country to com…</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-25 22:06</span>
+          <span class="news-item-title">全球最小圣诞树问世：39 个原子大小，人类头发直径的五万分之一</span>
+          <span class="news-value-point">💡 IT之家 12 月 25 日消息，科技媒体 newatlas 今天（12 月 25 日）发布博文，报道称国际科研团队用 39 个碳原子，构建出全…</span>
         </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/519455.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="“需要制造制造机器的机器”" data-title="罕见，马斯克刚收购了一家德国公司" data-date="12-25 14:46" data-source="量子位">
+        <a class="news-item" href="https://www.ithome.com/1/047/745.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 25 日消息，Android Authority 昨日对 Spotify 安卓版 9.2.14.1973 应用解包发现，Spotify 正在开发一项名为 Library Doctor（曲库医生）的新功能。该功能能够扫描用户的播放列表，帮助用户清理音乐库中的闲置、空白及重复的播放列表，并允许用户选择删除或将其移动至指定文件夹。目前，用户需要手动启用该功能。进入页面后，系统会介绍相关功能，用户点击“Scan your playlists”（扫描播放列表）即可启动扫描。扫描完成后，系统会将结果分为 Forgotten（已遗忘）和 Ghost towns（空）两个类别。前者主要是收录用户已收藏、但过去三年内没有播放过的播放列表，同时显示每个列表的累计播放次数。Ghost town" data-title="Spotify 正开发曲库清理工具：一键找出多年没听的歌，支持识别空白、重复及闲置歌单" data-date="12-25 22:02" data-source="IT之家">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-25 14:46</span>
-          <span class="news-item-title">罕见，马斯克刚收购了一家德国公司</span>
-          <span class="news-value-point">💡 “需要制造制造机器的机器”</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-25 22:02</span>
+          <span class="news-item-title">Spotify 正开发曲库清理工具：一键找出多年没听的歌，支持识别空白、重复及闲置歌单</span>
+          <span class="news-value-point">💡 IT之家 12 月 25 日消息，Android Authority 昨日对 Spotify 安卓版 9.2.14.1973 应用解包发现，Sp…</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/nfl/news/12040/13627344/houston-texans-beat-philadelphia-eagles-after-marvin-harrison-jr-touchdown-in-final-seconds-on-christmas-eve" target="_blank" rel="noopener" data-cat="zonghe" data-summary="C.J Stroud threw a 29-yard touchdown pass to Marvin Harrison Jr. with 46 seconds left and the Texans batted down Tanner McKee&#39;s last-gasp pass in the end zone to beat the Philadelphia 17-13 on a rainy Christmas Eve." data-title="NFL: Stroud, Texans sink Eagles in final seconds on Christmas Eve" data-date="12-25 14:40" data-source="天空体育">
+        <a class="news-item" href="https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Iconic blank media mogul Maxell has taken to social media to cheer a reported boom in the sales of CDs and DVDs, which are as much as 47% up according to a large UK charity." data-title="Media maker Maxell cheers 47% boom in CD and DVD sales — iconic blank media maker is also on the lookout for good news about cassettes, Blu-rays, and flash drives" data-date="12-25 22:00" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">12-25 14:40</span>
-          <span class="news-item-title">NFL: Stroud, Texans sink Eagles in final seconds on Christmas Eve</span>
-          <span class="news-value-point">💡 C.J Stroud threw a 29-yard touchdown pass to Marvin Harrison Jr. with 46…</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-25 22:00</span>
+          <span class="news-item-title">Media maker Maxell cheers 47% boom in CD and DVD sales — iconic blank media maker is also on the lookout for good news about cassettes, Blu-rays, and flash drives</span>
+          <span class="news-value-point">💡 Iconic blank media mogul Maxell has taken to social media to cheer a rep…</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10754717.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网重庆12月25日电 题：在“风”里 感受重庆高铁的速度、温度、力度" data-title="在“风”里 感受重庆高铁的速度、温度、力度" data-date="12-25 14:15" data-source="中国新闻网">
+        <a class="news-item" href="https://www.ithome.com/1/047/744.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 12 月 25 日消息，北京移动、北京联通发布公告称，为防范境外电信诈骗风险，自 2026 年 12 月 24 日起，将陆续为用户关闭境外来电和短信接收功能。用户如有相关通信需求，可以通过短信、中国移动 App、10086 客服热线或营业厅重新开通。北京移动称，此次调整旨在降低境外电信诈骗风险，保护用户财产安全。北京移动表示，在关闭相关功能前，将通过短信或 10086 客服征求用户意见，用户需要留意相关通知，并根据自身需求作出选择。IT之家提醒，对于仍需接收境外来电或短信的用户，北京移动提供了重新开通渠道。其中，用户发送短信“KTGJLH”至 10086，可以重新开通境外来电接收功能；发送“KTGJDX”至 10086，则可以重新开通境外短信接收功能。此外，用户还可以通过中国移动" data-title="北京移动宣布陆续关闭境外来电和短信接收功能，北京联通可手动关闭" data-date="12-25 21:54" data-source="IT之家">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 14:15</span>
-          <span class="news-item-title">在“风”里 感受重庆高铁的速度、温度、力度</span>
-          <span class="news-value-point">💡 中新网重庆12月25日电 题：在“风”里 感受重庆高铁的速度、温度、力度</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-25/10754719.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="多地通过更新改造修复城市生态系统、改善人居环境" data-title="多地通过更新改造修复城市生态系统、改善人居环境" data-date="12-25 14:12" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 14:12</span>
-          <span class="news-item-title">多地通过更新改造修复城市生态系统、改善人居环境</span>
-          <span class="news-value-point">💡 多地通过更新改造修复城市生态系统、改善人居环境</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="High winds briefly halted flights at airports in the New York City area, with some travelers experiencing delays of over two hours." data-title="Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week" data-date="12-25 13:38" data-source="纽约时报">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-25 13:38</span>
-          <span class="news-item-title">天气地图和降雪跟踪器：暴风雪让圣诞节出行周变得混乱不堪</span>
-          <span class="news-item-title-en">Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week</span>
-          <span class="news-value-point">💡 High winds briefly halted flights at airports in the New York City area,…</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner." data-title="Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe" data-date="12-25 13:01" data-source="纽约时报">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-25 13:01</span>
-          <span class="news-item-title">Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe</span>
-          <span class="news-value-point">💡 Like Armenia and Moldova, Serbia is facing uncomfortable questions about…</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-25 21:54</span>
+          <span class="news-item-title">北京移动宣布陆续关闭境外来电和短信接收功能，北京联通可手动关闭</span>
+          <span class="news-value-point">💡 IT之家 12 月 25 日消息，北京移动、北京联通发布公告称，为防范境外电信诈骗风险，自 2026 年 12 月 24 日起，将陆续为用户关闭…</span>
         </a>
   </div>
 </div>
 <script defer src="{{ "/assets/js/news-feed.js" | relative_url }}"></script>
 
 
-<p class="news-updated">🕐 抓取更新于 2026-12-25 16:15（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
+<p class="news-updated">🕐 抓取更新于 2026-12-25 23:00（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>

@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6838</span>
+      <span class="ticker-price ticker-up">6.6842</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 18:13:19（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:01:01（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥781.52 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -3.78 (-0.48%)</span>
+      <span class="ticker-price ticker-down">¥781.24 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -0.39 (-0.05%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 15:30:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:01:00（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -437,8 +437,44 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">11 条精选资讯</span>
+      <span class="news-category-count">14 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review" target="_blank" rel="noopener" data-cat="caijing" data-summary="The T-Force Delta RGB DDR5-6400 C32 is a new memory kit that hit the market. Can it outperform the existing competition?" data-title="TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot" data-date="12-25 23:00" data-source="Tom's Hardware">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+          <span class="news-item-date">12-25 23:00</span>
+          <span class="news-item-title">TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10755094.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="国际在线专稿：2026年，中国经济稳健前行，动能向新、结构向优的态势更趋明显，实现“十五五”良好开局。岁末，翻阅海外媒体的报道不难发现，从新一年的旅行计划到跨国企业未来数年的发展布局，国际舆论场上关于民生、经济、文旅的篇章，章章都有中国的身影。透过“外媒关键词”展望2027，中国经济增长的新动能从何而来？又将为世界带来哪些崭新机遇？" data-title="从旅行计划到合作清单 外媒关键词里的2027：中国经济向新向优 世界共享发展机遇" data-date="12-25 22:48" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 22:48</span>
+          <span class="news-item-title">从旅行计划到合作清单 外媒关键词里的2027：中国经济向新向优 世界共享发展机遇</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/047/746.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 25 日消息，据共同社今日获悉，日产汽车为制定将于明年 2 月公布的经营计划，已向本田和丰田汽车寻求注资。报道称日产正处于重组过程中，财务余力有限，缺乏用于增长型投资的资金。据悉，本田正在考虑购入日产数个百分点的股份。不过，对于重启去年宣告破裂的经营合并谈判，双方均持否定态度。丰田则对资本合作本身持谨慎态度。日产将截至 2026 年度排除关税影响后的汽车业务实现营业盈利列为目标，并推进了工厂关闭及人员削减等结构改革。但是，在中国市场表现低迷的背景下，销量增长乏力，能否达成计划仍存悬念。本田已提出向日产注资的方案。目前的构想是：日产对本田与杰士汤浅（GS Yuasa）合资建设的电动汽车电池工厂进行投资，并以此换取电池供应；作为交换，本田将购入日产的股份。至于与丰田的谈判，则" data-title="日产汽车被曝寻求注资：本田考虑持股数个百分点，丰田态度谨慎" data-date="12-25 22:04" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-25 22:04</span>
+          <span class="news-item-title">日产汽车被曝寻求注资：本田考虑持股数个百分点，丰田态度谨慎</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10755030.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社阿斯塔纳12月25日电 塔什干消息：乌兹别克斯坦总统米尔济约耶夫25日在塔什干发表2026年度国情咨文。他在咨文中提出，该国将推行新工业政策，推动进口替代和出口结构调整，加快产业转型。" data-title="乌兹别克斯坦将推行新工业政策 加快产业转型" data-date="12-25 21:23" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 21:23</span>
+          <span class="news-item-title">乌兹别克斯坦将推行新工业政策 加快产业转型</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10755052.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月25日电 当地时间12月24日，美国企业家马斯克在社交媒体平台转发一名网友关于日本人口变化的贴文，并评论称日本“正在走向衰亡”。" data-title="马斯克警告日本“正在走向衰亡”！出生人数十年锐减三成，日本社会承压加剧" data-date="12-25 21:18" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 21:18</span>
+          <span class="news-item-title">马斯克警告日本“正在走向衰亡”！出生人数十年锐减三成，日本社会承压加剧</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10755006.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月25日电 12月25日，美国企业家马斯克在社交媒体平台转发一则网友帖文并评论称，“到2027年，数字超级智能将在几乎所有领域超越人类(甚至可能超越所有人类)。”" data-title="马斯克预测：2027年AI将几乎全方面超越人类" data-date="12-25 20:21" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-25 20:21</span>
+          <span class="news-item-title">马斯克预测：2027年AI将几乎全方面超越人类</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/047/551.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 25 日消息，美国证券交易委员会（SEC）文件显示，小鹏汽车副董事长兼联席总裁顾宏地于 12 月 21 日在港股市场出售了 200 万股小鹏汽车 A 类普通股，套现约 7,930 万港元（IT之家注：现汇率约合 6,767.3 万元人民币）。小鹏集团副总裁于涛（微博昵称 @托马斯电火车）今日在微博上就此事进行回应，他表示，此次高管减持 200 万股港股，所得资金用于其个人参与小鹏机器人业务相关股份认购。正常的财务安排，相关认购事项此前已经公开披露过，很容易查询。据IT之家此前报道，小鹏目前正推进机器人的岗位能力建设与量产准备。按照规划，预计 2027 年 1 月小鹏高阶通用人形机器人将进入硬件量产阶段，第一季度将率先以导购身份进入部分小鹏门店实习，目标于第二季度正式对外发" data-title="小鹏集团副总裁于涛回应“高管减持 200 万股港股”：所得资金用于其个人参与小鹏机器人业务相关股份认购" data-date="12-25 15:59" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -487,24 +523,6 @@ title: 股票财经
           <span class="news-item-date">12-24 23:20</span>
           <span class="news-item-title">顺着大河流向海｜江河尽处是潮头</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-24/10754424.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月24日电 (记者 余湛奕)为大力弘扬劳模精神、劳动精神、工匠精神，“中国梦·劳动美”全国职工宣讲团24日走进自然资源部，来自能源、地质、林业等战线的7名劳模工匠和一线职工分享奋斗心声。" data-title="“中国梦·劳动美”全国职工宣讲团走进自然资源部" data-date="12-24 22:17" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-24 22:17</span>
-          <span class="news-item-title">“中国梦·劳动美”全国职工宣讲团走进自然资源部</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-24/10754402.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网阿斯塔纳12月24日电 (记者 单璐)据哈萨克斯坦总理府网站24日消息，今年以来，哈警方共拦截1.185亿通诈骗电话。为防范电信网络诈骗，该国进一步强化金融机构赔偿责任，明确银行及支付机构在特定情形下须赔偿客户的资金损失。" data-title="哈萨克斯坦今年拦截逾1.18亿通诈骗电话 强化金融机构赔偿责任" data-date="12-24 21:30" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-24 21:30</span>
-          <span class="news-item-title">哈萨克斯坦今年拦截逾1.18亿通诈骗电话 强化金融机构赔偿责任</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands" target="_blank" rel="noopener" data-cat="caijing" data-summary="荷兰一家法院今天下令Meta停止在全国范围内销售其智能眼镜。法官认定，Meta未实施保护他人隐私的保障措施，且在处理过程中违反了欧洲的《通用数据保护条例》（GDPR）。" data-title="Meta ordered to stop selling smart glasses in the Netherlands" data-date="12-24 20:34" data-source="The Verge">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-24 20:34</span>
-          <span class="news-item-title">Meta ordered to stop selling smart glasses in the Netherlands</span>
-        </a>
   </div>
 </div>
 
@@ -518,4 +536,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-25 16:15（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-25 23:00（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
