@@ -439,6 +439,48 @@ title: 股票财经
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
       <span class="news-category-count">15 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/047/982.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 26 日消息，韩国总统李在明 12 月 26 日在 X 平台发帖，就政府全民 AI 服务 ModuAI 表态，称 AI 已是日常生活的必需生存工具，国家命脉不能完全依赖他国民营企业。帖文附有一段 SBS 字幕新闻视频。李在明表示，外国 AI 虽暂时免费，但随时可能被随意封锁、转为付费、使用费无限制地大幅上调；即便最坏情况下仍能无限制使用的主权 AI 是必需的，希望公众理解并配合。帖文称，欠缺的只是便利层面的问题；但若根本没有自主 AI，除依附之外将无法生存。IT之家此前报道，ModuAI（韩语名《모두의 AI》，英文称 AI for All）是韩国政府与民间合作提供的免费 AI 服务，12 月 15 日正式上线，由 SK 电讯、Kakao、KT 三家财团分别提供服务。用户" data-title="韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业" data-date="12-26 22:00" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-26 22:00</span>
+          <span class="news-item-title">韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-26/10755411.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="日本政府25日在内阁会议上通过2027财年(2027年4月至2028年3月)预算案，其中防卫费超过13万亿日元(100日元约合4.13元人民币)，连续第15年创新高。日本防卫预算再创新高，日本各界反应如何？" data-title="日本舆论反对防卫预算增加 担忧影响经济民生" data-date="12-26 21:51" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-26 21:51</span>
+          <span class="news-item-title">日本舆论反对防卫预算增加 担忧影响经济民生</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-26/10755408.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="12月21日，今年第2000亿件快件从杭州一家工厂发出，由顺丰承运，去往内蒙古。就在这几天，交通运输部、国家邮政局、中国物品编码中心接连公布三组数字：2026年全年交通固定资产投资预计3.4万亿元；快递年业务量首次突破2000亿件；消费品品种累计超过2.6亿款。通道、包裹、货架，连起来是一条流动的链子。链子有多长，数字里写着；那头有没有人，数字里没写。" data-title="好评中国丨数瞰新发展：三组数字读懂一个流动的中国" data-date="12-26 21:32" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-26 21:32</span>
+          <span class="news-item-title">好评中国丨数瞰新发展：三组数字读懂一个流动的中国</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-26/10755403.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="英国《经济学人》周刊网站11月18日刊登题为《全球舆论朝对中国有利的方向转变》的文章，作者是弗雷德·陈。主要内容如下：" data-title="英媒：全球舆论朝对中国有利方向转变" data-date="12-26 21:13" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-26 21:13</span>
+          <span class="news-item-title">英媒：全球舆论朝对中国有利方向转变</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-26/10755381.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网昆明12月26日电 (时文枝)2026年7月11日7时59分，云南省曲靖市富源县老厂镇沈珠公路K14+100M(老厂镇新堡村委会上普鲁村路段)发生一起道路交通事故，造成6人死亡，两车不同程度受损，直接经济损失达662.09万元。日前，云南省曲靖市应急管理局公布《曲靖富源“7·11”较大道路交通事故调查报告》(以下简称报告)。" data-title="云南富源致6人死亡交通事故调查报告公布 两车分别超载与超员" data-date="12-26 21:03" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-26 21:03</span>
+          <span class="news-item-title">云南富源致6人死亡交通事故调查报告公布 两车分别超载与超员</span>
+        </a>
+        <a class="news-item" href="https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit" target="_blank" rel="noopener" data-cat="caijing" data-summary="特朗普政府刚刚批准了一家公司的深海采矿计划，这是围绕此类活动应受哪些规则约束这一争议性议题的最新进展。民主党人士和其他国家的议员批评了特朗普政府。" data-title="One company says Congress just gave it a green light for deep" data-date="12-26 21:00" data-source="The Verge">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-theverge">🌐 The Verge</span>
+          <span class="news-item-date">12-26 21:00</span>
+          <span class="news-item-title">One company says Congress just gave it a green light for deep</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-26/10755366.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="当前，新一轮科技革命和产业变革加速演进，前沿技术不断涌现，引领和支撑未来产业快速崛起，不断催生出未来产业发展的新领域新赛道。" data-title="习近平总书记关切事｜让未来产业拔节生长" data-date="12-26 20:35" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-26 20:35</span>
+          <span class="news-item-title">习近平总书记关切事｜让未来产业拔节生长</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/047/898.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 26 日消息，12 月 26 日，在中南大学举办的科技创新与产业创新深度融合大会上，中国工程院院士、中南大学教授周宏灏（IT之家注读音：hào）向中南大学教育基金会捐赠 4469 万元，设立周宏灏教育发展基金项目，用于支持学校人才培养和科学研究事业。中南大学官网显示，周宏灏，男，汉族，1939 年 5 月出生，湖南长沙人。1962 年毕业于武汉医学院医疗系，1983 年赴香港大学医学院进修临床药理学，随后进入美国范德比尔特大学临床药理室担任高级研究员，1991 年回国创建我国第一所遗传药理研究所。1995 年 3 月任湖南医科大学副校长，2002 年 2 月任中南大学临床药理研究所所长。2005 年 12 月当选为中国工程院院士。作为我国遗传药理学、药物基因组学和个体化医" data-title="周宏灏院士向中南大学捐赠 4469 万元，支持学校人才培养和科学研究事业" data-date="12-26 15:38" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -487,48 +529,6 @@ title: 股票财经
           <span class="news-item-date">12-25 23:25</span>
           <span class="news-item-title">AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/047/756.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 25 日消息，中国石化今日宣布，近日，中国石化经纬公司自主研发的全旋转近钻头地质导向钻井系统原理样机在胜利基地顺利完成首次入井实钻试验。标志着我国全旋转近钻头导向系统研发成功，实现“从 0 到 1”的重大突破。这意味着，在长期由少数国外公司主导的高端旋转导向领域，我国有了自主可控的技术路线和产品方案，将大幅提升复杂油气藏开发动用潜力，有力支撑保障国家能源安全。IT之家注：旋转导向钻井系统被誉为石油工程技术“皇冠上的明珠”，此前长期由少数几家国外油服公司主导。通俗地讲，它相当于给钻头装上了“方向盘”和“眼睛”。也可以形象地把它比作“贪吃蛇”，传感器紧挨钻头安装，“蛇头”向下钻进时灵活判断油气层，并随时调向，“蛇身”也顺着油层灵活“拐弯”，因而在复杂地层“咬住”油气的能力更强" data-title="全球首创：我国全旋转近钻头导向系统研发成功，给钻头装上“方向盘”和“眼睛”" data-date="12-25 23:08" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-25 23:08</span>
-          <span class="news-item-title">全球首创：我国全旋转近钻头导向系统研发成功，给钻头装上“方向盘”和“眼睛”</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-25/10755099.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="编者按：深化两岸融合发展、促进两岸青年交流互鉴，是落实新时代对台工作大政方针、夯实两岸同胞血脉亲情与民意根基的重要举措。近年来，在国台办系列惠台政策加持与大陆各省市全方位落地推进下，两岸经济文化交流持续走深走实，为广大台湾青年跨越海峡、登陆发展、逐梦前行搭建了广阔舞台、提供了坚实保障。为生动展现两岸青年深度交融、携手奋进的时代风貌，环球网特推出“台青知世派·赣鄱起新声”系列报道。聚焦扎根大陆发展的台湾青年群体，透过青春视角观察两岸融合发展新气象，记录其融入大陆社会、深耕各行各业、追梦拼搏的鲜活故事，诠释两岸同胞同根同源、同心同行的深厚情谊，书写两岸青年相知相融、携手共进的动人篇章。" data-title="台青知世派｜台商二代：大陆是台胞安心发展的沃土" data-date="12-25 22:58" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 22:58</span>
-          <span class="news-item-title">台青知世派｜台商二代：大陆是台胞安心发展的沃土</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10755094.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="国际在线专稿：2026年，中国经济稳健前行，动能向新、结构向优的态势更趋明显，实现“十五五”良好开局。岁末，翻阅海外媒体的报道不难发现，从新一年的旅行计划到跨国企业未来数年的发展布局，国际舆论场上关于民生、经济、文旅的篇章，章章都有中国的身影。透过“外媒关键词”展望2027，中国经济增长的新动能从何而来？又将为世界带来哪些崭新机遇？" data-title="从旅行计划到合作清单 外媒关键词里的2027：中国经济向新向优 世界共享发展机遇" data-date="12-25 22:48" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 22:48</span>
-          <span class="news-item-title">从旅行计划到合作清单 外媒关键词里的2027：中国经济向新向优 世界共享发展机遇</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10755030.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社阿斯塔纳12月25日电 塔什干消息：乌兹别克斯坦总统米尔济约耶夫25日在塔什干发表2026年度国情咨文。他在咨文中提出，该国将推行新工业政策，推动进口替代和出口结构调整，加快产业转型。" data-title="乌兹别克斯坦将推行新工业政策 加快产业转型" data-date="12-25 21:23" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 21:23</span>
-          <span class="news-item-title">乌兹别克斯坦将推行新工业政策 加快产业转型</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10755052.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月25日电 当地时间12月24日，美国企业家马斯克在社交媒体平台转发一名网友关于日本人口变化的贴文，并评论称日本“正在走向衰亡”。" data-title="马斯克警告日本“正在走向衰亡”！出生人数十年锐减三成，日本社会承压加剧" data-date="12-25 21:18" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 21:18</span>
-          <span class="news-item-title">马斯克警告日本“正在走向衰亡”！出生人数十年锐减三成，日本社会承压加剧</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-25/10755006.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月25日电 12月25日，美国企业家马斯克在社交媒体平台转发一则网友帖文并评论称，“到2027年，数字超级智能将在几乎所有领域超越人类(甚至可能超越所有人类)。”" data-title="马斯克预测：2027年AI将几乎全方面超越人类" data-date="12-25 20:21" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-25 20:21</span>
-          <span class="news-item-title">马斯克预测：2027年AI将几乎全方面超越人类</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="在德国发生未遂袭击事件和塞尔维亚发生致命爆炸事件后，人们对能源、国防和交通基础设施的担忧与日俱增。" data-title="Russian Threats in Europe Are Rising. Companies Want to Defend Themselves." data-date="12-25 18:00" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-25 18:00</span>
-          <span class="news-item-title">Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.</span>
-        </a>
   </div>
 </div>
 
@@ -542,4 +542,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-26 15:54（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-26 22:22（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
