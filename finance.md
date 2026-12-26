@@ -437,8 +437,50 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">10 条精选资讯</span>
+      <span class="news-category-count">15 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/047/898.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 26 日消息，12 月 26 日，在中南大学举办的科技创新与产业创新深度融合大会上，中国工程院院士、中南大学教授周宏灏（IT之家注读音：hào）向中南大学教育基金会捐赠 4469 万元，设立周宏灏教育发展基金项目，用于支持学校人才培养和科学研究事业。中南大学官网显示，周宏灏，男，汉族，1939 年 5 月出生，湖南长沙人。1962 年毕业于武汉医学院医疗系，1983 年赴香港大学医学院进修临床药理学，随后进入美国范德比尔特大学临床药理室担任高级研究员，1991 年回国创建我国第一所遗传药理研究所。1995 年 3 月任湖南医科大学副校长，2002 年 2 月任中南大学临床药理研究所所长。2005 年 12 月当选为中国工程院院士。作为我国遗传药理学、药物基因组学和个体化医" data-title="周宏灏院士向中南大学捐赠 4469 万元，支持学校人才培养和科学研究事业" data-date="12-26 15:38" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-26 15:38</span>
+          <span class="news-item-title">周宏灏院士向中南大学捐赠 4469 万元，支持学校人才培养和科学研究事业</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-26/10755220.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网沈阳12月26日电 (记者 赵桂华)让农业科研成果更快走向田间地头，沈阳再添科创转化新载体。12月26日，沈阳市沈河区农科硅谷孵化园开园暨入驻企业签约仪式在农科硅谷举行，校地战略合作、科创企业、服务平台集中签约，标志着农业科创成果转化新平台正式投入运营。" data-title="破解农业科创成果转化堵点 沈阳农科硅谷孵化园正式开园" data-date="12-26 14:40" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-26 14:40</span>
+          <span class="news-item-title">破解农业科创成果转化堵点 沈阳农科硅谷孵化园正式开园</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-26/10755225.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网昆明12月26日电 (罗如玉)冬日，云南昆明石林台湾农民创业园(以下简称“石林台创园”)特色产业基地连片铺展，杏林大观园内康养旅居游客往来不绝。" data-title="当阿诗玛遇见阿里山 昆明石林台创园农文旅融合焕发新动能" data-date="12-26 14:39" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-26 14:39</span>
+          <span class="news-item-title">当阿诗玛遇见阿里山 昆明石林台创园农文旅融合焕发新动能</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-26/10755213.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月26日电 综合日媒报道，近期，日本国内市场黄瓜价格飞涨，东京等地超市单根黄瓜售价普遍超过300日元(约合人民币12.4元)，部分超市甚至卖到400多日元(约合人民币16.5元)。" data-title="日本黄瓜价格飞涨创纪录，行业人士：40年来首见" data-date="12-26 14:13" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-26 14:13</span>
+          <span class="news-item-title">日本黄瓜价格飞涨创纪录，行业人士：40年来首见</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-26/10755183.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="12月25日，日本政府在内阁会议上通过2027财年预算案，其中防卫费达到13.3891万亿日元，约合人民币5530亿元，连续第15年创新高，是去年同期公布的2026财年防卫预算的约1.5倍。" data-title="日本防卫预算连续第15年创新高 暴露“再军事化”野心" data-date="12-26 12:44" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-26 12:44</span>
+          <span class="news-item-title">日本防卫预算连续第15年创新高 暴露“再军事化”野心</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-26/10755176.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="单边主义和保护主义持续蔓延，地缘冲突外溢效应不断显现，主权债务高企和金融脆弱性相互交织……世界经济面临诸多挑战之际，国际社会迫切期待听到中国声音，看到中国方案。" data-title="新华述评｜为世界经济谋增长，中国方案如何作答" data-date="12-26 12:30" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-26 12:30</span>
+          <span class="news-item-title">新华述评｜为世界经济谋增长，中国方案如何作答</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-26/10755177.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="最近，一些外媒炒作所谓“全球贸易失衡中国责任论”，声称中国出口多挤压了其他国家贸易空间，导致全球贸易失衡。事实究竟是什么？不妨从多个维度来厘清。" data-title="国际锐评丨所谓“贸易失衡”怪不到中国头上" data-date="12-26 12:30" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-26 12:30</span>
+          <span class="news-item-title">国际锐评丨所谓“贸易失衡”怪不到中国头上</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/047/762.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。印西市因数据中心高度集中，被称为日本的“数据中心银座”。该市位于东京东北方向，距离东京约 32 公里，拥有数据中心所需的电力和光纤网络基础设施，近年来吸引了多家企业投资建设数据中心。此次引发争议的是英国 Colt Data Centre Services 建设的 Colt Tokyo Inzai 5 Data Centre。这是 Colt 在印西市建设的第五个数据中心，规划功率为" data-title="AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米" data-date="12-25 23:25" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -487,18 +529,6 @@ title: 股票财经
           <span class="news-item-date">12-25 18:00</span>
           <span class="news-item-title">Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.</span>
         </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/519467.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="脏数据清洗、网页开发一句话搞定" data-title="谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了" data-date="12-25 15:24" data-source="量子位">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-25 15:24</span>
-          <span class="news-item-title">谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="中国加强追查富豪离岸信托税款，背后动因及资产外流影响引关注。" data-title="中国追查富豪离岸信托：钱转到海外，还安全吗？" data-date="12-25 15:16" data-source="BBC">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-25 15:16</span>
-          <span class="news-item-title">中国追查富豪离岸信托：钱转到海外，还安全吗？</span>
-        </a>
   </div>
 </div>
 
@@ -512,4 +542,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-26 02:53（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-26 15:54（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
