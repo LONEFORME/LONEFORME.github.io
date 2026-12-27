@@ -437,8 +437,26 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">12 条精选资讯</span>
+      <span class="news-category-count">8 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-27/10755699.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月27日电 “学习贯彻党的二十届五中全会精神研讨会暨《千年丝绸之路 二十六座城》新书座谈会”26日在京举办。本次会议聚焦中国特色城市发展道路与现代化人民城市建设、城市文化传承保护与活化利用、城市文脉赓续与文明城市建设等重点领域的体系化学理化研究阐释，与会专家共同探索以党的创新理论为城市现代化建设凝心铸魂、以文化赋能经济社会发展、以城市文脉赓续助力现代化人民城市建设的新思路和新路径。" data-title="聚焦中国特色城市发展道路等，与会专家共探新思路" data-date="12-27 21:10" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-27 21:10</span>
+          <span class="news-item-title">聚焦中国特色城市发展道路等，与会专家共探新思路</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-27/10755683.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网昆明12月27日电 (记者 陈静)“E-Light杯”第四届高校缅甸语短视频大赛颁奖仪式27日在云南大学举行，中缅两国嘉宾、高校师生代表齐聚一堂，以短视频为媒，共叙“胞波”情谊。" data-title="第四届高校缅甸语短视频大赛在昆明颁奖 新增AI创意赛道" data-date="12-27 20:54" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-27 20:54</span>
+          <span class="news-item-title">第四届高校缅甸语短视频大赛在昆明颁奖 新增AI创意赛道</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="美国国会众议院日前通过《2026年联网汽车安全法案》，禁止来自中国以及其他被美方列为“外国对手”的相关汽车进入美国市场，禁令期限至少持续至2042年。澳大利亚经济学家史蒂夫·基恩12月26日在社交媒体上分析称，美国此举戳破了其“自由贸易”说辞背后的谎言：如今自由贸易对中国有利，美国反倒关上了自由贸易的大门。" data-title="澳大利亚学者：美众议院禁止进口中国汽车戳破了“自由贸易”谎言" data-date="12-27 20:52" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-27 20:52</span>
+          <span class="news-item-title">澳大利亚学者：美众议院禁止进口中国汽车戳破了“自由贸易”谎言</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/048/167.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 27 日消息，据央视新闻今日报道，年终岁末，“两新”政策走向受到社会广泛关注。近日，多位专家表示，“两新”政策自 2024 年实施以来，对扩消费、稳投资、惠民生、促转型发挥重要支撑作用，随着当前我国消费发展阶段发生深刻变化，“两新”政策也需要动态优化。据国家信息中心经济预测部副研究员袁剑琴介绍，今年以来，传统家电、家装家居等耐用品受前期需求集中释放和高基数影响，潜在更新需求逐步消化，补贴对新增消费的撬动作用趋于减弱。1—11 月，限额以上单位家具类、家电类零售额分别下降 4.3% 和 3.7%，相关品类消费增长动能不足，普惠式补贴难以持续形成有效增量。据介绍，“两新”政策依托超长期特别国债资金实施，属于阶段性宏观调控工具。政策实施三年来，已累计安排近 5500 亿元超长期" data-title="专家分析明年“两新”政策将有进有退，建议合理确定家电、手机补贴退坡节奏" data-date="12-27 15:30" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -469,48 +487,6 @@ title: 股票财经
           <span class="news-item-date">12-27 11:59</span>
           <span class="news-item-title">云南省委书记缘何冀望腾冲科学家论坛“永不闭幕”？</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/047/986.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 26 日消息，去中心化网络项目 Freenet 于当地时间 12 月 25 日正式发布 1.0 版本。这个最初于 1999 年在爱丁堡大学启动的项目，在经历约 25 年的演进后，终于将一套无需服务器、应用运行在用户电脑上的去中心化网络推到了“正式版”阶段。不过，Freenet 虽然是去中心化网络，但是它并不能让你匿名上网。该项目由创始人伊恩・克拉克（Ian Clarke）于 1999 年发起，旨在打造一套万维网的去中心化替代方案，让开发者无需依赖传统服务器即可创建实时应用。根据 Freenet 创始人伊恩・克拉克发布的官方公告，Freenet 采用 P2P 网络架构，不同于传统网站依赖由企业或个人控制的服务器，该网络由用户节点共同提供服务。每个节点贡献一部分带宽、存储空间" data-title="项目始于 1999 年：去中心化网络 Freenet 1.0 正式发布，用户共同贡献带宽、存储和计算能力" data-date="12-26 22:35" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-26 22:35</span>
-          <span class="news-item-title">项目始于 1999 年：去中心化网络 Freenet 1.0 正式发布，用户共同贡献带宽、存储和计算能力</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-26/10755411.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="日本政府25日在内阁会议上通过2027财年(2027年4月至2028年3月)预算案，其中防卫费超过13万亿日元(100日元约合4.13元人民币)，连续第15年创新高。日本防卫预算再创新高，日本各界反应如何？" data-title="日本舆论反对防卫预算增加 担忧影响经济民生" data-date="12-26 21:51" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-26 21:51</span>
-          <span class="news-item-title">日本舆论反对防卫预算增加 担忧影响经济民生</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-26/10755408.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="12月21日，今年第2000亿件快件从杭州一家工厂发出，由顺丰承运，去往内蒙古。就在这几天，交通运输部、国家邮政局、中国物品编码中心接连公布三组数字：2026年全年交通固定资产投资预计3.4万亿元；快递年业务量首次突破2000亿件；消费品品种累计超过2.6亿款。通道、包裹、货架，连起来是一条流动的链子。链子有多长，数字里写着；那头有没有人，数字里没写。" data-title="好评中国丨数瞰新发展：三组数字读懂一个流动的中国" data-date="12-26 21:32" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-26 21:32</span>
-          <span class="news-item-title">好评中国丨数瞰新发展：三组数字读懂一个流动的中国</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-26/10755403.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="英国《经济学人》周刊网站11月18日刊登题为《全球舆论朝对中国有利的方向转变》的文章，作者是弗雷德·陈。主要内容如下：" data-title="英媒：全球舆论朝对中国有利方向转变" data-date="12-26 21:13" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-26 21:13</span>
-          <span class="news-item-title">英媒：全球舆论朝对中国有利方向转变</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-26/10755381.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网昆明12月26日电 (时文枝)2026年7月11日7时59分，云南省曲靖市富源县老厂镇沈珠公路K14+100M(老厂镇新堡村委会上普鲁村路段)发生一起道路交通事故，造成6人死亡，两车不同程度受损，直接经济损失达662.09万元。日前，云南省曲靖市应急管理局公布《曲靖富源“7·11”较大道路交通事故调查报告》(以下简称报告)。" data-title="云南富源致6人死亡交通事故调查报告公布 两车分别超载与超员" data-date="12-26 21:03" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-26 21:03</span>
-          <span class="news-item-title">云南富源致6人死亡交通事故调查报告公布 两车分别超载与超员</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit" target="_blank" rel="noopener" data-cat="caijing" data-summary="特朗普政府刚刚批准了一家公司的深海采矿计划，这是围绕此类活动应受哪些规则约束这一争议性议题的最新进展。民主党人士和其他国家的议员批评了特朗普政府。" data-title="One company says Congress just gave it a green light for deep" data-date="12-26 21:00" data-source="The Verge">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-26 21:00</span>
-          <span class="news-item-title">One company says Congress just gave it a green light for deep</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-26/10755366.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="当前，新一轮科技革命和产业变革加速演进，前沿技术不断涌现，引领和支撑未来产业快速崛起，不断催生出未来产业发展的新领域新赛道。" data-title="习近平总书记关切事｜让未来产业拔节生长" data-date="12-26 20:35" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-26 20:35</span>
-          <span class="news-item-title">习近平总书记关切事｜让未来产业拔节生长</span>
-        </a>
   </div>
 </div>
 
@@ -524,4 +500,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-27 15:54（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-27 22:44（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
