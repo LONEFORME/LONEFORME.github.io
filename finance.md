@@ -437,8 +437,38 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">7 条精选资讯</span>
+      <span class="news-category-count">12 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/048/167.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 27 日消息，据央视新闻今日报道，年终岁末，“两新”政策走向受到社会广泛关注。近日，多位专家表示，“两新”政策自 2024 年实施以来，对扩消费、稳投资、惠民生、促转型发挥重要支撑作用，随着当前我国消费发展阶段发生深刻变化，“两新”政策也需要动态优化。据国家信息中心经济预测部副研究员袁剑琴介绍，今年以来，传统家电、家装家居等耐用品受前期需求集中释放和高基数影响，潜在更新需求逐步消化，补贴对新增消费的撬动作用趋于减弱。1—11 月，限额以上单位家具类、家电类零售额分别下降 4.3% 和 3.7%，相关品类消费增长动能不足，普惠式补贴难以持续形成有效增量。据介绍，“两新”政策依托超长期特别国债资金实施，属于阶段性宏观调控工具。政策实施三年来，已累计安排近 5500 亿元超长期" data-title="专家分析明年“两新”政策将有进有退，建议合理确定家电、手机补贴退坡节奏" data-date="12-27 15:30" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-27 15:30</span>
+          <span class="news-item-title">专家分析明年“两新”政策将有进有退，建议合理确定家电、手机补贴退坡节奏</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/048/162.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 27 日消息，此前的爆料显示，华为 Pura X View 阔直板手机最新销量已逼近 150 万台，周增量保持着超十万台的态势。据博主 @冯伟文 透露，当初华为内部并不看好该项目，多次评审都被毙，最终还是由余承东（华为常务董事、产品投资委员会主任、终端 BG 董事长）直接拍板推进。博主提到，这款机型一开始备货没那么多，原本首批备货准备卖两三个月的，结果 2 天就清了。参考IT之家此前报道，近日，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中，披露了华为当年下定决心全面转向原生鸿蒙的经过。他称，余承东在发布会上临时宣布华为未来新机只做鸿蒙、采用单框架路线，事先并未和团队商量。该决定公布后，余承东事后解释了两点考虑：一是不给自己留退路，二是给开发者信心。去年" data-title="消息称华为内部起初不看好 Pura X View，最终还是由余承东直接拍板推进" data-date="12-27 15:17" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-27 15:17</span>
+          <span class="news-item-title">消息称华为内部起初不看好 Pura X View，最终还是由余承东直接拍板推进</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-27/10755561.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="一滴水，关乎千家万户的日常生活，也关乎粮食安全、工业生产和生态底色。我国人多水少，水资源时空分布极不均衡，节水既是长远大计，也是当下之责。近期，一批节水政策标准、行业指南集中发布，我国水资源节约集约利用也交出年度成绩单。2026年，全社会用水效率持续提升，非常规水利用量超260亿立方米，节水产业产值规模超8600亿元。从车间的智能水表到城市的智慧水务，“节约用水”如何从一句倡议变成一本能算清的账？" data-title="我国节水交出年度成绩单，如何盘活每一滴水？" data-date="12-27 14:36" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-27 14:36</span>
+          <span class="news-item-title">我国节水交出年度成绩单，如何盘活每一滴水？</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="本年度最大的政治和经济趋势。" data-title="The Year 2026, in 10 Charts" data-date="12-27 14:00" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-27 14:00</span>
+          <span class="news-item-title">The Year 2026, in 10 Charts</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-27/10755515.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网昆明12月27日电 (刘丽慧)“云南产业发展，短板在科技，动力和希望也在科技。”" data-title="云南省委书记缘何冀望腾冲科学家论坛“永不闭幕”？" data-date="12-27 11:59" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-27 11:59</span>
+          <span class="news-item-title">云南省委书记缘何冀望腾冲科学家论坛“永不闭幕”？</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/047/986.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 26 日消息，去中心化网络项目 Freenet 于当地时间 12 月 25 日正式发布 1.0 版本。这个最初于 1999 年在爱丁堡大学启动的项目，在经历约 25 年的演进后，终于将一套无需服务器、应用运行在用户电脑上的去中心化网络推到了“正式版”阶段。不过，Freenet 虽然是去中心化网络，但是它并不能让你匿名上网。该项目由创始人伊恩・克拉克（Ian Clarke）于 1999 年发起，旨在打造一套万维网的去中心化替代方案，让开发者无需依赖传统服务器即可创建实时应用。根据 Freenet 创始人伊恩・克拉克发布的官方公告，Freenet 采用 P2P 网络架构，不同于传统网站依赖由企业或个人控制的服务器，该网络由用户节点共同提供服务。每个节点贡献一部分带宽、存储空间" data-title="项目始于 1999 年：去中心化网络 Freenet 1.0 正式发布，用户共同贡献带宽、存储和计算能力" data-date="12-26 22:35" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -494,4 +524,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-27 01:46（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-27 15:54（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
