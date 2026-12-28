@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">28,003.51</span>
-      <span class="ticker-change up">▲ +0.50%</span>
+      <span class="ticker-price ticker-down">27,792.78</span>
+      <span class="ticker-change down">▼ -0.75%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-25 09:17:52（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-29 02:02:50（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">6.6842</span>
+      <span class="ticker-price ticker-down">6.6828</span>
       <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 19:09:39（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:02:42（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,599.59 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -37.17 (-1.02%)</span>
+      <span class="ticker-price ticker-down">$3,588.20 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -48.56 (-1.34%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 19:09:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:02:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥776.13 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -5.50 (-0.70%)</span>
+      <span class="ticker-price ticker-down">¥773.20 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -2.50 (-0.32%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 15:30:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:02:44（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$88.52 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +0.30 (+0.34%)</span>
+      <span class="ticker-price ticker-down">$87.70 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -0.52 (-0.59%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 19:10:12（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:02:56（非实时）</div>
   </div>
 </div>
 
@@ -437,19 +437,37 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">13 条精选资讯</span>
+      <span class="news-category-count">7 条精选资讯</span>
     </div>
-        <a class="news-item" href="https://www.ithome.com/1/048/569.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 28 日消息，据央视新闻报道，今天，“无人飞卡”HH-200 航空商用无人运输系统 500 公里典型航程载物验证飞行在内蒙古鄂托克旗机场和陕西榆林靖边机场间开展，实现了国内货运无人运输系统首次低空载物全流程实践和全要素直接运行成本验证，为低空无人载物运输全流程完善和产品优化积累了实践经验和真实数据。据介绍，本次载物验证飞行的验证航程 507.2 公里，经济巡航速度 245 公里每小时，飞行海拔 3000 米，载重 1.5 吨。据IT之家此前报道，4 月 15 日，我国自主研发的 HH-200 航空商用无人运输系统在陕西蒲城完成首次飞行试验，标志着我国商用无人运输技术取得重要突破。HH-200 是一款面向支线物流市场打造的吨级货运航空产品，主要承担千公里范围内、高频次航空货" data-title="我国自研“无人飞卡”HH-200 完成 500 公里典型航程载物验证飞行" data-date="12-28 16:48" data-source="IT之家">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-29/10756332.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="关中的县城园区里，配套生产线正在调试；在秦巴山区，村集体资产在交易平台上挂牌成交；黄土高原的乡镇卫生院里，老人不出镇就能看上县级医院专家门诊……在三秦大地，资金、技术、人才和服务，正沿着一条条制度通道，从城市流向乡村。" data-title="陕西：城乡融合重塑区域发展格局" data-date="12-29 00:06" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-28 16:48</span>
-          <span class="news-item-title">我国自研“无人飞卡”HH-200 完成 500 公里典型航程载物验证飞行</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-29 00:06</span>
+          <span class="news-item-title">陕西：城乡融合重塑区域发展格局</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/048/566.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 28 日消息，据 21 世纪经济报道今日报道，接近 IFC 方面人士确认，国际金融公司（IFC）向追觅科技提供贷款的项目目前处于“待签署”状态，正式签署时间尚未确定。IFC 项目信息与数据门户网站显示，项目编号 50408（追觅科技苏州有限公司）状态为 Pending Signing，最后更新日期为 12 月 24 日。IFC 官网显示，“待签署”代表项目已获董事会批准，但与客户尚未签署适用的法律协议，目前尚无实际放款。IFC 披露文件显示，该项目拟提供最高 6,000 万美元（IT之家注：现汇率约合 4.01 亿元人民币） A 类贷款，支持追觅在越南、马来西亚、泰国搭建本地研发、采购、生产与分销体系，资金用于本地零部件采购、面向本地市场的产品研发、本地分销建设及越南 O" data-title="消息称追觅 IFC 6000 万美元贷款项目仍为“待签署”：已过董事会批准，尚未正式签约放款" data-date="12-28 16:48" data-source="IT之家">
+        <a class="news-item" href="https://www.ithome.com/1/048/809.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 28 日消息，北京卫蓝新能源科技股份有限公司 12 月 26 日宣布完成 Pre-IPO 轮融资，合计募集资金约 20 亿元，并已完成工商变更，注册资本增至 45176.0185 万元。据披露，本轮投资方覆盖国家级、省级产业引导基金及专业股权投资机构，包括中国石油昆仑资本、工银资本、陕西金控、甘肃公航旅基金、锡创投、惠山国资、恒健资产、同新汇金、国科智投、正悦投资、粤财创投、昭德投资、陕投基金、万石资本、锡高投、善达投资、西部优势资本、广花基金、凯得创新投资等。卫蓝新能源表示，本次募集资金将重点用于技术研发、产线建设与业务拓展。IT之家此前报道，卫蓝新能源 2016 年成立，由中国工程院院士陈立泉、中科院物理所研究员李泓、俞会根共同发起创办，是国家级专精特新“小巨人”企业" data-title="固态电池“独角兽”卫蓝新能源完成约 20 亿元 Pre" data-date="12-28 23:19" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-28 16:48</span>
-          <span class="news-item-title">消息称追觅 IFC 6000 万美元贷款项目仍为“待签署”：已过董事会批准，尚未正式签约放款</span>
+          <span class="news-item-date">12-28 23:19</span>
+          <span class="news-item-title">固态电池“独角兽”卫蓝新能源完成约 20 亿元 Pre</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-28/10756272.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网恩施12月28日电 (董晓斌 税浪 向锐)世界级旅游目的地建设研讨交流会28日在湖北省恩施土家族苗族自治州举行，文旅行业专家、学者及企业代表相聚“世界硒都”，推进恩施加快建设世界级旅游目的地，擦亮“知音湖北”文旅品牌。" data-title="湖北恩施加快打造世界级旅游目的地" data-date="12-28 22:08" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-28 22:08</span>
+          <span class="news-item-title">湖北恩施加快打造世界级旅游目的地</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-28/10756305.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="新华社北京12月28日电 十四届全国人大常委会第二十六次会议28日上午在北京人民大会堂举行第一次全体会议。赵乐际委员长主持。" data-title="十四届全国人大常委会第二十六次会议在京举行 审议国有资产法草案、刑事诉讼法修正草案等 赵乐际主持" data-date="12-28 22:08" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-28 22:08</span>
+          <span class="news-item-title">十四届全国人大常委会第二十六次会议在京举行 审议国有资产法草案、刑事诉讼法修正草案等 赵乐际主持</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-28/10756225.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="民营经济是推进中国式现代化的生力军，是高质量发展的重要基础。" data-title="总书记的人民情怀 | “促进民营经济健康发展、高质量发展”" data-date="12-28 22:05" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-28 22:05</span>
+          <span class="news-item-title">总书记的人民情怀 | “促进民营经济健康发展、高质量发展”</span>
         </a>
         <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="有专家警告，目前的资料外泄浪潮只属第一波网络攻击，未来或会出现针对金融机构的第二波攻势。" data-title="香港资料外泄事故激增，AI如何改变网络攻击？" data-date="12-28 16:43" data-source="BBC">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -457,65 +475,11 @@ title: 股票财经
           <span class="news-item-date">12-28 16:43</span>
           <span class="news-item-title">香港资料外泄事故激增，AI如何改变网络攻击？</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-28/10755964.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="科技创新和产业创新，是发展新质生产力的基本路径。" data-title="看图学习丨“产业出题、科技答题” 开局之年总书记指引这条融合之路" data-date="12-28 16:16" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-28 16:16</span>
-          <span class="news-item-title">看图学习丨“产业出题、科技答题” 开局之年总书记指引这条融合之路</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-28/10755991.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网吕梁12月28日电(记者 范丽芳)记者从28日山西吕梁举行的“开局起步‘十五五’”系列主题新闻发布会获悉，文水县在“十五五”开局之际给出一份白酒产业有减法、农业养殖有加法、生态环保有底线的发展清单。" data-title="山西文水“十五五”起笔：“减”酒、强农、治生态" data-date="12-28 15:57" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-28 15:57</span>
-          <span class="news-item-title">山西文水“十五五”起笔：“减”酒、强农、治生态</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-28/10755995.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月28日电 (记者 黄钰钦)中国外交部发言人毛宁28日主持例行记者会。" data-title="外交部：中俄在包括能源在内的各领域都保持着良好合作" data-date="12-28 15:46" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-28 15:46</span>
-          <span class="news-item-title">外交部：中俄在包括能源在内的各领域都保持着良好合作</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-28/10755952.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="给爱车充电是新能源车主的日常操作。国家能源局数据显示，截至今年11月底，我国电动汽车充电基础设施(枪)总数超过2600万个；截至今年6月底，全国新能源汽车保有量达4897万辆。" data-title="快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信" data-date="12-28 14:14" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-28 14:14</span>
-          <span class="news-item-title">快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信</span>
-        </a>
         <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="2026年，中国政坛掀起高层反腐风暴，中美关系在缓和与科技竞争之间拉锯，经济转型面临考验。回顾中国这一年的重大事件，梳理政治、经济与社会的关键变化。" data-title="2026中国年终回顾：高层反腐、习特会晤、经济与就业" data-date="12-28 08:24" data-source="BBC">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
           <span class="news-item-date">12-28 08:24</span>
           <span class="news-item-title">2026中国年终回顾：高层反腐、习特会晤、经济与就业</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/048/264.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。这是自今年 9 月以来，黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例。据每日经济新闻报道，12 月 27 日，多家支付机构证实，近日确实受到了攻击。有机构人士表示，“确实有攻击，不只一天了，尤其集中在某一时间段。”另有机构人士称，“12 月以来，我们的确受到了攻击，但通过系统防控和安全认证，确保了资金和信息安全。”据悉，银企直联业务的网银接口多通过金蝶等 ERP 系统对接。日前，金蝶软件（中国）有限公司在其紧急通知中提及，“近期，网络安全风险严峻，" data-title="多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击" data-date="12-27 23:20" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-27 23:20</span>
-          <span class="news-item-title">多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/048/261.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 27 日消息，12 月 26 日，今日宜休创始人王腾在社交平台回复网友时透露，品牌预计将于 2027 年 1 月推出一款主打护颈功能的枕头。王腾表示，目前市面上一些热销枕头普遍偏软，有护颈需求的消费者可以等一等今日宜休的新品。关于价格，王腾称这款枕头的成本已经不止两位数，具体售价暂未公布。IT之家注意到，今日宜休此前推出 ISHO Ring 智能戒指，标准版售价 1799 元，Pro 版售价 2199 元；该产品内置光学、惯性及温度等多种传感器，可采集心率、心率变异性、血氧、呼吸率、皮肤温度及微体动等数据，并生成精力评分。王腾此前表示，依托中国优秀的工程师资源和顶级的产业链能力，目标用 5-10 年的时间打造全球领先的 AI 睡眠科技生态。" data-title="今日宜休王腾预告枕头产品下月登场：光成本就不止两位数" data-date="12-27 23:01" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-27 23:01</span>
-          <span class="news-item-title">今日宜休王腾预告枕头产品下月登场：光成本就不止两位数</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="Aden has long been prized by empires and traders. Now, as Iranian-allied Houthi fighters draw closer, its residents are on edge." data-title="In Yemen, an Ancient Port City Girds for War" data-date="12-27 21:35" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-27 21:35</span>
-          <span class="news-item-title">In Yemen, an Ancient Port City Girds for War</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-27/10755699.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月27日电 “学习贯彻党的二十届五中全会精神研讨会暨《千年丝绸之路 二十六座城》新书座谈会”26日在京举办。本次会议聚焦中国特色城市发展道路与现代化人民城市建设、城市文化传承保护与活化利用、城市文脉赓续与文明城市建设等重点领域的体系化学理化研究阐释，与会专家共同探索以党的创新理论为城市现代化建设凝心铸魂、以文化赋能经济社会发展、以城市文脉赓续助力现代化人民城市建设的新思路和新路径。" data-title="聚焦中国特色城市发展道路等，与会专家共探新思路" data-date="12-27 21:10" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-27 21:10</span>
-          <span class="news-item-title">聚焦中国特色城市发展道路等，与会专家共探新思路</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="美国国会众议院日前通过《2026年联网汽车安全法案》，禁止来自中国以及其他被美方列为“外国对手”的相关汽车进入美国市场，禁令期限至少持续至2042年。澳大利亚经济学家史蒂夫·基恩12月26日在社交媒体上分析称，美国此举戳破了其“自由贸易”说辞背后的谎言：如今自由贸易对中国有利，美国反倒关上了自由贸易的大门。" data-title="澳大利亚学者：美众议院禁止进口中国汽车戳破了“自由贸易”谎言" data-date="12-27 20:52" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-27 20:52</span>
-          <span class="news-item-title">澳大利亚学者：美众议院禁止进口中国汽车戳破了“自由贸易”谎言</span>
         </a>
   </div>
 </div>
@@ -530,4 +494,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-28 16:56（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-29 02:01（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
