@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">3,557.74</span>
-      <span class="ticker-change down">▼ -0.73%</span>
+      <span class="ticker-price ticker-down">3,553.67</span>
+      <span class="ticker-change down">▼ -0.11%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-25 15:35:57（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-28 15:35:56（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">10,310.05</span>
-      <span class="ticker-change down">▼ -1.60%</span>
+      <span class="ticker-price ticker-down">10,274.88</span>
+      <span class="ticker-change down">▼ -0.34%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-25 15:00:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-28 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">2,189.33</span>
-      <span class="ticker-change down">▼ -2.18%</span>
+      <span class="ticker-price ticker-up">2,194.40</span>
+      <span class="ticker-change up">▲ +0.23%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-25 15:00:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-28 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">1,234.62</span>
-      <span class="ticker-change down">▼ -2.25%</span>
+      <span class="ticker-price ticker-down">1,212.07</span>
+      <span class="ticker-change down">▼ -1.83%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-25 15:35:39（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-28 15:35:38（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">3,621.78</span>
-      <span class="ticker-change up">▲ +0.81%</span>
+      <span class="ticker-price ticker-down">3,495.72</span>
+      <span class="ticker-change down">▼ -3.48%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -105,7 +105,7 @@ title: 股票财经
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-25 06:00:30（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-25 09:17:52（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">6.6802</span>
+      <span class="ticker-price ticker-down">6.6843</span>
       <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 08:54:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 16:58:12（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,622.27 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -14.49 (-0.40%)</span>
+      <span class="ticker-price ticker-down">$3,600.67 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -36.09 (-0.99%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 08:54:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 16:58:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">¥785.35 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change up">▲ +3.72 (+0.48%)</span>
+      <span class="ticker-price ticker-down">¥776.13 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -5.50 (-0.70%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 02:29:36（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 15:30:00（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">22,697.41</span>
-      <span class="ticker-change up">▲ +0.46%</span>
+      <span class="ticker-price ticker-down">22,383.55</span>
+      <span class="ticker-change down">▼ -1.38%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$87.26 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -0.96 (-1.09%)</span>
+      <span class="ticker-price ticker-up">$88.72 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +0.50 (+0.56%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 08:54:14（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 16:58:13（非实时）</div>
   </div>
 </div>
 
@@ -437,8 +437,56 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">4 条精选资讯</span>
+      <span class="news-category-count">13 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/048/569.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 28 日消息，据央视新闻报道，今天，“无人飞卡”HH-200 航空商用无人运输系统 500 公里典型航程载物验证飞行在内蒙古鄂托克旗机场和陕西榆林靖边机场间开展，实现了国内货运无人运输系统首次低空载物全流程实践和全要素直接运行成本验证，为低空无人载物运输全流程完善和产品优化积累了实践经验和真实数据。据介绍，本次载物验证飞行的验证航程 507.2 公里，经济巡航速度 245 公里每小时，飞行海拔 3000 米，载重 1.5 吨。据IT之家此前报道，4 月 15 日，我国自主研发的 HH-200 航空商用无人运输系统在陕西蒲城完成首次飞行试验，标志着我国商用无人运输技术取得重要突破。HH-200 是一款面向支线物流市场打造的吨级货运航空产品，主要承担千公里范围内、高频次航空货" data-title="我国自研“无人飞卡”HH-200 完成 500 公里典型航程载物验证飞行" data-date="12-28 16:48" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-28 16:48</span>
+          <span class="news-item-title">我国自研“无人飞卡”HH-200 完成 500 公里典型航程载物验证飞行</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/048/566.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 28 日消息，据 21 世纪经济报道今日报道，接近 IFC 方面人士确认，国际金融公司（IFC）向追觅科技提供贷款的项目目前处于“待签署”状态，正式签署时间尚未确定。IFC 项目信息与数据门户网站显示，项目编号 50408（追觅科技苏州有限公司）状态为 Pending Signing，最后更新日期为 12 月 24 日。IFC 官网显示，“待签署”代表项目已获董事会批准，但与客户尚未签署适用的法律协议，目前尚无实际放款。IFC 披露文件显示，该项目拟提供最高 6,000 万美元（IT之家注：现汇率约合 4.01 亿元人民币） A 类贷款，支持追觅在越南、马来西亚、泰国搭建本地研发、采购、生产与分销体系，资金用于本地零部件采购、面向本地市场的产品研发、本地分销建设及越南 O" data-title="消息称追觅 IFC 6000 万美元贷款项目仍为“待签署”：已过董事会批准，尚未正式签约放款" data-date="12-28 16:48" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-28 16:48</span>
+          <span class="news-item-title">消息称追觅 IFC 6000 万美元贷款项目仍为“待签署”：已过董事会批准，尚未正式签约放款</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="有专家警告，目前的资料外泄浪潮只属第一波网络攻击，未来或会出现针对金融机构的第二波攻势。" data-title="香港资料外泄事故激增，AI如何改变网络攻击？" data-date="12-28 16:43" data-source="BBC">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-28 16:43</span>
+          <span class="news-item-title">香港资料外泄事故激增，AI如何改变网络攻击？</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-28/10755964.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="科技创新和产业创新，是发展新质生产力的基本路径。" data-title="看图学习丨“产业出题、科技答题” 开局之年总书记指引这条融合之路" data-date="12-28 16:16" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-28 16:16</span>
+          <span class="news-item-title">看图学习丨“产业出题、科技答题” 开局之年总书记指引这条融合之路</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-28/10755991.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网吕梁12月28日电(记者 范丽芳)记者从28日山西吕梁举行的“开局起步‘十五五’”系列主题新闻发布会获悉，文水县在“十五五”开局之际给出一份白酒产业有减法、农业养殖有加法、生态环保有底线的发展清单。" data-title="山西文水“十五五”起笔：“减”酒、强农、治生态" data-date="12-28 15:57" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-28 15:57</span>
+          <span class="news-item-title">山西文水“十五五”起笔：“减”酒、强农、治生态</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-28/10755995.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月28日电 (记者 黄钰钦)中国外交部发言人毛宁28日主持例行记者会。" data-title="外交部：中俄在包括能源在内的各领域都保持着良好合作" data-date="12-28 15:46" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-28 15:46</span>
+          <span class="news-item-title">外交部：中俄在包括能源在内的各领域都保持着良好合作</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-28/10755952.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="给爱车充电是新能源车主的日常操作。国家能源局数据显示，截至今年11月底，我国电动汽车充电基础设施(枪)总数超过2600万个；截至今年6月底，全国新能源汽车保有量达4897万辆。" data-title="快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信" data-date="12-28 14:14" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-28 14:14</span>
+          <span class="news-item-title">快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="2026年，中国政坛掀起高层反腐风暴，中美关系在缓和与科技竞争之间拉锯，经济转型面临考验。回顾中国这一年的重大事件，梳理政治、经济与社会的关键变化。" data-title="2026中国年终回顾：高层反腐、习特会晤、经济与就业" data-date="12-28 08:24" data-source="BBC">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-28 08:24</span>
+          <span class="news-item-title">2026中国年终回顾：高层反腐、习特会晤、经济与就业</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/048/264.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。这是自今年 9 月以来，黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例。据每日经济新闻报道，12 月 27 日，多家支付机构证实，近日确实受到了攻击。有机构人士表示，“确实有攻击，不只一天了，尤其集中在某一时间段。”另有机构人士称，“12 月以来，我们的确受到了攻击，但通过系统防控和安全认证，确保了资金和信息安全。”据悉，银企直联业务的网银接口多通过金蝶等 ERP 系统对接。日前，金蝶软件（中国）有限公司在其紧急通知中提及，“近期，网络安全风险严峻，" data-title="多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击" data-date="12-27 23:20" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -450,6 +498,12 @@ title: 股票财经
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
           <span class="news-item-date">12-27 23:01</span>
           <span class="news-item-title">今日宜休王腾预告枕头产品下月登场：光成本就不止两位数</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="Aden has long been prized by empires and traders. Now, as Iranian-allied Houthi fighters draw closer, its residents are on edge." data-title="In Yemen, an Ancient Port City Girds for War" data-date="12-27 21:35" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-27 21:35</span>
+          <span class="news-item-title">In Yemen, an Ancient Port City Girds for War</span>
         </a>
         <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-27/10755699.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月27日电 “学习贯彻党的二十届五中全会精神研讨会暨《千年丝绸之路 二十六座城》新书座谈会”26日在京举办。本次会议聚焦中国特色城市发展道路与现代化人民城市建设、城市文化传承保护与活化利用、城市文脉赓续与文明城市建设等重点领域的体系化学理化研究阐释，与会专家共同探索以党的创新理论为城市现代化建设凝心铸魂、以文化赋能经济社会发展、以城市文脉赓续助力现代化人民城市建设的新思路和新路径。" data-title="聚焦中国特色城市发展道路等，与会专家共探新思路" data-date="12-27 21:10" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -476,4 +530,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-28 02:09（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-28 16:56（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
