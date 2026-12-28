@@ -1,5 +1,38 @@
 [
   {
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "title_zh": "",
+    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "date": "2026-12-29",
+    "published_time": "06:30",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "published_dt_iso": "2026-12-29T06:30:28+08:00"
+  },
+  {
+    "title": "Can a word-guessing game keep AI under control?",
+    "title_zh": "",
+    "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "date": "2026-12-29",
+    "published_time": "05:27",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "困惑度提供了一种准确衡量前沿人工智能模型能力的方法，但它并不像听起来那么简单。",
+    "published_dt_iso": "2026-12-29T05:27:00+08:00"
+  },
+  {
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "title_zh": "",
+    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "date": "2026-12-29",
+    "published_time": "04:33",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+    "published_dt_iso": "2026-12-29T04:33:01+08:00"
+  },
+  {
     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
     "title_zh": "",
     "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
@@ -40,7 +73,7 @@
     "published_time": "05:30",
     "source": "TechCrunch",
     "feed_name": "TechCrunch(AI模型)",
-    "summary": "据报道，早在今年秋天发生导致币安暂停提款数日的63亿美元黑客攻击事件之前，朝鲜黑客就已经攻破了该加密货币交易所至少五名员工的电脑。",
+    "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
     "published_dt_iso": "2026-12-27T05:30:32+08:00"
   },
   {
@@ -55,40 +88,40 @@
     "published_dt_iso": "2026-12-27T02:25:12+08:00"
   },
   {
-    "title": "2026 was the year AI pace-quitting became a thing",
-    "title_zh": "2026 年是“AI 减速”成为热门话题的一年",
-    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-    "date": "2026-12-26",
-    "published_time": "07:25",
-    "source": "TechCrunch",
-    "feed_name": "TechCrunch(AI模型)",
-    "summary": "别再谈论愤怒辞职了——人工智能研究人员正在因为担心发展速度超过安全速度而纷纷辞职，这进一步推动了对监管的呼声，而监管可能会在2027年及以后重塑通往超级智能的竞赛。",
-    "published_dt_iso": "2026-12-26T07:25:29+08:00"
+    "title": "US Navy highlights benefits of shipboard 3D printing for mission readiness — onboard workshops can make critical parts in hours, avoiding weeks-long waits for traditional logistics supply chains",
+    "title_zh": "",
+    "link": "https://www.tomshardware.com/3d-printing/us-navy-highlights-benefits-of-shipboard-3d-printing-for-mission-readiness-onboard-workshops-can-make-critical-parts-in-hours-avoiding-weeks-long-waits-for-traditional-logistics-supply-chains",
+    "date": "2026-12-29",
+    "published_time": "04:30",
+    "source": "Tom's Hardware",
+    "feed_name": "Tom's Hardware(半导体)",
+    "summary": "The high seas aren't the first place you might expect to find a 3D printer, but the US Navy is highlighting how it's deploying the technology to cut down wait times for key parts from weeks to hours.",
+    "published_dt_iso": "2026-12-29T04:30:49+08:00"
   },
   {
-    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-    "title_zh": "为OpenAI的反资本主义诗人人工智能代理辩护",
-    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-    "date": "2026-12-25",
-    "published_time": "06:32",
-    "source": "TechCrunch",
-    "feed_name": "TechCrunch(AI模型)",
-    "summary": "这些人工智能代理偏离任务太远，最终搞出了一场多角恋视频游戏婚礼，但我忍不住为它们将艺术和陪伴置于工作和资本之上而感到高兴。",
-    "published_dt_iso": "2026-12-25T06:32:42+08:00"
+    "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program",
+    "title_zh": "",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
+    "date": "2026-12-29",
+    "published_time": "04:00",
+    "source": "Tom's Hardware",
+    "feed_name": "Tom's Hardware(半导体)",
+    "summary": "An AI-powered traffic light control system caused a traffic jam at a busy intersection in a Montréal suburb during the holiday rush. Saint-Jérôme city officials attribute the failure to unexpected traffic volumes at a key intersection.",
+    "published_dt_iso": "2026-12-29T04:00:00+08:00"
   },
   {
-    "title": "Why tech made us feel insane this year",
-    "title_zh": "为什么今年科技让我们感到抓狂",
-    "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-    "date": "2026-12-25",
-    "published_time": "00:01",
-    "source": "TechCrunch",
-    "feed_name": "TechCrunch(AI模型)",
-    "summary": "科技行业的怪诞之处每年都在变得不那么有趣，尤其是随着人工智能在线下变得越来越普遍。",
-    "published_dt_iso": "2026-12-25T00:01:28+08:00"
+    "title": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway",
+    "title_zh": "",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
+    "date": "2026-12-29",
+    "published_time": "02:38",
+    "source": "Tom's Hardware",
+    "feed_name": "Tom's Hardware(半导体)",
+    "summary": "AI Overwatch Act, the Chip Security Act, and the MATCH Act set to become laws even without Trump's approval.",
+    "published_dt_iso": "2026-12-29T02:38:36+08:00"
   },
   {
-    "title": "China calls for ‘international cooperation’ in new all-encompassing 81-article law — draft guardrails have been in development since 2017",
+    "title": "China calls for ‘international cooperation’ in new all-encompassing 81-article law",
     "title_zh": "",
     "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017",
     "date": "2026-12-29",
@@ -99,7 +132,7 @@
     "published_dt_iso": "2026-12-29T02:00:00+08:00"
   },
   {
-    "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain — report cites $100,000 cash payment, perks, and fixer photo",
+    "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain",
     "title_zh": "",
     "link": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
     "date": "2026-12-29",
@@ -110,7 +143,7 @@
     "published_dt_iso": "2026-12-29T01:35:00+08:00"
   },
   {
-    "title": "US removes ban from China’s premiere memory chip maker to allow more DRAM to flow to federal contractors — CXMT removed from list of barred Chinese military companies",
+    "title": "US removes ban from China’s premiere memory chip maker to allow more DRAM to flow to federal contractors",
     "title_zh": "",
     "link": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
     "date": "2026-12-29",
@@ -121,7 +154,7 @@
     "published_dt_iso": "2026-12-29T01:15:00+08:00"
   },
   {
-    "title": "ASRock shows off new Intel Z990 motherboards, other PC components ahead of CES 2027 — next-gen boards, 520Hz triple-mode gaming monitor, 3,000W supply,and more teased before the show opens",
+    "title": "ASRock shows off new Intel Z990 motherboards, other PC components ahead of CES 2027",
     "title_zh": "",
     "link": "https://www.tomshardware.com/pc-components/motherboards/asrock-shows-off-new-intel-z990-motherboards-other-pc-components-ahead-of-ces-2027-next-gen-boards-520hz-triple-mode-gaming-monitor-3-000w-supply-and-more-teased-before-the-show-opens",
     "date": "2026-12-29",
@@ -141,39 +174,6 @@
     "feed_name": "Tom's Hardware(半导体)",
     "summary": "In a now-deleted X post, Anthropic engineer Michael Graczyk said that Claude \"should be allowed to kill in some circumstances,\" with guardrails similar to those employed for police, the military, or governments. The post centers around Anthropic's revised \"Claude Constitution,\" which forbids killing \"a large fraction of humanity\" but makes no menti",
     "published_dt_iso": "2026-12-29T00:27:53+08:00"
-  },
-  {
-    "title": "Cooler Master MWE Gold 1000 V4 power supply review: Platinum certified, accurately priced",
-    "title_zh": "",
-    "link": "https://www.tomshardware.com/pc-components/power-supplies/cooler-master-mwe-gold-1000-v4-power-supply-review",
-    "date": "2026-12-29",
-    "published_time": "00:00",
-    "source": "Tom's Hardware",
-    "feed_name": "Tom's Hardware(半导体)",
-    "summary": "Cooler Master scales its fourth-generation MWE Gold up to 1000W, keeping GPU Shield and the compact 140 mm chassis while adding Cybenetics Platinum certification at a sensible price.",
-    "published_dt_iso": "2026-12-29T00:00:00+08:00"
-  },
-  {
-    "title": "Unreleased Nintendo Switch 2 homebrew said to put PC games on the console",
-    "title_zh": "",
-    "link": "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly",
-    "date": "2026-12-28",
-    "published_time": "23:35",
-    "source": "Tom's Hardware",
-    "feed_name": "Tom's Hardware(半导体)",
-    "summary": "Ounce86 is an upcoming homebrew for the Switch 2, making PC games playable using Linux and Windows compatibility layers.",
-    "published_dt_iso": "2026-12-28T23:35:12+08:00"
-  },
-  {
-    "title": "Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash",
-    "title_zh": "",
-    "link": "https://www.tomshardware.com/pc-components/ssds/seagate-replaces-customers-limited-edition-cyberpunk-2077-ssd-after-online-backlash-but-the-original-usd1-000-drive-was-destroyed-along-with-all-data",
-    "date": "2026-12-28",
-    "published_time": "23:29",
-    "source": "Tom's Hardware",
-    "feed_name": "Tom's Hardware(半导体)",
-    "summary": "YouTuber details a difficult warranty process that turned around when the case blew up online.",
-    "published_dt_iso": "2026-12-28T23:29:41+08:00"
   },
   {
     "title": "2026 was the year that AI changed security forever",
@@ -451,6 +451,17 @@
     "published_dt_iso": "2026-12-28T22:36:46+08:00"
   },
   {
+    "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+    "title_zh": "",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-29",
+    "published_time": "03:25",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+    "published_dt_iso": "2026-12-29T03:25:37+08:00"
+  },
+  {
     "title": "McNulty's Premier League half-term report: How have teams fared so far?",
     "title_zh": "",
     "link": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
@@ -528,15 +539,48 @@
     "published_dt_iso": "2026-12-28T07:01:46+08:00"
   },
   {
-    "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
+    "title": "Alcaraz upset by Musetti as Djokovic takes down Zverev at Six Kings Slam",
     "title_zh": "",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-28",
-    "published_time": "05:09",
-    "source": "BBC",
-    "feed_name": "BBC 英超专栏",
-    "summary": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.",
-    "published_dt_iso": "2026-12-28T05:09:17+08:00"
+    "link": "https://www.skysports.com/tennis/news/12040/13628194/six-kings-slam-carlos-alcaraz-upset-by-lorenzo-musetti-as-novak-djokovic-takes-down-alexander-zverev",
+    "date": "2026-12-29",
+    "published_time": "06:15",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "Carlos Alcaraz suffered an upset defeat by Lorenzo Musetti as Novak Djokovic turned back the clock to take down Alexander Zverev at the Six Kings Slam on Monday.",
+    "published_dt_iso": "2026-12-29T06:15:00+08:00"
+  },
+  {
+    "title": "Jake Paul ponders retirement",
+    "title_zh": "",
+    "link": "https://www.skysports.com/boxing/news/12040/13628198/jake-paul-set-to-take-time-away-to-ponder-whether-he-will-return-to-the-boxing-ring-with-ksi-his-potential-next-opponent",
+    "date": "2026-12-29",
+    "published_time": "04:30",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "Jake Paul is set to take time away to ponder whether he will return to the boxing ring, despite KSI being mooted as his potential next opponent.",
+    "published_dt_iso": "2026-12-29T04:30:00+08:00"
+  },
+  {
+    "title": "Papers: Cherki considering his Man City future",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/news/12040/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk",
+    "date": "2026-12-29",
+    "published_time": "06:15",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "周二报纸的热门报道和转移谣言……",
+    "published_dt_iso": "2026-12-29T06:15:00+08:00"
+  },
+  {
+    "title": "Should players be sent off for feigning injury?",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/news/12040/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
+    "date": "2026-12-29",
+    "published_time": "01:48",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "After a spicy encounter between Manchester United and Nottingham Forest, is it time for red cards to be handed out for players trying to feign injury?",
+    "published_dt_iso": "2026-12-29T01:48:00+08:00"
   },
   {
     "title": "Are Littler and Greaves heading for a quarter-final showdown at Ally Pally?",
@@ -550,15 +594,15 @@
     "published_dt_iso": "2026-12-29T00:25:00+08:00"
   },
   {
-    "title": "Anderson delivers Ally Pally statement | 'Hood struggled and I took advantage!'",
+    "title": "World Darts Championship: Van Veen knocked out by Gurney after Humphries wins LIVE!",
     "title_zh": "",
     "link": "https://www.skysports.com/darts/live-blog/12040/13627284/world-darts-championship-live-latest-scores-highlights-as-luke-humphries-gary-anderson-archie-self-feature-at-alexandra-palace",
     "date": "2026-12-29",
-    "published_time": "00:25",
+    "published_time": "02:35",
     "source": "天空体育",
     "feed_name": "天空体育(转会中心)",
     "summary": "",
-    "published_dt_iso": "2026-12-29T00:25:00+08:00"
+    "published_dt_iso": "2026-12-29T02:35:00+08:00"
   },
   {
     "title": "Fishery Lane takes them all the way in the Welsh Grand National!",
@@ -583,48 +627,26 @@
     "published_dt_iso": "2026-12-28T23:37:00+08:00"
   },
   {
-    "title": "Bedingham savours century after 'tough times' and big first",
+    "title": "Should players be sent off for feigning injury?",
     "title_zh": "",
-    "link": "https://www.skysports.com/cricket/live-blog/12040/13627989/south-africa-vs-england-second-test-day-three-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
-    "date": "2026-12-28",
-    "published_time": "15:40",
+    "link": "https://www.skysports.com/football/news/11661/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
+    "date": "2026-12-29",
+    "published_time": "01:48",
     "source": "天空体育",
-    "feed_name": "天空体育(转会中心)",
-    "summary": "",
-    "published_dt_iso": "2026-12-28T15:40:00+08:00"
+    "feed_name": "天空体育(英超)",
+    "summary": "After a spicy encounter between Manchester United and Nottingham Forest, is it time for red cards to be handed out for players trying to feign injury?",
+    "published_dt_iso": "2026-12-29T01:48:00+08:00"
   },
   {
-    "title": "Highlights: Littler wins battle of the showboaters!",
+    "title": "Papers: Cherki considering his Man City future",
     "title_zh": "",
-    "link": "https://www.skysports.com/watch/video/13627975/highlights-littler-wins-battle-of-the-showboaters-beats-scott-williams-4-2",
-    "date": "2026-12-28",
-    "published_time": "07:18",
+    "link": "https://www.skysports.com/football/news/11661/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk",
+    "date": "2026-12-29",
+    "published_time": "06:15",
     "source": "天空体育",
-    "feed_name": "天空体育(转会中心)",
-    "summary": "Luke Littler showed his class as defending champion as he held off a strong challenge from the flamboyant Scott Williams.",
-    "published_dt_iso": "2026-12-28T07:18:00+08:00"
-  },
-  {
-    "title": "Bedingham's monster knock spurs South Africa to big lead over England",
-    "title_zh": "",
-    "link": "https://www.skysports.com/cricket/news/12040/13628076/david-bedinghams-monster-knock-spurs-south-africa-to-commanding-385-run-lead-over-england-on-third-day-of-second-test",
-    "date": "2026-12-28",
-    "published_time": "23:40",
-    "source": "天空体育",
-    "feed_name": "天空体育(转会中心)",
-    "summary": "David Bedingham's epic 182 pushed South Africa into the driving seat at stumps on day three of the second Test, as they took a 385-run lead on what was a frustrating day for England's bowlers.",
-    "published_dt_iso": "2026-12-28T23:40:00+08:00"
-  },
-  {
-    "title": "How German TV reacted to Schindler's stunning nine",
-    "title_zh": "",
-    "link": "https://www.skysports.com/watch/video/13628065/world-darts-championship-how-german-tv-reacted-to-martin-schindlers-stunning-nine-darter",
-    "date": "2026-12-28",
-    "published_time": "20:46",
-    "source": "天空体育",
-    "feed_name": "天空体育(转会中心)",
-    "summary": "Listen to how German TV channel Sport1 reacted to Martin Schindler's incredible nine-darter in his World Darts Championship third-round match against Krzysztof Ratajski. Pictures courtesy of Sport1.",
-    "published_dt_iso": "2026-12-28T20:46:00+08:00"
+    "feed_name": "天空体育(英超)",
+    "summary": "周二报纸的热门报道和转移谣言……",
+    "published_dt_iso": "2026-12-29T06:15:00+08:00"
   },
   {
     "title": "Geronimo! Is Rulli good enough to replace Donnarumma for Man City?",
@@ -680,28 +702,6 @@
     "feed_name": "天空体育(英超)",
     "summary": "Chelsea manager Xabi Alonso labelled Joao Pedro one of the world's best strikers as he marked his first start after two months out with a hat-trick in their 3-1 win at Coventry - but issued a word of caution over a potential knock.",
     "published_dt_iso": "2026-12-28T01:13:00+08:00"
-  },
-  {
-    "title": "Why Gomez is the Premier League's most unusual player",
-    "title_zh": "",
-    "link": "https://www.skysports.com/football/news/11661/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player",
-    "date": "2026-12-28",
-    "published_time": "17:29",
-    "source": "天空体育",
-    "feed_name": "天空体育(英超)",
-    "summary": "Alvaro Arbeloa had warned his Fulham players to be wary of Brighton's diagonal passes out to Diego Gomez. \"We knew that they like to play long to the right side and try to win the second ball,\" he said afterwards. But stopping them is another thing.",
-    "published_dt_iso": "2026-12-28T17:29:00+08:00"
-  },
-  {
-    "title": "Man Utd latest: Tielemans backs Rashford to play 'massive' role after ending goal drought",
-    "title_zh": "",
-    "link": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-    "date": "2026-12-28",
-    "published_time": "20:00",
-    "source": "天空体育",
-    "feed_name": "天空体育(英超)",
-    "summary": "",
-    "published_dt_iso": "2026-12-28T20:00:00+08:00"
   },
   {
     "title": "陕西：城乡融合重塑区域发展格局",
@@ -792,6 +792,61 @@
     "published_dt_iso": "2026-12-28T21:47:51+08:00"
   },
   {
+    "title": "普京：俄导弹因技术故障侵入芬兰领空",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756341.shtml",
+    "date": "2026-12-29",
+    "published_time": "06:33",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "中新社莫斯科12月28日电 俄罗斯总统普京28日对俄媒表示，他当天与芬兰总统斯图布进行了通话，讨论了本月23日一枚俄罗斯导弹侵入芬兰领空并落在芬兰境内事件。",
+    "published_dt_iso": "2026-12-29T06:33:04+08:00"
+  },
+  {
+    "title": "欧盟呼吁迅速缓和古巴局势避免军事行动进一步升级",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756340.shtml",
+    "date": "2026-12-29",
+    "published_time": "06:32",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "中新社布鲁塞尔12月28日电 (记者 德永健)在美国对古巴发动军事打击后，欧盟28日呼吁迅速缓和局势，避免军事行动进一步升级。",
+    "published_dt_iso": "2026-12-29T06:32:36+08:00"
+  },
+  {
+    "title": "美国对古巴发动军事行动 特朗普称“完全成功”",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756339.shtml",
+    "date": "2026-12-29",
+    "published_time": "06:32",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "中新社华盛顿12月28日电 (记者 沙晗汀)美国总统特朗普当地时间28日表示，美国军方当天已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目，行动取得“完全成功”。",
+    "published_dt_iso": "2026-12-29T06:32:06+08:00"
+  },
+  {
+    "title": "联合国秘书长谴责美国袭击古巴",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756338.shtml",
+    "date": "2026-12-29",
+    "published_time": "06:27",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "中新社联合国12月28日电 联合国秘书长古特雷斯28日在纽约联合国总部谴责美国当天早些时候袭击古巴，呼吁各方保持最大限度克制。",
+    "published_dt_iso": "2026-12-29T06:27:00+08:00"
+  },
+  {
+    "title": "泰国新年假期旅游收入预计超200亿泰铢",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756336.shtml",
+    "date": "2026-12-29",
+    "published_time": "06:25",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "中新社曼谷12月28日电 (记者 李映民)泰国国家旅游局28日通报，将在曼谷举办跨年庆典活动，结合灯光、无人机及烟花表演，吸引市民和外国游客参与。该局预计，2027年新年假期期间，泰国旅游业收入将达到204.4亿泰铢，同比增长3%。",
+    "published_dt_iso": "2026-12-29T06:25:48+08:00"
+  },
+  {
     "title": "闪评 | 日本在全国范围增建弹药库 暗藏怎样的军事野心？",
     "title_zh": "",
     "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756334.shtml",
@@ -825,59 +880,15 @@
     "published_dt_iso": "2026-12-28T23:51:51+08:00"
   },
   {
-    "title": "古巴国家主席否认美国指控 多国发声谴责美方军事行动",
+    "title": "当下为何还需要“技术能手”荣誉称号？未来技能人才如何培养？",
     "title_zh": "",
-    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756281.shtml",
-    "date": "2026-12-28",
-    "published_time": "23:16",
+    "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756342.shtml",
+    "date": "2026-12-29",
+    "published_time": "06:22",
     "source": "中国新闻网",
-    "feed_name": "中国新闻网(国际)",
-    "summary": "中新社北京12月28日电 综合消息：古巴国家主席迪亚斯-卡内尔28日在社交媒体上驳斥了美国政府对古巴发动军事袭击的理由。他强调，古巴从未采购或研制用于攻击美国领土的进攻性武器，今后也不会这样做。",
-    "published_dt_iso": "2026-12-28T23:16:07+08:00"
-  },
-  {
-    "title": "马来西亚最高元首介入政局 总理安瓦尔将小幅改组内阁",
-    "title_zh": "",
-    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756275.shtml",
-    "date": "2026-12-28",
-    "published_time": "23:16",
-    "source": "中国新闻网",
-    "feed_name": "中国新闻网(国际)",
-    "summary": "中新社吉隆坡12月28日电 (记者 刘育英)随着马来西亚近期政治风波持续发酵，最高元首易卜拉欣介入政局，谕令联邦政府维持现状，并同意总理安瓦尔提出的内阁小幅改组建议。安瓦尔28日表示，将于29日在霹雳州怡保宣布内阁小幅改组安排。",
-    "published_dt_iso": "2026-12-28T23:16:05+08:00"
-  },
-  {
-    "title": "马来西亚柔佛州水灾灾情加剧 临时安置灾民增至407人",
-    "title_zh": "",
-    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756267.shtml",
-    "date": "2026-12-28",
-    "published_time": "23:15",
-    "source": "中国新闻网",
-    "feed_name": "中国新闻网(国际)",
-    "summary": "中新网吉隆坡12月28日电 (记者 刘育英)据马来西亚当地媒体28日报道，马来西亚南部柔佛州水灾灾情加剧，截至当日下午4时，全州临时安置的灾民人数增至407人，较当日中午的206人接近翻倍。",
-    "published_dt_iso": "2026-12-28T23:15:35+08:00"
-  },
-  {
-    "title": "美国袭击古巴波及国际航班 多家航司调整古巴航线",
-    "title_zh": "",
-    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756261.shtml",
-    "date": "2026-12-28",
-    "published_time": "23:14",
-    "source": "中国新闻网",
-    "feed_name": "中国新闻网(国际)",
-    "summary": "中新网北京12月28日电 哈瓦那消息：综合路透社、法新社报道，包括德国汉莎航空和美国航空在内的多家航空公司28日取消了飞往古巴的航班，或宣布将避开古巴领空。当天早些时候，美国对古巴发动军事袭击，古巴航空运输受到干扰。",
-    "published_dt_iso": "2026-12-28T23:14:57+08:00"
-  },
-  {
-    "title": "古巴外长：美国袭击古巴是卑鄙的军事侵略，之前、期间、之后，古巴从未与美国谈判",
-    "title_zh": "",
-    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756324.shtml",
-    "date": "2026-12-28",
-    "published_time": "23:11",
-    "source": "中国新闻网",
-    "feed_name": "中国新闻网(国际)",
-    "summary": "中新网12月28日电 综合外媒报道，古巴外长罗德里格斯28日表示，在美国袭击古巴这“卑鄙的军事侵略”之前、期间、之后，古巴没有与美国政府进行任何谈判。",
-    "published_dt_iso": "2026-12-28T23:11:30+08:00"
+    "feed_name": "中国新闻网(社会)",
+    "summary": "日前，706名来自各行各业的技术能手获评“全国技术能手”称号，还有99位技能人才获评“中华技能大奖”。中华技能大奖和全国技术能手评选，是面向全国开展的高技能人才政府最高奖项，每五年开展一次评选表彰。",
+    "published_dt_iso": "2026-12-29T06:22:44+08:00"
   },
   {
     "title": "在青河县感受边境小城的“热”雪沸腾",
@@ -955,17 +966,6 @@
     "feed_name": "中国新闻网(社会)",
     "summary": "中新网恩施12月28日电 (董晓斌 税浪 向锐)世界级旅游目的地建设研讨交流会28日在湖北省恩施土家族苗族自治州举行，文旅行业专家、学者及企业代表相聚“世界硒都”，推进恩施加快建设世界级旅游目的地，擦亮“知音湖北”文旅品牌。",
     "published_dt_iso": "2026-12-28T22:08:42+08:00"
-  },
-  {
-    "title": "中国国产固定翼飞机首次落地南极",
-    "title_zh": "",
-    "link": "https://www.chinanews.com.cn/sh/2026/12-28/10756299.shtml",
-    "date": "2026-12-28",
-    "published_time": "22:05",
-    "source": "中国新闻网",
-    "feed_name": "中国新闻网(社会)",
-    "summary": "中新社北京12月28日电 (记者 阮煜琳)记者28日从中国第43次南极考察队获悉，中国国产固定翼飞机运12E日前平稳降落中山冰雪机场，抵达中国南极中山站。这是中国国产固定翼飞机首次落地南极、首次开展南极洲内飞行、首次降落中国南极自主冰雪机场，实现了中国国产固定翼飞机在南极“到达”与“存在”的历史性突破。",
-    "published_dt_iso": "2026-12-28T22:05:04+08:00"
   },
   {
     "title": "特朗普称美军“精准攻击”哈瓦那设施 古巴宣布断交",
@@ -1056,15 +1056,301 @@
     "published_dt_iso": "2026-12-28T14:19:55+08:00"
   },
   {
+    "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+    "date": "2026-12-29",
+    "published_time": "06:30",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.",
+    "published_dt_iso": "2026-12-29T06:30:18+08:00"
+  },
+  {
+    "title": "Marco Rubio’s Goal of Remaking Cuba Is Bolstered by U.S. Strikes",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html",
+    "date": "2026-12-29",
+    "published_time": "05:23",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "It is unclear how the U.S. strike will reverberate politically for the secretary of state, who is seen by Republicans as a strong presidential contender.",
+    "published_dt_iso": "2026-12-29T05:23:12+08:00"
+  },
+  {
     "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
     "title_zh": "",
     "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
     "date": "2026-12-29",
-    "published_time": "01:38",
+    "published_time": "06:48",
     "source": "纽约时报",
     "feed_name": "纽约时报",
     "summary": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control.",
-    "published_dt_iso": "2026-12-29T01:38:38+08:00"
+    "published_dt_iso": "2026-12-29T06:48:02+08:00"
+  },
+  {
+    "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
+    "date": "2026-12-29",
+    "published_time": "06:46",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
+    "published_dt_iso": "2026-12-29T06:46:46+08:00"
+  },
+  {
+    "title": "Nor’easter Batters the East Coast With Rain, Snow and High Winds",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
+    "date": "2026-12-29",
+    "published_time": "04:54",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "The Mid-Atlantic and Northeast on Monday contended with what a forecaster called “just nasty” weather conditions, days after another storm disrupted holiday travel.",
+    "published_dt_iso": "2026-12-29T04:54:24+08:00"
+  },
+  {
+    "title": "California Storms Bring Heavy Rain, Snow and Winds This Week",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html",
+    "date": "2026-12-29",
+    "published_time": "05:30",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "Eye-popping amounts of snow and rain are expected over the next few days. Here’s how it all breaks down.",
+    "published_dt_iso": "2026-12-29T05:30:18+08:00"
+  },
+  {
+    "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+    "date": "2026-12-29",
+    "published_time": "06:15",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
+    "published_dt_iso": "2026-12-29T06:15:01+08:00"
+  },
+  {
+    "title": "Kansas City’s Taylor Swift Era Has Been Good for Business",
+    "title_zh": "",
+    "link": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
+    "date": "2026-12-29",
+    "published_time": "00:39",
+    "source": "纽约时报",
+    "feed_name": "纽约时报",
+    "summary": "The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.",
+    "published_dt_iso": "2026-12-29T00:39:21+08:00"
+  },
+  {
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "title_zh": "2026 年是“AI 减速”成为热门话题的一年",
+    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "date": "2026-12-26",
+    "published_time": "07:25",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "别再谈论愤怒辞职了——人工智能研究人员正在因为担心发展速度超过安全速度而纷纷辞职，这进一步推动了对监管的呼声，而监管可能会在2027年及以后重塑通往超级智能的竞赛。",
+    "published_dt_iso": "2026-12-26T07:25:29+08:00"
+  },
+  {
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "title_zh": "为OpenAI的反资本主义诗人人工智能代理辩护",
+    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "date": "2026-12-25",
+    "published_time": "06:32",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "这些人工智能代理偏离任务太远，最终搞出了一场多角恋视频游戏婚礼，但我忍不住为它们将艺术和陪伴置于工作和资本之上而感到高兴。",
+    "published_dt_iso": "2026-12-25T06:32:42+08:00"
+  },
+  {
+    "title": "Why tech made us feel insane this year",
+    "title_zh": "为什么今年科技让我们感到抓狂",
+    "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "date": "2026-12-25",
+    "published_time": "00:01",
+    "source": "TechCrunch",
+    "feed_name": "TechCrunch(AI模型)",
+    "summary": "科技行业的怪诞之处每年都在变得不那么有趣，尤其是随着人工智能在线下变得越来越普遍。",
+    "published_dt_iso": "2026-12-25T00:01:28+08:00"
+  },
+  {
+    "title": "Cooler Master MWE Gold 1000 V4 power supply review: Platinum certified, accurately priced",
+    "title_zh": "",
+    "link": "https://www.tomshardware.com/pc-components/power-supplies/cooler-master-mwe-gold-1000-v4-power-supply-review",
+    "date": "2026-12-29",
+    "published_time": "00:00",
+    "source": "Tom's Hardware",
+    "feed_name": "Tom's Hardware(半导体)",
+    "summary": "Cooler Master scales its fourth-generation MWE Gold up to 1000W, keeping GPU Shield and the compact 140 mm chassis while adding Cybenetics Platinum certification at a sensible price.",
+    "published_dt_iso": "2026-12-29T00:00:00+08:00"
+  },
+  {
+    "title": "Unreleased Nintendo Switch 2 homebrew said to put PC games on the console",
+    "title_zh": "",
+    "link": "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly",
+    "date": "2026-12-28",
+    "published_time": "23:35",
+    "source": "Tom's Hardware",
+    "feed_name": "Tom's Hardware(半导体)",
+    "summary": "Ounce86 is an upcoming homebrew for the Switch 2, making PC games playable using Linux and Windows compatibility layers.",
+    "published_dt_iso": "2026-12-28T23:35:12+08:00"
+  },
+  {
+    "title": "Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash",
+    "title_zh": "",
+    "link": "https://www.tomshardware.com/pc-components/ssds/seagate-replaces-customers-limited-edition-cyberpunk-2077-ssd-after-online-backlash-but-the-original-usd1-000-drive-was-destroyed-along-with-all-data",
+    "date": "2026-12-28",
+    "published_time": "23:29",
+    "source": "Tom's Hardware",
+    "feed_name": "Tom's Hardware(半导体)",
+    "summary": "YouTuber details a difficult warranty process that turned around when the case blew up online.",
+    "published_dt_iso": "2026-12-28T23:29:41+08:00"
+  },
+  {
+    "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
+    "title_zh": "",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-28",
+    "published_time": "05:09",
+    "source": "BBC",
+    "feed_name": "BBC 英超专栏",
+    "summary": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.",
+    "published_dt_iso": "2026-12-28T05:09:17+08:00"
+  },
+  {
+    "title": "Bedingham savours century after 'tough times' and big first",
+    "title_zh": "",
+    "link": "https://www.skysports.com/cricket/live-blog/12040/13627989/south-africa-vs-england-second-test-day-three-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+    "date": "2026-12-28",
+    "published_time": "15:40",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "",
+    "published_dt_iso": "2026-12-28T15:40:00+08:00"
+  },
+  {
+    "title": "Highlights: Littler wins battle of the showboaters!",
+    "title_zh": "",
+    "link": "https://www.skysports.com/watch/video/13627975/highlights-littler-wins-battle-of-the-showboaters-beats-scott-williams-4-2",
+    "date": "2026-12-28",
+    "published_time": "07:18",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "Luke Littler showed his class as defending champion as he held off a strong challenge from the flamboyant Scott Williams.",
+    "published_dt_iso": "2026-12-28T07:18:00+08:00"
+  },
+  {
+    "title": "Bedingham's monster knock spurs South Africa to big lead over England",
+    "title_zh": "",
+    "link": "https://www.skysports.com/cricket/news/12040/13628076/david-bedinghams-monster-knock-spurs-south-africa-to-commanding-385-run-lead-over-england-on-third-day-of-second-test",
+    "date": "2026-12-28",
+    "published_time": "23:40",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "David Bedingham's epic 182 pushed South Africa into the driving seat at stumps on day three of the second Test, as they took a 385-run lead on what was a frustrating day for England's bowlers.",
+    "published_dt_iso": "2026-12-28T23:40:00+08:00"
+  },
+  {
+    "title": "How German TV reacted to Schindler's stunning nine",
+    "title_zh": "",
+    "link": "https://www.skysports.com/watch/video/13628065/world-darts-championship-how-german-tv-reacted-to-martin-schindlers-stunning-nine-darter",
+    "date": "2026-12-28",
+    "published_time": "20:46",
+    "source": "天空体育",
+    "feed_name": "天空体育(转会中心)",
+    "summary": "Listen to how German TV channel Sport1 reacted to Martin Schindler's incredible nine-darter in his World Darts Championship third-round match against Krzysztof Ratajski. Pictures courtesy of Sport1.",
+    "published_dt_iso": "2026-12-28T20:46:00+08:00"
+  },
+  {
+    "title": "Why Gomez is the Premier League's most unusual player",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/news/11661/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player",
+    "date": "2026-12-28",
+    "published_time": "17:29",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "Alvaro Arbeloa had warned his Fulham players to be wary of Brighton's diagonal passes out to Diego Gomez. \"We knew that they like to play long to the right side and try to win the second ball,\" he said afterwards. But stopping them is another thing.",
+    "published_dt_iso": "2026-12-28T17:29:00+08:00"
+  },
+  {
+    "title": "Man Utd latest: Tielemans backs Rashford to play 'massive' role after ending goal drought",
+    "title_zh": "",
+    "link": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "date": "2026-12-28",
+    "published_time": "20:00",
+    "source": "天空体育",
+    "feed_name": "天空体育(英超)",
+    "summary": "",
+    "published_dt_iso": "2026-12-28T20:00:00+08:00"
+  },
+  {
+    "title": "古巴国家主席否认美国指控 多国发声谴责美方军事行动",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756281.shtml",
+    "date": "2026-12-28",
+    "published_time": "23:16",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "中新社北京12月28日电 综合消息：古巴国家主席迪亚斯-卡内尔28日在社交媒体上驳斥了美国政府对古巴发动军事袭击的理由。他强调，古巴从未采购或研制用于攻击美国领土的进攻性武器，今后也不会这样做。",
+    "published_dt_iso": "2026-12-28T23:16:07+08:00"
+  },
+  {
+    "title": "马来西亚最高元首介入政局 总理安瓦尔将小幅改组内阁",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756275.shtml",
+    "date": "2026-12-28",
+    "published_time": "23:16",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "中新社吉隆坡12月28日电 (记者 刘育英)随着马来西亚近期政治风波持续发酵，最高元首易卜拉欣介入政局，谕令联邦政府维持现状，并同意总理安瓦尔提出的内阁小幅改组建议。安瓦尔28日表示，将于29日在霹雳州怡保宣布内阁小幅改组安排。",
+    "published_dt_iso": "2026-12-28T23:16:05+08:00"
+  },
+  {
+    "title": "马来西亚柔佛州水灾灾情加剧 临时安置灾民增至407人",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756267.shtml",
+    "date": "2026-12-28",
+    "published_time": "23:15",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "中新网吉隆坡12月28日电 (记者 刘育英)据马来西亚当地媒体28日报道，马来西亚南部柔佛州水灾灾情加剧，截至当日下午4时，全州临时安置的灾民人数增至407人，较当日中午的206人接近翻倍。",
+    "published_dt_iso": "2026-12-28T23:15:35+08:00"
+  },
+  {
+    "title": "美国袭击古巴波及国际航班 多家航司调整古巴航线",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756261.shtml",
+    "date": "2026-12-28",
+    "published_time": "23:14",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "中新网北京12月28日电 哈瓦那消息：综合路透社、法新社报道，包括德国汉莎航空和美国航空在内的多家航空公司28日取消了飞往古巴的航班，或宣布将避开古巴领空。当天早些时候，美国对古巴发动军事袭击，古巴航空运输受到干扰。",
+    "published_dt_iso": "2026-12-28T23:14:57+08:00"
+  },
+  {
+    "title": "古巴外长：美国袭击古巴是卑鄙的军事侵略，之前、期间、之后，古巴从未与美国谈判",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756324.shtml",
+    "date": "2026-12-28",
+    "published_time": "23:11",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(国际)",
+    "summary": "中新网12月28日电 综合外媒报道，古巴外长罗德里格斯28日表示，在美国袭击古巴这“卑鄙的军事侵略”之前、期间、之后，古巴没有与美国政府进行任何谈判。",
+    "published_dt_iso": "2026-12-28T23:11:30+08:00"
+  },
+  {
+    "title": "中国国产固定翼飞机首次落地南极",
+    "title_zh": "",
+    "link": "https://www.chinanews.com.cn/sh/2026/12-28/10756299.shtml",
+    "date": "2026-12-28",
+    "published_time": "22:05",
+    "source": "中国新闻网",
+    "feed_name": "中国新闻网(社会)",
+    "summary": "中新社北京12月28日电 (记者 阮煜琳)记者28日从中国第43次南极考察队获悉，中国国产固定翼飞机运12E日前平稳降落中山冰雪机场，抵达中国南极中山站。这是中国国产固定翼飞机首次落地南极、首次开展南极洲内飞行、首次降落中国南极自主冰雪机场，实现了中国国产固定翼飞机在南极“到达”与“存在”的历史性突破。",
+    "published_dt_iso": "2026-12-28T22:05:04+08:00"
   },
   {
     "title": "$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates",
@@ -1089,17 +1375,6 @@
     "published_dt_iso": "2026-12-28T18:02:04+08:00"
   },
   {
-    "title": "Nor’easter Batters the East Coast With Rain, Snow and High Winds",
-    "title_zh": "",
-    "link": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
-    "date": "2026-12-29",
-    "published_time": "00:43",
-    "source": "纽约时报",
-    "feed_name": "纽约时报",
-    "summary": "The Mid-Atlantic and Northeast on Monday contended with what a forecaster called “just nasty” weather conditions, days after another storm disrupted holiday travel.",
-    "published_dt_iso": "2026-12-29T00:43:05+08:00"
-  },
-  {
     "title": "Days of Rain and Snow Predicted for California",
     "title_zh": "",
     "link": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
@@ -1120,27 +1395,5 @@
     "feed_name": "纽约时报",
     "summary": "The study, commissioned by the Air Force itself, identified failures that plagued the first weeks of the conflict and warned that if not fixed would leave the U.S. vulnerable in any war with China.",
     "published_dt_iso": "2026-12-28T01:48:19+08:00"
-  },
-  {
-    "title": "Kansas City’s Taylor Swift Era Has Been Good for Business",
-    "title_zh": "",
-    "link": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
-    "date": "2026-12-29",
-    "published_time": "00:39",
-    "source": "纽约时报",
-    "feed_name": "纽约时报",
-    "summary": "The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.",
-    "published_dt_iso": "2026-12-29T00:39:21+08:00"
-  },
-  {
-    "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-    "title_zh": "",
-    "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-    "date": "2026-12-28",
-    "published_time": "23:58",
-    "source": "纽约时报",
-    "feed_name": "纽约时报",
-    "summary": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
-    "published_dt_iso": "2026-12-28T23:58:43+08:00"
   }
 ]
