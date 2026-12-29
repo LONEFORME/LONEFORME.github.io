@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">27,837.17</span>
-      <span class="ticker-change down">▼ -0.31%</span>
+      <span class="ticker-price ticker-down">27,749.54</span>
+      <span class="ticker-change down">▼ -0.63%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-30 01:06:08（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-30 04:21:19（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">6.6699</span>
+      <span class="ticker-price ticker-down">6.6705</span>
       <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 01:06:06（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 04:21:16（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$3,556.31 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change down">▼ -38.14 (-1.06%)</span>
+      <span class="ticker-price ticker-down">$3,542.65 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -51.80 (-1.44%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 01:06:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 04:21:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥765.72 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -13.28 (-1.70%)</span>
+      <span class="ticker-price ticker-down">¥765.14 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -13.86 (-1.78%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 01:06:04（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 02:28:36（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$87.64 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -0.35 (-0.40%)</span>
+      <span class="ticker-price ticker-down">$86.98 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -1.01 (-1.14%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 01:06:16（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 04:21:11（非实时）</div>
   </div>
 </div>
 
@@ -437,8 +437,20 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">15 条精选资讯</span>
+      <span class="news-category-count">8 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-30/10756954.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="今日，中国保险行业协会发布关于警惕冒用保险机构及从业人员名义开展非法金融活动的风险提示。" data-title="这样的“保险”很有风险！警惕几类骗局→" data-date="12-30 01:40" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-30 01:40</span>
+          <span class="news-item-title">这样的“保险”很有风险！警惕几类骗局→</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-30/10756949.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="新华社北京12月28日电 题：促发展、惠民生，解读2027年关税调整方案" data-title="新华解码｜促发展、惠民生，解读2027年关税调整方案" data-date="12-30 00:35" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-30 00:35</span>
+          <span class="news-item-title">新华解码｜促发展、惠民生，解读2027年关税调整方案</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-29/10756942.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网南昌12月29日电 题：江西企业家畅谈社会责任：以实干护民生 以责任促发展" data-title="江西企业家畅谈社会责任：以实干护民生 以责任促发展" data-date="12-29 23:35" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -469,65 +481,11 @@ title: 股票财经
           <span class="news-item-date">12-29 21:33</span>
           <span class="news-item-title">近镜头·总书记的2026｜步履所至 牵挂绵长</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-29/10756861.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网阿斯塔纳12月29日电(记者 单璐)由中哈两国企业合作建设的萨乌兰300兆瓦光储项目29日在哈萨克斯坦南部图尔克斯坦州举行并网仪式。该项目是哈萨克斯坦首个大型“光伏+储能”一体化项目，也是该国目前单体最大装机容量的光储项目。" data-title="中哈合建哈萨克斯坦最大光储项目举行并网仪式" data-date="12-29 20:50" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-29 20:50</span>
-          <span class="news-item-title">中哈合建哈萨克斯坦最大光储项目举行并网仪式</span>
-        </a>
         <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="2026年，中国政坛掀起高层反腐风暴，中美关系在缓和与科技竞争之间拉锯，经济转型面临考验。回顾中国这一年的重大事件，梳理政治、经济与社会的关键变化。" data-title="2026中国年终回顾：高层反腐、习特会晤、经济与就业" data-date="12-29 19:13" data-source="BBC">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
           <span class="news-item-date">12-29 19:13</span>
           <span class="news-item-title">2026中国年终回顾：高层反腐、习特会晤、经济与就业</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-29/10756672.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="央视网消息(焦点访谈)：今年是“十五五”开局的第一年。从12月28日起，《焦点访谈》将推出年终系列节目《势起 2026》。开局谋新，科技争先。大幕拉开，中国科技创新踏上新的攻坚征程。从基础研究厚积成势，到前沿技术迭代突破；从智能装备、先进材料落地投产，到各类创新场景持续扩容，越来越多科技成果走出展台、扎根产业，加快打通科技成果转化链条，成为驱动中国式现代化的核心力量。今天我们就来看一看开局之年，科技创新如何既点亮未来，也惠及民生。" data-title="焦点访谈｜从实验室到生产线 中国科技创新跑出加速度" data-date="12-29 16:47" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-29 16:47</span>
-          <span class="news-item-title">焦点访谈｜从实验室到生产线 中国科技创新跑出加速度</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-29/10756674.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网西宁12月29日电 (记者 孙睿)青海省十四届人大常委会办公厅29日举行新闻发布会，介绍《青海省民营经济促进条例》《青海省无线电管理条例》。两部法规均自2027年1月1日起施行。" data-title="青海两部地方性法规明年起施行" data-date="12-29 16:34" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-29 16:34</span>
-          <span class="news-item-title">青海两部地方性法规明年起施行</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-29/10756647.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网沈阳12月29日电 (记者 韩宏 王景巍)记者29日从辽宁省政府新闻办召开的发布会上获悉，辽宁聚焦守护社会大局平安稳定，全力提升企业和群众安全感。2026年以来，辽宁公安深入推进“平安护航”专项行动，坚持以打促治、打防结合，依法严厉打击群众反映强烈、危害公共安全、影响社会稳定等突出违法犯罪，辽宁省刑事、治安警情同比分别下降18.08%和17.34%。" data-title="辽宁公安深入推进“平安护航”专项行动" data-date="12-29 16:17" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-29 16:17</span>
-          <span class="news-item-title">辽宁公安深入推进“平安护航”专项行动</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-29/10756639.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="近日，网络黑客借助AI攻击全球金融系统，多家支付机构的银企直联业务端口遭到入侵，已有企业账户资金被盗。" data-title="银企直联遭AI攻击，请企事业单位立即排查安全风险" data-date="12-29 16:12" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-29 16:12</span>
-          <span class="news-item-title">银企直联遭AI攻击，请企事业单位立即排查安全风险</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/049/195.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 29 日消息，据韩联社于韩国标准时间 12 月 29 日报道，韩国食品企业不倒翁（Ottogi）于 12 月 29 日宣布，由于呼叫中心解决方案运营商 Matrix Cloud 的服务器遭到外部入侵，共有 1621 条客户个人信息泄露。这起安全事故发生于韩国标准时间 12 月 25 日 11 时 36 分（北京时间 12 月 25 日 10 时 36 分）。截至目前掌握的情况，泄露规模包括不倒翁 1023 条、不倒翁拉面（Ottogi Ramyun）598 条。泄露的信息涵盖电话号码、通话识别码及通话日期共 3 项，不倒翁表示客户姓名、住址、咨询内容及通话录音并未泄露。事件发生后，Matrix Cloud 已切断入侵路径、修补相关安全漏洞，并更改了内部数据库访问密码。不倒" data-title="客服系统遭黑客入侵，韩国食品巨头不倒翁 1621 条客户信息泄露" data-date="12-29 16:08" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-29 16:08</span>
-          <span class="news-item-title">客服系统遭黑客入侵，韩国食品巨头不倒翁 1621 条客户信息泄露</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-29/10756607.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网晋中12月29日电 (高雨晴)山西榆社云竹湖的“赛事流量”正在被转化为“度假留量”。榆社县委副书记、县长谭国栋29日表示，“十五五”时期，榆社将坚持依水而兴、文旅赋能，按照“一核引领、环湖联动、全域渗透”空间布局，让“一湖出彩”变“全域增效”。" data-title="“赛事流量”变“度假留量” 山西榆社“一湖带全域”激活文旅产业" data-date="12-29 15:48" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-29 15:48</span>
-          <span class="news-item-title">“赛事流量”变“度假留量” 山西榆社“一湖带全域”激活文旅产业</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-29/10756565.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="新华社莫斯科12月29日电 俄罗斯《独立报》日前刊发题为《俄罗斯应借鉴中国的发展思维》的文章认为，中国在科研投入、技术创新和融入国际产业链等方面的经验值得俄罗斯借鉴，俄方应结合自身实际推动产业转型升级。文章摘要如下：" data-title="全球瞭望｜俄媒：中国创新发展经验值得借鉴" data-date="12-29 15:31" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-29 15:31</span>
-          <span class="news-item-title">全球瞭望｜俄媒：中国创新发展经验值得借鉴</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-29/10756466.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社北京12月29日电 哈瓦那消息：据古巴媒体当地时间12月28日报道，古巴国家主席迪亚斯-卡内尔当天表示，美国对古巴发动军事打击，其真正目的是控制古巴，攫取其资源，控制其经济。他强调，古巴人民不会被军事突袭吓倒，反而会因此更加团结。" data-title="古巴国家主席：美国真正目的是控制古巴，古巴人民不会被吓倒" data-date="12-29 12:08" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-29 12:08</span>
-          <span class="news-item-title">古巴国家主席：美国真正目的是控制古巴，古巴人民不会被吓倒</span>
         </a>
   </div>
 </div>
@@ -542,4 +500,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-29 23:54（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-30 04:14（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
