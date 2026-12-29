@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">27,924.63</span>
-      <span class="ticker-change down">▼ -0.28%</span>
+      <span class="ticker-price ticker-down">27,882.39</span>
+      <span class="ticker-change down">▼ -0.15%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-29 09:19:19（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-29 23:56:42（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">6.6735</span>
+      <span class="ticker-price ticker-down">6.6685</span>
       <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 16:57:12（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:56:37（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,614.71 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +20.26 (+0.56%)</span>
+      <span class="ticker-price ticker-down">$3,564.42 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change down">▼ -30.03 (-0.84%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 16:57:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:56:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">¥779.00 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change up">▲ +3.30 (+0.43%)</span>
+      <span class="ticker-price ticker-down">¥767.04 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -11.96 (-1.54%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 15:29:59（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:56:37（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$88.78 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +0.79 (+0.89%)</span>
+      <span class="ticker-price ticker-up">$88.10 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +0.11 (+0.13%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 16:57:24（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:56:45（非实时）</div>
   </div>
 </div>
 
@@ -439,6 +439,48 @@ title: 股票财经
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
       <span class="news-category-count">15 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-29/10756942.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网南昌12月29日电 题：江西企业家畅谈社会责任：以实干护民生 以责任促发展" data-title="江西企业家畅谈社会责任：以实干护民生 以责任促发展" data-date="12-29 23:35" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-29 23:35</span>
+          <span class="news-item-title">江西企业家畅谈社会责任：以实干护民生 以责任促发展</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/049/434.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 29 日消息，本月早些时候，比亚迪腾势汽车宣布，旗下腾势 Z 以 6 分 50 秒 964 的成绩，拿下量产电车纽北圈速第一，在世界最严苛的赛道上刷新了全球超跑的新纪录。腾势汽车官方今日还宣布，除德国纽北外，腾势 Z 还以量产规格在国内五大赛道全部登顶，号称电动超跑时代的“赛道新王”。据IT之家今日早些时候报道，比亚迪腾势 Z 今日正式上市。该车配备 500kW + 340kW + 340kW 三电机四驱系统（前轴一台、后轴两台），综合最大马力达到 1605 Ps。其中赛道版性能最强，零百加速 1.96 秒，设计最高时速 350 公里。硬顶版和敞篷版因调校及重量差异，零百分别为 2.25 秒和 2.3 秒。Coupe 硬顶版：53.99 万元Spider 敞篷版：60.9" data-title="比亚迪腾势 Z 官宣以量产规格登顶国内五大赛道，号称电动超跑时代“赛道新王”" data-date="12-29 23:31" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-29 23:31</span>
+          <span class="news-item-title">比亚迪腾势 Z 官宣以量产规格登顶国内五大赛道，号称电动超跑时代“赛道新王”</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-29/10756936.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网吉隆坡12月29日电 马来西亚警方29日说，警方日前在该国北部兰卡威附近海域破获一起涉嫌毒品走私案件，查获306.7公斤疑似冰毒，估值约1534万林吉特(约合2461万元人民币)，并逮捕一名嫌疑人。" data-title="马来西亚警方查获逾300公斤疑似冰毒" data-date="12-29 23:22" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-29 23:22</span>
+          <span class="news-item-title">马来西亚警方查获逾300公斤疑似冰毒</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-29/10756911.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="联合国开发计划署人类发展报告办公室主任佩德罗·孔塞桑、联合国开发计划署驻华代表李司帆(Stefan Liller)12月24日在《中国日报》撰文称，创新政策和国际合作可以推动人类发展与生态可持续性相结合，以此应对全球差距，实现人与自然的共同繁荣。以下为文章全文：" data-title="联合国官员：这些新指数可见证中国绿色发展新进阶" data-date="12-29 22:04" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-29 22:04</span>
+          <span class="news-item-title">联合国官员：这些新指数可见证中国绿色发展新进阶</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-29/10756874.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="开局之年，步履不停。从千年古都到未来之城，从塞北草原到南海之滨，习近平总书记看产业、谋创新，到田间、问农事，进社区、察民情，在繁忙日程中擘画高质量发展“大棋局”，引领中国式现代化谱写新篇章。" data-title="近镜头·总书记的2026｜步履所至 牵挂绵长" data-date="12-29 21:33" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-29 21:33</span>
+          <span class="news-item-title">近镜头·总书记的2026｜步履所至 牵挂绵长</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-29/10756861.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网阿斯塔纳12月29日电(记者 单璐)由中哈两国企业合作建设的萨乌兰300兆瓦光储项目29日在哈萨克斯坦南部图尔克斯坦州举行并网仪式。该项目是哈萨克斯坦首个大型“光伏+储能”一体化项目，也是该国目前单体最大装机容量的光储项目。" data-title="中哈合建哈萨克斯坦最大光储项目举行并网仪式" data-date="12-29 20:50" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-29 20:50</span>
+          <span class="news-item-title">中哈合建哈萨克斯坦最大光储项目举行并网仪式</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="2026年，中国政坛掀起高层反腐风暴，中美关系在缓和与科技竞争之间拉锯，经济转型面临考验。回顾中国这一年的重大事件，梳理政治、经济与社会的关键变化。" data-title="2026中国年终回顾：高层反腐、习特会晤、经济与就业" data-date="12-29 19:13" data-source="BBC">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">12-29 19:13</span>
+          <span class="news-item-title">2026中国年终回顾：高层反腐、习特会晤、经济与就业</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-29/10756672.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="央视网消息(焦点访谈)：今年是“十五五”开局的第一年。从12月28日起，《焦点访谈》将推出年终系列节目《势起 2026》。开局谋新，科技争先。大幕拉开，中国科技创新踏上新的攻坚征程。从基础研究厚积成势，到前沿技术迭代突破；从智能装备、先进材料落地投产，到各类创新场景持续扩容，越来越多科技成果走出展台、扎根产业，加快打通科技成果转化链条，成为驱动中国式现代化的核心力量。今天我们就来看一看开局之年，科技创新如何既点亮未来，也惠及民生。" data-title="焦点访谈｜从实验室到生产线 中国科技创新跑出加速度" data-date="12-29 16:47" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -487,48 +529,6 @@ title: 股票财经
           <span class="news-item-date">12-29 12:08</span>
           <span class="news-item-title">古巴国家主席：美国真正目的是控制古巴，古巴人民不会被吓倒</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="这位流行天后宣誓效忠于特拉维斯·凯尔西的球队和氛围。他们的爱情故事为精品店、美发沙龙乃至模仿秀创造了一个小产业。" data-title="Kansas City’s Taylor Swift Era Has Been Good for Business" data-date="12-29 00:39" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-29 00:39</span>
-          <span class="news-item-title">Kansas City’s Taylor Swift Era Has Been Good for Business</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-29/10756332.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="关中的县城园区里，配套生产线正在调试；在秦巴山区，村集体资产在交易平台上挂牌成交；黄土高原的乡镇卫生院里，老人不出镇就能看上县级医院专家门诊……在三秦大地，资金、技术、人才和服务，正沿着一条条制度通道，从城市流向乡村。" data-title="陕西：城乡融合重塑区域发展格局" data-date="12-29 00:06" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-29 00:06</span>
-          <span class="news-item-title">陕西：城乡融合重塑区域发展格局</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/048/809.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 28 日消息，北京卫蓝新能源科技股份有限公司 12 月 26 日宣布完成 Pre-IPO 轮融资，合计募集资金约 20 亿元，并已完成工商变更，注册资本增至 45176.0185 万元。据披露，本轮投资方覆盖国家级、省级产业引导基金及专业股权投资机构，包括中国石油昆仑资本、工银资本、陕西金控、甘肃公航旅基金、锡创投、惠山国资、恒健资产、同新汇金、国科智投、正悦投资、粤财创投、昭德投资、陕投基金、万石资本、锡高投、善达投资、西部优势资本、广花基金、凯得创新投资等。卫蓝新能源表示，本次募集资金将重点用于技术研发、产线建设与业务拓展。IT之家此前报道，卫蓝新能源 2016 年成立，由中国工程院院士陈立泉、中科院物理所研究员李泓、俞会根共同发起创办，是国家级专精特新“小巨人”企业" data-title="固态电池“独角兽”卫蓝新能源完成约 20 亿元 Pre" data-date="12-28 23:19" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-28 23:19</span>
-          <span class="news-item-title">固态电池“独角兽”卫蓝新能源完成约 20 亿元 Pre</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-28/10756272.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网恩施12月28日电 (董晓斌 税浪 向锐)世界级旅游目的地建设研讨交流会28日在湖北省恩施土家族苗族自治州举行，文旅行业专家、学者及企业代表相聚“世界硒都”，推进恩施加快建设世界级旅游目的地，擦亮“知音湖北”文旅品牌。" data-title="湖北恩施加快打造世界级旅游目的地" data-date="12-28 22:08" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-28 22:08</span>
-          <span class="news-item-title">湖北恩施加快打造世界级旅游目的地</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-28/10756305.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="新华社北京12月28日电 十四届全国人大常委会第二十六次会议28日上午在北京人民大会堂举行第一次全体会议。赵乐际委员长主持。" data-title="十四届全国人大常委会第二十六次会议在京举行 审议国有资产法草案、刑事诉讼法修正草案等 赵乐际主持" data-date="12-28 22:08" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-28 22:08</span>
-          <span class="news-item-title">十四届全国人大常委会第二十六次会议在京举行 审议国有资产法草案、刑事诉讼法修正草案等 赵乐际主持</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-28/10756225.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="民营经济是推进中国式现代化的生力军，是高质量发展的重要基础。" data-title="总书记的人民情怀 | “促进民营经济健康发展、高质量发展”" data-date="12-28 22:05" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-28 22:05</span>
-          <span class="news-item-title">总书记的人民情怀 | “促进民营经济健康发展、高质量发展”</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="将联邦最低时薪从2009年以来的7.25美元上调的呼声，使这一问题成为该党的核心议题。但一些经济学家表示，这样的上调存在风险。" data-title="$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates" data-date="12-28 18:03" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-28 18:03</span>
-          <span class="news-item-title">$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates</span>
-        </a>
   </div>
 </div>
 
@@ -542,4 +542,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-29 16:53（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-29 23:54（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
