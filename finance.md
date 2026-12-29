@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">3,563.30</span>
-      <span class="ticker-change up">▲ +0.27%</span>
+      <span class="ticker-price ticker-up">3,562.50</span>
+      <span class="ticker-change up">▲ +0.25%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-29 14:55:38（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-29 15:35:58（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">10,314.67</span>
-      <span class="ticker-change up">▲ +0.39%</span>
+      <span class="ticker-price ticker-up">10,317.81</span>
+      <span class="ticker-change up">▲ +0.42%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-29 14:55:39（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-29 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">2,198.26</span>
-      <span class="ticker-change up">▲ +0.18%</span>
+      <span class="ticker-price ticker-up">2,199.48</span>
+      <span class="ticker-change up">▲ +0.23%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-29 14:55:42（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-29 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">1,216.13</span>
-      <span class="ticker-change up">▲ +0.34%</span>
+      <span class="ticker-price ticker-up">1,216.62</span>
+      <span class="ticker-change up">▲ +0.38%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-29 14:55:42（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-29 15:35:40（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">3,536.44</span>
-      <span class="ticker-change up">▲ +1.17%</span>
+      <span class="ticker-price ticker-up">3,512.56</span>
+      <span class="ticker-change up">▲ +0.48%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">6.6748</span>
+      <span class="ticker-price ticker-down">6.6735</span>
       <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 14:55:36（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 16:57:12（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -133,7 +133,7 @@ title: 股票财经
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 14:55:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 16:57:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">¥777.80 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change up">▲ +2.10 (+0.27%)</span>
+      <span class="ticker-price ticker-up">¥779.00 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change up">▲ +3.30 (+0.43%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 14:55:04（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 15:29:59（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">22,601.23</span>
-      <span class="ticker-change up">▲ +0.97%</span>
+      <span class="ticker-price ticker-up">22,496.09</span>
+      <span class="ticker-change up">▲ +0.50%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$88.47 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +0.48 (+0.55%)</span>
+      <span class="ticker-price ticker-up">$88.78 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +0.79 (+0.89%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 14:55:46（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 16:57:24（非实时）</div>
   </div>
 </div>
 
@@ -437,8 +437,62 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">7 条精选资讯</span>
+      <span class="news-category-count">15 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-29/10756672.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="央视网消息(焦点访谈)：今年是“十五五”开局的第一年。从12月28日起，《焦点访谈》将推出年终系列节目《势起 2026》。开局谋新，科技争先。大幕拉开，中国科技创新踏上新的攻坚征程。从基础研究厚积成势，到前沿技术迭代突破；从智能装备、先进材料落地投产，到各类创新场景持续扩容，越来越多科技成果走出展台、扎根产业，加快打通科技成果转化链条，成为驱动中国式现代化的核心力量。今天我们就来看一看开局之年，科技创新如何既点亮未来，也惠及民生。" data-title="焦点访谈｜从实验室到生产线 中国科技创新跑出加速度" data-date="12-29 16:47" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-29 16:47</span>
+          <span class="news-item-title">焦点访谈｜从实验室到生产线 中国科技创新跑出加速度</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-29/10756674.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网西宁12月29日电 (记者 孙睿)青海省十四届人大常委会办公厅29日举行新闻发布会，介绍《青海省民营经济促进条例》《青海省无线电管理条例》。两部法规均自2027年1月1日起施行。" data-title="青海两部地方性法规明年起施行" data-date="12-29 16:34" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-29 16:34</span>
+          <span class="news-item-title">青海两部地方性法规明年起施行</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-29/10756647.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网沈阳12月29日电 (记者 韩宏 王景巍)记者29日从辽宁省政府新闻办召开的发布会上获悉，辽宁聚焦守护社会大局平安稳定，全力提升企业和群众安全感。2026年以来，辽宁公安深入推进“平安护航”专项行动，坚持以打促治、打防结合，依法严厉打击群众反映强烈、危害公共安全、影响社会稳定等突出违法犯罪，辽宁省刑事、治安警情同比分别下降18.08%和17.34%。" data-title="辽宁公安深入推进“平安护航”专项行动" data-date="12-29 16:17" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-29 16:17</span>
+          <span class="news-item-title">辽宁公安深入推进“平安护航”专项行动</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-29/10756639.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="近日，网络黑客借助AI攻击全球金融系统，多家支付机构的银企直联业务端口遭到入侵，已有企业账户资金被盗。" data-title="银企直联遭AI攻击，请企事业单位立即排查安全风险" data-date="12-29 16:12" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-29 16:12</span>
+          <span class="news-item-title">银企直联遭AI攻击，请企事业单位立即排查安全风险</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/049/195.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 29 日消息，据韩联社于韩国标准时间 12 月 29 日报道，韩国食品企业不倒翁（Ottogi）于 12 月 29 日宣布，由于呼叫中心解决方案运营商 Matrix Cloud 的服务器遭到外部入侵，共有 1621 条客户个人信息泄露。这起安全事故发生于韩国标准时间 12 月 25 日 11 时 36 分（北京时间 12 月 25 日 10 时 36 分）。截至目前掌握的情况，泄露规模包括不倒翁 1023 条、不倒翁拉面（Ottogi Ramyun）598 条。泄露的信息涵盖电话号码、通话识别码及通话日期共 3 项，不倒翁表示客户姓名、住址、咨询内容及通话录音并未泄露。事件发生后，Matrix Cloud 已切断入侵路径、修补相关安全漏洞，并更改了内部数据库访问密码。不倒" data-title="客服系统遭黑客入侵，韩国食品巨头不倒翁 1621 条客户信息泄露" data-date="12-29 16:08" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-29 16:08</span>
+          <span class="news-item-title">客服系统遭黑客入侵，韩国食品巨头不倒翁 1621 条客户信息泄露</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-29/10756607.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网晋中12月29日电 (高雨晴)山西榆社云竹湖的“赛事流量”正在被转化为“度假留量”。榆社县委副书记、县长谭国栋29日表示，“十五五”时期，榆社将坚持依水而兴、文旅赋能，按照“一核引领、环湖联动、全域渗透”空间布局，让“一湖出彩”变“全域增效”。" data-title="“赛事流量”变“度假留量” 山西榆社“一湖带全域”激活文旅产业" data-date="12-29 15:48" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-29 15:48</span>
+          <span class="news-item-title">“赛事流量”变“度假留量” 山西榆社“一湖带全域”激活文旅产业</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-29/10756565.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="新华社莫斯科12月29日电 俄罗斯《独立报》日前刊发题为《俄罗斯应借鉴中国的发展思维》的文章认为，中国在科研投入、技术创新和融入国际产业链等方面的经验值得俄罗斯借鉴，俄方应结合自身实际推动产业转型升级。文章摘要如下：" data-title="全球瞭望｜俄媒：中国创新发展经验值得借鉴" data-date="12-29 15:31" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-29 15:31</span>
+          <span class="news-item-title">全球瞭望｜俄媒：中国创新发展经验值得借鉴</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-29/10756466.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社北京12月29日电 哈瓦那消息：据古巴媒体当地时间12月28日报道，古巴国家主席迪亚斯-卡内尔当天表示，美国对古巴发动军事打击，其真正目的是控制古巴，攫取其资源，控制其经济。他强调，古巴人民不会被军事突袭吓倒，反而会因此更加团结。" data-title="古巴国家主席：美国真正目的是控制古巴，古巴人民不会被吓倒" data-date="12-29 12:08" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-29 12:08</span>
+          <span class="news-item-title">古巴国家主席：美国真正目的是控制古巴，古巴人民不会被吓倒</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="这位流行天后宣誓效忠于特拉维斯·凯尔西的球队和氛围。他们的爱情故事为精品店、美发沙龙乃至模仿秀创造了一个小产业。" data-title="Kansas City’s Taylor Swift Era Has Been Good for Business" data-date="12-29 00:39" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-29 00:39</span>
+          <span class="news-item-title">Kansas City’s Taylor Swift Era Has Been Good for Business</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-29/10756332.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="关中的县城园区里，配套生产线正在调试；在秦巴山区，村集体资产在交易平台上挂牌成交；黄土高原的乡镇卫生院里，老人不出镇就能看上县级医院专家门诊……在三秦大地，资金、技术、人才和服务，正沿着一条条制度通道，从城市流向乡村。" data-title="陕西：城乡融合重塑区域发展格局" data-date="12-29 00:06" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -469,17 +523,11 @@ title: 股票财经
           <span class="news-item-date">12-28 22:05</span>
           <span class="news-item-title">总书记的人民情怀 | “促进民营经济健康发展、高质量发展”</span>
         </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="有专家警告，目前的资料外泄浪潮只属第一波网络攻击，未来或会出现针对金融机构的第二波攻势。" data-title="香港资料外泄事故激增，AI如何改变网络攻击？" data-date="12-28 16:43" data-source="BBC">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="将联邦最低时薪从2009年以来的7.25美元上调的呼声，使这一问题成为该党的核心议题。但一些经济学家表示，这样的上调存在风险。" data-title="$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates" data-date="12-28 18:03" data-source="纽约时报">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-28 16:43</span>
-          <span class="news-item-title">香港资料外泄事故激增，AI如何改变网络攻击？</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="2026年，中国政坛掀起高层反腐风暴，中美关系在缓和与科技竞争之间拉锯，经济转型面临考验。回顾中国这一年的重大事件，梳理政治、经济与社会的关键变化。" data-title="2026中国年终回顾：高层反腐、习特会晤、经济与就业" data-date="12-28 08:24" data-source="BBC">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-28 08:24</span>
-          <span class="news-item-title">2026中国年终回顾：高层反腐、习特会晤、经济与就业</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-28 18:03</span>
+          <span class="news-item-title">$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates</span>
         </a>
   </div>
 </div>
@@ -494,4 +542,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-29 06:48（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-29 16:53（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
