@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">27,755.77</span>
-      <span class="ticker-change down">▼ -0.60%</span>
+      <span class="ticker-price ticker-up">27,817.58</span>
+      <span class="ticker-change up">▲ +0.22%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-30 09:19:21（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-30 23:27:11（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">6.6611</span>
+      <span class="ticker-price ticker-down">6.6614</span>
       <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 22:01:41（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:26:59（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,543.51 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +0.42 (+0.01%)</span>
+      <span class="ticker-price ticker-up">$3,548.66 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change up">▲ +5.57 (+0.16%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 22:01:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:27:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">¥760.99 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change down">▼ -4.62 (-0.60%)</span>
+      <span class="ticker-price ticker-down">¥763.00 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change down">▼ -2.61 (-0.34%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 22:01:25（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:27:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">$85.26 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change down">▼ -1.92 (-2.21%)</span>
+      <span class="ticker-price ticker-down">$84.94 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change down">▼ -2.24 (-2.57%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 22:01:51（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:27:13（非实时）</div>
   </div>
 </div>
 
@@ -437,8 +437,44 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">9 条精选资讯</span>
+      <span class="news-category-count">11 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-30/10757603.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月30日电 (记者 杜燕)从诗画展、镂绘展，到航天科普、名著沉浸阅读、黑胶分享……位于北京经济技术开发区(又称“北京亦庄”)的亦城书院30日正式开放，标志着北京经开区首个公共文化服务综合体投入使用。" data-title="北京亦庄首个公共文化服务综合体开放 京城东南书院尽显“产业气质”" data-date="12-30 23:04" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-30 23:04</span>
+          <span class="news-item-title">北京亦庄首个公共文化服务综合体开放 京城东南书院尽显“产业气质”</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-30/10757600.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网昆明12月30日电 (时文枝)“近年来，我们通过把标准嵌入产业链、创新链，分类施策、精准发力，实现以高标准支撑全省产业高质量发展，服务全省发展大局。”云南省市场监督管理局党组书记、局长杨宇30日如是说。" data-title="云南推动标准融入产业链创新链 四类产业各有一把“标尺”" data-date="12-30 22:45" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-30 22:45</span>
+          <span class="news-item-title">云南推动标准融入产业链创新链 四类产业各有一把“标尺”</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/050/051.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 30 日消息，中国互联网金融协会今日发布金融产品网络营销违规活动自律通报（第 3 期），通报截至 12 月 27 日 11 款应用程序违反订单和收银页面管理相关规定情况，涉及网易严选、海尔商城、转转、荣耀商城、当当、华住会 App。从违规事实看，多数 App 存在支付工具与信贷产品未进行区隔展示、未明示信贷产品性质及服务主体的问题，如网易严选、东方购物、海尔商城、转转等；当当、荣耀商城、易捷加油等被指未明示信贷产品性质或服务主体；桃多多商城订单页向未开通用户展示“去开通购物额度”（金融服务由深圳鹏友小贷提供），华住会则在收银页向未开通用户展示“可用白条”。根据要求，上述 App 运营者应自本通报发布之日起 15 个工作日内完成整改，并将整改情况报送协会邮箱 E-marke" data-title="中国互联网金融协会通报 11 款应用违反订单和收银页面管理相关规定，网易严选、转转、荣耀商城等在列" data-date="12-30 22:43" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-30 22:43</span>
+          <span class="news-item-title">中国互联网金融协会通报 11 款应用违反订单和收银页面管理相关规定，网易严选、转转、荣耀商城等在列</span>
+        </a>
+        <a class="news-item" href="https://www.qbitai.com/2026/12/520243.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="鸡蛋大小，5毫米精度，30米测距不衰减" data-title="这款空间相机抢先打入硅谷供应链，数据荒有解了！" data-date="12-30 21:32" data-source="量子位">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-techcrunch">🧠 量子位</span>
+          <span class="news-item-date">12-30 21:32</span>
+          <span class="news-item-title">这款空间相机抢先打入硅谷供应链，数据荒有解了！</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-30/10757508.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="随着人工智能(AI)产业发展、半导体需求预期升温，韩国股市权重股三星电子、SK海力士股价一度大幅上涨，产业预期拉动半导体板块走出一轮狂暴牛市，吸引了大量韩国本土投资者参与。但下半年来，随着全球科技股票遭遇抛售，投资者开始质疑AI行业巨额投资的回报能力，韩国股市也未能幸免。" data-title="谁架空了韩国股市" data-date="12-30 20:10" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-30 20:10</span>
+          <span class="news-item-title">谁架空了韩国股市</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-30/10757402.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月30日电 据路透社30日报道，三名知情人士透露，印度央行上周向各银行发出书面通知，要求模拟二十多种网络攻击及欺诈情形，以检验银行应对网络安全威胁的能力。" data-title="一个月5家银行遭网络攻击，印度强制要求各银行模拟20多种攻击和欺诈场景" data-date="12-30 17:11" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-30 17:11</span>
+          <span class="news-item-title">一个月5家银行遭网络攻击，印度强制要求各银行模拟20多种攻击和欺诈场景</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-30/10757286.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网12月30日电 据美联社、路透社等外媒报道，随着各界对AI技术安全风险及监管问题的担忧持续升温，美国国会众议院能源与商务委员会候任主席、民主党议员弗兰克·帕隆当地时间29日宣布，该委员会定于2027年2月9日举行听证会，邀请美国五家前沿AI企业的首席执行官(CEO)出席作证。" data-title="马斯克、扎克伯格等五大AI公司CEO将赴美国国会作证" data-date="12-30 15:29" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -469,30 +505,6 @@ title: 股票财经
           <span class="news-item-date">12-29 23:31</span>
           <span class="news-item-title">比亚迪腾势 Z 官宣以量产规格登顶国内五大赛道，号称电动超跑时代“赛道新王”</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-29/10756936.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网吉隆坡12月29日电 马来西亚警方29日说，警方日前在该国北部兰卡威附近海域破获一起涉嫌毒品走私案件，查获306.7公斤疑似冰毒，估值约1534万林吉特(约合2461万元人民币)，并逮捕一名嫌疑人。" data-title="马来西亚警方查获逾300公斤疑似冰毒" data-date="12-29 23:22" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-29 23:22</span>
-          <span class="news-item-title">马来西亚警方查获逾300公斤疑似冰毒</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-29/10756911.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="联合国开发计划署人类发展报告办公室主任佩德罗·孔塞桑、联合国开发计划署驻华代表李司帆(Stefan Liller)12月24日在《中国日报》撰文称，创新政策和国际合作可以推动人类发展与生态可持续性相结合，以此应对全球差距，实现人与自然的共同繁荣。以下为文章全文：" data-title="联合国官员：这些新指数可见证中国绿色发展新进阶" data-date="12-29 22:04" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-29 22:04</span>
-          <span class="news-item-title">联合国官员：这些新指数可见证中国绿色发展新进阶</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2026/12-29/10756874.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="开局之年，步履不停。从千年古都到未来之城，从塞北草原到南海之滨，习近平总书记看产业、谋创新，到田间、问农事，进社区、察民情，在繁忙日程中擘画高质量发展“大棋局”，引领中国式现代化谱写新篇章。" data-title="近镜头·总书记的2026｜步履所至 牵挂绵长" data-date="12-29 21:33" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-29 21:33</span>
-          <span class="news-item-title">近镜头·总书记的2026｜步履所至 牵挂绵长</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="2026年，中国政坛掀起高层反腐风暴，中美关系在缓和与科技竞争之间拉锯，经济转型面临考验。回顾中国这一年的重大事件，梳理政治、经济与社会的关键变化。" data-title="2026中国年终回顾：高层反腐、习特会晤、经济与就业" data-date="12-29 19:13" data-source="BBC">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-29 19:13</span>
-          <span class="news-item-title">2026中国年终回顾：高层反腐、习特会晤、经济与就业</span>
-        </a>
   </div>
 </div>
 
@@ -506,4 +518,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-30 16:45（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-30 23:25（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
