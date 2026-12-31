@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">27,240.85</span>
-      <span class="ticker-change down">▼ -1.14%</span>
+      <span class="ticker-price ticker-down">27,207.76</span>
+      <span class="ticker-change down">▼ -1.26%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-31 23:37:11（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2027-01-01 04:03:25（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6663</span>
+      <span class="ticker-price ticker-up">6.6689</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 23:37:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 04:03:05（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,577.21 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +50.81 (+1.44%)</span>
+      <span class="ticker-price ticker-up">$3,576.94 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change up">▲ +50.54 (+1.43%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 23:37:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 04:03:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$89.91 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +5.59 (+6.63%)</span>
+      <span class="ticker-price ticker-up">$90.17 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +5.85 (+6.93%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 23:37:19（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 03:59:59（非实时）</div>
   </div>
 </div>
 
@@ -437,7 +437,7 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">13 条精选资讯</span>
+      <span class="news-category-count">6 条精选资讯</span>
     </div>
         <a class="news-item" href="https://www.ithome.com/1/050/666.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 31 日消息，针对网传裁员消息，小鹏汇天方面向每日经济新闻回应称，目前公司基于研发和适航进程进行跨平台、跨产品线的内部资源优化配置，并优先在公司内部进行人才流动，网传“大规模裁员”说法不属实，公司研发、适航等核心业务持续投入，主线持续推进。此前有报道称，截至 2026 年底，小鹏汇天 X3 项目飞行体 X3-F 未能取得中国民航局型号合格证（TC），量产工厂仅保持低速运行。小鹏汇天方面对此表示，公司已于今年 1 月按照民航局要求完成取证的实质性验证工作，包括民航局审定试飞，接下来将积极配合民航主管部门完成后续取证工作。IT之家注：小鹏汇天（全称广东汇天航空航天科技有限公司，前身为 2013 年创立的东莞市汇天科技有限公司）是小鹏汽车生态下的低空出行与飞行汽车企业，总部位于" data-title="小鹏汇天：网传“大规模裁员”说法不属实" data-date="12-31 23:14" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -463,59 +463,17 @@ title: 股票财经
           <span class="news-item-date">12-31 22:36</span>
           <span class="news-item-title">南非兰特汇率跌破18关口 创2021年以来最大年度跌幅</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="Reports that President Trump is considering a resumption of attacks have jolted oil traders." data-title="Oil Prices Jump on Prospect of U.S. Strikes on Iran" data-date="12-31 21:28" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">12-31 21:28</span>
-          <span class="news-item-title">Oil Prices Jump on Prospect of U.S. Strikes on Iran</span>
-        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-31/10758184.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社雅加达12月31日电 (记者 李志全)东南亚最大经济体印度尼西亚经济连续多个季度保持5%以上增长。统计部门称，该国经济增长呈现加速态势。" data-title="印尼经济增长提速　多季度保持5%以上增长" data-date="12-31 20:34" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
           <span class="news-item-date">12-31 20:34</span>
           <span class="news-item-title">印尼经济增长提速　多季度保持5%以上增长</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/050/409.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 31 日消息，禾赛科技今日宣布，公司第 500 万台激光雷达正式量产下线并交付客户。禾赛成为全球首个累计交付突破 500 万台的激光雷达企业，再次刷新行业纪录。据介绍，禾赛科技自建高自动化产线核心工序自动化率达 100%，每 8 秒下线一台激光雷达，禾赛激光雷达交付量已连续 9 年实现翻倍式增长。IT之家获悉，目前禾赛已获来自 45 家主机厂超过 190 个车型的量产定点；ETX 超千线激光雷达已获 7 家车企量产定点，合计订单量超 100 万台。相关阅读：《禾赛科技 2026 财年第三季度归母净利润 8079 万元，同比增长 13.7%》" data-title="禾赛：激光雷达累计交付破 500 万台刷新行业纪录，每 8 秒下线一台" data-date="12-31 16:40" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-31 16:40</span>
-          <span class="news-item-title">禾赛：激光雷达累计交付破 500 万台刷新行业纪录，每 8 秒下线一台</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/050/398.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 31 日消息，据中国汽车工业协会整理的海关总署数据显示，据中国汽车工业协会整理的海关总署数据显示，2026 年 11 月，汽车整车出口 118.6 万辆，环比增长 7.1%，同比增长 45%；出口金额达 210.8 亿美元（IT之家注：现汇率约合 1,407.17 亿元人民币），环比增长 7%，同比增长 52%。2026 年 1-11 月，汽车整车出口 1092.1 万辆，同比增长 49%；出口金额达 1,906.1 亿美元（现汇率约合 1.27 万亿元人民币），同比增长 52.1%。11 月，汽车整车进口 2.4 万辆，环比增长 5.4%，同比下降 43.8%；进口金额 11.5 亿美元（现汇率约合 76.77 亿元人民币），环比下降 6.2%，同比下降 40.1%。2" data-title="中国汽车工业协会：2026 年 1-11 月汽车整车出口 1092.1 万辆，同比增长 49%" data-date="12-31 16:11" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-31 16:11</span>
-          <span class="news-item-title">中国汽车工业协会：2026 年 1-11 月汽车整车出口 1092.1 万辆，同比增长 49%</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-31/10757963.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网银川12月31日电(记者 于晶)12月31日，“开局起步‘十五五’建设美丽新宁夏”自治区级专项规划解读系列新闻发布会(第十场)在银川举行。宁夏回族自治区文化和旅游厅厅长马洪海在会上表示，随着旅游需求持续升级，“十五五”期间宁夏将坚持以文塑旅、以旅彰文，重点做好“山、酒、沙、河”四篇文章，做强“贺兰山麓”文旅品牌，依托数字技术培育沉浸式文旅新供给，推动旅游从休闲观光转向体验学习型生活方式。" data-title="宁夏“十五五”深耕文旅 写好“山、酒、沙、河”四篇文章" data-date="12-31 15:36" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-31 15:36</span>
-          <span class="news-item-title">宁夏“十五五”深耕文旅 写好“山、酒、沙、河”四篇文章</span>
-        </a>
         <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cx4gg2dnn8e2o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="这项措施是华盛顿数十年来在汽车产业采取的最重大行动之一。" data-title="特朗普签署法律禁止中国电动车进口美国15年" data-date="12-31 15:27" data-source="BBC">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
           <span class="news-item-date">12-31 15:27</span>
           <span class="news-item-title">特朗普签署法律禁止中国电动车进口美国15年</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-31/10757915.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网约翰内斯堡12月31日电 (记者 孙翔)回望2026年，南非经历了一场政治、安全与外交多重交织的“压力测试”，“彩虹之国”正站在检验治理能力与提升经济韧性的十字路口。" data-title="南非2026：政坛“悬峙”、治安承压与国际角力" data-date="12-31 15:20" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-31 15:20</span>
-          <span class="news-item-title">南非2026：政坛“悬峙”、治安承压与国际角力</span>
-        </a>
-        <a class="news-item" href="https://www.theverge.com/news/1063637/death-bets-prediction-market-law" target="_blank" rel="noopener" data-cat="caijing" data-summary="周二晚间，白宫宣布，总统已签署一项新法案，扩大了对商品期货交易委员会（CFTC）注册的预测市场（如Kalshi和Polymarket）可提供合约的禁令范围。CFTC曾" data-title="Trump signs ban on prediction market gambling involving war and death" data-date="12-31 02:25" data-source="The Verge">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">12-31 02:25</span>
-          <span class="news-item-title">Trump signs ban on prediction market gambling involving war and death</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/050/063.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 31 日消息，据工信微报，今年前 11 个月我国移动互联网流量达 4187 亿 GB，同比增长 16.7%；11 月当月户均移动互联网接入流量 25.09GB，同比增长 14%。前 11 个月，通信业整体运行平稳。电信业务总量平稳增长，新型基础设施建设有序推进，5G、千兆、物联网等用户规模持续扩大，移动互联网接入流量较快增长。前 11 个月，电信业务收入累计完成 1.57 万亿元，同比下降 2.8%。按照上年不变价计算的电信业务总量同比增长 7.1%。▲ 电信业务收入和电信业务总量累计增速IT之家从工信微报了解到，截至 11 月末，三家基础电信企业及中国广电的移动电话用户达到 18.53 亿户，比上年末净增 2658 万户。其中，5G 移动电话用户达到 13.3 亿户，比" data-title="4187 亿 GB！工信部披露我国今年前 11 个月移动互联网流量同比增长 16.7%" data-date="12-31 00:18" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-31 00:18</span>
-          <span class="news-item-title">4187 亿 GB！工信部披露我国今年前 11 个月移动互联网流量同比增长 16.7%</span>
         </a>
   </div>
 </div>
@@ -530,4 +488,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-31 23:36（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2027-01-01 04:01（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
