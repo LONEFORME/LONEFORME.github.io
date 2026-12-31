@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">27,555.18</span>
-      <span class="ticker-change up">▲ +0.00%</span>
+      <span class="ticker-price ticker-down">27,240.85</span>
+      <span class="ticker-change down">▼ -1.14%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-31 09:19:16（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-31 23:37:11（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6674</span>
+      <span class="ticker-price ticker-up">6.6663</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 22:17:32（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:37:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,584.41 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +58.01 (+1.65%)</span>
+      <span class="ticker-price ticker-up">$3,577.21 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change up">▲ +50.81 (+1.44%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 22:17:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:37:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$89.30 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +4.98 (+5.90%)</span>
+      <span class="ticker-price ticker-up">$89.91 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +5.59 (+6.63%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 22:17:43（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 23:37:19（非实时）</div>
   </div>
 </div>
 
@@ -437,8 +437,44 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">11 条精选资讯</span>
+      <span class="news-category-count">13 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/050/666.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 31 日消息，针对网传裁员消息，小鹏汇天方面向每日经济新闻回应称，目前公司基于研发和适航进程进行跨平台、跨产品线的内部资源优化配置，并优先在公司内部进行人才流动，网传“大规模裁员”说法不属实，公司研发、适航等核心业务持续投入，主线持续推进。此前有报道称，截至 2026 年底，小鹏汇天 X3 项目飞行体 X3-F 未能取得中国民航局型号合格证（TC），量产工厂仅保持低速运行。小鹏汇天方面对此表示，公司已于今年 1 月按照民航局要求完成取证的实质性验证工作，包括民航局审定试飞，接下来将积极配合民航主管部门完成后续取证工作。IT之家注：小鹏汇天（全称广东汇天航空航天科技有限公司，前身为 2013 年创立的东莞市汇天科技有限公司）是小鹏汽车生态下的低空出行与飞行汽车企业，总部位于" data-title="小鹏汇天：网传“大规模裁员”说法不属实" data-date="12-31 23:14" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-31 23:14</span>
+          <span class="news-item-title">小鹏汇天：网传“大规模裁员”说法不属实</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/050/664.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 31 日消息，据外媒 9to5Mac 于美国太平洋时间 12 月 31 日报道，继今年早些时候完成首轮赔付后，苹果 9,500 万美元（IT之家注：现汇率约合 6.34 亿元人民币） Siri 隐私和解案今天开始向符合条件的美国用户发放第二轮较小金额的和解金。报道称，如果美国用户在银行账户中看到来自“Lopez Voice Asst”的入账记录，即对应这笔针对 2025 年 Siri 隐私和解协议的二次打款。IT之家回顾事件背景了解到，2019 年的一项诉讼指控苹果对 Siri 交互进行了“非法且故意的录音”。苹果否认所有不当行为，但最终同意支付 9,500 万美元（现汇率约合 6.34 亿元人民币）达成和解，并表示此举是为了“避免进一步的诉讼，以便我们走出已在 2019" data-title="苹果 9500 万美元 Siri 隐私和解案启动第二轮赔付：每人普遍不足 10 美元" data-date="12-31 23:11" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-31 23:11</span>
+          <span class="news-item-title">苹果 9500 万美元 Siri 隐私和解案启动第二轮赔付：每人普遍不足 10 美元</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/050/662.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 31 日消息，中国人民银行上海市分行今日公布的行政处罚信息公示表显示，宝付支付（上海）有限公司因违规开立支付账户、未按规定开展特约商户监测两项违法行为，被罚没合计 2602.03 万元。根据行政处罚信息公示表（上海银罚字〔2026〕34 号、35 号），央行上海市分行对宝付支付予以警告、通报批评，没收违法所得 593.68 万元，并处罚款 2008.35 万元。同时，宝付支付风险管理部陈某祥因对违规开立支付账户违法行为负有直接责任，被罚款 25 万元。IT之家注意到，宝付支付的支付牌照续展申请此前已被央行中止审查。据新浪财经报道，央行 12 月 18 日公布的非银行支付机构《支付业务许可证》续展（换证）公示信息显示，因存在《中国人民银行行政许可实施办法》第二十四条规定的情" data-title="2602 万元罚单落地：“宝付支付”因违规开立支付账户等原因被罚没" data-date="12-31 22:42" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">12-31 22:42</span>
+          <span class="news-item-title">2602 万元罚单落地：“宝付支付”因违规开立支付账户等原因被罚没</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-31/10758253.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社约翰内斯堡12月31日电 (记者 孙翔)2026年最后一个交易日，南非兰特兑美元汇率首次跌破18关口，最低下探至18.0685，全年兑美元贬值约9%，创2021年以来最大年度跌幅。" data-title="南非兰特汇率跌破18关口 创2021年以来最大年度跌幅" data-date="12-31 22:36" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-31 22:36</span>
+          <span class="news-item-title">南非兰特汇率跌破18关口 创2021年以来最大年度跌幅</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="Reports that President Trump is considering a resumption of attacks have jolted oil traders." data-title="Oil Prices Jump on Prospect of U.S. Strikes on Iran" data-date="12-31 21:28" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">12-31 21:28</span>
+          <span class="news-item-title">Oil Prices Jump on Prospect of U.S. Strikes on Iran</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-31/10758184.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社雅加达12月31日电 (记者 李志全)东南亚最大经济体印度尼西亚经济连续多个季度保持5%以上增长。统计部门称，该国经济增长呈现加速态势。" data-title="印尼经济增长提速　多季度保持5%以上增长" data-date="12-31 20:34" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">12-31 20:34</span>
+          <span class="news-item-title">印尼经济增长提速　多季度保持5%以上增长</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/050/409.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 31 日消息，禾赛科技今日宣布，公司第 500 万台激光雷达正式量产下线并交付客户。禾赛成为全球首个累计交付突破 500 万台的激光雷达企业，再次刷新行业纪录。据介绍，禾赛科技自建高自动化产线核心工序自动化率达 100%，每 8 秒下线一台激光雷达，禾赛激光雷达交付量已连续 9 年实现翻倍式增长。IT之家获悉，目前禾赛已获来自 45 家主机厂超过 190 个车型的量产定点；ETX 超千线激光雷达已获 7 家车企量产定点，合计订单量超 100 万台。相关阅读：《禾赛科技 2026 财年第三季度归母净利润 8079 万元，同比增长 13.7%》" data-title="禾赛：激光雷达累计交付破 500 万台刷新行业纪录，每 8 秒下线一台" data-date="12-31 16:40" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -481,30 +517,6 @@ title: 股票财经
           <span class="news-item-date">12-31 00:18</span>
           <span class="news-item-title">4187 亿 GB！工信部披露我国今年前 11 个月移动互联网流量同比增长 16.7%</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-30/10757603.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网北京12月30日电 (记者 杜燕)从诗画展、镂绘展，到航天科普、名著沉浸阅读、黑胶分享……位于北京经济技术开发区(又称“北京亦庄”)的亦城书院30日正式开放，标志着北京经开区首个公共文化服务综合体投入使用。" data-title="北京亦庄首个公共文化服务综合体开放 京城东南书院尽显“产业气质”" data-date="12-30 23:04" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-30 23:04</span>
-          <span class="news-item-title">北京亦庄首个公共文化服务综合体开放 京城东南书院尽显“产业气质”</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2026/12-30/10757600.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新网昆明12月30日电 (时文枝)“近年来，我们通过把标准嵌入产业链、创新链，分类施策、精准发力，实现以高标准支撑全省产业高质量发展，服务全省发展大局。”云南省市场监督管理局党组书记、局长杨宇30日如是说。" data-title="云南推动标准融入产业链创新链 四类产业各有一把“标尺”" data-date="12-30 22:45" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-30 22:45</span>
-          <span class="news-item-title">云南推动标准融入产业链创新链 四类产业各有一把“标尺”</span>
-        </a>
-        <a class="news-item" href="https://www.qbitai.com/2026/12/520243.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="鸡蛋大小，5毫米精度，30米测距不衰减" data-title="这款空间相机抢先打入硅谷供应链，数据荒有解了！" data-date="12-30 21:32" data-source="量子位">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-techcrunch">🧠 量子位</span>
-          <span class="news-item-date">12-30 21:32</span>
-          <span class="news-item-title">这款空间相机抢先打入硅谷供应链，数据荒有解了！</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-30/10757508.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="随着人工智能(AI)产业发展、半导体需求预期升温，韩国股市权重股三星电子、SK海力士股价一度大幅上涨，产业预期拉动半导体板块走出一轮狂暴牛市，吸引了大量韩国本土投资者参与。但下半年来，随着全球科技股票遭遇抛售，投资者开始质疑AI行业巨额投资的回报能力，韩国股市也未能幸免。" data-title="谁架空了韩国股市" data-date="12-30 20:10" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-30 20:10</span>
-          <span class="news-item-title">谁架空了韩国股市</span>
-        </a>
   </div>
 </div>
 
@@ -518,4 +530,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2026-12-31 16:42（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2026-12-31 23:36（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
