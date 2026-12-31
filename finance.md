@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">27,207.76</span>
-      <span class="ticker-change down">▼ -1.26%</span>
+      <span class="ticker-price ticker-down">27,264.36</span>
+      <span class="ticker-change down">▼ -1.06%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2027-01-01 04:03:25（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 2027-01-01 05:18:51（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6689</span>
+      <span class="ticker-price ticker-up">6.6688</span>
       <span class="ticker-change up">▲ +0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 04:03:05（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 05:18:46（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,576.94 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +50.54 (+1.43%)</span>
+      <span class="ticker-price ticker-up">$3,575.15 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change up">▲ +48.75 (+1.38%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 04:03:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 05:18:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
