@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">3,610.97</span>
-      <span class="ticker-change up">▲ +0.76%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-31 15:35:58（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">10,497.77</span>
-      <span class="ticker-change up">▲ +1.68%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-31 15:00:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">2,227.20</span>
-      <span class="ticker-change up">▲ +1.45%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-31 15:00:03（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">1,238.45</span>
-      <span class="ticker-change up">▲ +1.69%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2026-12-31 15:35:40（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">3,528.55</span>
-      <span class="ticker-change up">▲ +0.09%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">27,264.36</span>
-      <span class="ticker-change down">▼ -1.06%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 2027-01-01 05:18:51（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6.6688</span>
-      <span class="ticker-change up">▲ +0 bp</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 05:18:46（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$3,575.15 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
-      <span class="ticker-change up">▲ +48.75 (+1.38%)</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 05:18:00（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">¥766.50 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
-      <span class="ticker-change up">▲ +0.89 (+0.12%)</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 15:29:58（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">22,773.48</span>
-      <span class="ticker-change up">▲ +0.22%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -170,8 +170,8 @@ title: 股票财经
       <span class="ticker-code">DJIA</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">46,247.29</span>
-      <span class="ticker-change up">▲ +0.65%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <div class="ticker-footer">
       <span>美股蓝筹风向标</span>
@@ -184,8 +184,8 @@ title: 股票财经
       <span class="ticker-code">FTSE</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">9,284.83</span>
-      <span class="ticker-change up">▲ +0.77%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <div class="ticker-footer">
       <span>欧洲市场开盘参照</span>
@@ -198,8 +198,8 @@ title: 股票财经
       <span class="ticker-code">N225</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">44,946.64</span>
-      <span class="ticker-change down">▼ -0.90%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <div class="ticker-footer">
       <span>亚太早盘情绪指标</span>
@@ -212,8 +212,8 @@ title: 股票财经
       <span class="ticker-code">SPX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">6,643.70</span>
-      <span class="ticker-change up">▲ +0.59%</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <div class="ticker-footer">
       <span>美股大盘核心基准</span>
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">$90.17 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
-      <span class="ticker-change up">▲ +5.85 (+6.93%)</span>
+      <span class="ticker-price ticker-up">—</span>
+      <span class="ticker-change up"> 暂无行情</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 03:59:59（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
   </div>
 </div>
 
