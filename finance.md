@@ -24,14 +24,14 @@ title: 股票财经
       <span class="ticker-code">000001.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">—</span>
-      <span class="ticker-change up"> 暂无行情</span>
+      <span class="ticker-price ticker-up">3,610.97</span>
+      <span class="ticker-change up">▲ +0.76%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000001" aria-label="查看上证指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>上海证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-31 16:19:58（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399001" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -39,14 +39,14 @@ title: 股票财经
       <span class="ticker-code">399001.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">—</span>
-      <span class="ticker-change up"> 暂无行情</span>
+      <span class="ticker-price ticker-up">10,497.77</span>
+      <span class="ticker-change up">▲ +1.68%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399001" aria-label="查看深证成指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>深圳证券市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-31 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sz399006" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -54,14 +54,14 @@ title: 股票财经
       <span class="ticker-code">399006.SZ</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">—</span>
-      <span class="ticker-change up"> 暂无行情</span>
+      <span class="ticker-price ticker-up">2,227.20</span>
+      <span class="ticker-change up">▲ +1.45%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sz399006" aria-label="查看创业板指 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>创业板市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-31 15:00:03（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="sh000688" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -69,14 +69,14 @@ title: 股票财经
       <span class="ticker-code">000688.SH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">—</span>
-      <span class="ticker-change up"> 暂无行情</span>
+      <span class="ticker-price ticker-up">1,238.45</span>
+      <span class="ticker-change up">▲ +1.69%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="sh000688" aria-label="查看科创50 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
       <span>科创板核心指数</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
+    <div class="ticker-quote-time">🕒 快照 2026-12-31 16:19:40（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSTECH" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -84,8 +84,8 @@ title: 股票财经
       <span class="ticker-code">HSTECH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">—</span>
-      <span class="ticker-change up"> 暂无行情</span>
+      <span class="ticker-price ticker-up">3,528.55</span>
+      <span class="ticker-change up">▲ +0.09%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSTECH" aria-label="查看恒生科技 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -99,13 +99,13 @@ title: 股票财经
       <span class="ticker-code">NDX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">—</span>
-      <span class="ticker-change up"> 暂无行情</span>
+      <span class="ticker-price ticker-down">27,264.36</span>
+      <span class="ticker-change down">▼ -1.06%</span>
     </div>
     <div class="ticker-footer">
       <span>纳斯达克市场</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
+    <div class="ticker-quote-time">🕒 快照 2027-01-01 06:30:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">—</span>
-      <span class="ticker-change up"> 暂无行情</span>
+      <span class="ticker-price ticker-down">6.6687</span>
+      <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
+    <div class="ticker-quote-time">🕒 快照 16:52:27（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -127,13 +127,13 @@ title: 股票财经
       <span class="ticker-code">XAU/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">—</span>
-      <span class="ticker-change up"> 暂无行情</span>
+      <span class="ticker-price ticker-up">$3,577.03 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/盎司</span></span>
+      <span class="ticker-change up">▲ +50.63 (+1.44%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 金衡盎司</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
+    <div class="ticker-quote-time">🕒 快照 05:57:00（非实时）</div>
   </div>
   <div class="ticker-card">
     <div class="ticker-header">
@@ -141,13 +141,13 @@ title: 股票财经
       <span class="ticker-code">Au(T+D)</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">—</span>
-      <span class="ticker-change up"> 暂无行情</span>
+      <span class="ticker-price ticker-up">¥766.50 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/克</span></span>
+      <span class="ticker-change up">▲ +0.89 (+0.12%)</span>
     </div>
     <div class="ticker-footer">
       <span>上海黄金交易所基准</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
+    <div class="ticker-quote-time">🕒 快照 15:29:45（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hkHSI" data-fmt="idx" data-unit="">
     <div class="ticker-header">
@@ -155,8 +155,8 @@ title: 股票财经
       <span class="ticker-code">HSI</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">—</span>
-      <span class="ticker-change up"> 暂无行情</span>
+      <span class="ticker-price ticker-up">22,773.48</span>
+      <span class="ticker-change up">▲ +0.22%</span>
     </div>
     <button type="button" class="ticker-select" data-symbol="hkHSI" aria-label="查看恒生指数 K 线" aria-pressed="false">查看 K 线 →</button>
     <div class="ticker-footer">
@@ -170,8 +170,8 @@ title: 股票财经
       <span class="ticker-code">DJIA</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">—</span>
-      <span class="ticker-change up"> 暂无行情</span>
+      <span class="ticker-price ticker-up">46,247.29</span>
+      <span class="ticker-change up">▲ +0.65%</span>
     </div>
     <div class="ticker-footer">
       <span>美股蓝筹风向标</span>
@@ -184,8 +184,8 @@ title: 股票财经
       <span class="ticker-code">FTSE</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">—</span>
-      <span class="ticker-change up"> 暂无行情</span>
+      <span class="ticker-price ticker-up">9,284.83</span>
+      <span class="ticker-change up">▲ +0.77%</span>
     </div>
     <div class="ticker-footer">
       <span>欧洲市场开盘参照</span>
@@ -198,8 +198,8 @@ title: 股票财经
       <span class="ticker-code">N225</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">—</span>
-      <span class="ticker-change up"> 暂无行情</span>
+      <span class="ticker-price ticker-down">44,946.64</span>
+      <span class="ticker-change down">▼ -0.90%</span>
     </div>
     <div class="ticker-footer">
       <span>亚太早盘情绪指标</span>
@@ -212,8 +212,8 @@ title: 股票财经
       <span class="ticker-code">SPX</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">—</span>
-      <span class="ticker-change up"> 暂无行情</span>
+      <span class="ticker-price ticker-up">6,643.70</span>
+      <span class="ticker-change up">▲ +0.59%</span>
     </div>
     <div class="ticker-footer">
       <span>美股大盘核心基准</span>
@@ -226,13 +226,13 @@ title: 股票财经
       <span class="ticker-code">OIL/USD</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-up">—</span>
-      <span class="ticker-change up"> 暂无行情</span>
+      <span class="ticker-price ticker-up">$90.17 <span style="font-size:12px;font-weight:normal;color:var(--color-muted);">/桶</span></span>
+      <span class="ticker-change up">▲ +5.85 (+6.93%)</span>
     </div>
     <div class="ticker-footer">
       <span>美元 / 桶</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 · 源时间未提供</div>
+    <div class="ticker-quote-time">🕒 快照 03:59:59（非实时）</div>
   </div>
 </div>
 
@@ -437,8 +437,50 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">6 条精选资讯</span>
+      <span class="news-category-count">12 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/050/779.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 1 月 1 日消息，2027 年 1 月 1 日，蔚来乐道品牌推出油转电新政策：2027 年 1 月 1 日至 1 月 31 日，油转电用户购买乐道全系车型，单车可享 1 万元现金补贴。根据购车条件，还可叠加国家至高 2 万元补贴，同时，选择 BaaS 租电方案购车还可立减 86,000 元，购置税再省 3,805 元。此外，该活动还提供了 1 年免费换电权益、0 首付起 5 年免 2 年利息金融政策等福利。其中，国补部分按 2027 年汽车以旧换新政策执行：报废旧车并购买新能源乘用车，按新车售价 12% 补贴、上限 2 万元；置换更新按车价 8% 补贴、上限 1.5 万元；直接新购新能源乘用车按车价 6% 补贴、上限 1.3 万元。IT之家查询获悉，蔚来今天午间公布了 2026" data-title="蔚来乐道推出油转电政策：现金补贴 1 万元，可叠加国补 2 万元" data-date="01-01 16:07" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">01-01 16:07</span>
+          <span class="news-item-title">蔚来乐道推出油转电政策：现金补贴 1 万元，可叠加国补 2 万元</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/050/777.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 1 月 1 日消息，12 月 31 日，格力电器 CMO 朱磊接受新京报贝壳财经记者采访时表示，对 2027 年而言，有没有国补，行业都是公平竞争。据官方公布信息，国家发展改革委、财政部 12 月 29 日印发《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897 号）。空调、冰箱、洗衣机、电视、电脑、热水器六类家电不再纳入全国统一补贴范围。对照 2026 年政策，上述六类家电按产品销售价格的 15% 补贴，每位消费者每类可补贴 1 件、每件不超过 1500 元。朱磊表示，国家政策对产业的鼓励和引导非常重要，在政策支持下，空调保有率进一步提高；随着消费升级，价格战是全行业共同面对的问题。▲ 格力电器 CMO 朱磊IT之家注意到，格力电器 1" data-title="空调退出 2027 年国补，格力 CMO 朱磊称有没有国补都是公平竞争" data-date="01-01 15:46" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">01-01 15:46</span>
+          <span class="news-item-title">空调退出 2027 年国补，格力 CMO 朱磊称有没有国补都是公平竞争</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="美国禁止中国汽车在美销售至2042年，称保护本土产业免于“灭绝级”威胁。北京批评保护主义，此举或加剧美中关系紧张？" data-title="美国为何禁止销售中国汽车？" data-date="01-01 14:00" data-source="BBC">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">01-01 14:00</span>
+          <span class="news-item-title">美国为何禁止销售中国汽车？</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cw8ddgv6dv07o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="公司领导人若发表不合言论可能会引发反弹，而要平息这些反弹则需耗费时日。" data-title="从 Gucci 到 Lululemon：老板失言如何损害企业生意？" data-date="01-01 12:18" data-source="BBC">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">01-01 12:18</span>
+          <span class="news-item-title">从 Gucci 到 Lululemon：老板失言如何损害企业生意？</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation." data-title="Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War" data-date="01-01 10:39" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">01-01 10:39</span>
+          <span class="news-item-title">Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border." data-title="Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones" data-date="01-01 08:21" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">01-01 08:21</span>
+          <span class="news-item-title">Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社华盛顿12月31日电 (记者 沙晗汀)美国住房金融机构房地美(Freddie Mac)当地时间12月31日公布数据显示，美国30年期固定抵押贷款平均利率升至7.25%，是自11月19日以来的最高值。该数据已经连续15周维持在7%以上。" data-title="美国30年期贷款利率升至7.25% 创6周来最高值" data-date="01-01 05:19" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">01-01 05:19</span>
+          <span class="news-item-title">美国30年期贷款利率升至7.25% 创6周来最高值</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/050/666.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 31 日消息，针对网传裁员消息，小鹏汇天方面向每日经济新闻回应称，目前公司基于研发和适航进程进行跨平台、跨产品线的内部资源优化配置，并优先在公司内部进行人才流动，网传“大规模裁员”说法不属实，公司研发、适航等核心业务持续投入，主线持续推进。此前有报道称，截至 2026 年底，小鹏汇天 X3 项目飞行体 X3-F 未能取得中国民航局型号合格证（TC），量产工厂仅保持低速运行。小鹏汇天方面对此表示，公司已于今年 1 月按照民航局要求完成取证的实质性验证工作，包括民航局审定试飞，接下来将积极配合民航主管部门完成后续取证工作。IT之家注：小鹏汇天（全称广东汇天航空航天科技有限公司，前身为 2013 年创立的东莞市汇天科技有限公司）是小鹏汽车生态下的低空出行与飞行汽车企业，总部位于" data-title="小鹏汇天：网传“大规模裁员”说法不属实" data-date="12-31 23:14" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -469,12 +511,6 @@ title: 股票财经
           <span class="news-item-date">12-31 20:34</span>
           <span class="news-item-title">印尼经济增长提速　多季度保持5%以上增长</span>
         </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cx4gg2dnn8e2o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="这项措施是华盛顿数十年来在汽车产业采取的最重大行动之一。" data-title="特朗普签署法律禁止中国电动车进口美国15年" data-date="12-31 15:27" data-source="BBC">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">12-31 15:27</span>
-          <span class="news-item-title">特朗普签署法律禁止中国电动车进口美国15年</span>
-        </a>
   </div>
 </div>
 
@@ -488,4 +524,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2027-01-01 04:01（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2027-01-01 16:58（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
