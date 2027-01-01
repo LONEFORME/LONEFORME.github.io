@@ -113,13 +113,13 @@ title: 股票财经
       <span class="ticker-code">USD/CNH</span>
     </div>
     <div class="ticker-body">
-      <span class="ticker-price ticker-down">6.6687</span>
+      <span class="ticker-price ticker-down">6.6675</span>
       <span class="ticker-change down">▼ -0 bp</span>
     </div>
     <div class="ticker-footer">
       <span>美元兑离岸人民币</span>
     </div>
-    <div class="ticker-quote-time">🕒 快照 16:52:27（非实时）</div>
+    <div class="ticker-quote-time">🕒 快照 20:17:42（非实时）</div>
   </div>
   <div class="ticker-card" data-tcode="hf_XAU" data-fmt="usd" data-unit="/盎司">
     <div class="ticker-header">
@@ -437,8 +437,20 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">12 条精选资讯</span>
+      <span class="news-category-count">9 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/050/843.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 1 月 1 日消息，奕境汽车品牌总经理曾清林 2026 年 12 月 31 日在其微博发文谈 L3 自动驾驶标准，称坚定支持 L3 相关国家标准和准入体系建设，当前阶段应把精力放在提升 L2 阶段辅助驾驶的能力与安全性上。▲ 奕境汽车品牌总经理曾清林据其微博内容，他认为 L3 标准让智驾能力的评价不再只依赖企业自己的讲述、一段视频或某个特定场景下的展示，而是回到统一、严格、可验证的安全标尺之下。曾清林称，他此前已把 L3 相关标准打印出来研读多遍，感受是该标准对自动驾驶技术水平和企业体系能力提出很高要求，考核的不再是某一项功能，而是研发、验证、运行与安全保障的一整套能力。他提到，目前行业智驾水平良莠不齐，有些连 L2 都没做好、做稳定。对于现售车型能否升级、OTA 需要经过什么程序" data-title="奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答" data-date="01-01 23:34" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">01-01 23:34</span>
+          <span class="news-item-title">奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/050/838.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 1 月 1 日消息，中核集团今日宣布，三门核电 6 号机组浇筑核岛第一罐混凝土（FCD），标志着三门核电三期工程建设全面铺开。该机组由中国核电投资控股，采用我国完全自主知识产权的三代核电“华龙一号”技术。据中核集团介绍，6 号机组是 2027 年我国首台开工建设的核电机组。中核集团称，“华龙一号”是该集团落实国家“双碳”战略的重要成果，已成为当前世界核电市场上具有竞争力的三代核电机型之一。据中核集团公布的数据，“华龙一号”每台机组年发电量超过 100 亿度，可满足中等发达国家 100 万人口的年度生产和生活用电需求。IT之家查询获悉，三门核电基地规划建设 6 台百万千瓦级压水堆核电机组。一期工程 1、2 号机组于 2018 年并网商运，累计安全发电量超 1500 亿千瓦时；二期工程" data-title="2027 年我国首台开工核电机组：三门核电 6 号机组浇筑核岛第一罐混凝土，采用华龙一号" data-date="01-01 22:48" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">01-01 22:48</span>
+          <span class="news-item-title">2027 年我国首台开工核电机组：三门核电 6 号机组浇筑核岛第一罐混凝土，采用华龙一号</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/050/779.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 1 月 1 日消息，2027 年 1 月 1 日，蔚来乐道品牌推出油转电新政策：2027 年 1 月 1 日至 1 月 31 日，油转电用户购买乐道全系车型，单车可享 1 万元现金补贴。根据购车条件，还可叠加国家至高 2 万元补贴，同时，选择 BaaS 租电方案购车还可立减 86,000 元，购置税再省 3,805 元。此外，该活动还提供了 1 年免费换电权益、0 首付起 5 年免 2 年利息金融政策等福利。其中，国补部分按 2027 年汽车以旧换新政策执行：报废旧车并购买新能源乘用车，按新车售价 12% 补贴、上限 2 万元；置换更新按车价 8% 补贴、上限 1.5 万元；直接新购新能源乘用车按车价 6% 补贴、上限 1.3 万元。IT之家查询获悉，蔚来今天午间公布了 2026" data-title="蔚来乐道推出油转电政策：现金补贴 1 万元，可叠加国补 2 万元" data-date="01-01 16:07" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -463,13 +475,13 @@ title: 股票财经
           <span class="news-item-date">01-01 12:18</span>
           <span class="news-item-title">从 Gucci 到 Lululemon：老板失言如何损害企业生意？</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation." data-title="Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War" data-date="01-01 10:39" data-source="纽约时报">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="这一举措引发了加拿大的强烈反弹，加剧了再次上演针锋相对、造成损害的升级局面的可能性。" data-title="Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War" data-date="01-01 10:39" data-source="纽约时报">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
           <span class="news-item-date">01-01 10:39</span>
           <span class="news-item-title">Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border." data-title="Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones" data-date="01-01 08:21" data-source="纽约时报">
+        <a class="news-item" href="https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="即使在特朗普总统采取行动之前，一些加拿大人就表示，仅仅是关税的威胁就在损害商业。有人表示，新的关税最终可能会导致边境两侧的汽车行业停滞不前。" data-title="Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones" data-date="01-01 08:21" data-source="纽约时报">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
           <span class="news-item-date">01-01 08:21</span>
@@ -480,36 +492,6 @@ title: 股票财经
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
           <span class="news-item-date">01-01 05:19</span>
           <span class="news-item-title">美国30年期贷款利率升至7.25% 创6周来最高值</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/050/666.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 31 日消息，针对网传裁员消息，小鹏汇天方面向每日经济新闻回应称，目前公司基于研发和适航进程进行跨平台、跨产品线的内部资源优化配置，并优先在公司内部进行人才流动，网传“大规模裁员”说法不属实，公司研发、适航等核心业务持续投入，主线持续推进。此前有报道称，截至 2026 年底，小鹏汇天 X3 项目飞行体 X3-F 未能取得中国民航局型号合格证（TC），量产工厂仅保持低速运行。小鹏汇天方面对此表示，公司已于今年 1 月按照民航局要求完成取证的实质性验证工作，包括民航局审定试飞，接下来将积极配合民航主管部门完成后续取证工作。IT之家注：小鹏汇天（全称广东汇天航空航天科技有限公司，前身为 2013 年创立的东莞市汇天科技有限公司）是小鹏汽车生态下的低空出行与飞行汽车企业，总部位于" data-title="小鹏汇天：网传“大规模裁员”说法不属实" data-date="12-31 23:14" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-31 23:14</span>
-          <span class="news-item-title">小鹏汇天：网传“大规模裁员”说法不属实</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/050/664.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 31 日消息，据外媒 9to5Mac 于美国太平洋时间 12 月 31 日报道，继今年早些时候完成首轮赔付后，苹果 9,500 万美元（IT之家注：现汇率约合 6.34 亿元人民币） Siri 隐私和解案今天开始向符合条件的美国用户发放第二轮较小金额的和解金。报道称，如果美国用户在银行账户中看到来自“Lopez Voice Asst”的入账记录，即对应这笔针对 2025 年 Siri 隐私和解协议的二次打款。IT之家回顾事件背景了解到，2019 年的一项诉讼指控苹果对 Siri 交互进行了“非法且故意的录音”。苹果否认所有不当行为，但最终同意支付 9,500 万美元（现汇率约合 6.34 亿元人民币）达成和解，并表示此举是为了“避免进一步的诉讼，以便我们走出已在 2019" data-title="苹果 9500 万美元 Siri 隐私和解案启动第二轮赔付：每人普遍不足 10 美元" data-date="12-31 23:11" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-31 23:11</span>
-          <span class="news-item-title">苹果 9500 万美元 Siri 隐私和解案启动第二轮赔付：每人普遍不足 10 美元</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/050/662.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 12 月 31 日消息，中国人民银行上海市分行今日公布的行政处罚信息公示表显示，宝付支付（上海）有限公司因违规开立支付账户、未按规定开展特约商户监测两项违法行为，被罚没合计 2602.03 万元。根据行政处罚信息公示表（上海银罚字〔2026〕34 号、35 号），央行上海市分行对宝付支付予以警告、通报批评，没收违法所得 593.68 万元，并处罚款 2008.35 万元。同时，宝付支付风险管理部陈某祥因对违规开立支付账户违法行为负有直接责任，被罚款 25 万元。IT之家注意到，宝付支付的支付牌照续展申请此前已被央行中止审查。据新浪财经报道，央行 12 月 18 日公布的非银行支付机构《支付业务许可证》续展（换证）公示信息显示，因存在《中国人民银行行政许可实施办法》第二十四条规定的情" data-title="2602 万元罚单落地：“宝付支付”因违规开立支付账户等原因被罚没" data-date="12-31 22:42" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">12-31 22:42</span>
-          <span class="news-item-title">2602 万元罚单落地：“宝付支付”因违规开立支付账户等原因被罚没</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-31/10758253.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社约翰内斯堡12月31日电 (记者 孙翔)2026年最后一个交易日，南非兰特兑美元汇率首次跌破18关口，最低下探至18.0685，全年兑美元贬值约9%，创2021年以来最大年度跌幅。" data-title="南非兰特汇率跌破18关口 创2021年以来最大年度跌幅" data-date="12-31 22:36" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-31 22:36</span>
-          <span class="news-item-title">南非兰特汇率跌破18关口 创2021年以来最大年度跌幅</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2026/12-31/10758184.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社雅加达12月31日电 (记者 李志全)东南亚最大经济体印度尼西亚经济连续多个季度保持5%以上增长。统计部门称，该国经济增长呈现加速态势。" data-title="印尼经济增长提速　多季度保持5%以上增长" data-date="12-31 20:34" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">12-31 20:34</span>
-          <span class="news-item-title">印尼经济增长提速　多季度保持5%以上增长</span>
         </a>
   </div>
 </div>
@@ -524,4 +506,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2027-01-01 16:58（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2027-01-01 23:57（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
