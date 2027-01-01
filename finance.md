@@ -437,7 +437,7 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">9 条精选资讯</span>
+      <span class="news-category-count">4 条精选资讯</span>
     </div>
         <a class="news-item" href="https://www.ithome.com/1/050/843.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 1 月 1 日消息，奕境汽车品牌总经理曾清林 2026 年 12 月 31 日在其微博发文谈 L3 自动驾驶标准，称坚定支持 L3 相关国家标准和准入体系建设，当前阶段应把精力放在提升 L2 阶段辅助驾驶的能力与安全性上。▲ 奕境汽车品牌总经理曾清林据其微博内容，他认为 L3 标准让智驾能力的评价不再只依赖企业自己的讲述、一段视频或某个特定场景下的展示，而是回到统一、严格、可验证的安全标尺之下。曾清林称，他此前已把 L3 相关标准打印出来研读多遍，感受是该标准对自动驾驶技术水平和企业体系能力提出很高要求，考核的不再是某一项功能，而是研发、验证、运行与安全保障的一整套能力。他提到，目前行业智驾水平良莠不齐，有些连 L2 都没做好、做稳定。对于现售车型能否升级、OTA 需要经过什么程序" data-title="奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答" data-date="01-01 23:34" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
@@ -451,18 +451,6 @@ title: 股票财经
           <span class="news-item-date">01-01 22:48</span>
           <span class="news-item-title">2027 年我国首台开工核电机组：三门核电 6 号机组浇筑核岛第一罐混凝土，采用华龙一号</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/050/779.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 1 月 1 日消息，2027 年 1 月 1 日，蔚来乐道品牌推出油转电新政策：2027 年 1 月 1 日至 1 月 31 日，油转电用户购买乐道全系车型，单车可享 1 万元现金补贴。根据购车条件，还可叠加国家至高 2 万元补贴，同时，选择 BaaS 租电方案购车还可立减 86,000 元，购置税再省 3,805 元。此外，该活动还提供了 1 年免费换电权益、0 首付起 5 年免 2 年利息金融政策等福利。其中，国补部分按 2027 年汽车以旧换新政策执行：报废旧车并购买新能源乘用车，按新车售价 12% 补贴、上限 2 万元；置换更新按车价 8% 补贴、上限 1.5 万元；直接新购新能源乘用车按车价 6% 补贴、上限 1.3 万元。IT之家查询获悉，蔚来今天午间公布了 2026" data-title="蔚来乐道推出油转电政策：现金补贴 1 万元，可叠加国补 2 万元" data-date="01-01 16:07" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">01-01 16:07</span>
-          <span class="news-item-title">蔚来乐道推出油转电政策：现金补贴 1 万元，可叠加国补 2 万元</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/050/777.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 1 月 1 日消息，12 月 31 日，格力电器 CMO 朱磊接受新京报贝壳财经记者采访时表示，对 2027 年而言，有没有国补，行业都是公平竞争。据官方公布信息，国家发展改革委、财政部 12 月 29 日印发《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897 号）。空调、冰箱、洗衣机、电视、电脑、热水器六类家电不再纳入全国统一补贴范围。对照 2026 年政策，上述六类家电按产品销售价格的 15% 补贴，每位消费者每类可补贴 1 件、每件不超过 1500 元。朱磊表示，国家政策对产业的鼓励和引导非常重要，在政策支持下，空调保有率进一步提高；随着消费升级，价格战是全行业共同面对的问题。▲ 格力电器 CMO 朱磊IT之家注意到，格力电器 1" data-title="空调退出 2027 年国补，格力 CMO 朱磊称有没有国补都是公平竞争" data-date="01-01 15:46" data-source="IT之家">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">01-01 15:46</span>
-          <span class="news-item-title">空调退出 2027 年国补，格力 CMO 朱磊称有没有国补都是公平竞争</span>
-        </a>
         <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="美国禁止中国汽车在美销售至2042年，称保护本土产业免于“灭绝级”威胁。北京批评保护主义，此举或加剧美中关系紧张？" data-title="美国为何禁止销售中国汽车？" data-date="01-01 14:00" data-source="BBC">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
@@ -474,24 +462,6 @@ title: 股票财经
           <span class="source-badge source-bbc">🇬🇧 BBC</span>
           <span class="news-item-date">01-01 12:18</span>
           <span class="news-item-title">从 Gucci 到 Lululemon：老板失言如何损害企业生意？</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="这一举措引发了加拿大的强烈反弹，加剧了再次上演针锋相对、造成损害的升级局面的可能性。" data-title="Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War" data-date="01-01 10:39" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">01-01 10:39</span>
-          <span class="news-item-title">Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="即使在特朗普总统采取行动之前，一些加拿大人就表示，仅仅是关税的威胁就在损害商业。有人表示，新的关税最终可能会导致边境两侧的汽车行业停滞不前。" data-title="Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones" data-date="01-01 08:21" data-source="纽约时报">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">01-01 08:21</span>
-          <span class="news-item-title">Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="中新社华盛顿12月31日电 (记者 沙晗汀)美国住房金融机构房地美(Freddie Mac)当地时间12月31日公布数据显示，美国30年期固定抵押贷款平均利率升至7.25%，是自11月19日以来的最高值。该数据已经连续15周维持在7%以上。" data-title="美国30年期贷款利率升至7.25% 创6周来最高值" data-date="01-01 05:19" data-source="中国新闻网">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">01-01 05:19</span>
-          <span class="news-item-title">美国30年期贷款利率升至7.25% 创6周来最高值</span>
         </a>
   </div>
 </div>
@@ -506,4 +476,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2027-01-01 23:57（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2027-01-02 04:11（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
