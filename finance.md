@@ -437,8 +437,26 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">4 条精选资讯</span>
+      <span class="news-category-count">5 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2027/01-02/10758986.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="据美国方面2日消息，美国军方通知航运公司，在美以对伊朗重启军事打击后，已暂停为寻求穿越霍尔木兹海峡的船只提供安全支持。" data-title="美军暂停在霍尔木兹海峡提供护航" data-date="01-02 16:31" data-source="中国新闻网">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">01-02 16:31</span>
+          <span class="news-item-title">美军暂停在霍尔木兹海峡提供护航</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/050/962.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 1 月 2 日消息，当地时间 2025 年 12 月 28 日，据《华尔街日报》报道，为了不被时代淘汰，俄亥俄州立大学校长拉维 · 贝拉姆孔达决定加码推广 AI。尽管承认把 AI 引入大学课堂存在诸多隐患，贝拉姆孔达仍认为高校应该主动拥抱 AI。“学生们确实成了小白鼠，可把他们当小白鼠的不是我，而是这个时代。我们不能等上四年，盼着一切尘埃落定后能有什么灵丹妙药。根本就没有这样的灵丹妙药，到那时一切都晚了。”在贝拉姆孔达看来，大学的职责是帮助毕业生找到工作并在职场取得成功。学校所在的哥伦布市正迎来 AI 驱动的制造业发展热潮，当地企业迫切希望招揽具备 AI 技能的大学毕业生。据IT之家了解，贝拉姆孔达于 2025 年出任俄亥俄州立大学教务长，随后花了四个月时间制定 AI 推广计划，希" data-title="美国俄亥俄州立大学大力加码 AI，校长坦言学生是时代的“小白鼠”" data-date="01-02 15:44" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">01-02 15:44</span>
+          <span class="news-item-title">美国俄亥俄州立大学大力加码 AI，校长坦言学生是时代的“小白鼠”</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html" target="_blank" rel="noopener" data-cat="caijing" data-summary="白宫决定提高对加拿大汽车的关税，而许多加拿大人表示，他们宁愿坚持立场，也不愿屈服于胁迫。" data-title="Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada" data-date="01-02 05:28" data-source="纽约时报">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+          <span class="news-item-date">01-02 05:28</span>
+          <span class="news-item-title">Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada</span>
+        </a>
         <a class="news-item" href="https://www.ithome.com/1/050/843.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 1 月 1 日消息，奕境汽车品牌总经理曾清林 2026 年 12 月 31 日在其微博发文谈 L3 自动驾驶标准，称坚定支持 L3 相关国家标准和准入体系建设，当前阶段应把精力放在提升 L2 阶段辅助驾驶的能力与安全性上。▲ 奕境汽车品牌总经理曾清林据其微博内容，他认为 L3 标准让智驾能力的评价不再只依赖企业自己的讲述、一段视频或某个特定场景下的展示，而是回到统一、严格、可验证的安全标尺之下。曾清林称，他此前已把 L3 相关标准打印出来研读多遍，感受是该标准对自动驾驶技术水平和企业体系能力提出很高要求，考核的不再是某一项功能，而是研发、验证、运行与安全保障的一整套能力。他提到，目前行业智驾水平良莠不齐，有些连 L2 都没做好、做稳定。对于现售车型能否升级、OTA 需要经过什么程序" data-title="奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答" data-date="01-01 23:34" data-source="IT之家">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
@@ -450,18 +468,6 @@ title: 股票财经
           <span class="source-badge source-cn">🇨🇳 IT之家</span>
           <span class="news-item-date">01-01 22:48</span>
           <span class="news-item-title">2027 年我国首台开工核电机组：三门核电 6 号机组浇筑核岛第一罐混凝土，采用华龙一号</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="美国禁止中国汽车在美销售至2042年，称保护本土产业免于“灭绝级”威胁。北京批评保护主义，此举或加剧美中关系紧张？" data-title="美国为何禁止销售中国汽车？" data-date="01-01 14:00" data-source="BBC">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">01-01 14:00</span>
-          <span class="news-item-title">美国为何禁止销售中国汽车？</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/cw8ddgv6dv07o/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="caijing" data-summary="公司领导人若发表不合言论可能会引发反弹，而要平息这些反弹则需耗费时日。" data-title="从 Gucci 到 Lululemon：老板失言如何损害企业生意？" data-date="01-01 12:18" data-source="BBC">
-          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">01-01 12:18</span>
-          <span class="news-item-title">从 Gucci 到 Lululemon：老板失言如何损害企业生意？</span>
         </a>
   </div>
 </div>
@@ -476,4 +482,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2027-01-02 04:11（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2027-01-02 16:37（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>

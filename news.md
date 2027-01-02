@@ -11,7 +11,7 @@ title: 热点新闻
     </div>
     <div class="news-date-tag">
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-      <span>2027-01-02 04:11 抓取更新</span>
+      <span>2027-01-02 16:37 抓取更新</span>
     </div>
   </div>
   <div class="news-search-bar">
@@ -23,7 +23,7 @@ title: 热点新闻
     <div class="news-channel-bar">
       <button class="channel-btn active" onclick="filterNewsChannel('all', this)">
         <span>🌟 全部动态</span>
-        <span class="channel-count">54</span>
+        <span class="channel-count">59</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('shizheng', this)">
         <span>🏛️ 时政与国际</span>
@@ -31,11 +31,11 @@ title: 热点新闻
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('keji', this)">
         <span>🤖 AI模型 & 芯片算力</span>
-        <span class="channel-count">11</span>
+        <span class="channel-count">14</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('zuqiu', this)">
         <span>⚽ 英超与足球风云</span>
-        <span class="channel-count">13</span>
+        <span class="channel-count">15</span>
       </button>
       <button class="channel-btn" onclick="filterNewsChannel('zonghe', this)">
         <span>📰 综合与社会</span>
@@ -53,47 +53,46 @@ title: 热点新闻
   </div>
 </div>
 <div class="news-overview-bar">
-  <div class="ov-item"><span class="ov-num">54</span><span class="ov-label">今日动态</span></div>
+  <div class="ov-item"><span class="ov-num">59</span><span class="ov-label">今日动态</span></div>
   <div class="ov-item"><span class="ov-num">8</span><span class="ov-label">独立信源</span></div>
   <div class="ov-item"><span class="ov-num">4</span><span class="ov-label">覆盖频道</span></div>
-  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×14 · 天空体育×12</span><span class="ov-label">TOP 信源</span></div>
+  <div class="ov-item"><span class="ov-num" style="font-size:13px;line-height:1.5">中国新闻网×21 · 天空体育×15</span><span class="ov-label">TOP 信源</span></div>
   <div class="ov-note">按来源聚合 · 最近 24 小时精选</div>
 </div>
 <div class="news-hero">
   <div class="news-hero-badge">🔥 今日头条焦点</div>
-  <a class="hero-featured-card" href="https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="内森·约翰逊（Nathan Johnson）是近几十年来的首位民主党州议员，他表示不会强制执行课堂上的“十诫”规定，并将反对对堕胎旅行的限制。" data-title="Texas Attorney General Nathan Johnson Takes Aim at GOP Policies" data-date="01-02 02:15" data-source="纽约时报">
+  <a class="hero-featured-card" href="https://www.chinanews.com.cn/gj/2027/01-02/10758981.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网1月2日电 据美国《纽约时报》2日报道，两名匿名官员称，美国驻沙特大使馆当地时间2日遭到袭击。报道指出，目前尚不清楚此次袭击是由伊朗实施，还是由也门胡塞武装实施。" data-title="突发：美国驻沙特大使馆、美国驻伊拉克大使馆遭袭" data-date="01-02 16:24" data-source="中国新闻网">
     <div class="hero-featured-body">
       <div class="hero-featured-meta">
         <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-        <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-        <span class="hero-featured-date">🕒 01-02 02:15</span>
+        <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+        <span class="hero-featured-date">🕒 01-02 16:24</span>
       </div>
-      <h2 class="hero-featured-title">德克萨斯州总检察长内森·约翰逊瞄准共和党政策</h2>
-      <div class="hero-featured-title-en">Texas Attorney General Nathan Johnson Takes Aim at GOP Policies</div>
+      <h2 class="hero-featured-title">突发：美国驻沙特大使馆、美国驻伊拉克大使馆遭袭</h2>
     </div>
     <span class="hero-featured-arrow">→</span>
   </a>
   <div class="hero-sub-grid">
-    <a class="hero-sub-card" href="https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192" target="_blank" rel="noopener" data-cat="keji" data-summary="据报道，AMD 的 Adrenalin 26.12.1 驱动程序允许 RDNA 5 上有 12 个着色器引擎，这足以让下一代 GPU 理论上拥有 192 个计算单元。" data-title="AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192" data-date="01-02 03:10" data-source="Tom's Hardware">
+    <a class="hero-sub-card" href="https://www.ithome.com/1/050/968.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 1 月 2 日消息，马斯克于当地时间 1 月 1 日宣布，Grok 5 Beta 的测试规模正从 1000 人扩大至 1 万人，团队每天都会多次修复 Bug，本周晚些时候还将为大家带来更好的游戏画面和音效。与此同时，首批开发者及测试用户的体验反馈也陆续出炉。Epic Games 创始人兼 CEO 蒂姆 · 斯威尼（Tim Sweeney）今日在 X 平台上分享了自己的使用感受，马斯克随后转发了这条帖文。斯威尼表示，Grok 5 比谷歌 Gemini 4 Neon 速度略快，而可靠性则高出不少，同样擅长简明扼要地解释高层次推理过程，而非罗列大量事实和公式。就目前的体验而言，其智能水平与 Opus 5.6 和 Astra 6.3 相当，速度却约为后两者的 3 倍之高。在 3D 编程盲测" data-title="Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠" data-date="01-02 16:27" data-source="IT之家">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
-        <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
+        <span class="source-badge source-cn">🇨🇳 IT之家</span>
       </div>
-      <p class="hero-sub-title">AMD 的下一代 RDNA 5 GPU 的计算单元数量可能是旗舰级 RX 9070 XT 的 3 倍——据报道，最新的 Adrenalin 驱动程序留出了最多 192 个计算单元的空间</p>
+      <p class="hero-sub-title">Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠</p>
     </a>
-    <a class="hero-sub-card" href="https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Man Utd latest: Would you sell Amad to AC Milan? Have your say!" data-title="Man Utd latest: Would you sell Amad to AC Milan? Have your say!" data-date="01-02 04:00" data-source="天空体育">
+    <a class="hero-sub-card" href="https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="周五不敌利兹联，让埃弗顿遭遇九连败，球迷纷纷发泄怒火——主教练大卫·莫耶斯能否扭转乾坤？" data-title="Moyes &#39;knows Everton DNA&#39; - but can he stop their slump?" data-date="01-02 07:51" data-source="BBC">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-        <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+        <span class="source-badge source-bbc">🇬🇧 BBC</span>
       </div>
-      <p class="hero-sub-title">曼联最新消息：您会把阿马德卖给AC米兰吗？发表您的看法！</p>
+      <p class="hero-sub-title">莫耶斯“了解埃弗顿的基因”，但他能阻止球队的颓势吗？</p>
     </a>
-    <a class="hero-sub-card" href="https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="周五，新年伊始，数百项新法律在全国范围内生效。以下是一些需要了解的法律。" data-title="Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1" data-date="01-02 02:46" data-source="纽约时报">
+    <a class="hero-sub-card" href="https://www.ithome.com/1/050/967.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 1 月 2 日消息，1 月 1 日 7 时 35 分，由国家广播电视总局指导，中国广电牵头建设运营的中国流媒体电视平台暨产品“新视界”，在北京、上海、江苏、浙江、广东、重庆、四川、新疆、河北 9 个省（自治区、直辖市）的有线电视网络正式上线。试点地区有线电视智能双向终端用户通过机顶盒首页“新视界”入口即可收看，无需额外付费。观看体验方面，“新视界”延续了传统电视开机即看、轻松换台的收视习惯，同时融入流媒体灵活自主的观看方式。部分频道支持看全集功能，观众可以根据自己的时间安排和观看习惯，自由掌握收视进度。IT之家附首批上线 24 路全国流媒体电视频道：北京台健康类“养生堂”频道河北台慢直播类“看燕赵”频道上海台“东方综艺”“山河文脉”“文博风华”“这就是中国”“动画天地”“美食与生活" data-title="中国广电“新视界”流媒体电视开播：京冀江浙沪等九省试点，24 路频道免费看" data-date="01-02 16:22" data-source="IT之家">
       <div class="hero-sub-meta">
         <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-        <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
+        <span class="source-badge source-cn">🇨🇳 IT之家</span>
       </div>
-      <p class="hero-sub-title">减肥药、宠物和摩托艇：美国新法律将于1月1日生效</p>
+      <p class="hero-sub-title">中国广电“新视界”流媒体电视开播：京冀江浙沪等九省试点，24 路频道免费看</p>
     </a>
   </div>
 </div>
@@ -104,121 +103,133 @@ title: 热点新闻
       <span class="news-category-title">时政要闻 & 国际动态</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="内森·约翰逊（Nathan Johnson）是近几十年来的首位民主党州议员，他表示不会强制执行课堂上的“十诫”规定，并将反对对堕胎旅行的限制。" data-title="Texas Attorney General Nathan Johnson Takes Aim at GOP Policies" data-date="01-02 02:15" data-source="纽约时报">
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2027/01-02/10758981.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网1月2日电 据美国《纽约时报》2日报道，两名匿名官员称，美国驻沙特大使馆当地时间2日遭到袭击。报道指出，目前尚不清楚此次袭击是由伊朗实施，还是由也门胡塞武装实施。" data-title="突发：美国驻沙特大使馆、美国驻伊拉克大使馆遭袭" data-date="01-02 16:24" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">01-02 16:24</span>
+          <span class="news-item-title">突发：美国驻沙特大使馆、美国驻伊拉克大使馆遭袭</span>
+          <span class="news-value-point">💡 中新网1月2日电 据美国《纽约时报》2日报道，两名匿名官员称，美国驻沙特大使馆当地时间2日遭到袭击</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2027/01-02/10758974.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网1月2日电 综合外媒2日报道，美国总统特朗普称，此次针对伊朗的军事行动火力是“史诗怒火”的两倍。以色列国防军(IDF)还称，以色列对伊朗发动了新一轮袭击，打击了“数百个”军事目标。" data-title="特朗普：此次军事行动火力是“史诗怒火”的两倍 以军：打击“数百个”军事目标" data-date="01-02 15:59" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">01-02 15:59</span>
+          <span class="news-item-title">特朗普：此次军事行动火力是“史诗怒火”的两倍 以军：打击“数百个”军事目标</span>
+          <span class="news-value-point">💡 中新网1月2日电 综合外媒2日报道，美国总统特朗普称，此次针对伊朗的军事行动火力是“史诗怒火”的两倍</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2027/01-02/10758925.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社华盛顿1月1日电 在美国对伊朗发动新一轮军事打击后，美国国会民主党人接连发声，批评特朗普政府此举“鲁莽且代价高昂”，并表示将推进立法以结束伊朗战事。" data-title="美国会民主党人：对伊军事行动“鲁莽且代价高昂”" data-date="01-02 15:06" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">01-02 15:06</span>
+          <span class="news-item-title">美国会民主党人：对伊军事行动“鲁莽且代价高昂”</span>
+          <span class="news-value-point">💡 中新社华盛顿1月1日电 在美国对伊朗发动新一轮军事打击后，美国国会民主党人接连发声，批评特朗普政府此举“鲁莽且代价高昂”，并表示将推进立法以结束…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2027/01-02/10758916.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社华盛顿1月1日电 美军中央司令部1月1日发布消息称，在重启对伊军事打击的最初一小时内，美军向伊朗一座岛屿投下一枚有着“炸弹之母”之称的GBU-43大型空爆炸弹。" data-title="美军向伊朗一座岛屿投下一枚“炸弹之母”" data-date="01-02 15:05" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">01-02 15:05</span>
+          <span class="news-item-title">美军向伊朗一座岛屿投下一枚“炸弹之母”</span>
+          <span class="news-value-point">💡 中新社华盛顿1月1日电 美军中央司令部1月1日发布消息称，在重启对伊军事打击的最初一小时内，美军向伊朗一座岛屿投下一枚有着“炸弹之母”之称的GB…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2027/01-02/10758943.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="新华社北京1月2日电 1月2日，国家主席习近平同乌兹别克斯坦总统米尔济约耶夫互致贺电，庆祝两国建交35周年。" data-title="习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电" data-date="01-02 14:46" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">01-02 14:46</span>
+          <span class="news-item-title">习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电</span>
+          <span class="news-value-point">💡 新华社北京1月2日电 1月2日，国家主席习近平同乌兹别克斯坦总统米尔济约耶夫互致贺电，庆祝两国建交35周年</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2027/01-02/10758939.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="新华社快讯：习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电。" data-title="习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电" data-date="01-02 14:46" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">01-02 14:46</span>
+          <span class="news-item-title">习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电</span>
+          <span class="news-value-point">💡 新华社快讯：习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2027/01-02/10758944.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="伊朗总统佩泽希齐扬2日就美国和以色列对伊朗发动袭击发表声明说，伊朗将对侵略者予以有力回击，伊朗人民的意志不可战胜。" data-title="伊朗总统称将对侵略者予以有力回击" data-date="01-02 14:42" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">01-02 14:42</span>
+          <span class="news-item-title">伊朗总统称将对侵略者予以有力回击</span>
+          <span class="news-value-point">💡 伊朗总统佩泽希齐扬2日就美国和以色列对伊朗发动袭击发表声明说，伊朗将对侵略者予以有力回击，伊朗人民的意志不可战胜</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2027/01-02/10758942.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="据美国有线电视新闻网2日报道，该台分析人士过去数周与美国总统特朗普进行交流后认为，特朗普视重启伊朗战事为“最后一击”，之后特朗普将宣布胜利并撤军回国。" data-title="分析人士称特朗普视重启伊朗战事为“最后一击”" data-date="01-02 14:19" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">01-02 14:19</span>
+          <span class="news-item-title">分析人士称特朗普视重启伊朗战事为“最后一击”</span>
+          <span class="news-value-point">💡 据美国有线电视新闻网2日报道，该台分析人士过去数周与美国总统特朗普进行交流后认为，特朗普视重启伊朗战事为“最后一击”，之后特朗普将宣布胜利并撤军…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gj/2027/01-02/10758936.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="伊朗方面2日消息称，伊朗伊斯兰革命卫队海军表示，即刻起，将直接打击违规油轮及其装载点。" data-title="伊朗称将直接打击违规油轮及装载点" data-date="01-02 13:50" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">01-02 13:50</span>
+          <span class="news-item-title">伊朗称将直接打击违规油轮及装载点</span>
+          <span class="news-value-point">💡 伊朗方面2日消息称，伊朗伊斯兰革命卫队海军表示，即刻起，将直接打击违规油轮及其装载点</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2027/01-02/10758909.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网成都1月2日电 题：郭弘扬：见证台湾青年在川创业之变" data-title="郭弘扬：见证台湾青年在川创业之变" data-date="01-02 13:38" data-source="中国新闻网">
+          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">01-02 13:38</span>
+          <span class="news-item-title">郭弘扬：见证台湾青年在川创业之变</span>
+          <span class="news-value-point">💡 中新网成都1月2日电 题：郭弘扬：见证台湾青年在川创业之变</span>
+        </a>
+        <a class="news-item" href="https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="特朗普总统将国家带回了与伊朗的战争，但没有解释这一轮行动将如何实现前几轮轰炸未能实现的目标。" data-title="Massive Strikes in Iran and Trump’s Unclear End Game" data-date="01-02 13:03" data-source="纽约时报">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">01-02 02:15</span>
-          <span class="news-item-title">德克萨斯州总检察长内森·约翰逊瞄准共和党政策</span>
-          <span class="news-item-title-en">Texas Attorney General Nathan Johnson Takes Aim at GOP Policies</span>
-          <span class="news-value-point">💡 内森·约翰逊（Nathan Johnson）是近几十年来的首位民主党州议员，他表示不会强制执行课堂上的“十诫”规定，并将反对对堕胎旅行的限制</span>
+          <span class="news-item-date">01-02 13:03</span>
+          <span class="news-item-title">伊朗的大规模罢工和特朗普不明朗的最终目标</span>
+          <span class="news-item-title-en">Massive Strikes in Iran and Trump’s Unclear End Game</span>
+          <span class="news-value-point">💡 特朗普总统将国家带回了与伊朗的战争，但没有解释这一轮行动将如何实现前几轮轰炸未能实现的目标</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="2024年，俄亥俄州的谢罗德·布朗（Sherrod Brown）在铺天盖地的广告攻势下失去了参议院席位，这些广告抨击他支持跨性别者权利。2026年，他找到了新的方法。" data-title="How One Democrat Overcame Attacks on Transgender Issues" data-date="01-02 00:33" data-source="纽约时报">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">01-02 00:33</span>
-          <span class="news-item-title">一位民主党人如何应对跨性别问题方面的攻击</span>
-          <span class="news-item-title-en">How One Democrat Overcame Attacks on Transgender Issues</span>
-          <span class="news-value-point">💡 2024年，俄亥俄州的谢罗德·布朗（Sherrod Brown）在铺天盖地的广告攻势下失去了参议院席位，这些广告抨击他支持跨性别者权利</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2027/01-01/10758788.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="据美国方面1月1日消息，美国总统特朗普2026年12月31日晚在佛罗里达州海湖庄园表示，美方在古巴问题上不排除任何选项，包括向古巴派遣地面部队。" data-title="特朗普称在古巴问题上不排除任何选项 包括派遣地面部队" data-date="01-01 23:32" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2027/01-02/10758903.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网1月2日电 题：从习近平新年贺词里，世界读懂汉字的“人”" data-title="习言道｜从习近平新年贺词里，世界读懂汉字的“人”" data-date="01-02 12:52" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">01-01 23:32</span>
-          <span class="news-item-title">特朗普称在古巴问题上不排除任何选项 包括派遣地面部队</span>
-          <span class="news-value-point">💡 据美国方面1月1日消息，美国总统特朗普2026年12月31日晚在佛罗里达州海湖庄园表示，美方在古巴问题上不排除任何选项，包括向古巴派遣地面部队</span>
+          <span class="news-item-date">01-02 12:52</span>
+          <span class="news-item-title">习言道｜从习近平新年贺词里，世界读懂汉字的“人”</span>
+          <span class="news-value-point">💡 中新网1月2日电 题：从习近平新年贺词里，世界读懂汉字的“人”</span>
         </a>
-        <a class="news-item" href="https://www.ithome.com/1/050/836.htm" target="_blank" rel="noopener" data-cat="shizheng" data-summary="IT之家 1 月 1 日消息，据央视新闻 1 月 1 日报道，退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作的通知》。《通知》确定，自 2027 年 1 月 1 日起，正式启用军人家属证。据官方介绍，军人家属证以电子证件形式制发，是证明军人家属身份的有效凭证。符合条件的军人家属可根据需要自愿申领，并持证依法享受国家、军队和社会提供的各类优待保障。申领范围按《中华人民共和国军人地位和权益保障法》界定。解放军和武警部队现役军官（含警官）、军士（含警士）、义务兵、军队院校生长军官学员、军士学员，以及改革期间现役干部转改文职人员的家属可以申领，家属包括配偶、父母（扶养人）、未成年子女、不能独立生活的成年子女。目前持证人可享受 4 方面优待：军" data-title="全国统一军人家属证今日启用：电子证件形式制发，线上即可申领" data-date="01-01 22:30" data-source="IT之家">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">01-01 22:30</span>
-          <span class="news-item-title">全国统一军人家属证今日启用：电子证件形式制发，线上即可申领</span>
-          <span class="news-value-point">💡 IT之家 1 月 1 日消息，据央视新闻 1 月 1 日报道，退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2027/01-01/10758786.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网1月1日电 题：习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年" data-title="习言道丨习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年" data-date="01-01 22:27" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2027/01-02/10758891.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="过去一个多世纪，在中国共产党领导下，中国取得了举世瞩目的发展成就，为国际社会深入了解中国的发展历程及其政党制度和治理模式提供了契机。要理解中国共产党何以引领中国乘风破浪，走向现代化、国家富强和民族复兴，一个重要切入点是观察其如何加强自身建设。" data-title="中国共产党在奋斗中保持前行的活力（国际论坛）" data-date="01-02 12:36" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">01-01 22:27</span>
-          <span class="news-item-title">习言道丨习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年</span>
-          <span class="news-value-point">💡 中新网1月1日电 题：习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年</span>
+          <span class="news-item-date">01-02 12:36</span>
+          <span class="news-item-title">中国共产党在奋斗中保持前行的活力（国际论坛）</span>
+          <span class="news-value-point">💡 过去一个多世纪，在中国共产党领导下，中国取得了举世瞩目的发展成就，为国际社会深入了解中国的发展历程及其政党制度和治理模式提供了契机</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2027/01-01/10758756.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中国国际电视台(CGTN)开播10周年之际，习近平总书记致信祝贺，向电视台全体同志和支持中国国际传播事业的外国专家、友人致以问候，并对加强国际传播能力建设提出殷切期望。总书记的贺信在中央广播电视总台广大干部职工和外国专家、友人中引发热烈反响。" data-title="加强国际传播能力建设 为深化文明交流互鉴 推动构建人类命运共同体作出新贡献——习近平总书记致信祝贺中国国际电视台开播10周年引发热烈反响" data-date="01-01 21:59" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2027/01-02/10758890.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="时序流转，岁华新至。世界各地的人们迎来2027年。" data-title="国际锐评丨勇毅前行的中国 为2027年的世界注入更多确定性" data-date="01-02 12:35" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">01-01 21:59</span>
-          <span class="news-item-title">加强国际传播能力建设 为深化文明交流互鉴 推动构建人类命运共同体作出新贡献——习近平总书记致信祝贺中国国际电视台开播10周年引发热烈反响</span>
-          <span class="news-value-point">💡 中国国际电视台(CGTN)开播10周年之际，习近平总书记致信祝贺，向电视台全体同志和支持中国国际传播事业的外国专家、友人致以问候，并对加强国际传…</span>
+          <span class="news-item-date">01-02 12:35</span>
+          <span class="news-item-title">国际锐评丨勇毅前行的中国 为2027年的世界注入更多确定性</span>
+          <span class="news-value-point">💡 时序流转，岁华新至</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2027/01-01/10758746.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="让我们循着习近平总书记的足迹，回顾2026年“十五五”开局起步的精彩画卷，团结一心、拼搏进取，带着热爱和期许，一起奔赴2027。" data-title="足迹·2026" data-date="01-01 21:59" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2027/01-02/10758885.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="制作：陈泉伊 王宇峰 岳小乔 贾雪 余秋雨" data-title="一图知政｜新年贺词里提到哪些事" data-date="01-02 12:35" data-source="中国新闻网">
           <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">01-01 21:59</span>
-          <span class="news-item-title">足迹·2026</span>
-          <span class="news-value-point">💡 让我们循着习近平总书记的足迹，回顾2026年“十五五”开局起步的精彩画卷，团结一心、拼搏进取，带着热爱和期许，一起奔赴2027</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2027/01-01/10758745.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="时代滚滚向前，正是砥砺实干、勇毅担当，让一个个关键时刻化为镌刻征程的历史坐标。" data-title="2026年，习近平总书记带领我们开局起步" data-date="01-01 21:56" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">01-01 21:56</span>
-          <span class="news-item-title">2026年，习近平总书记带领我们开局起步</span>
-          <span class="news-value-point">💡 时代滚滚向前，正是砥砺实干、勇毅担当，让一个个关键时刻化为镌刻征程的历史坐标</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2027/01-01/10758753.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="去探索，去打破" data-title="纪录片《同心而行｜青春与梦想》" data-date="01-01 21:45" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">01-01 21:45</span>
-          <span class="news-item-title">纪录片《同心而行｜青春与梦想》</span>
-          <span class="news-value-point">💡 去探索，去打破</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="shizheng" data-summary="赖清德元旦新年谈话在国际社会高度关注台海情势、中国人民解放军建军百年，以及香港移交30周年的背景下登场。" data-title="赖清德称“和平不能只靠一纸协定” 元旦演说能看到些什么" data-date="01-01 21:44" data-source="BBC">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">01-01 21:44</span>
-          <span class="news-item-title">赖清德称“和平不能只靠一纸协定” 元旦演说能看到些什么</span>
-          <span class="news-value-point">💡 赖清德元旦新年谈话在国际社会高度关注台海情势、中国人民解放军建军百年，以及香港移交30周年的背景下登场</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2027/01-01/10758773.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="新华社贵阳12月31日电 题：集市“摆摊”听民声 合力化解心头难" data-title="五中全会精神在基层丨集市“摆摊”听民声　合力化解心头难" data-date="01-01 21:29" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">01-01 21:29</span>
-          <span class="news-item-title">五中全会精神在基层丨集市“摆摊”听民声　合力化解心头难</span>
-          <span class="news-value-point">💡 新华社贵阳12月31日电 题：集市“摆摊”听民声 合力化解心头难</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gn/2027/01-01/10758739.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网北京1月1日电 (记者 孙自法)中国科学院工程热物理研究所1月1日发布讣告：中国科学院院士、卓越的工程热物理学家、中国科学院工程热物理研究所研究员徐建中因病医治无效，于当天清晨在北京逝世，享年86岁。" data-title="中国卓越工程热物理学家徐建中院士逝世" data-date="01-01 21:01" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">01-01 21:01</span>
-          <span class="news-item-title">中国卓越工程热物理学家徐建中院士逝世</span>
-          <span class="news-value-point">💡 中新网北京1月1日电 (记者 孙自法)中国科学院工程热物理研究所1月1日发布讣告：中国科学院院士、卓越的工程热物理学家、中国科学院工程热物理研究…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2027/01-01/10758730.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新社加德满都1月1日电 (记者 崔楠)尼泊尔旅游委员会1月1日公布的数据显示，2026年，尼泊尔共接待国际游客约122.83万人次，同比增长6%，创历史新高。其中，中国游客同比增长约38.5%。" data-title="尼泊尔2026年入境游客量创新高 中国游客增近四成" data-date="01-01 20:46" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">01-01 20:46</span>
-          <span class="news-item-title">尼泊尔2026年入境游客量创新高 中国游客增近四成</span>
-          <span class="news-value-point">💡 中新社加德满都1月1日电 (记者 崔楠)尼泊尔旅游委员会1月1日公布的数据显示，2026年，尼泊尔共接待国际游客约122.83万人次，同比增长6…</span>
-        </a>
-        <a class="news-item" href="https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html" target="_blank" rel="noopener" data-cat="shizheng" data-summary="共和党议员正处于一个进退两难的境地，他们被充满活力的民主党人和一位提议削减开支、同时又威胁要否决的总统夹在中间。" data-title="A New Dilemma for Republicans in Congress: Cooperate or Capitulate" data-date="01-01 18:01" data-source="纽约时报">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">01-01 18:01</span>
-          <span class="news-item-title">国会共和党人面临的新困境：合作还是屈服</span>
-          <span class="news-item-title-en">A New Dilemma for Republicans in Congress: Cooperate or Capitulate</span>
-          <span class="news-value-point">💡 共和党议员正处于一个进退两难的境地，他们被充满活力的民主党人和一位提议削减开支、同时又威胁要否决的总统夹在中间</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/gj/2027/01-01/10758400.shtml" target="_blank" rel="noopener" data-cat="shizheng" data-summary="中新网1月1日电 据美国全国广播公司(NBC)报道，当地时间2026年12月31日，美国总统特朗普对该媒体表示，其政府正努力帮助滞留在古巴的美国公民离开该国。" data-title="特朗普：正努力帮助滞留在古巴的美国公民离开" data-date="01-01 12:17" data-source="中国新闻网">
-          <span class="news-cat-tag cat-shizheng">🏛️ 时政要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">01-01 12:17</span>
-          <span class="news-item-title">特朗普：正努力帮助滞留在古巴的美国公民离开</span>
-          <span class="news-value-point">💡 中新网1月1日电 据美国全国广播公司(NBC)报道，当地时间2026年12月31日，美国总统特朗普对该媒体表示，其政府正努力帮助滞留在古巴的美国…</span>
+          <span class="news-item-date">01-02 12:35</span>
+          <span class="news-item-title">一图知政｜新年贺词里提到哪些事</span>
+          <span class="news-value-point">💡 制作：陈泉伊 王宇峰 岳小乔 贾雪 余秋雨</span>
         </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
       <span class="category-flag">🤖</span>
       <span class="news-category-title">前沿 AI 模型 & 半导体芯片算力 (模型革新 · 芯片巨头动态)</span>
-      <span class="news-category-count">11 条</span>
+      <span class="news-category-count">14 条</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/050/968.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 1 月 2 日消息，马斯克于当地时间 1 月 1 日宣布，Grok 5 Beta 的测试规模正从 1000 人扩大至 1 万人，团队每天都会多次修复 Bug，本周晚些时候还将为大家带来更好的游戏画面和音效。与此同时，首批开发者及测试用户的体验反馈也陆续出炉。Epic Games 创始人兼 CEO 蒂姆 · 斯威尼（Tim Sweeney）今日在 X 平台上分享了自己的使用感受，马斯克随后转发了这条帖文。斯威尼表示，Grok 5 比谷歌 Gemini 4 Neon 速度略快，而可靠性则高出不少，同样擅长简明扼要地解释高层次推理过程，而非罗列大量事实和公式。就目前的体验而言，其智能水平与 Opus 5.6 和 Astra 6.3 相当，速度却约为后两者的 3 倍之高。在 3D 编程盲测" data-title="Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠" data-date="01-02 16:27" data-source="IT之家">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">01-02 16:27</span>
+          <span class="news-item-title">Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠</span>
+          <span class="news-value-point">💡 IT之家 1 月 2 日消息，马斯克于当地时间 1 月 1 日宣布，Grok 5 Beta 的测试规模正从 1000 人扩大至 1 万人，团队每…</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/050/961.htm" target="_blank" rel="noopener" data-cat="keji" data-summary="IT之家 1 月 2 日消息，据《金融时报》当地时间 2026 年 12 月 28 日报道，OpenAI 正在冲刺 2027 年上半年的 IPO 计划，但部分投资人已私下讨论更换首席执行官萨姆 · 奥尔特曼（Sam Altman）的可能性，联合创始人兼总裁格雷格 · 布罗克曼（Greg Brockman）被视为最有可能的接班人。一位风险投资人向《金融时报》表示：“萨姆不受信任。如果公司想要重建信任，就需要一张新面孔。”另一位与 OpenAI 管理层关系密切的投资人则认为，公司现阶段需要创始人亲自担当重任。与此同时，OpenAI 的亏损仍在扩大。The Information 在 2026 年 11 月曾报道，2026 年第三季度营收环比增长近 50%，达到 100 亿美元（IT之家注：现汇率" data-title="OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼" data-date="01-02 15:38" data-source="IT之家">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">01-02 15:38</span>
+          <span class="news-item-title">OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼</span>
+          <span class="news-value-point">💡 IT之家 1 月 2 日消息，据《金融时报》当地时间 2026 年 12 月 28 日报道，OpenAI 正在冲刺 2027 年上半年的 IPO…</span>
+        </a>
         <a class="news-item" href="https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192" target="_blank" rel="noopener" data-cat="keji" data-summary="据报道，AMD 的 Adrenalin 26.12.1 驱动程序允许 RDNA 5 上有 12 个着色器引擎，这足以让下一代 GPU 理论上拥有 192 个计算单元。" data-title="AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192" data-date="01-02 03:10" data-source="Tom's Hardware">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
@@ -289,6 +300,13 @@ title: 热点新闻
           <span class="news-item-title-en">Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid</span>
           <span class="news-value-point">💡 根据Epoch AI的市场份额估算，到2026年中期，谷歌的TPU将占据超过四分之一的AI计算能力，成为英伟达市场主导地位的主要竞争对手</span>
         </a>
+        <a class="news-item" href="https://www.qbitai.com/2027/01/520632.html" target="_blank" rel="noopener" data-cat="keji" data-summary="全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型" data-title="爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力" data-date="01-01 22:33" data-source="量子位">
+          <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
+          <span class="source-badge source-techcrunch">🧠 量子位</span>
+          <span class="news-item-date">01-01 22:33</span>
+          <span class="news-item-title">爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力</span>
+          <span class="news-value-point">💡 全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gn/2027/01-01/10758748.shtml" target="_blank" rel="noopener" data-cat="keji" data-summary="“‘新新三样’擦亮中国名片”，在2027年新年贺词里，习近平总书记点赞以人工智能、机器人、创新药为代表的中国创新产业。" data-title="学习手记·聆听新年贺词｜“新新三样”擦亮中国名片" data-date="01-01 21:58" data-source="中国新闻网">
           <span class="news-cat-tag cat-keji">🤖 AI & 芯片前沿</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -309,8 +327,87 @@ title: 热点新闻
     <div class="news-category-header">
       <span class="category-flag">⚽</span>
       <span class="news-category-title">英超与足球风云 (赛况战术 · 转会焦点)</span>
-      <span class="news-category-count">13 条</span>
+      <span class="news-category-count">15 条</span>
     </div>
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="周五不敌利兹联，让埃弗顿遭遇九连败，球迷纷纷发泄怒火——主教练大卫·莫耶斯能否扭转乾坤？" data-title="Moyes &#39;knows Everton DNA&#39; - but can he stop their slump?" data-date="01-02 07:51" data-source="BBC">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">01-02 07:51</span>
+          <span class="news-item-title">莫耶斯“了解埃弗顿的基因”，但他能阻止球队的颓势吗？</span>
+          <span class="news-item-title-en">Moyes 'knows Everton DNA' - but can he stop their slump?</span>
+          <span class="news-value-point">💡 周五不敌利兹联，让埃弗顿遭遇九连败，球迷纷纷发泄怒火——主教练大卫·莫耶斯能否扭转乾坤</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/11661/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="我们的顶级投注顾问刘易斯·琼斯（又名Jones Knows）提供他对英超联赛的分析和投注见解。" data-title="PL Predictions: How will your team fare this weekend?" data-date="01-02 07:20" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">01-02 07:20</span>
+          <span class="news-item-title">PL预测：您的团队本周末的表现如何？</span>
+          <span class="news-item-title-en">PL Predictions: How will your team fare this weekend?</span>
+          <span class="news-value-point">💡 我们的顶级投注顾问刘易斯·琼斯（又名Jones Knows）提供他对英超联赛的分析和投注见解</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="阿森纳主教练米克尔·阿尔特塔表示，中场球员德克兰·赖斯是球队的“温度调节器”。" data-title="Key man Rice is Arsenal&#39;s &#39;thermostat&#39;, says Arteta" data-date="01-02 07:17" data-source="BBC">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">01-02 07:17</span>
+          <span class="news-item-title">阿尔特塔表示，关键球员赖斯是阿森纳的“温度调节器”</span>
+          <span class="news-item-title-en">Key man Rice is Arsenal's 'thermostat', says Arteta</span>
+          <span class="news-value-point">💡 阿森纳主教练米克尔·阿尔特塔表示，中场球员德克兰·赖斯是球队的“温度调节器”</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/darts/news/12040/13629252/luke-littler-reveals-doubts-over-premier-league-darts-2027-participation-after-reaching-world-championship-semi-finals" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="卢克·利特勒正在考虑效仿格温·普莱斯，退出今年的英超联赛。" data-title="Littler reveals doubts over Premier League Darts participation" data-date="01-02 07:11" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">01-02 07:11</span>
+          <span class="news-item-title">利特勒对参加英超飞镖赛表示疑虑</span>
+          <span class="news-item-title-en">Littler reveals doubts over Premier League Darts participation</span>
+          <span class="news-value-point">💡 卢克·利特勒正在考虑效仿格温·普莱斯，退出今年的英超联赛</span>
+        </a>
+        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="利兹联队前锋多米尼克·卡尔弗特-勒温表示，当他在2025年离开埃弗顿时，他的家人曾收到死亡威胁。" data-title="My family received death threats" data-date="01-02 07:00" data-source="BBC">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-bbc">🇬🇧 BBC</span>
+          <span class="news-item-date">01-02 07:00</span>
+          <span class="news-item-title">我的家人曾收到死亡威胁</span>
+          <span class="news-item-title-en">My family received death threats</span>
+          <span class="news-value-point">💡 利兹联队前锋多米尼克·卡尔弗特-勒温表示，当他在2025年离开埃弗顿时，他的家人曾收到死亡威胁</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/12040/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="据主教练米克尔·阿尔特塔透露，阿森纳前锋布卡约·萨卡有望在周六枪手对阵伊普斯维奇的比赛中伤愈复出。" data-title="Arteta: Saka closing in on Arsenal return against Ipswich" data-date="01-02 06:30" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">01-02 06:30</span>
+          <span class="news-item-title">阿尔特塔：萨卡即将回归阿森纳，对阵伊普斯维奇</span>
+          <span class="news-item-title-en">Arteta: Saka closing in on Arsenal return against Ipswich</span>
+          <span class="news-value-point">💡 据主教练米克尔·阿尔特塔透露，阿森纳前锋布卡约·萨卡有望在周六枪手对阵伊普斯维奇的比赛中伤愈复出</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/live-blog/11661/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Leeds latest: Champions League hopes &#39;a reality&#39; - but where will Leeds finish?" data-title="Leeds latest: Champions League hopes &#39;a reality&#39; - but where will Leeds finish?" data-date="01-02 06:30" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">01-02 06:30</span>
+          <span class="news-item-title">利兹联最新消息：欧冠希望“成真”——但利兹联将排名第几？</span>
+          <span class="news-item-title-en">Leeds latest: Champions League hopes 'a reality' - but where will Leeds finish?</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="利兹联前锋多米尼克·卡尔弗特-勒温表示，他在对阵前俱乐部埃弗顿时打进的进球“不仅仅是足球”，此前他透露，在离开太妃糖后，他曾收到死亡威胁，这给他带来了沉重的心理负担。" data-title="Calvert-Lewin: Scoring against Everton was about more than football" data-date="01-02 06:17" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">01-02 06:17</span>
+          <span class="news-item-title">卡尔弗特-勒温：攻破埃弗顿球门不仅仅是足球</span>
+          <span class="news-item-title-en">Calvert-Lewin: Scoring against Everton was about more than football</span>
+          <span class="news-value-point">💡 利兹联前锋多米尼克·卡尔弗特-勒温表示，他在对阵前俱乐部埃弗顿时打进的进球“不仅仅是足球”，此前他透露，在离开太妃糖后，他曾收到死亡威胁，这给他…</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/news/11661/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="利兹联前锋多米尼克·卡尔弗特-勒温表示，他在对阵前俱乐部埃弗顿时打进的进球“不仅仅是足球”，此前他透露，在离开太妃糖后，他曾收到死亡威胁，这给他带来了沉重的心理负担。" data-title="Calvert-Lewin: Scoring against Everton was about more than football" data-date="01-02 06:17" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">01-02 06:17</span>
+          <span class="news-item-title">卡尔弗特-勒温：攻破埃弗顿球门不仅仅是足球</span>
+          <span class="news-item-title-en">Calvert-Lewin: Scoring against Everton was about more than football</span>
+          <span class="news-value-point">💡 利兹联前锋多米尼克·卡尔弗特-勒温表示，他在对阵前俱乐部埃弗顿时打进的进球“不仅仅是足球”，此前他透露，在离开太妃糖后，他曾收到死亡威胁，这给他…</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/football/leeds-united-vs-everton/report/559629" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="多米尼克·卡尔弗特-勒温在对阵老东家的比赛中大放异彩，利兹联以 3-1 的比分轻松击败埃弗顿。在那场比赛中，乔丹·皮克福德的表现也说明了为什么他在英格兰队门将的排名中落后于队友詹姆斯·特拉福德。" data-title="Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford" data-date="01-02 06:00" data-source="天空体育">
+          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">01-02 06:00</span>
+          <span class="news-item-title">皮克福德表现糟糕，卡尔弗特-勒温大放异彩，利兹联击败埃弗顿</span>
+          <span class="news-item-title-en">Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford</span>
+          <span class="news-value-point">💡 多米尼克·卡尔弗特-勒温在对阵老东家的比赛中大放异彩，利兹联以 3-1 的比分轻松击败埃弗顿</span>
+        </a>
         <a class="news-item" href="https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Man Utd latest: Would you sell Amad to AC Milan? Have your say!" data-title="Man Utd latest: Would you sell Amad to AC Milan? Have your say!" data-date="01-02 04:00" data-source="天空体育">
           <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
@@ -346,66 +443,6 @@ title: 热点新闻
           <span class="news-item-title">利兹联对阵埃弗顿，早早取得领先！直播中！</span>
           <span class="news-item-title-en">Leeds go in front early on vs Everton LIVE!</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/football/live-blog/12040/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Hull latest: Tigers interested in Liverpool&#39;s Elliott" data-title="Hull latest: Tigers interested in Liverpool&#39;s Elliott" data-date="01-02 01:35" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">01-02 01:35</span>
-          <span class="news-item-title">赫尔城最新消息：老虎队对利物浦的埃利奥特感兴趣</span>
-          <span class="news-item-title-en">Hull latest: Tigers interested in Liverpool's Elliott</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/live-blog/11661/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Liverpool latest: Van Dijk injury update ahead of Coventry game" data-title="Liverpool latest: Van Dijk injury update ahead of Coventry game" data-date="01-02 01:17" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">01-02 01:17</span>
-          <span class="news-item-title">利物浦最新消息：范迪克在对阵考文垂的比赛前伤情更新</span>
-          <span class="news-item-title-en">Liverpool latest: Van Dijk injury update ahead of Coventry game</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/live-blog/11661/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Man City latest: Donnarumma aware we are &#39;not happy&#39; with errors, says Maresca" data-title="Man City latest: Donnarumma aware we are &#39;not happy&#39; with errors, says Maresca" data-date="01-02 00:44" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">01-02 00:44</span>
-          <span class="news-item-title">曼城最新消息：马雷斯卡表示，多纳鲁马知道我们对他的失误“不满意”</span>
-          <span class="news-item-title-en">Man City latest: Donnarumma aware we are 'not happy' with errors, says Maresca</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="曼联主帅毛里西奥·波切蒂诺赞扬了哈里·马奎尔和卢克·肖，但表示目前续约谈判并不是当务之急。" data-title="Now not the time for Shaw and Maguire contract talks" data-date="01-01 23:44" data-source="BBC">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">01-01 23:44</span>
-          <span class="news-item-title">现在不是与肖和马奎尔进行合同谈判的时候</span>
-          <span class="news-item-title-en">Now not the time for Shaw and Maguire contract talks</span>
-          <span class="news-value-point">💡 曼联主帅毛里西奥·波切蒂诺赞扬了哈里·马奎尔和卢克·肖，但表示目前续约谈判并不是当务之急</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="Villa latest: Emery hopeful club can continue progression in 2027" data-title="Villa latest: Emery hopeful club can continue progression in 2027" data-date="01-01 21:31" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">01-01 21:31</span>
-          <span class="news-item-title">阿斯顿维拉最新消息：埃梅里希望俱乐部能在 2027 年继续进步</span>
-          <span class="news-item-title-en">Villa latest: Emery hopeful club can continue progression in 2027</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="曼城主教练恩佐·马雷斯卡（Enzo Maresca）表示，他与埃弗顿主教练大卫·莫耶斯（David Moyes）谈到了接替俱乐部传奇人物的挑战，并承认“要比前任瓜迪奥拉（Pep Guardiola）做得更好非常困难”。" data-title="We discussed following legends - Maresca on Moyes chat" data-date="01-01 20:50" data-source="BBC">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">01-01 20:50</span>
-          <span class="news-item-title">我们讨论了以下传奇人物——马雷斯卡谈莫耶斯</span>
-          <span class="news-item-title-en">We discussed following legends - Maresca on Moyes chat</span>
-          <span class="news-value-point">💡 曼城主教练恩佐·马雷斯卡（Enzo Maresca）表示，他与埃弗顿主教练大卫·莫耶斯（David Moyes）谈到了接替俱乐部传奇人物的挑战，…</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/rugby-union/news/12040/13629058/england-to-host-ireland-france-and-italy-at-twickenhams-allianz-stadium-this-year-ahead-of-2027-rugby-world-cup" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="作为备战2027年澳大利亚男子橄榄球世界杯的一部分，英格兰队将于今年晚些时候在安联球场（Allianz Stadium）与爱尔兰、法国和意大利进行三场主场比赛。" data-title="England to host Ireland, France and Italy ahead of 2027 Rugby World Cup" data-date="01-01 18:50" data-source="天空体育">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">01-01 18:50</span>
-          <span class="news-item-title">英格兰将在2027年橄榄球世界杯前主场迎战爱尔兰、法国和意大利</span>
-          <span class="news-item-title-en">England to host Ireland, France and Italy ahead of 2027 Rugby World Cup</span>
-          <span class="news-value-point">💡 作为备战2027年澳大利亚男子橄榄球世界杯的一部分，英格兰队将于今年晚些时候在安联球场（Allianz Stadium）与爱尔兰、法国和意大利进…</span>
-        </a>
-        <a class="news-item" href="https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" data-cat="zuqiu" data-summary="BBC体育FPL专家霍莉·尚德（Holly Shand）分析了Fantasy英超联赛经理在第19轮比赛前所面临的一些最大难题。" data-title="Which striker is top priority? FPL gameweek 19 dilemmas" data-date="01-01 16:50" data-source="BBC">
-          <span class="news-cat-tag cat-zuqiu">⚽ 足球专栏</span>
-          <span class="source-badge source-bbc">🇬🇧 BBC</span>
-          <span class="news-item-date">01-01 16:50</span>
-          <span class="news-item-title">哪位前锋是首选？FPL第19轮困扰</span>
-          <span class="news-item-title-en">Which striker is top priority? FPL gameweek 19 dilemmas</span>
-          <span class="news-value-point">💡 BBC体育FPL专家霍莉·尚德（Holly Shand）分析了Fantasy英超联赛经理在第19轮比赛前所面临的一些最大难题</span>
-        </a>
   </div>
   <div class="news-category">
     <div class="news-category-header">
@@ -413,122 +450,118 @@ title: 热点新闻
       <span class="news-category-title">综合要闻 & 社会动态 (文化社会 · 环保教育 · 历史人文)</span>
       <span class="news-category-count">15 条</span>
     </div>
-        <a class="news-item" href="https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="周五，新年伊始，数百项新法律在全国范围内生效。以下是一些需要了解的法律。" data-title="Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1" data-date="01-02 02:46" data-source="纽约时报">
+        <a class="news-item" href="https://www.ithome.com/1/050/967.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 1 月 2 日消息，1 月 1 日 7 时 35 分，由国家广播电视总局指导，中国广电牵头建设运营的中国流媒体电视平台暨产品“新视界”，在北京、上海、江苏、浙江、广东、重庆、四川、新疆、河北 9 个省（自治区、直辖市）的有线电视网络正式上线。试点地区有线电视智能双向终端用户通过机顶盒首页“新视界”入口即可收看，无需额外付费。观看体验方面，“新视界”延续了传统电视开机即看、轻松换台的收视习惯，同时融入流媒体灵活自主的观看方式。部分频道支持看全集功能，观众可以根据自己的时间安排和观看习惯，自由掌握收视进度。IT之家附首批上线 24 路全国流媒体电视频道：北京台健康类“养生堂”频道河北台慢直播类“看燕赵”频道上海台“东方综艺”“山河文脉”“文博风华”“这就是中国”“动画天地”“美食与生活" data-title="中国广电“新视界”流媒体电视开播：京冀江浙沪等九省试点，24 路频道免费看" data-date="01-02 16:22" data-source="IT之家">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">01-02 02:46</span>
-          <span class="news-item-title">减肥药、宠物和摩托艇：美国新法律将于1月1日生效</span>
-          <span class="news-item-title-en">Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1</span>
-          <span class="news-value-point">💡 周五，新年伊始，数百项新法律在全国范围内生效</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">01-02 16:22</span>
+          <span class="news-item-title">中国广电“新视界”流媒体电视开播：京冀江浙沪等九省试点，24 路频道免费看</span>
+          <span class="news-value-point">💡 IT之家 1 月 2 日消息，1 月 1 日 7 时 35 分，由国家广播电视总局指导，中国广电牵头建设运营的中国流媒体电视平台暨产品“新视界”…</span>
         </a>
-        <a class="news-item" href="https://www.skysports.com/darts/live-blog/12040/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace" target="_blank" rel="noopener" data-cat="zonghe" data-summary="World Darts Championship: Humphries leads Gilding, Littler vs Cross to come LIVE!" data-title="World Darts Championship: Humphries leads Gilding, Littler vs Cross to come LIVE!" data-date="01-02 02:30" data-source="天空体育">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2027/01-02/10758973.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网温州1月2日电(周健 杨昕 潘道阳)一元复始，万象更新。2027年元旦，浙江温州洞头区半屏海峡上，一场属于勇敢者的“迎新之约”火热上演——130余名来自全国各地的冬泳爱好者纵身跃入凛冽海水，劈波斩浪、跨海迎新。据悉，这已是中国·洞头横渡半屏海峡冬泳邀请赛走过的第二十个年头。" data-title="“跨海迎新”二十载 浙江洞头以“赛事热”点燃“文旅热”" data-date="01-02 16:06" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">01-02 16:06</span>
+          <span class="news-item-title">“跨海迎新”二十载 浙江洞头以“赛事热”点燃“文旅热”</span>
+          <span class="news-value-point">💡 中新网温州1月2日电(周健 杨昕 潘道阳)一元复始，万象更新</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/050/965.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 1 月 2 日消息，vivo Y700 Pro 轻享版今日在京东等平台开启预约，将于 1 月 5 日 19:00 发布，新机提供丝绒黑、飞羽金两款配色以及 8GB+256GB 一个存储版本。商品页面暂未公布新机的规格信息，不过官网宣传页透露了部分信息。vivo Y700 Pro 轻享版后置双 5000 万像素镜头，搭载天玑 7400 满血版处理器，机身正面配备 1.5K 悦目护眼屏，支持 IP68+IP69 防水。1 月 5 日与这款新机一同发布的，还有 vivo Y700 Pro Max 手机。该机采用超耐摔微晶玻璃 + 航空铝金属中框；12300mAh 抗极寒蓝海电池，采用第二代半固态技术；寰宇增强通信 5.0，行业首创信号雷达图。关于 vivo Y700 Pro 系列手机的更" data-title="vivo Y700 Pro 轻享版上架预约：天玑 7400 满血版，1 月 5 日发布" data-date="01-02 16:04" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">01-02 16:04</span>
+          <span class="news-item-title">vivo Y700 Pro 轻享版上架预约：天玑 7400 满血版，1 月 5 日发布</span>
+          <span class="news-value-point">💡 IT之家 1 月 2 日消息，vivo Y700 Pro 轻享版今日在京东等平台开启预约，将于 1 月 5 日 19:00 发布，新机提供丝绒黑…</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/050/964.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 1 月 2 日消息，当地时间 1 月 1 日，据外媒 motor1 报道，通用汽车新近公布的一项专利申请显示，方向盘上的控制模块可以像积木一样拆装。这项专利名为《具有可互换功能的车辆方向盘》，为方向盘设计了多个接口，可供用户装入可拆卸的模块外壳、按键、操纵杆、旋钮甚至小型触摸屏。各个模块之间可以自由替换，能控制的也远不止车机。该专利申请于去年 12 月 24 日公布，现已通过审查，尚待正式授权。根据专利文件，除了调节音量、开关座椅加热外，方向盘上的模块能实现何种具体功能，取决于用户往接口里装了什么。音响、空调、巡航控制自不必说，甚至连转向、加速和刹车都能交给一个模块控制。模块与车辆之间也不一定要靠接线通信。除了通过实体针脚连接，通用还提供了 Wi-Fi、蓝牙、NFC 和红外线等多种" data-title="通用汽车新专利主打“我的方向盘我做主”：可更换模块让油门、刹车都能用手控制" data-date="01-02 16:04" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">01-02 16:04</span>
+          <span class="news-item-title">通用汽车新专利主打“我的方向盘我做主”：可更换模块让油门、刹车都能用手控制</span>
+          <span class="news-value-point">💡 IT之家 1 月 2 日消息，当地时间 1 月 1 日，据外媒 motor1 报道，通用汽车新近公布的一项专利申请显示，方向盘上的控制模块可以像…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2027/01-02/10758972.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网台州1月2日电(周健 张怡 缪安娜)元旦假期，位于浙江台州黄岩区高桥街道下浦郑村的喜洋洋萌宠亲子乐园正式开园，蹦床、滑梯、秋千、攀岩墙等游乐设施错落排布，孩子们的欢声笑语此起彼伏。" data-title="（乡村行·看振兴）多方联营激活沉睡资源 浙江黄岩乡村空间绽放新“钱景”" data-date="01-02 16:02" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">01-02 16:02</span>
+          <span class="news-item-title">（乡村行·看振兴）多方联营激活沉睡资源 浙江黄岩乡村空间绽放新“钱景”</span>
+          <span class="news-value-point">💡 中新网台州1月2日电(周健 张怡 缪安娜)元旦假期，位于浙江台州黄岩区高桥街道下浦郑村的喜洋洋萌宠亲子乐园正式开园，蹦床、滑梯、秋千、攀岩墙等游…</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2027/01-02/10758970.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网哈尔滨1月2日电 (记者 王琳)1月2日，天池·2027年黑龙江省茶艺师职业技能竞赛在哈尔滨开幕。来自全省各地的茶协、茶院、茶馆、茶企、各支持单位的代表，大赛裁判员、总决赛参赛选手以及观众齐聚现场，共赴一场茶香雅集。" data-title="2027年黑龙江省茶艺师职业技能竞赛在哈尔滨开幕" data-date="01-02 15:58" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">01-02 15:58</span>
+          <span class="news-item-title">2027年黑龙江省茶艺师职业技能竞赛在哈尔滨开幕</span>
+          <span class="news-value-point">💡 中新网哈尔滨1月2日电 (记者 王琳)1月2日，天池·2027年黑龙江省茶艺师职业技能竞赛在哈尔滨开幕</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/050/963.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 1 月 2 日消息，飞利浦 15.6 英寸便携显示器 16B1P3300A 现已开售，售价 549 元。这款便携显示器搭载了一块 15.6 英寸 IPS 硬屏面板，分辨率 1920×1080，刷新率 60Hz，对比度 1000:1，亮度 280nits，色域覆盖 45% NTSC，色深 8bit（6bit+FRC），采用全局 DC 调光。这款新品整机重量 0.89kg，最薄处约 6mm，采用一体式联动折叠底座，支持 0° 至 90° 任意角度悬停锁定，附赠专属收纳包。这款显示器内置双 1W 扬声器，配备双 Type-C 65W 接口、mini HDMI 接口与 3.5mm 音频接口，同时背部支持 100mm VESA 壁挂。IT之家附这款产品主要参数如下：京东飞利浦 15.6 英寸" data-title="飞利浦 15.6 英寸便携显示器 16B1P3300A 开售：1080P 60Hz，549 元" data-date="01-02 15:56" data-source="IT之家">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">01-02 15:56</span>
+          <span class="news-item-title">飞利浦 15.6 英寸便携显示器 16B1P3300A 开售：1080P 60Hz，549 元</span>
+          <span class="news-value-point">💡 IT之家 1 月 2 日消息，飞利浦 15.6 英寸便携显示器 16B1P3300A 现已开售，售价 549 元</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2027/01-02/10758969.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网1月2日电 据“交通运输部”微信公众号消息，2027年1月1日(元旦假期第1日，下同)，全社会跨区域人员流动量20508.3万人次，环比增长1.7%，比2026年同期下降1.2%(以下同比均为与2026年同期比较)。其中：" data-title="元旦假期首日我国交通出行人数超2亿人次" data-date="01-02 15:51" data-source="中国新闻网">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
+          <span class="news-item-date">01-02 15:51</span>
+          <span class="news-item-title">元旦假期首日我国交通出行人数超2亿人次</span>
+          <span class="news-value-point">💡 中新网1月2日电 据“交通运输部”微信公众号消息，2027年1月1日(元旦假期第1日，下同)，全社会跨区域人员流动量20508.3万人次，环比增…</span>
+        </a>
+        <a class="news-item" href="https://www.skysports.com/watch/video/13629294/united-cup-emma-raducanus-brilliant-shot-gets-team-gb-on-their-feet" target="_blank" rel="noopener" data-cat="zonghe" data-summary="在悉尼举行的联合杯比赛中，艾玛·拉杜卡努在战胜黛安·帕里时打出了一记精彩的正手制胜分。" data-title="&#39;Shot of the tournament!&#39; - Raducanu&#39;s brilliance gets Team GB on their feet!" data-date="01-02 15:50" data-source="天空体育">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">01-02 02:30</span>
-          <span class="news-item-title">世界飞镖锦标赛：汉弗莱斯领先吉尔丁，利特勒对阵克罗斯的比赛即将直播！</span>
-          <span class="news-item-title-en">World Darts Championship: Humphries leads Gilding, Littler vs Cross to come LIVE!</span>
+          <span class="news-item-date">01-02 15:50</span>
+          <span class="news-item-title">“本届赛事最佳一击！' - 拉杜卡努的精彩表现让英国队士气大振！</span>
+          <span class="news-item-title-en">'Shot of the tournament!' - Raducanu's brilliance gets Team GB on their feet!</span>
+          <span class="news-value-point">💡 在悉尼举行的联合杯比赛中，艾玛·拉杜卡努在战胜黛安·帕里时打出了一记精彩的正手制胜分</span>
         </a>
-        <a class="news-item" href="https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="根据法律规定，肯尼迪中心的董事会负责维护和保护该机构。然而，表演艺术中心及其董事会却陷入一片混乱。" data-title="The Role of Trump’s Trustees in the Kennedy Center Chaos" data-date="01-02 02:18" data-source="纽约时报">
+        <a class="news-item" href="https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html" target="_blank" rel="noopener" data-cat="zonghe" data-summary="周五晚，飞行员宣布进入紧急状态，飞机以机鼻起落架收起的状态降落在劳德代尔堡-好莱坞国际机场，随后有五名乘客被送往医院。" data-title="JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up" data-date="01-02 15:31" data-source="纽约时报">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-nytimes">🇺🇸 纽约时报</span>
-          <span class="news-item-date">01-02 02:18</span>
-          <span class="news-item-title">特朗普的受托人在肯尼迪中心混乱事件中的角色</span>
-          <span class="news-item-title-en">The Role of Trump’s Trustees in the Kennedy Center Chaos</span>
-          <span class="news-value-point">💡 根据法律规定，肯尼迪中心的董事会负责维护和保护该机构</span>
+          <span class="news-item-date">01-02 15:31</span>
+          <span class="news-item-title">捷蓝航空飞机在佛罗里达州降落后前起落架未放下，乘客紧急疏散</span>
+          <span class="news-item-title-en">JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up</span>
+          <span class="news-value-point">💡 周五晚，飞行员宣布进入紧急状态，飞机以机鼻起落架收起的状态降落在劳德代尔堡-好莱坞国际机场，随后有五名乘客被送往医院</span>
         </a>
-        <a class="news-item" href="https://www.theverge.com/tech/1063999/google-pixel-11-price-hike" target="_blank" rel="noopener" data-cat="zonghe" data-summary="正如Tom&#39;s Guide和Droid Life此前发现的那样，Google已上调其整个Pixel 11系列的价格，其中512GB机型的价格从1019美元上调至1099美元。价格上涨对Pixel 11 Pro机型的影响最大，因为入门级Pixel 11 Pro的价格" data-title="Google raises Pixel 11 prices by up to $350" data-date="01-02 02:03" data-source="The Verge">
+        <a class="news-item" href="https://www.ithome.com/1/050/958.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 1 月 2 日消息，据中央广播电视总台中国之声今日报道，强制性国家标准《数据安全技术 电子产品信息清除技术要求》（GB 46864—2025）已于 1 月 1 日正式实施，要求回收经营者清除二手电子产品中的用户数据，并在再次销售前验证清除效果。据标准起草人之一、中国电子技术标准化研究院网络安全研究中心测评实验室副主任何延哲介绍，恢复出厂设置只是删除了文件目录，数据仍保存在存储介质中，设备被不法分子拿到后可通过技术手段恢复。新国标据此提出数据覆写、块擦除等清除要求，并将通讯录、应用程序数据、账号口令、缓存数据等纳入应清除范围。对厂商与回收方的主要要求如下：厂商：须提供内置信息清除功能；无法开发的，提供外部清除工具、第三方工具信息或免费清除服务；回收经营者：按存储介质特点执行清除，销售" data-title="恢复出厂设置不等于删干净：回收平台未清除旧手机数据禁止再卖，新国标 1 月 1 日实施" data-date="01-02 15:29" data-source="IT之家">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-theverge">🌐 The Verge</span>
-          <span class="news-item-date">01-02 02:03</span>
-          <span class="news-item-title">谷歌将 Pixel 11 系列价格最高上调 350 美元</span>
-          <span class="news-item-title-en">Google raises Pixel 11 prices by up to $350</span>
-          <span class="news-value-point">💡 正如Tom's Guide和Droid Life此前发现的那样，Google已上调其整个Pixel 11系列的价格，其中512GB机型的价格从1…</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">01-02 15:29</span>
+          <span class="news-item-title">恢复出厂设置不等于删干净：回收平台未清除旧手机数据禁止再卖，新国标 1 月 1 日实施</span>
+          <span class="news-value-point">💡 IT之家 1 月 2 日消息，据中央广播电视总台中国之声今日报道，强制性国家标准《数据安全技术 电子产品信息清除技术要求》（GB 46864—2…</span>
         </a>
-        <a class="news-item" href="https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/" target="_blank" rel="noopener" data-cat="zonghe" data-summary="戒掉社交媒体说起来容易，做起来难。但是，如果您厌倦了信息流，但又不想完全放弃社交媒体，您可以采取一些措施来重新掌控信息流，让它再次为您所用。" data-title="How to regain control of your feed if you’re sticking with social media" data-date="01-02 02:00" data-source="TechCrunch">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-techcrunch">🤖 TechCrunch</span>
-          <span class="news-item-date">01-02 02:00</span>
-          <span class="news-item-title">如果您坚持使用社交媒体，如何重新掌控您的信息流</span>
-          <span class="news-item-title-en">How to regain control of your feed if you’re sticking with social media</span>
-          <span class="news-value-point">💡 戒掉社交媒体说起来容易，做起来难</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg27ucmg-27-inch-4k-triple-mode-gaming-monitor-review" target="_blank" rel="noopener" data-cat="zonghe" data-summary="华硕 ROG Strix XG27UCMG 是一款 27 英寸 4K IPS 电竞显示器，具有 240 至 488 Hz 的刷新率、Adaptive-Sync、ELMB Sync、DisplayHDR 400 和广色域。它可以适应各种各样的游戏系统和情况。" data-title="Asus ROG Strix XG27UCMG 27-inch 4K triple-mode gaming monitor review: A true chameleon delivering up to 488 Hz at FHD" data-date="01-02 01:36" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">01-02 01:36</span>
-          <span class="news-item-title">华硕ROG Strix XG27UCMG 27英寸4K三模电竞显示器评测：一款真正的“变色龙”，在FHD下可达488 Hz</span>
-          <span class="news-item-title-en">Asus ROG Strix XG27UCMG 27-inch 4K triple-mode gaming monitor review: A true chameleon delivering up to 488 Hz at FHD</span>
-          <span class="news-value-point">💡 华硕 ROG Strix XG27UCMG 是一款 27 英寸 4K IPS 电竞显示器，具有 240 至 488 Hz 的刷新率、Adapti…</span>
-        </a>
-        <a class="news-item" href="https://www.tomshardware.com/pc-components/cooling/frore-fanless-airjet-mini-g3-doubles-airflow-with-its-revamped-solid-state-mems-design-laptop-cooling-system-consumes-40-percent-less-power-packs-2-000-pa-of-back-pressure-into-a-2-75mm-slab" target="_blank" rel="noopener" data-cat="zonghe" data-summary="MEMS 的重新设计使第 3 代 AirJet Mini 的净散热量提高了 107%，但功耗也提高了 20%。" data-title="Frore fanless AirJet Mini G3 doubles airflow with its revamped solid" data-date="01-02 00:00" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">01-02 00:00</span>
-          <span class="news-item-title">Frore 无风扇 AirJet Mini G3 通过其经过改进的固态设计使气流增加了一倍</span>
-          <span class="news-item-title-en">Frore fanless AirJet Mini G3 doubles airflow with its revamped solid</span>
-          <span class="news-value-point">💡 MEMS 的重新设计使第 3 代 AirJet Mini 的净散热量提高了 107%，但功耗也提高了 20%</span>
-        </a>
-        <a class="news-item" href="https://www.skysports.com/darts/news/12040/13629061/world-darts-championship-ross-smith-hammers-gary-anderson-as-ryan-joyce-defeats-alan-soutar-to-reach-semi-finals" target="_blank" rel="noopener" data-cat="zonghe" data-summary="罗斯·史密斯在元旦以压倒性优势战胜两届世界冠军加里·安德森，强势晋级个人首个世界锦标赛半决赛。" data-title="Smith storms past Anderson to set up semi" data-date="01-02 00:00" data-source="天空体育">
+        <a class="news-item" href="https://www.skysports.com/tennis/news/12040/13629276/emma-raducanu-makes-winning-return-for-great-britain-at-united-cup-before-arthur-fery-earns-6-0-6-0-victory" target="_blank" rel="noopener" data-cat="zonghe" data-summary="艾玛·拉杜卡努（Emma Raducanu）在阔别近七个月后重返赛场，赢得了复出后的首场比赛，她表示自己“非常开心”。随后，亚瑟·费里（Arthur Fery）以6-0、6-0的比分横扫对手，为英国队在联合杯上开了一个完美的头。" data-title="Raducanu makes winning return as GB sweep France at United Cup" data-date="01-02 15:15" data-source="天空体育">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
-          <span class="news-item-date">01-02 00:00</span>
-          <span class="news-item-title">史密斯横扫安德森，晋级半决赛</span>
-          <span class="news-item-title-en">Smith storms past Anderson to set up semi</span>
-          <span class="news-value-point">💡 罗斯·史密斯在元旦以压倒性优势战胜两届世界冠军加里·安德森，强势晋级个人首个世界锦标赛半决赛</span>
+          <span class="news-item-date">01-02 15:15</span>
+          <span class="news-item-title">拉杜卡努强势回归，英国队在联合杯中横扫法国队</span>
+          <span class="news-item-title-en">Raducanu makes winning return as GB sweep France at United Cup</span>
+          <span class="news-value-point">💡 艾玛·拉杜卡努（Emma Raducanu）在阔别近七个月后重返赛场，赢得了复出后的首场比赛，她表示自己“非常开心”</span>
         </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2027/01-01/10758789.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="为贯彻落实《中华人民共和国军人地位和权益保障法》有关要求，从今天(1月1日)开始，正式启用军人家属证。" data-title="军属电子凭证让优待服务和实惠触手可及" data-date="01-01 23:39" data-source="中国新闻网">
+        <a class="news-item" href="https://www.skysports.com/darts/news/12040/13629114/luke-littler-eyes-revenge-over-luke-humphries-in-world-darts-championship-semi-final-showdown" target="_blank" rel="noopener" data-cat="zonghe" data-summary="卢克·利特勒希望在周六的世界飞镖锦标赛半决赛中与卢克·汉弗莱斯交手时“复仇”。" data-title="Littler eyes &#39;revenge&#39; over Humphries in semi" data-date="01-02 15:05" data-source="天空体育">
+          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
+          <span class="source-badge source-skysports">🏴󠁧󠁢󠁥󠁮󠁧󠁿 天空体育</span>
+          <span class="news-item-date">01-02 15:05</span>
+          <span class="news-item-title">利特勒在半决赛中“复仇”汉弗莱斯</span>
+          <span class="news-item-title-en">Littler eyes 'revenge' over Humphries in semi</span>
+          <span class="news-value-point">💡 卢克·利特勒希望在周六的世界飞镖锦标赛半决赛中与卢克·汉弗莱斯交手时“复仇”</span>
+        </a>
+        <a class="news-item" href="https://www.chinanews.com.cn/gn/2027/01-02/10758893.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新社北京1月2日电 (记者 高凯)“电影、电视、短剧里有人生百味，也有家国大义。越来越多的外国友人品中餐、穿汉服、赏京剧，喜欢上中式美学。中国气韵、现代气派、青春气质，让中华文化在守正创新中光彩熠熠。”中国国家主席习近平二〇二七年新年贺词中，一段关于精神生活的表述于寥寥数语中呈现出极具意涵的可感画面。" data-title="“中式美学”进入新年贺词，跨越山海走向世界" data-date="01-02 13:39" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">01-01 23:39</span>
-          <span class="news-item-title">军属电子凭证让优待服务和实惠触手可及</span>
-          <span class="news-value-point">💡 为贯彻落实《中华人民共和国军人地位和权益保障法》有关要求，从今天(1月1日)开始，正式启用军人家属证</span>
+          <span class="news-item-date">01-02 13:39</span>
+          <span class="news-item-title">“中式美学”进入新年贺词，跨越山海走向世界</span>
+          <span class="news-value-point">💡 中新社北京1月2日电 (记者 高凯)“电影、电视、短剧里有人生百味，也有家国大义</span>
         </a>
-        <a class="news-item" href="https://www.tomshardware.com/desktops/pc-building/modder-builds-real-life-kfc-console-gaming-pc-inside-a-7-5l-air-fryer-rtx-5050-blower-mod-keeps-fried-chicken-at-44-6c-during-30-minutes-of-cyberpunk-2077" target="_blank" rel="noopener" data-cat="zonghe" data-summary="我们最喜爱的疯狂改装玩家之一将一台空气炸锅改装成了类似肯德基游戏机的游戏电脑。由于酷冷至尊肯德基游戏机悄然停产，TrashBench感到沮丧，于是拿来一款时下流行的迷你烤箱，将“所有东西”都拆了下来。" data-title="Modder builds real-life KFC Console by jamming gaming PC and fried chicken inside a 7.5L air fryer" data-date="01-01 23:24" data-source="Tom's Hardware">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-tomshardware">⚡ Tom's Hardware</span>
-          <span class="news-item-date">01-01 23:24</span>
-          <span class="news-item-title">一位“模组玩家”将游戏电脑和炸鸡塞进7.5升空气炸锅，打造出真实的肯德基游戏机。</span>
-          <span class="news-item-title-en">Modder builds real-life KFC Console by jamming gaming PC and fried chicken inside a 7.5L air fryer</span>
-          <span class="news-value-point">💡 我们最喜爱的疯狂改装玩家之一将一台空气炸锅改装成了类似肯德基游戏机的游戏电脑</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/050/840.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 1 月 1 日消息，据 CBS News 于 2026 年 12 月 31 日报道，AI 辅助的网络攻击激增，使网络安全事件响应团队长期处于满负荷状态，部分公司已开始拒接新的委托。据该媒体报道，网络安全公司 Counter Hack 创始人 Ed Skoudis 表示，这些公司严重超出服务能力，甚至无法履行与客户签订的预付服务协议。他估算，能够处理入侵事件的专家每周工作达 80 小时。据 2026 年 12 月发布的 ISC2 劳动力研究，对全球 1.7 万余名网络安全从业者的调查显示，近三分之二（63%）称所在组织缺少预防和排查安全问题所需的人手，77% 处于中度到高度工作压力之下。报道称，攻击侧数据来自 CrowdStrike 年度威胁报告。2026 年 7 月至 11 月，该" data-title="AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人" data-date="01-01 23:15" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">01-01 23:15</span>
-          <span class="news-item-title">AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人</span>
-          <span class="news-value-point">💡 IT之家 1 月 1 日消息，据 CBS News 于 2026 年 12 月 31 日报道，AI 辅助的网络攻击激增，使网络安全事件响应团队长…</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/050/839.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 1 月 1 日消息，法国轮胎制造商米其林集团于当地时间 1 月 1 日发布公告，宣布公司目前正遭遇网络安全事件，部分信息系统已受到影响。米其林表示，在检测到该事件后，集团立即调动相关团队，隔离受影响的系统并采取必要的防护措施。米其林警告，这些防护措施可能导致部分运行环境和应用程序出现中断，进而影响公司提供的服务。目前，相关团队正全力减少事件对客户造成的影响，并争取尽快逐步恢复正常运营。米其林强调，保障信息系统安全、保护数据，以及为客户、合作伙伴和员工提供支持，是公司的首要任务。截至IT之家发稿，米其林暂未披露网络安全事件的具体原因，也未说明是否涉及数据泄露及预计恢复时间。" data-title="米其林承认遭遇网络安全事件：已着手隔离受影响系统，争取尽快恢复正常运营" data-date="01-01 22:52" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">01-01 22:52</span>
-          <span class="news-item-title">米其林承认遭遇网络安全事件：已着手隔离受影响系统，争取尽快恢复正常运营</span>
-          <span class="news-value-point">💡 IT之家 1 月 1 日消息，法国轮胎制造商米其林集团于当地时间 1 月 1 日发布公告，宣布公司目前正遭遇网络安全事件，部分信息系统已受到影响</span>
-        </a>
-        <a class="news-item" href="https://www.ithome.com/1/050/837.htm" target="_blank" rel="noopener" data-cat="zonghe" data-summary="IT之家 1 月 1 日消息，距离正式发售还有半个月，如龙工作室新作《异于天堂》（STRANGER THAN HEAVEN）实体版已出现偷跑案例，有玩家称自己已经拿到游戏光盘并开始游玩。居住在法国北部的玩家 CaptainCookWW 于 2026 年 12 月 31 日在 X 上发帖称，他已经提前拿到了《异于天堂》的 PS5 实体版，并成功玩上了游戏。在此次偷跑消息传出之前，德国零售店就已被曝提前将这款游戏摆上货架。据 TheGamer 此前报道，德国网友 ruoraen 发现，当地一家 Müller 零售店的货架上已摆放着内含游戏光盘的完整实体版，顾客可以直接拿取。不过，有网友表示，自己或朋友尝试提前购买时遭到店员拒绝，对方要求等到正式发售后再来购买。随着实体版提前流入玩家手中，未来几天" data-title="抢先全球 99.99% 的人：距发售还有半个月，世嘉《异于天堂》实体版已流入玩家手中" data-date="01-01 22:46" data-source="IT之家">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 IT之家</span>
-          <span class="news-item-date">01-01 22:46</span>
-          <span class="news-item-title">抢先全球 99.99% 的人：距发售还有半个月，世嘉《异于天堂》实体版已流入玩家手中</span>
-          <span class="news-value-point">💡 IT之家 1 月 1 日消息，距离正式发售还有半个月，如龙工作室新作《异于天堂》（STRANGER THAN HEAVEN）实体版已出现偷跑案例…</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2027/01-01/10758784.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新社安徽黄山1月1日电 题：飞天鳌鱼带火古村夜游 安徽唐模留住八方游客" data-title="（走进中国乡村）飞天鳌鱼带火古村夜游 安徽唐模留住八方游客" data-date="01-01 22:19" data-source="中国新闻网">
+        <a class="news-item" href="https://www.chinanews.com.cn/sh/2027/01-02/10758913.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新网吉林梅河口1月2日电 题：吉林梅河口灾后重建见闻：新居暖意浓 踏实迎新年" data-title="吉林梅河口灾后重建见闻：新居暖意浓 踏实迎新年" data-date="01-02 13:39" data-source="中国新闻网">
           <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">01-01 22:19</span>
-          <span class="news-item-title">（走进中国乡村）飞天鳌鱼带火古村夜游 安徽唐模留住八方游客</span>
-          <span class="news-value-point">💡 中新社安徽黄山1月1日电 题：飞天鳌鱼带火古村夜游 安徽唐模留住八方游客</span>
-        </a>
-        <a class="news-item" href="https://www.chinanews.com.cn/sh/2027/01-01/10758785.shtml" target="_blank" rel="noopener" data-cat="zonghe" data-summary="中新社西安1月1日电 (记者 杨英琦 梅镱泷)2027年1月1日晚，随着2027长安灯会亮灯仪式举行，西安城墙、西安大唐芙蓉园两处的数十组花灯次第点亮，有600多年历史的西安明城墙迎来第四十届新春灯会。" data-title="四十载灯火映长安 西安城墙新春灯会启幕" data-date="01-01 22:18" data-source="中国新闻网">
-          <span class="news-cat-tag cat-zonghe">📰 综合要闻</span>
-          <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
-          <span class="news-item-date">01-01 22:18</span>
-          <span class="news-item-title">四十载灯火映长安 西安城墙新春灯会启幕</span>
-          <span class="news-value-point">💡 中新社西安1月1日电 (记者 杨英琦 梅镱泷)2027年1月1日晚，随着2027长安灯会亮灯仪式举行，西安城墙、西安大唐芙蓉园两处的数十组花灯次…</span>
+          <span class="news-item-date">01-02 13:39</span>
+          <span class="news-item-title">吉林梅河口灾后重建见闻：新居暖意浓 踏实迎新年</span>
+          <span class="news-value-point">💡 中新网吉林梅河口1月2日电 题：吉林梅河口灾后重建见闻：新居暖意浓 踏实迎新年</span>
         </a>
   </div>
 </div>
 <script defer src="{{ "/assets/js/news-feed.js" | relative_url }}"></script>
 
 
-<p class="news-updated">🕐 抓取更新于 2027-01-02 04:11（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
+<p class="news-updated">🕐 抓取更新于 2027-01-02 16:37（北京时间）· 首页展示最近 24 小时精选动态 · 往期请查阅历史归档</p>
