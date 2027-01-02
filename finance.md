@@ -437,8 +437,20 @@ title: 股票财经
     <div class="news-category-header">
       <span class="category-flag">💰</span>
       <span class="news-category-title">宏观经济 · 汇率 · 证券 · 产业深度</span>
-      <span class="news-category-count">5 条精选资讯</span>
+      <span class="news-category-count">7 条精选资讯</span>
     </div>
+        <a class="news-item" href="https://www.ithome.com/1/051/002.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 1 月 2 日消息，特斯拉刚刚公布了 2026 年第四季度及全年产销数据，第四季度全球交付汽车 511037 辆，同比增长约 22.2%，环比增长约 5%，首次突破 50 万辆大关，创历史新高。Q4 数据产量（辆）交付量（辆）采用经营租赁会计处理的交付量占比Model 3/Y495,976503,3071%其他车型10,4797,7302% 合计 506,455511,0371%全年数据产量（辆）交付量（辆）Model 3/Y1,790,9101,791,199其他车型40,08044,519 合计 1,830,9901,835,7182026 年第四季度，特斯拉共生产新车 506455 辆，同比增长约 16.6%，储能产品部署量达 20.7GWh，同比增长约 45.8%。特斯拉表" data-title="特斯拉 2026 年 Q4 全球交付 51.1 万辆汽车同比增长 22.2%：首次突破 50 万辆，全年 183.6 万辆同比增长约 12.2% 创历史新高" data-date="01-02 22:04" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">01-02 22:04</span>
+          <span class="news-item-title">特斯拉 2026 年 Q4 全球交付 51.1 万辆汽车同比增长 22.2%：首次突破 50 万辆，全年 183.6 万辆同比增长约 12.2% 创历史新高</span>
+        </a>
+        <a class="news-item" href="https://www.ithome.com/1/051/001.htm" target="_blank" rel="noopener" data-cat="caijing" data-summary="IT之家 1 月 2 日消息，据央视财经 1 月 2 日报道，中国商飞披露 C929 宽体客机正稳步推进详细设计，并迎来国家评审转段。报道显示，我国第二款国产大飞机 C929 为 290 座级，航程可达 12000 公里，基本型客机为 282—440 座，可广泛满足全球国际间、区域间航空客运市场需求。报道未说明此次评审的具体环节与结论，C929 目前仍处于设计阶段。IT之家查询获悉，飞机型号是按阶段推进的，顺序大致是概念设计、初步设计、详细设计、零部件试制与总装、地面试验、试飞、适航取证、批产交付。每个阶段结束都有评审点，通过了才能进入下一阶段，这个过程就叫“转段”。2026 年国产商用飞机累计完成 25 万次起降、44 万飞行小时。其中我国首款国产大飞机 C919 首次开通国际航班，空地互" data-title="我国第二款国产大飞机 C929 迎来国家评审转段，航程达 12000 公里" data-date="01-02 21:55" data-source="IT之家">
+          <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
+          <span class="source-badge source-cn">🇨🇳 IT之家</span>
+          <span class="news-item-date">01-02 21:55</span>
+          <span class="news-item-title">我国第二款国产大飞机 C929 迎来国家评审转段，航程达 12000 公里</span>
+        </a>
         <a class="news-item" href="https://www.chinanews.com.cn/gj/2027/01-02/10758986.shtml" target="_blank" rel="noopener" data-cat="caijing" data-summary="据美国方面2日消息，美国军方通知航运公司，在美以对伊朗重启军事打击后，已暂停为寻求穿越霍尔木兹海峡的船只提供安全支持。" data-title="美军暂停在霍尔木兹海峡提供护航" data-date="01-02 16:31" data-source="中国新闻网">
           <span class="news-cat-tag cat-caijing">💰 财经资讯</span>
           <span class="source-badge source-cn">🇨🇳 中国新闻网</span>
@@ -482,4 +494,4 @@ title: 股票财经
 
 ---
 
-<p class="news-updated">🕐 页面生成于 2027-01-02 16:37（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
+<p class="news-updated">🕐 页面生成于 2027-01-02 22:43（北京时间）· 行情每 60 秒尝试刷新，失败时保留页面快照 · K 线按数据源交易周期展示，最新一根可能尚未收盘 · 仅供参考</p>
